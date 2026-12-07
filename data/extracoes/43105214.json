@@ -1,0 +1,118 @@
+{
+ "pmid": "43105214",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Revisão sistemática com meta-análise de ECRs comparando exercício não focado no joelho vs. focado no joelho em dor patelofemoral; desfechos de dor e função."
+ },
+ "condicao": "patelofemoral",
+ "populacao": {
+  "descricao": "Indivíduos com dor patelofemoral (13 ECRs; 11 na meta-análise)",
+  "n_total": 877,
+  "n_estudos": 13,
+  "idade_media": null,
+  "trecho": "Thirteen trials (877 participants in eligible arms) were included; 11 trials contributed to meta-analysis."
+ },
+ "grupos": [
+  {
+   "nome": "Exercício não focado no joelho (NKT)",
+   "tipo": "exercicio",
+   "n": 430
+  },
+  {
+   "nome": "Exercício focado no joelho (KT)",
+   "tipo": "exercicio",
+   "n": 391
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Programa de exercícios não focados no joelho: quadril/tronco/pé-tornozelo (non-knee-focused training, NKT)",
+   "descricao": "Programas com alvo regional dominante fora do joelho (proximal/quadril, lombopélvico/tronco ou pé-tornozelo), p. ex. fortalecimento de quadril, estabilização de quadril/tronco, glúteo/core, clam-shell. Dosagem varia entre os estudos incluídos e não é detalhada no corpo do texto.",
+   "grupo": "Exercício não focado no joelho (NKT)",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": "3 semanas a 3 meses (variou entre estudos)",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months.",
+    "Interventions varied in content, supervision, progression, home-exercise prescription, and therapist contact."
+   ],
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Meta-análise sem diferença entre NKT e KT: dor MD 0,02 (IC95% -0,65 a 0,68; escala 0-10; MCID 2) e função g 0,04 (IC95% -0,05 a 0,13; SMD < 0,5). Sem diferença significativa, sem dados intragrupo agrupados e sem dosagem; não atende.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Programa de exercícios focados no joelho: quadríceps (knee-focused training, KT)",
+   "descricao": "Programas com ênfase em fortalecimento do quadríceps ou outro exercício local do joelho (p. ex. quadríceps, short-arc quadriceps). Dosagem varia entre os estudos e não é detalhada no corpo do texto.",
+   "grupo": "Exercício focado no joelho (KT)",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": "3 semanas a 3 meses (variou entre estudos)",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months.",
+    "Interventions varied in content, supervision, progression, home-exercise prescription, and therapist contact."
+   ],
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Meta-análise sem diferença entre NKT e KT: dor MD 0,02 (IC95% -0,65 a 0,68; escala 0-10; MCID 2) e função g 0,04 (IC95% -0,05 a 0,13; SMD < 0,5). Sem diferença significativa, sem dados intragrupo agrupados e sem dosagem; não atende.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Dor (VAS/NPRS, agrupada em escala 0-10)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "Ao fim do contraste randomizado (3 semanas a 3 meses)",
+   "comparacao": "NKT vs KT",
+   "resultado": "MD 0,02 (IC95% -0,65 a 0,68; P = 0,960); I2 = 83,0%; certeza muito baixa",
+   "significativo_entre_grupos": false,
+   "mcid_referencia": 2,
+   "mcid_fonte": "config/criterios.yaml: NPRS (0-10) = 2",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Eleven trials involving 821 participants (NKT, n = 430; KT, n = 391) contributed pain change scores to the overall analysis. The pooled MD was 0.02 points on the 0–10 scale (95% CI −0.65 to 0.68; P = 0.960)"
+  },
+  {
+   "instrumento": "Função autorreferida (AKPS, LEFS, Lysholm, WOMAC; Hedges' g)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "Ao fim do contraste randomizado (3 semanas a 3 meses)",
+   "comparacao": "NKT vs KT",
+   "resultado": "g 0,04 (IC95% -0,05 a 0,13; P = 0,386); I2 = 0%; certeza baixa",
+   "significativo_entre_grupos": false,
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "config/criterios.yaml: SMD (meta-análise) = 0,5",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "The pooled Hedges' g was 0.04 (95% CI −0.05 to 0.13; P = 0.386)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Financiado pelo Peking University Third Hospital Fund for Interdisciplinary Research; sem conflitos de interesse declarados.",
+  "trecho": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+ },
+ "observacoes": "Dosagem por exercício não disponível no corpo do texto (Tabela 1 só traz resumo por estudo; detalhes em Supplementary Table S2, não disponível). Não há comparador sem exercício: a comparação é entre duas estratégias de exercício."
+}

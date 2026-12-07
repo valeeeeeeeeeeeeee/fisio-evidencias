@@ -1,0 +1,51 @@
+{
+  "pmid": "43105214",
+  "quando": "2026-12-07T21:25:10+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Thirteen trials (877 participants in eligible arms) were included; 11 trials contributed to meta-analysis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Interventions varied in content, supervision, progression, home-exercise prescription, and therapist contact.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Interventions varied in content, supervision, progression, home-exercise prescription, and therapist contact.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Eleven trials involving 821 participants (NKT, n = 430; KT, n = 391) contributed pain change scores to the overall analysis. The pooled MD was 0.02 points on the 0–10 scale (95% CI −0.65 to 0.68; P = 0.960)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "The pooled Hedges' g was 0.04 (95% CI −0.05 to 0.13; P = 0.386)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}
