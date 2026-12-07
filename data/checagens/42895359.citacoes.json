@@ -1,0 +1,66 @@
+{
+  "pmid": "42895359",
+  "quando": "2026-12-07T21:24:51+00:00",
+  "total": 11,
+  "exatos": 11,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "The study included 56 adolescents diagnosed with PFPS",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "It was lower-body-focused, 45 min long, and repeated twice a week, ensuring a minimum recovery interval of 48 h, for a duration of 12 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "The programme commenced with low-volume sessions in the first 4 weeks, progressively increasing the number of sets and repetitions once from week 5 to 8 with a second increase from week 9 to 12.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[2]",
+      "trecho": "The Aquatic-Plyo training was conducted in a 3x4 water pool under the guidance of a trained physical therapist",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "The control group participants engaged in a standard exercise regimen that lasted approximately 45 min, overseen by a paediatric physical therapist with more than 10 years of professional experience.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Both arms completed 45-min sessions twice weekly for 12 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[2]",
+      "trecho": "The exercises targeted quadriceps strength with isometric wall sits, short-arch knee extensions, and elastic bands-resisted knee raises.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "A significant large group-by-time interaction effect on pain (F1,54 = 9.08 ; p = 0.004; η2p = 0.14) was identified",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "A significant moderate group-by-time interaction effect on disability (F1,54 = 4.99 ; p = 0.03; η2p = 0.08)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "no adverse effects were reported",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors have no conflicts of interest to declare.",
+      "resultado": "exato"
+    }
+  ]
+}

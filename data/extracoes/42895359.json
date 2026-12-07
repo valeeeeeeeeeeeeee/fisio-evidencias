@@ -1,0 +1,120 @@
+{
+  "pmid": "42895359",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "ECR em adolescentes com dor patelofemoral, com braços de exercício (pliometria aquática vs. exercícios convencionais) e desfechos de dor e função."
+  },
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "56 adolescentes (10-18 anos) com síndrome da dor patelofemoral",
+    "n_total": 56,
+    "n_estudos": null,
+    "idade_media": "14,86 (DP 1,99) controle; 15,28 (DP 1,76) Aquatic-Plyo anos",
+    "trecho": "The study included 56 adolescents diagnosed with PFPS"
+  },
+  "grupos": [
+    {
+      "nome": "Pliometria aquática (Aquatic-Plyo)",
+      "tipo": "exercicio",
+      "n": 28
+    },
+    {
+      "nome": "Exercícios convencionais (controle)",
+      "tipo": "controle",
+      "n": 28
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Programa de pliometria aquática (Aquatic-Plyo)",
+      "descricao": "10 exercícios pliométricos de membros inferiores em piscina, imersão na altura da cintura (água 30-31 C), precedidos de aquecimento de 10 min e seguidos de desaquecimento de 5 min. A especificação dos 10 exercícios está na Tabela SI (material suplementar), não disponível.",
+      "grupo": "Pliometria aquática (Aquatic-Plyo)",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": "2x/semana (sessões de 45 min, intervalo mínimo de 48 h)",
+      "duracao_semanas": "12",
+      "progressao": "Baixo volume nas semanas 1-4; aumento de séries e repetições nas semanas 5-8 e novo aumento nas semanas 9-12",
+      "supervisionado": true,
+      "trechos": [
+        "It was lower-body-focused, 45 min long, and repeated twice a week, ensuring a minimum recovery interval of 48 h, for a duration of 12 weeks.",
+        "The programme commenced with low-volume sessions in the first 4 weeks, progressively increasing the number of sets and repetitions once from week 5 to 8 with a second increase from week 9 to 12.",
+        "The Aquatic-Plyo training was conducted in a 3x4 water pool under the guidance of a trained physical therapist"
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "Dor (NPRS, primário): mediana de 6 para 4 no grupo Aquatic-Plyo (melhora de 2 pontos, igual ao MCID de 2), com interação grupo-tempo significativa (p = 0,004), mas a diferença entre grupos nas medianas de mudança (cerca de 1 ponto) fica abaixo do MCID; o paper não informa a diferença com IC. PFDI sem MCID de referência.",
+        "desfechos_base": [
+          0
+        ]
+      }
+    },
+    {
+      "nome": "Programa de exercícios convencionais em solo (standard land-based exercises)",
+      "descricao": "Aquecimento (bicicleta/elíptico e alongamentos dinâmicos); fortalecimento (15 min: wall sit isométrico, extensão de joelho em arco curto, elevação de joelho com faixa elástica, ponte com extensão de perna, clamshell, caminhada lateral com faixa, pranchas); flexibilidade (10 min: mobilização patelar, alongamentos, rolo de espuma); propriocepção e equilíbrio (10 min: apoio unipodal, perturbações, agilidade e minissaltos); desaquecimento. Séries, repetições e carga não informadas.",
+      "grupo": "Exercícios convencionais (controle)",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": "2x/semana (sessões de 45 min)",
+      "duracao_semanas": "12",
+      "progressao": null,
+      "supervisionado": true,
+      "trechos": [
+        "The control group participants engaged in a standard exercise regimen that lasted approximately 45 min, overseen by a paediatric physical therapist with more than 10 years of professional experience.",
+        "Both arms completed 45-min sessions twice weekly for 12 weeks.",
+        "The exercises targeted quadriceps strength with isometric wall sits, short-arch knee extensions, and elastic bands-resisted knee raises."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Dor (NPRS) caiu de mediana 7 para 6 (1 ponto, abaixo do MCID de 2) e foi inferior ao Aquatic-Plyo; PFDI melhorou intragrupo mas sem MCID de referência.",
+        "desfechos_base": [
+          0
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "NPRS (0-10)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "12 semanas",
+      "comparacao": "Aquatic-Plyo vs exercícios convencionais",
+      "resultado": "Mediana (IQR) controle 7 (6-9) para 6 (6-7); Aquatic-Plyo 6 (6-8) para 4 (3-5); interação grupo-tempo F1,54 = 9.08, p = 0.004, η2p = 0.14",
+      "significativo_entre_grupos": true,
+      "mcid_referencia": 2,
+      "mcid_fonte": "config/criterios.yaml (NPRS 0-10); o paper não declara MCID",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": true,
+      "trecho": "A significant large group-by-time interaction effect on pain (F1,54 = 9.08 ; p = 0.004; η2p = 0.14) was identified"
+    },
+    {
+      "instrumento": "PFDI (0-50)",
+      "dominio": "funcao",
+      "primario": false,
+      "momento": "12 semanas",
+      "comparacao": "Aquatic-Plyo vs exercícios convencionais",
+      "resultado": "Média (DP) controle 24.89 (4.78) para 20.11 (3.75); Aquatic-Plyo 23.82 (5.10) para 16.25 (4.22); interação p = 0.03, η2p = 0.08",
+      "significativo_entre_grupos": true,
+      "mcid_referencia": null,
+      "mcid_fonte": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "A significant moderate group-by-time interaction effect on disability (F1,54 = 4.99 ; p = 0.03; η2p = 0.08)"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Nenhum efeito adverso relatado.",
+    "trecho": "no adverse effects were reported"
+  },
+  "financiamento_conflitos": {
+    "descricao": "Financiado pela Prince Sattam bin Abdulaziz University; sem conflitos de interesse.",
+    "trecho": "The authors have no conflicts of interest to declare."
+  },
+  "observacoes": "Dosagem dos 10 exercícios de Aquatic-Plyo está na Tabela SI (material suplementar), não disponível. Registro NCT07679464. Dor reportada em medianas; diferença entre grupos nas mudanças não foi dada com IC, então a comparação com o MCID é aproximada."
+}

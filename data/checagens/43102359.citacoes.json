@@ -1,0 +1,16 @@
+{
+  "pmid": "43102359",
+  "quando": "2026-12-07T21:24:12+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "They covered a range of athletes, from recreational to elite, and various injuries, including anterior cruciate ligament (ACL) reconstruction, ankle sprains, hamstring strains, groin injuries, tendinopathy, shoulder impingement, and patellofemoral pain.",
+      "resultado": "exato"
+    }
+  ]
+}

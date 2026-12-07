@@ -1,0 +1,10 @@
+{
+ "pmid":"42301594","tipo_estudo":"meta_analise","fonte_texto":"texto_completo",
+ "triagem":{"incluido":false,"motivo":"Meta-análise de associação entre mudança de força e mudança clínica; não compara eficácia de exercícios específicos nem informa dosagem (os autores dizem que dosagem e duração não foram controladas)."},
+ "condicao":"patelofemoral",
+ "populacao":{"descricao":"Pessoas com dor patelofemoral em 82 ECRs","n_total":4023,"n_estudos":82,"idade_media":null,"trecho":"From 16,750 records screened, 82 trials met the eligibility criteria (4023 participants)."},
+ "grupos":[],"exercicios":[],"desfechos":[],
+ "eventos_adversos":{"descricao":"não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Excluído na revisão: o estudo não avalia o efeito de exercícios específicos e não permite extrair dosagem por exercício."
+}
