@@ -1,0 +1,47 @@
+{
+  "pmid": "43105214",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "AMSTAR 2 baixa: uma falha crítica (item 7, lista de estudos excluídos com justificativa não apresentada no texto; só contagem por motivo)",
+    "Revista fora do MEDLINE (PubMed-not-MEDLINE; Frontiers in Medicine)",
+    "Data de busca final (10/09/2026) posterior à submissão (received 31/07/2026 no PubMed); provável atualização durante a revisão, não explicada no texto",
+    "Registro PROSPERO CRD420261373541 citado, mas data de registro não informada no texto e não conferida (PROSPERO bloqueado pelo proxy)",
+    "Programas em bloco, sem dosagem por exercício (Supplementary Table S2 indisponível); ambos os exercícios não atendem o critério de satisfação"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "baixa",
+    "itens": [
+      {"item": "1. PICO na pergunta e critérios de inclusão", "atende": "sim", "justificativa": "PICOS explícito (PFP, NKT, KT, dor/função, ECR).", "trecho": "Eligibility criteria were defined according to the PICOS framework."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "parcial", "justificativa": "Protocolo registrado no PROSPERO; data do registro e desvios do protocolo não informados. Parcial (não conta como falha crítica).", "trecho": "The protocol was registered in PROSPERO (CRD420261373541)."},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "parcial", "justificativa": "Só ECR, sem justificativa explícita da escolha.", "trecho": "randomized controlled trials were eligible, including parallel-group trials and usable pre-crossover data from randomized crossover trials."},
+      {"item": "4. Busca abrangente (crítico)", "atende": "sim", "justificativa": "8 bases, sem restrição de idioma/ano, listas de referências, literatura cinzenta, registros de ensaios; estratégias no suplemento.", "trecho": "Supplementary searches included reference lists, gray-literature sources, trial registries, and PROSPERO."},
+      {"item": "5. Seleção em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes.", "trecho": "Two reviewers independently screened records, assessed full texts, and extracted data"},
+      {"item": "6. Extração em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes.", "trecho": "Two reviewers independently screened records, assessed full texts, and extracted data"},
+      {"item": "7. Lista de excluídos com justificativa (crítico)", "atende": "nao_informado", "justificativa": "Só contagem por motivo (n = 2 desenho; n = 2 intervenção); estudos excluídos não listados no texto disponível. Falha crítica.", "trecho": "four were excluded because of ineligible study design (n = 2) or intervention/comparator (n = 2)"},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Tabela 1 traz n, idade, sexo, programa e exposição, mas sem dosagem detalhada (remetida à Tabela S2).", "trecho": "Study-level characteristics used to support NKT/KT classification are detailed in Supplementary Table S2."},
+      {"item": "9. Risco de viés adequado (crítico)", "atende": "sim", "justificativa": "RoB 2 em duplicata, cinco domínios.", "trecho": "Two reviewers independently assessed risk of bias using RoB 2"},
+      {"item": "10. Financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "Efeitos aleatórios REML + Hartung-Knapp, MD/Hedges' g, braços compartilhados contados uma vez.", "trecho": "Between-study variance (τ2) was estimated by restricted maximum likelihood (REML), Hartung–Knapp inference was used for pooled effects"},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "parcial", "justificativa": "Sem análise de sensibilidade por risco de viés (todos os 11 com 'some concerns'); considerado só via GRADE.", "trecho": "All 11 trials contributing to quantitative synthesis were rated as having some concerns; none was at high risk overall."},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "Rebaixamento por risco de viés no GRADE e discussão da certeza.", "trecho": "Pain was downgraded one level for risk of bias and two levels for inconsistency"},
+      {"item": "14. Heterogeneidade explicada/discutida", "atende": "sim", "justificativa": "Leave-one-out, subgrupos e discussão das fontes de heterogeneidade.", "trecho": "Heterogeneity was lowest after omission of Baldon 2014 (38)"},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "sim", "justificativa": "Funil, Egger e trim-and-fill, com discussão.", "trecho": "For syntheses including at least 10 independent studies, funnel plots and Egger's regression were used"},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Financiamento institucional e ausência de conflitos declarados.", "trecho": "This research was supported by the Peking University Third Hospital Fund for Interdisciplinary Research"}
+    ]
+  },
+  "certeza": "muito_baixa",
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": ["Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Scripts: integridade = ressalvas (não MEDLINE; DOI/Crossref ok, título idêntico, sem retratação); citações 8/8 exatas. Fidelidade conferida no texto: dor MD 0,02 (IC95% -0,65 a 0,68; P = 0,960; I2 83%), função g 0,04 (IC95% -0,05 a 0,13; P = 0,386; I2 0%), n 821 (430/391), 13 ECR/877, duração 3 semanas a 3 meses, financiamento; tudo correto. Coerência com o PubMed: PROSPERO CRD420261373541 aparece igual no abstract do PubMed e no texto; formato CRD42 + ano 2026 compatível com o calendário; busca até 10/09/2026, mas o PubMed registra received 31/07/2026, revised 18/10/2026, accepted 26/10/2026: a busca final é posterior à submissão (provável atualização na revisão, não explicada). Data de registro no PROSPERO não verificada: www.crd.york.ac.uk bloqueado pelo proxy (CONNECT 403). Classificação: concordo com 'nao_atende' para os dois programas (sem diferença entre grupos; meta-análise não agrupa melhora intragrupo, portanto não há base para 'promissor'). Certeza (GRADE, estudo isolado): partindo de alta, rebaixei risco de viés (AMSTAR 2 baixa; todos os ECR com 'some concerns'), inconsistência (I2 83% sem explicação na dor) e evidência indireta (programas heterogêneos, sem dosagem, instrumentos de função distintos) = muito baixa; os autores dão muito baixa (dor) e baixa (função). Imprecisão não rebaixada (n = 821; IC não cruza o MCID)."
+}
