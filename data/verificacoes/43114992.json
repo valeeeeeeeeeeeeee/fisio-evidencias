@@ -1,0 +1,42 @@
+{
+  "pmid": "43114992",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "Possível troca de desfecho primário: os próprios autores declaram que a força de quadríceps (primário do manuscrito) não estava pré-especificada no registro original (NCT06565754).",
+    "Registro possivelmente não prospectivo: o texto diz que o estudo ocorreu 'from July 2024 to December 2025', e o primeiro envio ao ClinicalTrials.gov é de 26/07/2024 (início declarado no registro: 01/09/2024). Não dá para confirmar que o recrutamento começou depois do registro.",
+    "Sem declaração de financiamento nem de conflito de interesses (só 'Funding acquisition' nas contribuições dos autores). Não há indício de fabricante financiando, mas a falta de declaração é uma ressalva.",
+    "Comparador do Grupo I é o mesmo programa de exercícios com BFRT simulado; não há controle sem exercício. O benefício dos exercícios em si vem só da melhora intragrupo (nível máximo: promissor).",
+    "Amostra pequena (n=50), centro único, seguimento de apenas 6 semanas."
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 9,
+    "classificacao": "excelente",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade (não pontua)", "atende": "sim", "justificativa": "Critérios de inclusão e exclusão descritos.", "trecho": "Males and females between the ages of 18 and 40 who had a body mass index (BMI) between 18.5 and 29.9 kg/m"},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Sequência gerada por computador (randomizer.org), proporção 1:1.", "trecho": "participants underwent random assignment utilizing computer-generated random sequences to one of two intervention groups at a 1:1 allocation ratio"},
+      {"item": "3. Alocação sigilosa", "atende": "sim", "justificativa": "Envelopes opacos, selados e numerados preparados por pesquisador independente.", "trecho": "An independent researcher who was not engaged in enrollment, assessment, or treatment administration constructed opaque, sealed envelopes with sequential numbers to ensure allocation concealment."},
+      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Sem diferença nas características demográficas nem nos desfechos na linha de base (Tabelas 1 e 5).", "trecho": "At baseline, there were no significant differences between groups in quadriceps and hip abductor strength, VAS, KUJALA, JPS, or SEBT scores (p > 0.05)."},
+      {"item": "5. Participantes cegos", "atende": "sim", "justificativa": "BFRT simulado com manguito desconectado. Pontua pelo relato, mas o cegamento é pouco plausível: o manguito ativo a 60% da LOP produz pressão, parestesia e hematoma, o que o manguito vazio não produz.", "trecho": "To maintain patient blinding, the control group received sham BFRT by applying an unconnected cuff during the strengthening exercises"},
+      {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "Terapeuta não foi cego.", "trecho": "the treating therapist was not blinded"},
+      {"item": "7. Avaliadores cegos", "atende": "sim", "justificativa": "Avaliador cego para a alocação.", "trecho": "A blinded research assistant, who was unaware of group allocation, performed all outcome assessments at baseline, 3 weeks, and 6 weeks."},
+      {"item": "8. Desfecho em > 85% dos alocados", "atende": "sim", "justificativa": "Sem perdas: 50/50 analisados.", "trecho": "There were no losses to follow-up after baseline assessment, and no participants discontinued the intervention during the study period."},
+      {"item": "9. Intenção de tratar", "atende": "sim", "justificativa": "Todos receberam a intervenção alocada e foram analisados.", "trecho": "All randomized participants received the allocated intervention as per protocol, and no deviations from the assigned treatment were observed."},
+      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "MANOVA mista com comparações entre grupos (Tabela 5).", "trecho": "Mixed MANOVA was performed to compare within and between groups effects"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Médias ± DP, DM e IC95% (Tabela 5).", "trecho": "Post II | 3.33 ± 0.59 | 2.22 ± 0.62 | 1.11 | 0.76: 1.45 | 0.001 | 0.466"}
+    ]
+  },
+  "certeza": "baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Scripts: checar_integridade = ok (DOI 10.22540/JMNI-26-598 confere, MEDLINE, sem retratação, NCT06565754 existe); checar_citacoes = 25/25 trechos exatos. Fidelidade conferida no texto: dosagem (3x20, 30 s de descanso, 3x/semana por 6 semanas, supervisionado, só peso corporal, sem progressão de carga, manguito a 60% da LOP no Grupo II), EVA entre grupos em 6 sem (DM 1,11; IC95% 0,76 a 1,45; p=0,001), Kujala entre grupos (DM -7,92; IC95% -12,60 a -3,24), melhoras intragrupo (EVA 3,79 e 4,85 cm; Kujala 41,52 e 49,20) e eventos adversos (dor transitória 16% vs 12%): tudo correto. A série e as repetições do isométrico vêm da frase geral do programa e também da frase do Grupo I ('20 repetitions × 3 sets'), então está correto; os 5 s de sustentação estão na descrição do exercício. Classificação: concordo com 'promissor' para os 5 itens. Para o Grupo I, a comparação é exercício vs exercício + X (BFRT), e a skill diz que o exercício fica 'no máximo promissor' nesse caso. A melhora intragrupo é significativa e >= MCID (EVA 3,79 cm vs 2 cm; Kujala 41,52 vs 10). Para o Grupo II, a superioridade foi significativa mas < MCID (1,11 cm; 7,92 pontos), o que também dá promissor. Os exercícios não foram testados isoladamente: o efeito é do programa de 4 exercícios, e cada linha deve deixar claro que faz parte de um programa. O desfecho primário (força) não sustenta satisfação; EVA e Kujala são secundários. MCID do criterios.yaml (EVA 20 mm = 2 cm; Kujala 10); o paper não declara MCID. Certeza GRADE: começa em alta; -1 por imprecisão (n=50); -1 por risco de viés (desfecho primário não pré-registrado/registro possivelmente concomitante ao início, cegamento de participante pouco plausível com manguito simulado vazio e terapeuta não cego), resultando em baixa. Para os exercícios do Grupo I, há ainda evidência indireta (sem controle sem exercício; melhora intragrupo inclui história natural e regressão à média). Observações adicionais: magnitude de melhora muito alta para programa só com peso corporal em 6 semanas (Kujala +41 a +49); unidade da força de abdutores inconsistente (método diz 'mean peak force (kg)' e as tabelas trazem Nm/kg). Isso não afeta os desfechos usados. Aviso: material de apoio para fisioterapeuta habilitado, não é prescrição."
+}
