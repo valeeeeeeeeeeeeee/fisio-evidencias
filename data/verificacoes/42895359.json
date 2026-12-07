@@ -1,0 +1,49 @@
+{
+  "pmid": "42895359",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "Registro retrospectivo: NCT07679464 enviado pela primeira vez em 2026-06-25, com estudo conduzido de junho/2023 a maio/2024 (registro após o fim da coleta), embora o texto chame o estudo de prospectivo.",
+    "Dosagem do Aquatic-Plyo (séries, repetições, carga e os 10 exercícios) só na Tabela SI suplementar, não disponível: exercício não é reproduzível a partir do texto.",
+    "Desfecho primário de dor (NPRS) relatado só em medianas/IQR por grupo, sem diferença entre grupos com IC e sem teste intragrupo de dor no texto; desequilíbrio basal de dor (mediana 7 controle vs 6 Aquatic-Plyo).",
+    "Comparador ativo (exercício convencional em solo); seguimento só ao fim das 12 semanas; amostra pequena (n = 56), centro único.",
+    "Nível de satisfação do Aquatic-Plyo corrigido de 'promissor' para 'nao_atende' (ver classificacao_corrigida)."
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 7,
+    "classificacao": "boa",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade (não pontua)", "atende": "sim", "justificativa": "Critérios de inclusão e exclusão detalhados.", "trecho": "Eligible participants were aged 10 to 18 and reported anterior, peri- or retropatellar pain exceeding 3 on the visual analogue scale for a duration of over 3 months."},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Randomização estratificada por idade e sexo com sequência gerada por computador por pesquisador independente. Ressalva: a frase seguinte fala em 'alternating', o que é ambíguo; aceito como aleatório porque a atribuição segue a sequência gerada.", "trecho": "A randomization sequence was generated for each subgroup by an independent researcher using a web-based random generator"},
+      {"item": "3. Alocação sigilosa", "atende": "parcial", "justificativa": "Diz que a sequência ficou oculta dos investigadores, mas não descreve o mecanismo (envelopes opacos, central) e a atribuição alternada por estrato torna a próxima alocação potencialmente previsível. Não pontua.", "trecho": "with the sequence kept hidden from investigators to ensure blinding"},
+      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Tabela I sem diferenças significativas em idade, sexo, IMC, duração da dor e fatores clínicos; dor basal com mediana 7 vs 6 (ver ressalvas).", "trecho": "There was no significant difference in age, sex distribution, or anthropometric factors such as weight, height, and body mass index between the groups."},
+      {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Os autores declaram que não foi possível cegar participantes.", "trecho": "it was not feasible to blind participants"},
+      {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "Não relatado e inviável na intervenção (fisioterapeutas conduziam cada programa).", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "sim", "justificativa": "Avaliador único cego para a alocação.", "trecho": "The assessments were performed by the same evaluator, who was blind to the group assignments"},
+      {"item": "8. Desfecho medido em > 85% dos alocados", "atende": "sim", "justificativa": "53 de 56 completaram (94,6%).", "trecho": "Of these, 3 participants – 2 from the control group and 1 from the Aquatic-Plyo group – could not complete the assigned intervention or were lost during the follow-up"},
+      {"item": "9. Intenção de tratar", "atende": "sim", "justificativa": "Todos os randomizados analisados, com imputação múltipla.", "trecho": "To adhere to the intention-to-treat principle, all randomized participants were included in the final analysis."},
+      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "Interação grupo-tempo para dor e PFDI.", "trecho": "A significant large group-by-time interaction effect on pain (F1,54 = 9.08 ; p = 0.004; η2p = 0.14) was identified"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Medianas (IQR) de dor e médias (DP) de PFDI e força por grupo.", "trecho": "The median (IQR) NPRS scores for the control and Aquatic-Plyo group pre-intervention were 7 (6–9) and 6 (6–8), respectively."}
+    ]
+  },
+  "certeza": "baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": []
+  },
+  "concorda_classificacao": false,
+  "classificacao_corrigida": [
+    {
+      "exercicio": 0,
+      "nivel": "nao_atende",
+      "motivo": "O critério 'promissor' exige melhora intragrupo significativa e >= MCID. Para a dor (NPRS) o texto não traz teste intragrupo nem mudança mediana individual: a melhora de 2 pontos é diferença entre medianas de grupo (6 para 4), exatamente no limiar do MCID, sem IC, e não equivale à mediana das mudanças. A superioridade entre grupos foi significativa (p = 0,004), mas a diferença aproximada (cerca de 1 ponto) fica abaixo do MCID de 2. PFDI e SF-36 tiveram melhora intragrupo significativa, porém sem MCID na config nem no paper. Dados insuficientes para afirmar o critério: não atende. Pode ser revisto se a Fig. 2 ou o suplemento trouxerem a mudança intragrupo da dor com teste."
+    }
+  ],
+  "observacoes": "Checagens por código: integridade ok (MEDLINE, DOI 10.2340/jrm.v58.46495 confere, sem retratação); citações 11/11 exatas. Fidelidade conferida no texto: n = 56 (28/28), idades 14,86 (1,99) e 15,28 (1,76), NPRS medianas 7 (6-9) para 6 (6-7) e 6 (6-8) para 4 (3-5), F1,54 = 9,08, p = 0,004, η2p = 0,14; PFDI 24,89 (4,78) para 20,11 (3,75) e 23,82 (5,10) para 16,25 (4,22), p = 0,03, η2p = 0,08; 2x/semana, 45 min, 12 semanas; ausência de séries/repetições/carga confirmada (dosagem só na Tabela SI suplementar). Nenhum erro de extração. Pequena discrepância do próprio paper (torque de quadríceps a 180°/s: p = 0,008 no abstract e 0,009 nos resultados), sem impacto na extração. Registro: NCT07679464 com primeiro envio em 2026-06-25 e estudo de 06/2023 a 05/2024: registro retrospectivo (ressalva), o que impede checar troca de desfecho; força muscular aparece como desfecho primário junto com dor, mas o cálculo amostral usou dor. Financiamento institucional (Prince Sattam bin Abdulaziz University), sem conflito declarado. Certeza GRADE: começa alta; -1 imprecisão (n = 56 < 100, sem IC da diferença de dor); -1 risco de viés (registro retrospectivo, alocação sigilosa não demonstrada, participantes não cegos com desfecho autorrelatado e desequilíbrio basal de dor) = baixa."
+}
