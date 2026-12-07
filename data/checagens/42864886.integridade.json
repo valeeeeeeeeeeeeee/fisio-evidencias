@@ -1,0 +1,30 @@
+{
+  "pmid": "42864886",
+  "doi": "10.12659/MSM.953994",
+  "quando": "2026-12-07T21:25:23+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Refining Home-Based Squat Training: The Role of Hip Adduction in Improving Neuromuscular Control for Clinically Diagnosed Patellofemoral Pain Syndrome",
+      "similaridade_titulo": 1.0,
+      "revista": "Medical Science Monitor",
+      "editora": "International Scientific Information, Inc."
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT06681961",
+        "existe": true,
+        "data_inicio": "2017-11-27",
+        "primeiro_envio": "2024-11-04"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}
