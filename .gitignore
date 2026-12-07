@@ -7,3 +7,7 @@ testes/casos/*/saida.json
 __pycache__/
 .pytest_cache/
 .venv/
+# Planilhas geradas: ficam só no Google Sheets (regeráveis com scripts/gerar_planilha.py)
+*.xlsx
+*.xls
+*.csv

@@ -30,8 +30,9 @@ título, qualidade, verificação, exercícios recomendados/promissores com dosa
    - sem `disableConversionToGoogleType`, para virar Google Sheets.
 3. Acrescente em `config/google.yaml`, na lista `versoes`: data, id do arquivo, link e nº de exercícios.
    Cada envio é uma versão completa e datada; as anteriores ficam na pasta como histórico.
-4. Se o conector do Google Drive não estiver disponível nesta sessão, diga isso e informe que o `.xlsx` ficou no
-   repositório (`data/planilha_treinamento.xlsx`).
+4. Se o conector do Google Drive não estiver disponível nesta sessão, diga isso e envie o `.xlsx` ao usuário como
+   arquivo. Planilhas **não vão para o git** (estão no `.gitignore`); podem ser regeradas a qualquer momento com
+   `python3 scripts/gerar_planilha.py`, a partir de `data/`.
 
 ## 5. Salvar
 `git add data/ config/google.yaml && git commit -m "aprovação: <n> papers, planilha <data>" && git push`.
