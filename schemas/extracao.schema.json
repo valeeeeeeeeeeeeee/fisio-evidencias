@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Extração de um paper (agente revisor)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["pmid", "tipo_estudo", "fonte_texto", "triagem", "condicao", "populacao", "grupos",
+               "exercicios", "desfechos", "eventos_adversos", "financiamento_conflitos"],
+  "$defs": {
+    "trecho": {"type": "string", "minLength": 1,
+               "description": "Cópia literal do texto-fonte, em inglês. Pode usar ... para pular partes."},
+    "texto_ou_nulo": {"type": ["string", "null"]},
+    "num_ou_nulo": {"type": ["number", "null"]},
+    "bool_ou_nulo": {"type": ["boolean", "null"]}
+  },
+  "properties": {
+    "pmid": {"type": "string", "pattern": "^[0-9]+$"},
+    "tipo_estudo": {"enum": ["ECR", "revisao_sistematica", "meta_analise", "outro"]},
+    "fonte_texto": {"enum": ["texto_completo", "abstract"]},
+    "triagem": {
+      "type": "object", "additionalProperties": false,
+      "required": ["incluido", "motivo"],
+      "properties": {"incluido": {"type": "boolean"}, "motivo": {"type": "string"}}
+    },
+    "condicao": {"type": "string", "description": "id da condição em config/criterios.yaml"},
+    "populacao": {
+      "type": "object", "additionalProperties": false,
+      "required": ["descricao", "n_total", "trecho"],
+      "properties": {
+        "descricao": {"type": "string"},
+        "n_total": {"type": ["integer", "null"]},
+        "n_estudos": {"type": ["integer", "null"], "description": "só para revisões/meta-análises"},
+        "idade_media": {"$ref": "#/$defs/texto_ou_nulo"},
+        "trecho": {"$ref": "#/$defs/trecho"}
+      }
+    },
+    "grupos": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["nome", "tipo", "n"],
+        "properties": {
+          "nome": {"type": "string"},
+          "tipo": {"enum": ["exercicio", "controle", "outro"]},
+          "n": {"type": ["integer", "null"]}
+        }
+      }
+    },
+    "exercicios": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["nome", "descricao", "grupo", "series", "repeticoes", "carga", "frequencia_semanal",
+                     "duracao_semanas", "progressao", "supervisionado", "trechos", "classificacao_satisfacao"],
+        "properties": {
+          "nome": {"type": "string", "description": "nome em português; termo original entre parênteses"},
+          "descricao": {"type": "string"},
+          "grupo": {"$ref": "#/$defs/texto_ou_nulo"},
+          "fase": {"$ref": "#/$defs/texto_ou_nulo"},
+          "series": {"$ref": "#/$defs/texto_ou_nulo"},
+          "repeticoes": {"$ref": "#/$defs/texto_ou_nulo"},
+          "carga": {"$ref": "#/$defs/texto_ou_nulo"},
+          "frequencia_semanal": {"$ref": "#/$defs/texto_ou_nulo"},
+          "duracao_semanas": {"$ref": "#/$defs/texto_ou_nulo"},
+          "progressao": {"$ref": "#/$defs/texto_ou_nulo"},
+          "supervisionado": {"$ref": "#/$defs/bool_ou_nulo"},
+          "trechos": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/trecho"}},
+          "classificacao_satisfacao": {
+            "type": "object", "additionalProperties": false,
+            "required": ["nivel", "justificativa", "desfechos_base"],
+            "properties": {
+              "nivel": {"enum": ["recomendado", "promissor", "nao_atende"]},
+              "justificativa": {"type": "string"},
+              "desfechos_base": {"type": "array", "items": {"type": "integer", "minimum": 0},
+                                 "description": "índices em 'desfechos' que sustentam o nível"}
+            }
+          }
+        }
+      }
+    },
+    "desfechos": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["instrumento", "dominio", "momento", "comparacao", "resultado",
+                     "significativo_entre_grupos", "mcid_referencia", "atinge_mcid",
+                     "melhora_intragrupo_atinge_mcid", "trecho"],
+        "properties": {
+          "instrumento": {"type": "string"},
+          "dominio": {"enum": ["dor", "funcao", "satisfacao", "retorno_esporte", "forca", "outro"]},
+          "primario": {"$ref": "#/$defs/bool_ou_nulo"},
+          "momento": {"type": "string", "description": "ex.: 12 semanas"},
+          "comparacao": {"type": "string", "description": "ex.: grupo A vs controle"},
+          "resultado": {"type": "string", "description": "valores como no paper: diferença, IC95%, p"},
+          "significativo_entre_grupos": {"$ref": "#/$defs/bool_ou_nulo"},
+          "mcid_referencia": {"$ref": "#/$defs/num_ou_nulo"},
+          "mcid_fonte": {"$ref": "#/$defs/texto_ou_nulo"},
+          "atinge_mcid": {"$ref": "#/$defs/bool_ou_nulo"},
+          "melhora_intragrupo_atinge_mcid": {"$ref": "#/$defs/bool_ou_nulo"},
+          "trecho": {"$ref": "#/$defs/trecho"}
+        }
+      }
+    },
+    "eventos_adversos": {
+      "type": "object", "additionalProperties": false,
+      "required": ["descricao", "trecho"],
+      "properties": {"descricao": {"type": "string"}, "trecho": {"type": ["string", "null"]}}
+    },
+    "financiamento_conflitos": {
+      "type": "object", "additionalProperties": false,
+      "required": ["descricao", "trecho"],
+      "properties": {"descricao": {"type": "string"}, "trecho": {"type": ["string", "null"]}}
+    },
+    "observacoes": {"type": "string"}
+  }
+}

@@ -1,0 +1,35 @@
+---
+description: Roda o pipeline (busca → triagem → extração → verificação → resumo) e para antes da planilha.
+argument-hint: "[id-da-condição] [--max N]"
+---
+Você é o orquestrador do projeto Fisio Evidências. Argumentos: `$ARGUMENTS`
+(vazio = todas as condições ativas com o `max_por_condicao` de `config/criterios.yaml`).
+
+Leia `CLAUDE.md`. Os subagentes conversam por arquivos; você coordena, confere os status e não faz o trabalho deles.
+
+## Etapas
+0. **Preparação:** `pip install -q -r requirements.txt` e `python3 scripts/estado.py resumo` (guarde para o relatório).
+1. **Busca e triagem:** chame o subagente `buscador`, repassando condição e `--max`, se vierem nos argumentos.
+2. **Extração:** liste os `triado` (`python3 scripts/estado.py listar --status triado`). Chame o subagente
+   `revisor` para cada PMID, **até 4 em paralelo**. Depois confira que cada um ficou `extraido` ou `excluido_revisao`;
+   se algum ficou `triado`, chame o revisor de novo uma única vez para ele.
+3. **Verificação:** para cada `extraido`, chame o subagente `verificador` (até 4 em paralelo).
+   - Se um veredito for `reprovado` com motivo "extração com erros: refazer": marque o PMID como `triado`
+     com esse motivo, rode o `revisor` de novo passando o arquivo de verificação como contexto, e depois o
+     `verificador`. **No máximo 1 nova tentativa por paper.** Registre isso no relatório: é candidato a `/registrar-erro`.
+4. **Sem recomendação:** para cada `verificado_ok`/`verificado_ressalvas` sem nenhum exercício com nível final
+   `recomendado` ou `promissor` (considerando `classificacao_corrigida`), marque `sem_recomendacao`.
+5. **Resumo:** chame o subagente `resumidor` para os restantes (até 4 em paralelo).
+6. **Testes rápidos:** `python3 -m pytest -q tests` (garante que os scripts não quebraram).
+7. **Salvar:** `git add data/ && git commit -m "pipeline: <data> - <n> papers resumidos"` e `git push`
+   (repita o push até 4 vezes em caso de erro de rede).
+
+## Relatório final (em português, curto, legível no celular)
+- Papers por etapa: encontrados → triados → extraídos → aprovados/ressalvas/reprovados → resumidos.
+- Tabela dos **resumidos aguardando sua aprovação**: PMID, título curto, nº de exercícios recomendados/promissores, qualidade, verificação.
+- Reprovações com o motivo principal.
+- **Erros de agente** encontrados (refações, validações que falharam várias vezes), com a sugestão:
+  "rode /registrar-erro <descrição>".
+- Próximo passo: "Responda /aprovar para revisar e montar a planilha".
+
+Se uma etapa falhar por rede ou API, pare, diga qual host falhou e o que já foi salvo.

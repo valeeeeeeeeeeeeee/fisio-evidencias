@@ -1,0 +1,109 @@
+# Critérios do pipeline. Mudanças aqui alteram o que entra na planilha:
+# só o usuário decide mudar este arquivo.
+
+escopo:
+  regiao: joelho
+  condicoes:
+    - id: oa_joelho
+      nome: Osteoartrite de joelho
+      ativo: true
+      termos_mesh: ["Osteoarthritis, Knee"]
+      termos_livres: ["knee osteoarthritis", "knee OA"]
+    - id: lca
+      nome: Lesão / reconstrução do LCA
+      ativo: true
+      termos_mesh: ["Anterior Cruciate Ligament Injuries", "Anterior Cruciate Ligament Reconstruction"]
+      termos_livres: ["anterior cruciate ligament", "ACL reconstruction"]
+    - id: patelofemoral
+      nome: Dor patelofemoral
+      ativo: true
+      termos_mesh: ["Patellofemoral Pain Syndrome"]
+      termos_livres: ["patellofemoral pain"]
+    # Condições para ativar depois que as três acima estiverem calibradas:
+    - id: tendinopatia_patelar
+      nome: Tendinopatia patelar
+      ativo: false
+      termos_mesh: []
+      termos_livres: ["patellar tendinopathy", "jumper's knee"]
+    - id: menisco
+      nome: Lesão meniscal
+      ativo: false
+      termos_mesh: ["Tibial Meniscus Injuries"]
+      termos_livres: ["meniscal tear", "meniscus injury"]
+    - id: artroplastia
+      nome: Reabilitação pós-artroplastia total de joelho
+      ativo: false
+      termos_mesh: ["Arthroplasty, Replacement, Knee"]
+      termos_livres: ["total knee arthroplasty rehabilitation"]
+
+busca:
+  anos: 5                    # publicações dos últimos N anos
+  idioma: English
+  tipos_estudo:              # PubMed [Publication Type]
+    - Randomized Controlled Trial
+    - Systematic Review
+    - Meta-Analysis
+  termos_intervencao:        # pelo menos um precisa aparecer
+    - '"Exercise Therapy"[MeSH Terms]'
+    - '"Resistance Training"[MeSH Terms]'
+    - 'exercise[Title/Abstract]'
+    - 'strengthening[Title/Abstract]'
+    - '"neuromuscular training"[Title/Abstract]'
+    - 'rehabilitation[Title/Abstract]'
+  max_por_condicao: 10       # papers novos por condição em cada execução
+  ordem: recentes            # recentes | relevancia
+
+triagem:
+  incluir:
+    - Estudo em humanos com condição de joelho listada no escopo
+    - Pelo menos um braço com exercício terapêutico (fortalecimento, neuromuscular, aeróbico, alongamento, pliometria, etc.)
+    - Desfecho clínico (dor, função, satisfação, retorno ao esporte)
+  excluir:
+    - Protocolo de estudo sem resultados
+    - Intervenção só passiva (eletroterapia, terapia manual, órtese, medicamento) sem braço de exercício
+    - Estudo só de cirurgia, sem reabilitação por exercício como intervenção comparada
+    - Animais, cadáveres, modelos computacionais
+
+satisfacao:
+  # Classificação de cada exercício extraído:
+  recomendado: >-
+    Melhora estatisticamente significativa ENTRE GRUPOS a favor do exercício (p < 0,05 ou IC95%
+    sem o valor nulo) E de magnitude >= MCID, em desfecho de dor, função ou satisfação.
+    Em meta-análise: efeito agrupado significativo e >= MCID.
+  promissor: >-
+    Melhora intragrupo significativa e >= MCID, sem superioridade demonstrada entre grupos
+    (ex.: dois protocolos de exercício igualmente eficazes). Entra na planilha marcado como "promissor".
+  nao_atende: Qualquer outro caso (sem melhora, melhora < MCID, ou sem dados suficientes).
+
+# Valores de referência da diferença mínima clinicamente importante (MCID).
+# ATENÇÃO: valores típicos da literatura para orientar a IA; revise com seu julgamento clínico.
+# Se o próprio paper declarar um MCID, use o do paper e registre a fonte.
+mcid:
+  NPRS (0-10): 2
+  EVA/VAS dor (0-100 mm): 20
+  WOMAC função (0-100): 9
+  WOMAC dor (0-100): 10
+  KOOS (cada subescala, 0-100): 8
+  IKDC subjetivo (0-100): 11.5
+  Kujala / AKPS (0-100): 10
+  Lysholm (0-100): 10
+  VISA-P (0-100): 13
+  LEFS (0-80): 9
+  # Regra provisória do projeto para meta-análises que só relatam diferença média padronizada (SMD):
+  # SMD >= 0,5 (efeito moderado) conta como clinicamente relevante. Confirme ou ajuste.
+  SMD (meta-analise, sem unidade): 0.5
+
+verificacao:
+  reprovar_se:
+    - Paper retratado ou com expressão de preocupação (expression of concern)
+    - DOI inexistente ou metadados que não batem com o PubMed
+    - Algum trecho citado na extração não foi encontrado no texto-fonte
+    - ECR com escala PEDro < 4
+    - Revisão sistemática com AMSTAR 2 "criticamente baixa"
+  ressalvas_se:
+    - ECR com PEDro 4 ou 5
+    - Revisão sistemática com AMSTAR 2 "baixa"
+    - Extração baseada só no abstract (sem texto completo aberto)
+    - ECR sem registro prospectivo identificado
+    - Revista fora do MEDLINE
+    - Financiamento ou conflito de interesse com fabricante do produto testado

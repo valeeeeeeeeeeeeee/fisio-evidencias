@@ -1,0 +1,30 @@
+{
+  "pmid": "43114992",
+  "doi": "10.22540/JMNI-26-598",
+  "quando": "2026-12-07T20:57:26+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Adding Blood Flow Restriction to Strengthening Exercises in Management of Patellofemoral Pain Syndrome",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Musculoskeletal and Neuronal Interactions",
+      "editora": "Hylonome Publications"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT06565754",
+        "existe": true,
+        "data_inicio": "2024-09-01",
+        "primeiro_envio": "2024-07-26"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

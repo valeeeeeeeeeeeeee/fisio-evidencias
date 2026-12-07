@@ -1,0 +1,3 @@
+# Preenchido automaticamente pelo comando /aprovar.
+pasta_id: null      # pasta "Fisio Evidências" no Google Drive
+versoes: []         # cada envio da planilha: {data, id, link, exercicios}

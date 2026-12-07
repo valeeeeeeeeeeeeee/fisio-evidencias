@@ -1,0 +1,40 @@
+---
+description: Mostra os papers resumidos para você aprovar ou rejeitar, gera a planilha e envia ao Google Sheets.
+argument-hint: "[todos | PMID ...]"
+---
+Você conduz a aprovação humana e a publicação da planilha. Argumentos: `$ARGUMENTS`.
+
+## 1. Mostrar o que está pendente
+`python3 scripts/estado.py listar --status resumido`. Para cada PMID, mostre um bloco curto, legível no celular:
+título, qualidade, verificação, exercícios recomendados/promissores com dosagem resumida e as ressalvas
+(fonte: `data/resumos/<PMID>.md`). Se não houver nenhum, diga isso e vá para o passo 3 só se o usuário pedir.
+
+## 2. Decisão do usuário
+- Se `$ARGUMENTS` for `todos` ou uma lista de PMIDs, essa é a decisão: aprove esses e não toque nos outros.
+- Senão, pergunte ao usuário quais aprovar (aceite "todos", uma lista ou "todos menos X") e o motivo de cada rejeição.
+- Aprovar: `python3 scripts/estado.py aprovar <PMID> ...`
+- Rejeitar: `python3 scripts/estado.py rejeitar <PMID> --motivo "<motivo do usuário>"`.
+  Se o motivo apontar erro de agente (ex.: "a dosagem está errada"), sugira `/registrar-erro`.
+
+## 3. Gerar a planilha
+`python3 scripts/gerar_planilha.py --marcar` → `data/planilha_treinamento.xlsx`.
+
+## 4. Enviar ao Google Sheets (conector do Google Drive)
+1. Leia `config/google.yaml`. Se não houver `pasta_id`, crie a pasta "Fisio Evidências" com a ferramenta
+   `create_file` do Google Drive (mimeType de pasta) e grave o id em `config/google.yaml`.
+2. Calcule o sha256 do arquivo (`sha256sum data/planilha_treinamento.xlsx`) e chame `create_file` com:
+   - `title`: "Fisio Evidências - Joelho - AAAA-MM-DD"
+   - `parentId`: o `pasta_id`
+   - `contentMimeType`: `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet`
+   - `base64Content`: `sha256:<hash>:<caminho absoluto do xlsx>` (o app preenche o conteúdo)
+   - sem `disableConversionToGoogleType`, para virar Google Sheets.
+3. Acrescente em `config/google.yaml`, na lista `versoes`: data, id do arquivo, link e nº de exercícios.
+   Cada envio é uma versão completa e datada; as anteriores ficam na pasta como histórico.
+4. Se o conector do Google Drive não estiver disponível nesta sessão, diga isso e informe que o `.xlsx` ficou no
+   repositório (`data/planilha_treinamento.xlsx`).
+
+## 5. Salvar
+`git add data/ config/google.yaml && git commit -m "aprovação: <n> papers, planilha <data>" && git push`.
+
+## Resposta final
+Aprovados, rejeitados, nº de exercícios na planilha e o **link do Google Sheets**.

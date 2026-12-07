@@ -1,0 +1,29 @@
+{
+  "pmid": "43105214",
+  "doi": "10.3389/fmed.2026.1954976",
+  "quando": "2026-12-07T20:57:25+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Non-knee-focused vs. knee-focused exercise for patellofemoral pain: a systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Frontiers in Medicine",
+      "editora": "Frontiers Media SA"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "PubMed-not-MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD420261373541"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ressalvas"
+}

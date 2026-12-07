@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Consulta e altera o status dos papers em data/papers.jsonl (única forma de mexer no estado).
+
+Uso:
+  python3 scripts/estado.py resumo
+  python3 scripts/estado.py listar [--status S ...] [--condicao C] [--json]
+  python3 scripts/estado.py marcar PMID STATUS [--motivo "texto"]
+  python3 scripts/estado.py aprovar PMID [PMID ...]      # só papers 'resumido'
+  python3 scripts/estado.py rejeitar PMID [--motivo "texto"]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from collections import Counter
+
+from comum import STATUS, atualizar_paper, ler_papers
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("resumo")
+    l = sub.add_parser("listar")
+    l.add_argument("--status", nargs="*")
+    l.add_argument("--condicao")
+    l.add_argument("--json", action="store_true")
+    m = sub.add_parser("marcar")
+    m.add_argument("pmid")
+    m.add_argument("status", choices=STATUS)
+    m.add_argument("--motivo")
+    a = sub.add_parser("aprovar")
+    a.add_argument("pmids", nargs="+")
+    r = sub.add_parser("rejeitar")
+    r.add_argument("pmid")
+    r.add_argument("--motivo", required=True)
+    args = ap.parse_args()
+
+    papers = ler_papers()
+    if args.cmd == "resumo":
+        cont = Counter(p["status"] for p in papers.values())
+        por_cond = Counter((p.get("condicao"), p["status"]) for p in papers.values())
+        print(json.dumps({"total": len(papers), "por_status": dict(cont),
+                          "por_condicao": {f"{c} / {s}": n for (c, s), n in sorted(por_cond.items())}},
+                         ensure_ascii=False, indent=2))
+    elif args.cmd == "listar":
+        sel = [p for p in papers.values()
+               if (not args.status or p["status"] in args.status)
+               and (not args.condicao or p.get("condicao") == args.condicao)]
+        if args.json:
+            print(json.dumps(sel, ensure_ascii=False, indent=2))
+        else:
+            for p in sel:
+                print(f"{p['pmid']}\t{p['status']}\t{p.get('condicao')}\t{p.get('ano')}\t{p['titulo'][:90]}")
+    elif args.cmd == "marcar":
+        atualizar_paper(args.pmid, args.status, args.motivo)
+        print(f"{args.pmid} → {args.status}")
+    elif args.cmd == "aprovar":
+        for pmid in args.pmids:
+            atual = papers.get(pmid, {}).get("status")
+            if atual != "resumido":
+                print(f"{pmid}: não aprovado (status atual: {atual}; precisa ser 'resumido')", file=sys.stderr)
+                continue
+            atualizar_paper(pmid, "aprovado_humano", "aprovado pelo usuário")
+            print(f"{pmid} → aprovado_humano")
+    elif args.cmd == "rejeitar":
+        atualizar_paper(args.pmid, "rejeitado_humano", args.motivo)
+        print(f"{args.pmid} → rejeitado_humano")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

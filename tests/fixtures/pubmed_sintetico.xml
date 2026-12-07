@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<PubmedArticleSet>
+ <PubmedArticle>
+  <MedlineCitation Status="MEDLINE">
+   <PMID>99999999</PMID>
+   <Article>
+    <Journal><ISSN>0000-0000</ISSN><JournalIssue><PubDate><Year>2024</Year></PubDate></JournalIssue><Title>Synthetic Journal</Title></Journal>
+    <ArticleTitle>Hip <i>strengthening</i> for patellofemoral pain</ArticleTitle>
+    <Abstract><AbstractText Label="BACKGROUND">Background text.</AbstractText><AbstractText Label="RESULTS">Results text.</AbstractText></Abstract>
+    <AuthorList><Author><LastName>Silva</LastName></Author><Author><LastName>Souza</LastName></Author></AuthorList>
+    <PublicationTypeList><PublicationType>Randomized Controlled Trial</PublicationType></PublicationTypeList>
+   </Article>
+   <CommentsCorrectionsList><CommentsCorrections RefType="RetractionIn"><RefSource>Synthetic J. 2025;1:1</RefSource></CommentsCorrections></CommentsCorrectionsList>
+  </MedlineCitation>
+  <PubmedData><ArticleIdList><ArticleId IdType="pubmed">99999999</ArticleId><ArticleId IdType="doi">10.0000/synthetic.1</ArticleId><ArticleId IdType="pmc">PMC0000001</ArticleId></ArticleIdList></PubmedData>
+ </PubmedArticle>
+</PubmedArticleSet>

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Verificação de um paper (agente verificador)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["pmid", "veredito", "motivos", "qualidade", "certeza", "integridade", "fidelidade",
+               "concorda_classificacao", "observacoes"],
+  "properties": {
+    "pmid": {"type": "string", "pattern": "^[0-9]+$"},
+    "veredito": {"enum": ["aprovado", "aprovado_com_ressalvas", "reprovado"]},
+    "motivos": {"type": "array", "items": {"type": "string"}},
+    "qualidade": {
+      "type": "object", "additionalProperties": false,
+      "required": ["instrumento", "nota", "classificacao", "itens"],
+      "properties": {
+        "instrumento": {"enum": ["PEDro", "AMSTAR2", "outro"]},
+        "nota": {"type": ["number", "null"], "description": "PEDro 0-10; null para AMSTAR 2"},
+        "classificacao": {"type": "string",
+                          "description": "PEDro: excelente/boa/regular/ruim; AMSTAR 2: alta/moderada/baixa/criticamente_baixa"},
+        "itens": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["item", "atende", "justificativa"],
+            "properties": {
+              "item": {"type": "string"},
+              "atende": {"enum": ["sim", "nao", "parcial", "nao_informado"]},
+              "justificativa": {"type": "string"},
+              "trecho": {"type": ["string", "null"]}
+            }
+          }
+        }
+      }
+    },
+    "certeza": {"enum": ["alta", "moderada", "baixa", "muito_baixa"],
+                "description": "certeza da evidência no estilo GRADE, para este estudo isolado"},
+    "integridade": {
+      "type": "object", "additionalProperties": false,
+      "required": ["resultado_script", "bloqueios", "ressalvas"],
+      "properties": {
+        "resultado_script": {"enum": ["ok", "ressalvas", "bloqueado"]},
+        "bloqueios": {"type": "array", "items": {"type": "string"}},
+        "ressalvas": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "fidelidade": {
+      "type": "object", "additionalProperties": false,
+      "required": ["citacoes_aprovadas", "nao_encontrados", "erros_de_extracao"],
+      "properties": {
+        "citacoes_aprovadas": {"type": "boolean"},
+        "nao_encontrados": {"type": "integer"},
+        "erros_de_extracao": {"type": "array", "items": {"type": "string"},
+                              "description": "dados que existem no texto mas foram extraídos errado"}
+      }
+    },
+    "concorda_classificacao": {"type": "boolean",
+                               "description": "concorda com o nível de satisfação dado pelo revisor a cada exercício?"},
+    "classificacao_corrigida": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["exercicio", "nivel", "motivo"],
+        "properties": {
+          "exercicio": {"type": "integer", "minimum": 0},
+          "nivel": {"enum": ["recomendado", "promissor", "nao_atende"]},
+          "motivo": {"type": "string"}
+        }
+      }
+    },
+    "observacoes": {"type": "string"}
+  }
+}

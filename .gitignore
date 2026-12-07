@@ -1,0 +1,9 @@
+# Textos completos: baixados de novo quando preciso (direitos autorais)
+data/textos/*
+!data/textos/.gitkeep
+data/*.lock
+data/*.tmp
+testes/casos/*/saida.json
+__pycache__/
+.pytest_cache/
+.venv/

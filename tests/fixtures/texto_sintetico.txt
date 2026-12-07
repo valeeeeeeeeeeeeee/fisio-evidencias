@@ -1,0 +1,19 @@
+# SYNTHETIC TEST FIXTURE - not a real paper
+
+## Abstract
+Background: Hip strengthening may reduce patellofemoral pain. Methods: Sixty participants (mean age 27 years) with patellofemoral pain were randomised to hip and knee strengthening (n = 30) or knee strengthening only (n = 30).
+
+## Methods
+### Intervention
+Participants in the hip and knee group performed side-lying hip abduction with an elastic band, 3 sets of 10 repetitions on each leg, three times per week for 6 weeks. Load was progressed when participants completed 3 sets of 15 repetitions with pain below 3/10.
+
+[Tabela] Table 1 Exercise protocol
+Exercise | Sets | Repetitions | Load
+Wall squat | 3 | 10 | Body weight
+
+## Results
+At 6 weeks, the between-group difference in pain (NPRS 0-10) was 2.4 points (95% CI 1.1 to 3.7; p < 0.001) favouring the hip and knee group.
+
+No adverse events were reported in either group.
+
+Funding: This study received no external funding. The authors declare no conflicts of interest.
