@@ -17,14 +17,16 @@ from comum import (adicionar_papers, agora, carregar_criterios, imprimir_json, l
                    params_ncbi, pausa_ncbi, sessao_http)
 
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
+TIPOS_REVISAO = ["Systematic Review", "Meta-Analysis"]
+MAX_PAGINAS = 20  # teto de segurança da paginação por consulta
 
 
-def montar_query(cond: dict, busca: dict, hoje: date | None = None) -> str:
+def montar_query(cond: dict, busca: dict, hoje: date | None = None, tipos: list[str] | None = None) -> str:
     hoje = hoje or date.today()
     termos_cond = [f'"{t}"[MeSH Terms]' for t in cond.get("termos_mesh", [])]
     termos_cond += [f'"{t}"[Title/Abstract]' for t in cond.get("termos_livres", [])]
     interv = " OR ".join(busca["termos_intervencao"])
-    tipos = " OR ".join(f'"{t}"[Publication Type]' for t in busca["tipos_estudo"])
+    tipos = " OR ".join(f'"{t}"[Publication Type]' for t in (tipos or busca["tipos_estudo"]))
     ano_ini = hoje.year - busca["anos"]
     partes = [
         f"({' OR '.join(termos_cond)})",
@@ -93,14 +95,40 @@ def parse_pubmed_xml(xml: str) -> list[dict]:
     return papers
 
 
+def pmids_novos(query: str, ordem: str, maximo: int, ja_vistos: set[str], http) -> list[str]:
+    """Pagina o esearch (retstart) até achar `maximo` PMIDs ainda não vistos ou acabar o resultado."""
+    novos: list[str] = []
+    pagina = max(20, maximo * 5)
+    for n in range(MAX_PAGINAS):
+        pausa_ncbi()
+        r = http.get(f"{EUTILS}/esearch.fcgi", timeout=30, params=params_ncbi(
+            db="pubmed", term=query, retmode="json", retmax=pagina, retstart=n * pagina,
+            sort="pub_date" if ordem == "recentes" else "relevance"))
+        r.raise_for_status()
+        res = r.json()["esearchresult"]
+        for p in res["idlist"]:
+            if p not in ja_vistos and p not in novos:
+                novos.append(p)
+        if len(novos) >= maximo or (n + 1) * pagina >= int(res.get("count", 0)) or not res["idlist"]:
+            break
+    return novos[:maximo]
+
+
 def buscar(cond: dict, busca: dict, maximo: int, ja_vistos: set[str], http) -> tuple[str, list[dict]]:
-    query = montar_query(cond, busca)
-    pausa_ncbi()
-    r = http.get(f"{EUTILS}/esearch.fcgi", timeout=30, params=params_ncbi(
-        db="pubmed", term=query, retmode="json", retmax=maximo * 5,
-        sort="pub_date" if busca.get("ordem", "recentes") == "recentes" else "relevance"))
-    r.raise_for_status()
-    pmids = [p for p in r.json()["esearchresult"]["idlist"] if p not in ja_vistos][:maximo]
+    """Revisões primeiro (se busca.priorizar_revisoes), depois os demais tipos, até `maximo` novos."""
+    ordem = busca.get("ordem", "recentes")
+    rodadas = []
+    if busca.get("priorizar_revisoes"):
+        revisoes = [t for t in busca["tipos_estudo"] if t in TIPOS_REVISAO]
+        if revisoes:
+            rodadas.append(montar_query(cond, busca, tipos=revisoes))
+    rodadas.append(montar_query(cond, busca))
+    pmids: list[str] = []
+    for query in rodadas:
+        pmids += pmids_novos(query, ordem, maximo - len(pmids), ja_vistos | set(pmids), http)
+        if len(pmids) >= maximo:
+            break
+    query = rodadas[-1]
     if not pmids:
         return query, []
     pausa_ncbi()

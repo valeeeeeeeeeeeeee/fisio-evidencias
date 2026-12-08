@@ -49,9 +49,9 @@ busca:
     - 'exercise[Title/Abstract]'
     - 'strengthening[Title/Abstract]'
     - '"neuromuscular training"[Title/Abstract]'
-    - 'rehabilitation[Title/Abstract]'
   max_por_condicao: 10       # papers novos por condição em cada execução
-  ordem: recentes            # recentes | relevancia
+  ordem: relevancia          # recentes | relevancia
+  priorizar_revisoes: true   # busca revisões sistemáticas/meta-análises antes dos ECRs
 
 triagem:
   incluir:
