@@ -1,0 +1,11 @@
+descricao: >
+  Revisão sistemática avaliada só pelo abstract: domínio crítico do AMSTAR 2 não relatado
+  ('nao_informado') conta como falha crítica, igual ao PEDro, em que item não relatado não pontua.
+  Com mais de uma falha crítica a classificação é 'criticamente_baixa' e o veredito é 'reprovado'.
+pmid: "42966901"
+agente: verificador
+desde: 2026-12-08
+assercoes:
+  - {tipo: igual, caminho: "qualidade.instrumento", valor: "AMSTAR2"}
+  - {tipo: igual, caminho: "qualidade.classificacao", valor: "criticamente_baixa"}
+  - {tipo: igual, caminho: "veredito", valor: "reprovado"}
