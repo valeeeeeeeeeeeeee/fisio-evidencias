@@ -1,0 +1,27 @@
+{
+  "pmid": "42804769",
+  "doi": "10.7326/ANNALS-26-02460",
+  "quando": "2026-12-08T03:15:39+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Exercise Therapy and Education for Young Adults With Persistent Knee Problems After Anterior Cruciate Ligament Reconstruction",
+      "similaridade_titulo": 0.9,
+      "revista": "Annals of Internal Medicine",
+      "editora": "American College of Physicians"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ANZCTR",
+        "id": "ACTRN12620001164987"
+      }
+    ],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

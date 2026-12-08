@@ -1,0 +1,16 @@
+{
+  "pmid": "43102359",
+  "quando": "2026-12-08T03:12:17+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "synthesizing data from 50 studies published between August 2010 and December 2025 across seven databases",
+      "resultado": "exato"
+    }
+  ]
+}

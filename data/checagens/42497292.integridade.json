@@ -1,0 +1,27 @@
+{
+  "pmid": "42497292",
+  "doi": "10.1371/journal.pone.0353107",
+  "quando": "2026-12-08T03:14:47+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Dynamic proprioceptive training improves functional recovery in sprinters with patellofemoral pain: A randomized trial",
+      "similaridade_titulo": 1.0,
+      "revista": "PLOS One",
+      "editora": "Public Library of Science (PLoS)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "CTRI",
+        "id": "CTRI/2025/07/090253"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

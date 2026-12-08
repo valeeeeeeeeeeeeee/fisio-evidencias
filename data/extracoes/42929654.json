@@ -1,0 +1,24 @@
+{
+  "pmid": "42929654",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "Intervenção testada é um pathway de PRP (injeção) com reabilitação escalonada apenas citada, sem descrição de exercícios, dosagem nem efeito atribuível a exercício; o desfecho é do pacote, e os autores afirmam que não há efeito por componente. Nenhum braço de exercício isolado."},
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Pacientes com osteoartrite de joelho Kellgren-Lawrence grau I e II, 3 hospitais",
+    "n_total": 240,
+    "trecho": "At 3 hospitals, 240 patients were randomized 1:1 to a standardized PRP clinical pathway"
+  },
+  "grupos": [
+    {"nome": "PRP-CP (pathway padronizado de PRP)", "tipo": "outro", "n": 120},
+    {"nome": "PRP-C (cuidado convencional com PRP)", "tipo": "controle", "n": 120}
+  ],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {
+    "descricao": "Evento adverso em 17/115 (14,8%) no PRP-CP vs 36/113 (31,9%) no PRP-C",
+    "trecho": "An adverse event occurred in 17 of 115 patients in the PRP-CP group (14.8%) versus 36 of 113 patients in the PRP-C group (31.9%)"
+  },
+  "financiamento_conflitos": {"descricao": "não informado no abstract", "trecho": null},
+  "observacoes": "Excluído na revisão: reabilitação escalonada é apenas um componente do pacote; sem exercícios descritos e sem resultado atribuível. Apenas abstract disponível."
+}

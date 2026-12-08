@@ -1,0 +1,150 @@
+{
+  "pmid": "43105214",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Revisão sistemática com meta-análise de ECRs de exercício em dor patelofemoral, com desfechos de dor e função."
+  },
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "Indivíduos com dor patelofemoral; 13 ECRs (11 na meta-análise)",
+    "n_total": 877,
+    "n_estudos": 13,
+    "idade_media": null,
+    "trecho": "Thirteen trials (877 participants in eligible arms) were included; 11 trials contributed to meta-analysis."
+  },
+  "grupos": [
+    {
+      "nome": "NKT",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "KT",
+      "tipo": "exercicio",
+      "n": null
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Programa de exercícios não focados no joelho (non-knee-focused training, NKT)",
+      "descricao": "Programas com alvo principal proximal (quadril), lombopélvico/tronco ou distal (pé-tornozelo), ex.: fortalecimento de quadril, estabilização de quadril/tronco, glúteo/core, clam-shell. Dosagem varia entre estudos e não é detalhada no corpo do texto (tabelas suplementares).",
+      "grupo": "NKT",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": "3 a 12 (variável entre os estudos)",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Interventions varied in content, supervision, progression, home-exercise prescription, and therapist contact.",
+        "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Meta-análise sem diferença entre grupos (dor MD 0,02 em 0-10; função g 0,04, abaixo de SMD 0,5); o paper não informa melhora intragrupo agrupada, então não atende.",
+        "desfechos_base": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "nome": "Programa de exercícios focados no joelho (knee-focused training, KT)",
+      "descricao": "Programas com ênfase em fortalecimento de quadríceps ou outro exercício local do joelho (ex.: quadríceps, exercício padrão de joelho, arco curto de quadríceps). Dosagem varia entre estudos e não é detalhada no corpo do texto.",
+      "grupo": "KT",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": "3 a 12 (variável entre os estudos)",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Knee-focused training (KT), in contrast, primarily emphasized quadriceps strengthening or other local knee-oriented exercise.",
+        "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Meta-análise sem diferença entre grupos (dor MD 0,02 em 0-10; função g 0,04, abaixo de SMD 0,5); o paper não informa melhora intragrupo agrupada, então não atende.",
+        "desfechos_base": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor (VAS/NPRS, 0-10), geral",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "Ao término do contraste randomizado (3 semanas a 3 meses)",
+      "comparacao": "NKT vs KT (11 ECRs, n=821)",
+      "resultado": "MD 0,02 (IC95% -0,65 a 0,68); I2 83%; IC de predição -1,73 a 1,76",
+      "significativo_entre_grupos": false,
+      "mcid_referencia": 2,
+      "mcid_fonte": "config/criterios.yaml (NPRS 0-10)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "For overall pain, the pooled MD was 0.02 (95% CI −0.65 to 0.68; I2 = 83.0%), with a 95% prediction interval of −1.73 to 1.76."
+    },
+    {
+      "instrumento": "Dor (VAS/NPRS, 0-10), apenas proximal",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "Ao término do contraste randomizado (3 semanas a 3 meses)",
+      "comparacao": "NKT proximal vs KT (11 ECRs, n=809)",
+      "resultado": "MD -0,05 (IC95% -0,75 a 0,66); P = 0,887; I2 86%",
+      "significativo_entre_grupos": false,
+      "mcid_referencia": 2,
+      "mcid_fonte": "config/criterios.yaml (NPRS 0-10)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "The pooled MD was −0.05 (95% CI −0.75 to 0.66; P = 0.887), with τ2 = 0.671, I2 = 86.0%"
+    },
+    {
+      "instrumento": "Função autorrelatada (AKPS, LEFS, Lysholm, WOMAC; Hedges g), geral",
+      "dominio": "funcao",
+      "primario": true,
+      "momento": "Ao término do contraste randomizado (3 semanas a 3 meses)",
+      "comparacao": "NKT vs KT (11 ECRs, n=821)",
+      "resultado": "g 0,04 (IC95% -0,05 a 0,13); P = 0,386; I2 0%",
+      "significativo_entre_grupos": false,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml (SMD meta-análise)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "The pooled Hedges' g was 0.04 (95% CI −0.05 to 0.13; P = 0.386), with τ2 = 0 and I2 = 0%"
+    },
+    {
+      "instrumento": "Função autorrelatada (Hedges g), apenas proximal",
+      "dominio": "funcao",
+      "primario": true,
+      "momento": "Ao término do contraste randomizado (3 semanas a 3 meses)",
+      "comparacao": "NKT proximal vs KT (11 ECRs, n=809)",
+      "resultado": "g 0,03 (IC95% -0,07 a 0,13); P = 0,525; I2 0%",
+      "significativo_entre_grupos": false,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml (SMD meta-análise)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Hedges’ g was 0.03 (95% CI −0.07 to 0.13; P = 0.525), with τ2 = 0, I2 = 0%"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Não informado",
+    "trecho": null
+  },
+  "financiamento_conflitos": {
+    "descricao": "Financiamento do Peking University Third Hospital Fund for Interdisciplinary Research; sem conflitos declarados.",
+    "trecho": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+  },
+  "observacoes": "Comparação exercício vs exercício sem diferença; dosagem por estudo está em tabelas suplementares não disponíveis. Registro PROSPERO CRD420261373541. Certeza GRADE muito baixa (dor) e baixa (função)."
+}

@@ -1,0 +1,14 @@
+{
+  "pmid": "42301594",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "Meta-análise de associação entre mudança de força e mudança de dor/função na dor patelofemoral; não avalia a eficácia de exercícios específicos nem compara braços, sem dosagem por exercício."},
+  "condicao": "patelofemoral",
+  "populacao": {"descricao": "82 ECRs em dor patelofemoral (4023 participantes)", "n_total": 4023, "n_estudos": 82, "trecho": "From 16,750 records screened, 82 trials met the eligibility criteria (4023 participants)."},
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Excluído na revisão: o próprio estudo declara não avaliar a efetividade de intervenções específicas."
+}

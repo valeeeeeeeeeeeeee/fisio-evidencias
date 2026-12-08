@@ -1,0 +1,126 @@
+{
+  "pmid": "43032781",
+  "quando": "2026-12-08T03:16:43+00:00",
+  "total": 23,
+  "exatos": 23,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 51 studies involving 3,045 participants were included, comprising 863 males and 2,182 females, with a mean age of 63.5 years.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Mind-body exercise emphasizes coordinated movement, breathing regulation, postural control, and mind-body integration",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "The intervention duration ranged from 4 to 48 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "strength training uses external or bodyweight resistance to improve muscle strength and endurance",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "The intervention duration ranged from 4 to 48 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "Aerobic exercise mainly involves continuous rhythmic activities aimed at improving cardiorespiratory endurance",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "The intervention duration ranged from 4 to 48 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "low-load exercise performed with external blood flow restriction as a defining training feature",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[1]",
+      "trecho": "The intervention duration ranged from 4 to 48 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[0]",
+      "trecho": "mixed exercise (MEx) was defined as an intervention combining two or more co-primary exercise components",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[1]",
+      "trecho": "The intervention duration ranged from 4 to 48 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[5].trecho",
+      "trecho": "For the function outcome, all exercise modalities showed significant improvements compared with the no-exercise control group, including MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001), ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001), AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001), and MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[6].trecho",
+      "trecho": "For the function outcome, all exercise modalities showed significant improvements compared with the no-exercise control group, including MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001), ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001), AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001), and MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[7].trecho",
+      "trecho": "For the function outcome, all exercise modalities showed significant improvements compared with the no-exercise control group, including MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001), ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001), AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001), and MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[8].trecho",
+      "trecho": "For the function outcome, all exercise modalities showed significant improvements compared with the no-exercise control group, including MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001), ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001), AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001), and MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[9].trecho",
+      "trecho": "−1.28 (−1.64, −0.93) | −0.91 (−1.29, −0.53) | −0.87 (−1.36, −0.38) | −1.07 (−2.18, 0.04) | −1.43 (−2.31, −0.55) | CON",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "three non-serious adverse events were reported in the ASE group",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Funding: The authors received no funding for this work.",
+      "resultado": "exato"
+    }
+  ]
+}

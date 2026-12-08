@@ -1,0 +1,66 @@
+{
+  "pmid": "43092815",
+  "quando": "2026-12-08T03:17:39+00:00",
+  "total": 11,
+  "exatos": 11,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "This randomized crossover study compared immediate responses to different local muscle vibration protocols in 40 adults with knee osteoarthritis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Each intervention comprised four 30 s sit-to-stand cycles paced by a metronome.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Intermittent LMV remained on during the seated hold and the standing hold.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Each intervention comprised four 30 s sit-to-stand cycles paced by a metronome.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Continuous LMV remained on throughout the cycle.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "JPS errors were smaller after intermittent LMV than after continuous LMV at 20° (p = 0.017), 40° (p = 0.019), and 60° (p < 0.001; Table 2).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "The comparison between protocols was not significant (p = 1.000).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "The overall assessment effect for 5xSTS was significant (p = 0.041), although neither 5xSTS nor TUG times showed significant pairwise differences (Table 4).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "Functional mobility showed no significant pairwise differences.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "No adverse events were reported during the whole study.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "This research was funded by the National Health Research Institutes, Taiwan, grant number NHRI-EX115-11510EI.",
+      "resultado": "exato"
+    }
+  ]
+}

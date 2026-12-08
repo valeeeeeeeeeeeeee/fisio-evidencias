@@ -1,0 +1,41 @@
+{
+ "pmid": "42966901",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "abstract",
+ "triagem": {"incluido": true, "motivo": "Revisão sistemática com meta-análise em rede de ECRs de exercício em OA de joelho, com desfechos de dor e função. Apenas abstract disponível."},
+ "condicao": "oa_joelho",
+ "populacao": {"descricao": "Pacientes com osteoartrite de joelho (35 ECRs)", "n_total": 3808, "n_estudos": 35, "idade_media": null,
+  "trecho": "Thirty-five trials (n = 3808 patients) were included."},
+ "grupos": [
+  {"nome": "Exercício aeróbico", "tipo": "exercicio", "n": null},
+  {"nome": "Exercício resistido", "tipo": "exercicio", "n": null},
+  {"nome": "Exercício combinado aeróbico e resistido", "tipo": "exercicio", "n": null}
+ ],
+ "exercicios": [
+  {"nome": "Exercício aeróbico (aerobic exercise)", "descricao": "Exercício aeróbico para OA de joelho; modalidade e dosagem não descritas no abstract. Efeito de longo prazo (>12 semanas) para função.", "grupo": "Exercício aeróbico",
+   "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": null, "duracao_semanas": null, "progressao": null, "supervisionado": null,
+   "trechos": ["followed by long-term aerobic exercise (SMD = -0.540, very low certainty)"],
+   "classificacao_satisfacao": {"nivel": "nao_atende", "justificativa": "O abstract traz só o SMD (-0,540, certeza muito baixa) sem IC95%/p nem comparador, então a significância não pode ser confirmada; sem dados suficientes.", "desfechos_base": [2]}},
+  {"nome": "Exercício resistido (resistance exercise)", "descricao": "Exercício resistido para OA de joelho; o abstract não apresenta estimativas numéricas nem dosagem para este tipo isolado.", "grupo": "Exercício resistido",
+   "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": null, "duracao_semanas": null, "progressao": null, "supervisionado": null,
+   "trechos": ["Aerobic and resistance exercise, alone or in combination, and delivered over the short- or long-term, improved pain, function, and QoL for patients with knee OA."],
+   "classificacao_satisfacao": {"nivel": "nao_atende", "justificativa": "Sem dados numéricos para o exercício resistido isolado no abstract.", "desfechos_base": []}},
+  {"nome": "Exercício combinado aeróbico e resistido (combined aerobic and resistance exercise)", "descricao": "Combinação de exercício aeróbico e resistido, curto prazo (<=12 semanas); dosagem não descrita no abstract.", "grupo": "Exercício combinado aeróbico e resistido",
+   "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": null, "duracao_semanas": "<=12 (curto prazo)", "progressao": null, "supervisionado": null,
+   "trechos": ["short-term combined aerobic and resistance exercise had the largest effect among the interventions (standardized mean difference [SMD] = -0.937, low certainty)"],
+   "classificacao_satisfacao": {"nivel": "nao_atende", "justificativa": "SMD de dor -0,937 (>= 0,5) e autores falam em melhora clinicamente significativa, mas o abstract não traz IC95%/p nem o comparador (significância não confirmável); certeza baixa. Sem dados suficientes para 'recomendado'.", "desfechos_base": [0, 1, 3]}}
+ ],
+ "desfechos": [
+  {"instrumento": "Dor (SMD agrupado, meta-análise em rede)", "dominio": "dor", "primario": null, "momento": "curto prazo (<=12 semanas)", "comparacao": "exercício combinado vs rede de intervenções", "resultado": "SMD = -0.937, certeza baixa (IC95% e p não informados no abstract)", "significativo_entre_grupos": null, "mcid_referencia": 0.5, "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)", "atinge_mcid": true, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "For pain, short-term combined aerobic and resistance exercise had the largest effect among the interventions (standardized mean difference [SMD] = -0.937, low certainty)."},
+  {"instrumento": "Função (SMD agrupado, meta-análise em rede)", "dominio": "funcao", "primario": null, "momento": "curto prazo (<=12 semanas)", "comparacao": "exercício combinado vs rede de intervenções", "resultado": "SMD = -0.590, certeza baixa (IC95% e p não informados no abstract)", "significativo_entre_grupos": null, "mcid_referencia": 0.5, "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)", "atinge_mcid": true, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "For function, short-term combined aerobic and resistance exercise had the largest effect estimates (SMD = -0.590, low certainty)"},
+  {"instrumento": "Função (SMD agrupado, meta-análise em rede)", "dominio": "funcao", "primario": null, "momento": "longo prazo (>12 semanas)", "comparacao": "exercício aeróbico vs rede de intervenções", "resultado": "SMD = -0.540, certeza muito baixa (IC95% e p não informados no abstract)", "significativo_entre_grupos": null, "mcid_referencia": 0.5, "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)", "atinge_mcid": true, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "followed by long-term aerobic exercise (SMD = -0.540, very low certainty)"},
+  {"instrumento": "Qualidade de vida (SMD agrupado, meta-análise em rede)", "dominio": "outro", "primario": null, "momento": "curto prazo (<=12 semanas)", "comparacao": "exercício combinado vs rede de intervenções", "resultado": "SMD = 0.663, certeza baixa (IC95% e p não informados no abstract)", "significativo_entre_grupos": null, "mcid_referencia": null, "mcid_fonte": null, "atinge_mcid": null, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Short-term combined aerobic and resistance exercise had the largest effect (SMD = 0.663, low certainty) for improving QoL."}
+ ],
+ "eventos_adversos": {"descricao": "não informado", "trecho": null},
+ "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+ "observacoes": "Apenas abstract disponível. Dosagem (séries, carga, frequência) não informada. Comparador da rede e IC95% não informados; por isso nenhum nível 'recomendado'."
+}

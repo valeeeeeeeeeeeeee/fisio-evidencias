@@ -1,0 +1,19 @@
+{
+  "pmid": "42913286",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "Único desfecho relatado é cinemático (excursão de adução do quadril no aterrissar unipodal); nenhum desfecho de dor, função, satisfação ou retorno ao esporte no texto disponível (só abstract)."},
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "38 indivíduos pós-reconstrução do LCA com valgo dinâmico de joelho na aterrissagem unipodal",
+    "n_total": 38,
+    "idade_media": null,
+    "trecho": "Thirty-eight individuals who had undergone ACLR and demonstrated dynamic knee valgus during a single-leg landing task."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Excluído na revisão: desfecho primário biomecânico (hip adduction excursion), sem desfecho clínico exigido pela triagem. Só abstract disponível."
+}

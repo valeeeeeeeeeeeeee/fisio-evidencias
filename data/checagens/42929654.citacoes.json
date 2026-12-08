@@ -1,0 +1,21 @@
+{
+  "pmid": "42929654",
+  "quando": "2026-12-08T03:08:19+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "At 3 hospitals, 240 patients were randomized 1:1 to a standardized PRP clinical pathway",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "An adverse event occurred in 17 of 115 patients in the PRP-CP group (14.8%) versus 36 of 113 patients in the PRP-C group (31.9%)",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "pmid": "43032781",
+  "doi": "10.7717/peerj.21900",
+  "quando": "2026-12-08T03:16:41+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Network meta-analysis of the efficacy of different exercise therapies in patients with knee osteoarthritis",
+      "similaridade_titulo": 1.0,
+      "revista": "PeerJ",
+      "editora": "PeerJ"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD420251177632"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

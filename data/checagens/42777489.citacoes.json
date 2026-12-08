@@ -1,0 +1,16 @@
+{
+  "pmid": "42777489",
+  "quando": "2026-12-08T03:06:18+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Thirteen individuals (8 females and 5 males; age 22.4 ± 3.4 years; 32.6 ± 18.7 months post-ACLR) completed 18 gait biofeedback sessions over 6 weeks.",
+      "resultado": "exato"
+    }
+  ]
+}

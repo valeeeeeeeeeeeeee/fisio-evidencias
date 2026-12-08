@@ -1,0 +1,42 @@
+{
+  "pmid": "42349518",
+  "veredito": "reprovado",
+  "motivos": [
+    "ECR com PEDro < 4 (1/10), avaliado pelo único texto disponível (abstract): só a alocação aleatória é relatada; demais itens não informados não pontuam",
+    "Extração baseada só no abstract (sem texto completo)",
+    "ECR sem registro prospectivo identificado (script de integridade)",
+    "Resultados só como tamanhos de efeito intragrupo (d), sem p, IC95%, valores brutos nem comparação estatística entre grupos",
+    "Fator testado é o NMES; o programa de exercício é idêntico nos dois grupos, sem comparação do exercício contra controle"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 1,
+    "classificacao": "ruim",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade", "atende": "nao_informado", "justificativa": "Abstract só diz homens após reconstrução do LCA; critérios não especificados (item não pontua).", "trecho": "Twenty-four male participants were randomly allocated"},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Relatada alocação aleatória.", "trecho": "Twenty-four male participants were randomly allocated to rehabilitation exercise alone or combined with neuromuscular electrical stimulation."},
+      {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Não relatada no abstract.", "trecho": null},
+      {"item": "4. Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Sem dados de linha de base.", "trecho": null},
+      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Não relatado; improvável com NMES.", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "8. Seguimento > 85%", "atende": "nao_informado", "justificativa": "Perdas e n analisado não relatados.", "trecho": null},
+      {"item": "9. Intenção de tratar", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "10. Comparação estatística entre grupos", "atende": "nao_informado", "justificativa": "Abstract só apresenta d intragrupo de cada grupo lado a lado; nenhum teste ou estimativa entre grupos.", "trecho": "Lysholm score (d=1.527 vs. 0.653)"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "nao", "justificativa": "Há tamanhos de efeito (d), mas nenhuma medida de variabilidade (DP, IC).", "trecho": "International Knee Documentation Committee score were greater in resistance exercise+neuromuscular electrical stimulation (d=1.006 vs. 0.034)"}
+    ]
+  },
+  "certeza": "muito_baixa",
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": ["ECR sem número de registro encontrado no texto disponível"]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Script de citações: 4/4 exatas. Integridade: DOI ok, MEDLINE, sem retratação; ressalva de registro não encontrado. Fidelidade conferida no texto: n=24 homens; dosagem (ADM sem. 1-3, fortalecimento progressivo de quadríceps 3x/sem por 9 sem); Lysholm d=1.527 vs 0.653; IKDC d=1.006 vs 0.034; ausência de p/IC; tudo correto. Classificação nao_atende do exercício único confirmada: sem significância entre grupos nem dados para checar MCID, e o exercício é comum aos dois braços (fator testado é NMES). PEDro 1/10 pelo abstract; regra de reprovação PEDro < 4 aplicada. Certeza: alta -> rebaixada por risco de viés (PEDro <= 5), imprecisão (n=24), evidência indireta (exercício não é o fator comparado) e base só no abstract = muito_baixa. Se o texto completo for obtido, a nota PEDro pode subir e o paper pode ser reavaliado."
+}

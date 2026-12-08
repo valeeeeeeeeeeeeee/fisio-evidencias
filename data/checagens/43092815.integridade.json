@@ -1,0 +1,30 @@
+{
+  "pmid": "43092815",
+  "doi": "10.3390/s26227338",
+  "quando": "2026-12-08T03:17:37+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Intermittent Local Muscle Vibration Produces Smaller Knee Joint Position Sense Errors than Continuous Vibration: A Randomized Crossover Study in Knee Osteoarthritis",
+      "similaridade_titulo": 1.0,
+      "revista": "Sensors",
+      "editora": "MDPI AG"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT06616896",
+        "existe": true,
+        "data_inicio": "2024-10-15",
+        "primeiro_envio": "2024-09-18"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

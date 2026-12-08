@@ -1,0 +1,21 @@
+{
+  "pmid": "41983638",
+  "quando": "2026-12-08T03:04:19+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Among 221 randomized participants (mean age 62 years; 84% male), 204 (92.3%) completed follow-up.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "Only one was considered related to participation in the study (vasovagal episode during an injection)",
+      "resultado": "exato"
+    }
+  ]
+}

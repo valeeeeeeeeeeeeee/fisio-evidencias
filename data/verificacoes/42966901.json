@@ -1,0 +1,38 @@
+{
+ "pmid": "42966901",
+ "veredito": "aprovado_com_ressalvas",
+ "motivos": [
+  "Extração baseada só no abstract (sem texto completo aberto)",
+  "AMSTAR 2 não avaliável na maioria dos domínios críticos pelo abstract (protocolo, lista de excluídos, risco de viés, viés de publicação não informados); classificada de forma conservadora como baixa",
+  "Certeza muito baixa: os próprios autores relatam certeza baixa a muito baixa (GRADE) em todas as estimativas citadas, e a base é só o abstract",
+  "Nenhum exercício atende o critério: SMDs sem IC95%/p e sem comparador explícito na rede; nenhuma dosagem informada"
+ ],
+ "qualidade": {
+  "instrumento": "AMSTAR2",
+  "nota": null,
+  "classificacao": "baixa",
+  "itens": [
+   {"item": "1. PICO na pergunta e critérios de inclusão", "atende": "parcial", "justificativa": "População, intervenções e desfechos descritos; comparador da rede não explicitado.", "trecho": "We included randomized controlled trials of patients with knee OA that evaluated exercise interventions aimed at improving pain, function, and QoL."},
+   {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Nenhum registro (PROSPERO ou outro) citado no abstract.", "trecho": null},
+   {"item": "3. Justificativa dos desenhos incluídos", "atende": "parcial", "justificativa": "Só ECRs incluídos; justificativa não informada.", "trecho": "We included randomized controlled trials of patients with knee OA"},
+   {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Oito bases listadas, do início até julho de 2025; literatura cinzenta, listas de referências e restrição de idioma não informadas.", "trecho": "MEDLINE, PubMed, EMBASE, CENTRAL, CINAHL, PEDro, AMED, and SPORTDiscus were searched from inception until July 2025."},
+   {"item": "5. Seleção em duplicata", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+   {"item": "6. Extração em duplicata", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+   {"item": "7. Lista justificada de excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+   {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Só número de ECRs e de pacientes.", "trecho": "Thirty-five trials (n = 3808 patients) were included."},
+   {"item": "9. Avaliação de risco de viés adequada (crítico)", "atende": "nao_informado", "justificativa": "Ferramenta de risco de viés não citada; o uso de GRADE sugere avaliação, mas não é verificável.", "trecho": null},
+   {"item": "10. Financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+   {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "parcial", "justificativa": "NMA bayesiana com efeitos aleatórios e SUCRA; avaliação de consistência/transitividade não informada.", "trecho": "Using random-effects models, the NMA synthesized effect sizes and ranked interventions by the surface under the cumulative ranking curve (SUCRA)"},
+   {"item": "12. Impacto do risco de viés na meta-análise", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+   {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "parcial", "justificativa": "Estimativas acompanhadas da certeza GRADE e conclusão reconhece evidência limitada no longo prazo, mas a conclusão afirma melhora clinicamente relevante apesar de certeza baixa.", "trecho": "with evidence certainty assessed via the Grading of Recommendations Assessment, Development and Evaluation (GRADE) framework"},
+   {"item": "14. Heterogeneidade explicada", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+   {"item": "15. Viés de publicação investigado (crítico)", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+   {"item": "16. Conflitos de interesse da revisão", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null}
+  ]
+ },
+ "certeza": "muito_baixa",
+ "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
+ "fidelidade": {"citacoes_aprovadas": true, "nao_encontrados": 0, "erros_de_extracao": []},
+ "concorda_classificacao": true,
+ "observacoes": "Só abstract. Integridade ok (MEDLINE, DOI confere com JOSPT, sem retratação/expressão de preocupação; sem registro de protocolo citado). Citações 8/8 exatas. Conferidos no texto: n = 3808 em 35 ECRs; dor combinado curto prazo SMD -0,937 (certeza baixa); função combinado curto prazo SMD -0,590 (baixa); função aeróbico longo prazo SMD -0,540 (muito baixa); QV combinado SMD 0,663 (baixa); direção do efeito a favor do exercício: todos corretos. Nenhuma dosagem existe no abstract; os null estão corretos. Comparador das SMDs não explicitado (provavelmente controle, mas não deduzido). AMSTAR 2: domínios críticos 2, 7, 9 e 15 não avaliáveis pelo abstract e 4, 11, 13 parciais; não reprovei só pela falta de texto completo (skill checar-integridade, mesmo tratamento do PMID 42579894), mas classifiquei como baixa, de forma conservadora. Certeza: partindo de alta, rebaixei por risco de viés (AMSTAR baixa), pela base só no abstract e pela certeza baixa a muito baixa atribuída pelos próprios autores (imprecisão/inconsistência não avaliáveis) -> muito_baixa. Classificação: concordo com nao_atende para os 3 exercícios (sem IC95%/p, comparador não explícito; resistido isolado sem estimativa numérica). O paper deve ir para sem_recomendacao."
+}

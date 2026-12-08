@@ -1,0 +1,31 @@
+{
+  "pmid": "42349518",
+  "quando": "2026-12-08T03:14:47+00:00",
+  "total": 4,
+  "exatos": 4,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Twenty-four male participants were randomly allocated to rehabilitation exercise alone or combined with neuromuscular electrical stimulation.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Both groups performed range of motion exercises during weeks 1 to 3, followed by progressive quadriceps strengthening three times weekly for 9 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Patient-reported outcomes improved in both groups for the Lysholm score (d=1.527 vs. 0.653)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "changes in the International Knee Documentation Committee score were greater in resistance exercise+neuromuscular electrical stimulation (d=1.006 vs. 0.034)",
+      "resultado": "exato"
+    }
+  ]
+}

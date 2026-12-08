@@ -1,0 +1,26 @@
+{
+ "pmid":"42804769","tipo_estudo":"ECR","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"ECR em adultos com problemas persistentes no joelho após reconstrução do LCA; braço de exercício supervisionado; desfecho KOOS4."},
+ "condicao":"lca",
+ "populacao":{"descricao":"184 adultos jovens (18-40 anos) com problemas persistentes no joelho 9 a 36 meses após reconstrução do LCA","n_total":184,"n_estudos":null,"idade_media":"30 anos (DP 6)","trecho":"184 young adults (aged 18 to 40 years) with persistent knee problems 9 to 36 months after ACLR"},
+ "grupos":[{"nome":"SUPER","tipo":"exercicio","n":92},{"nome":"Controle (educação única + recurso de exercício autodirigido)","tipo":"controle","n":92}],
+ "exercicios":[{
+  "nome":"Programa de exercício supervisionado com educação (SUPER)",
+  "descricao":"Programa de fisioterapia supervisionada com exercícios e educação do paciente, 2x/semana por 4 meses. Os exercícios individuais não são detalhados no abstract.",
+  "grupo":"SUPER","fase":null,"series":null,"repeticoes":null,"carga":null,
+  "frequencia_semanal":"2x/semana","duracao_semanas":"4 meses (~16 semanas)","progressao":null,"supervisionado":true,
+  "trechos":["A 4-month twice-weekly physiotherapist-supervised exercise therapy program with education"],
+  "classificacao_satisfacao":{"nivel":"promissor","justificativa":"KOOS4 em 4 meses: diferença entre grupos 4,8 (IC95% 1,4 a 8,2), significativa porém abaixo do MCID de 8; melhora intragrupo de 14,1 pontos >= MCID. Diferenças diminuíram aos 12 meses.","desfechos_base":[0]}
+ }],
+ "desfechos":[{
+  "instrumento":"KOOS4 (composto)","dominio":"funcao","primario":true,"momento":"4 meses",
+  "comparacao":"SUPER vs controle",
+  "resultado":"Melhora 14,1 vs 9,4; diferença média ajustada 4,8 (IC95% 1,4 a 8,2)",
+  "significativo_entre_grupos":true,"mcid_referencia":8,"mcid_fonte":"config/criterios.yaml (KOOS, cada subescala, 0-100); o paper não declara MCID no abstract",
+  "atinge_mcid":false,"melhora_intragrupo_atinge_mcid":true,
+  "trecho":"At 4 months, KOOS4 scores improved more in the SUPER group than in the control group (14.1 vs. 9.4; adjusted mean difference, 4.8 [95% CI, 1.4 to 8.2])."
+ }],
+ "eventos_adversos":{"descricao":"Não informado no abstract.","trecho":null},
+ "financiamento_conflitos":{"descricao":"Financiamento principal: National Health and Medical Research Council.","trecho":"PRIMARY FUNDING SOURCE: National Health and Medical Research Council."},
+ "observacoes":"Extração só do abstract (PMC não disponível); dosagem detalhada dos exercícios não informada. Registro ACTRN12620001164987. Aos 12 meses as diferenças diminuíram."
+}

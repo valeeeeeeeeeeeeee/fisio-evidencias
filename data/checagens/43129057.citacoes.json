@@ -1,0 +1,61 @@
+{
+  "pmid": "43129057",
+  "quando": "2026-12-08T03:18:53+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Eight reports representing six independent trials were included; 463–538 participants contributed across outcomes.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Interventions comprised land-based stationary, community- or home-based, and aquatic cycling. Frequency ranged from twice weekly to daily, sessions generally lasted 30–60 min, and programs extended from 4 weeks to 6 months.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Intensity was regulated by using maximum heart rate percentages, heart-rate monitoring, or perceived exertion ratings.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "KOOS pain (primary) | 6 | 538 | 6.15 | 1.34 to 10.96 | 0.022 | 12.31 | 75.8",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "KOOS ADL | 6 | 535 | 5.73 | 2.66 to 8.80 | 0.005 | 1.56 | 18.0",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "KOOS symptoms | 6 | 527 | 3.05 | 0.29 to 5.82 | 0.036 | 0.00 | 0.0",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "KOOS QOL | 4 | 463 | 6.20 | −2.10 to 14.49 | 0.098 | 15.03 | 59.5",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "KOOS sport/recreation | 5 | 504 | 3.73 | −0.30 to 7.75 | 0.062 | 3.49 | 35.5",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "Harms reporting varied across trials (Table 1). Rewald reported increased knee pain after training in 10 participants and one serious hyperventilation event in the aquatic-cycling group (9).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

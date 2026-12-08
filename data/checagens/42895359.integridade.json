@@ -1,0 +1,30 @@
+{
+  "pmid": "42895359",
+  "doi": "10.2340/jrm.v58.46495",
+  "quando": "2026-12-08T03:16:09+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Clinical and functional outcomes of aquatic plyometrics in adolescent patellofemoral pain syndrome: a dual-arm randomized controlled trial",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Rehabilitation Medicine",
+      "editora": "MJS Publishing, Medical Journals Sweden AB"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT07679464",
+        "existe": true,
+        "data_inicio": "2023-06-04",
+        "primeiro_envio": "2026-06-25"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

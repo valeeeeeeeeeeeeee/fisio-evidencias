@@ -1,0 +1,36 @@
+{
+  "pmid": "42579894",
+  "quando": "2026-12-08T03:15:35+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Twenty randomized controlled trials were included (19 PFP, 1 PFOA), with 11 trials contributing to 6 meta-analyses.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Overall, education resulted in worse short-term pain and function compared to exercise (mean difference [MD]: 1.46; 95% confidence interval [CI], 0.6 to 2.56 and standardized MD [SMD]: -0.87; 95% CI, -1.57 to -0.17, respectively)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "education resulted in worse short-term pain and function compared to exercise (mean difference [MD]: 1.46; 95% confidence interval [CI], 0.6 to 2.56",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "standardized MD [SMD]: -0.87; 95% CI, -1.57 to -0.17, respectively",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "education delivered by a health professional showed no differences compared with exercise (pain MD: 0.80; 95% CI, -0.19 to 1.78",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "pmid": "42946095",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "Desfechos exclusivamente neuromusculares e biomecânicos (senso de posição articular, equilíbrio dinâmico, controle postural, cinemática); nenhum desfecho de dor, função, satisfação ou retorno ao esporte, exigido pela triagem. Somente abstract disponível."},
+  "condicao": "lca",
+  "populacao": {"descricao": "Pacientes após reconstrução do LCA (32 ensaios)", "n_total": 1437, "n_estudos": 32, "trecho": "Thirty-two trials enrolled 1437 participants."},
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null}
+}
