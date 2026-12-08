@@ -1,0 +1,26 @@
+{
+  "pmid": "37946502",
+  "quando": "2026-12-08T18:59:24+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Six studies out of a total of 389 were included (152 participants; 90 men and 62 women).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The use of low loads combined with BFR improves pain, strength, functionality, and CSA.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "In addition, knee pain reduction and functionality are greater with BFR compared with the use of high loads or immobilization.",
+      "resultado": "exato"
+    }
+  ]
+}

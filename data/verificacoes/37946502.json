@@ -1,0 +1,46 @@
+{
+  "pmid": "37946502",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: domínios críticos 2 (protocolo), 7 (lista de excluídos), 9 (risco de viés) e 13 (risco de viés na interpretação) não relatados no texto disponível; 'nao_informado' conta como falha crítica",
+    "Extração baseada só no abstract (sem texto completo aberto)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Pergunta e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "População (adultos ativos pós-reconstrução do LCA), intervenção (BFR), comparador (tratamento convencional), desfechos (dor, função, força, CSA) e desenho (ECR) descritos.", "trecho": "Randomized clinical trials with active adults who underwent ACL surgery were included. They had to compare conventional treatments with the use of BFR, reporting values of pain, functionality, strength, or cross-sectional area (CSA)."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Abstract cita PRISMA 2020, mas não PROSPERO nem protocolo prévio.", "trecho": null},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Só ECR incluídos, sem justificativa relatada.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Três bases listadas (PubMed e MEDLINE se sobrepõem), busca em 31/03/2023; sem literatura cinzenta, listas de referências ou registros de ensaios relatados.", "trecho": "A search of PubMed, Web of Science, and MEDLINE was performed on March 31, 2023"},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "6. Extração de dados em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Abstract informa só número de estudos e participantes; sem dosagem, pressão do manguito ou características dos ensaios.", "trecho": null},
+      {"item": "9. Avaliação adequada do risco de viés dos estudos (crítico)", "atende": "nao_informado", "justificativa": "Nenhuma ferramenta de risco de viés citada no abstract.", "trecho": null},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "Não se aplica: revisão sem meta-análise (síntese narrativa); pelo AMSTAR 2 não conta como fraqueza.", "trecho": "STUDY DESIGN: Systematic review."},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "sim", "justificativa": "Não se aplica: sem meta-análise.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "nao_informado", "justificativa": "A conclusão afirma melhora de dor, força, função e CSA sem ponderar risco de viés dos 6 ECRs pequenos.", "trecho": null},
+      {"item": "14. Explicação da heterogeneidade", "atende": "nao_informado", "justificativa": "Comparadores heterogêneos (alta carga, imobilização, convencional) sem discussão relatada.", "trecho": null},
+      {"item": "15. Investigação do viés de publicação (crítico)", "atende": "sim", "justificativa": "Não se aplica: sem meta-análise; pelo AMSTAR 2 não conta como fraqueza.", "trecho": null},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null}
+    ]
+  },
+  "certeza": "muito_baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Checadores: citações 3/3 exatas; integridade ok (MEDLINE, Sports Health/SAGE, DOI confere, sem retratação nem registro aplicável); checar_numeros sem números sem suporte nem possíveis omissões. Fidelidade: dosagem toda null/'não informado' corresponde ao abstract (nenhuma dosagem relatada); n=152 e 6 estudos conferem; direção do efeito (menos dor e mais função com BFR vs alta carga/imobilização) confere. Concordo com 'nao_atende': sem diferença, IC95%, p nem MCID no abstract, não há como confirmar significância nem magnitude; o próprio abstract diz que não houve diferença em força/CSA vs alta carga. Especificidade 'generico' correta. Elegibilidade (pergunta 2 da triar-elegibilidade): considero 'sim', com ressalva. Não é o caso de BFR adicionado ao MESMO programa: o braço BFR usa carga baixa e o comparador usa carga alta ou imobilização (sem exercício), então a prescrição de exercício difere entre braços e a revisão exclui BFR combinado com algo que não seja treino resistido; o efeito pode ser atribuído ao protocolo 'treino resistido de baixa carga + BFR'. Ainda assim, BFR é um aparelho e os ensaios provavelmente também incluem BFR passivo/sem carga nas comparações com imobilização (não verificável só pelo abstract). Certeza: alta → muito_baixa (risco de viés: AMSTAR 2 criticamente baixa; imprecisão: 152 participantes em 6 ECRs, sem estimativas numéricas; base só no abstract). Os itens 11, 12 e 15 foram marcados 'sim' por não se aplicarem (sem meta-analise), porque o schema não tem 'nao_aplicavel'; a reprovação não depende deles (4 falhas críticas mesmo assim). Reprovação é só por qualidade (integridade, citações e extração ok)."
+}
