@@ -44,6 +44,10 @@
         "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
         "Advancement to higher exercise difficulty levels was permitted only when participants maintained pain below 3/10 on the Numeric Pain Rating Scale during exercise, demonstrated correct movement quality, stable postural control, and absence of compensatory movement patterns."
       ],
+      "especificidade": {
+        "nivel": "programa",
+        "trecho": "Weeks 1–2 | Double-leg and single-leg balance on stable surface; foam-pad stance; low-level perturbation drills; 2–3 sets × 10 reps/30 sec hold"
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "NPRS: melhora intragrupo do DPT (5,16 para 2,18) >= MCID de 2 do paper; a diferença entre grupos (1,01; IC95% 0,61-1,41) é significativa a favor do DPT, mas abaixo do MCID, então no máximo promissor.",
@@ -68,6 +72,10 @@
         "Weeks 3–4 | Single-leg stance on foam with eyes closed; wobble board weight shifts; multidirectional reach tasks; 3 sets × 12 reps",
         "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
       ],
+      "especificidade": {
+        "nivel": "programa",
+        "trecho": "Weeks 3–4 | Single-leg stance on foam with eyes closed; wobble board weight shifts; multidirectional reach tasks; 3 sets × 12 reps"
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "NPRS: melhora intragrupo do DPT (5,16 para 2,18) >= MCID de 2 do paper; a diferença entre grupos (1,01; IC95% 0,61-1,41) é significativa a favor do DPT, mas abaixo do MCID, então no máximo promissor.",
@@ -92,6 +100,10 @@
         "Weeks 5–6 | Dynamic BOSU squats, reactive stepping drills, perturbation balance training; 3 sets × 12–15 reps",
         "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
       ],
+      "especificidade": {
+        "nivel": "programa",
+        "trecho": "Weeks 5–6 | Dynamic BOSU squats, reactive stepping drills, perturbation balance training; 3 sets × 12–15 reps"
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "NPRS: melhora intragrupo do DPT (5,16 para 2,18) >= MCID de 2 do paper; a diferença entre grupos (1,01; IC95% 0,61-1,41) é significativa a favor do DPT, mas abaixo do MCID, então no máximo promissor.",
@@ -116,6 +128,10 @@
         "Weeks 7–8 | Single-leg hop-and-hold on unstable surfaces, multidirectional perturbation tasks, reactive agility drills; 3–4 sets × 15 reps",
         "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
       ],
+      "especificidade": {
+        "nivel": "programa",
+        "trecho": "Weeks 7–8 | Single-leg hop-and-hold on unstable surfaces, multidirectional perturbation tasks, reactive agility drills; 3–4 sets × 15 reps"
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "NPRS: melhora intragrupo do DPT (5,16 para 2,18) >= MCID de 2 do paper; a diferença entre grupos (1,01; IC95% 0,61-1,41) é significativa a favor do DPT, mas abaixo do MCID, então no máximo promissor.",
@@ -140,6 +156,10 @@
         "Weeks 9–10 | Sport-specific bounding drills, acceleration–deceleration perturbation exercises, unstable landing mechanics; 4 sets × 15 reps",
         "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
       ],
+      "especificidade": {
+        "nivel": "programa",
+        "trecho": "Weeks 9–10 | Sport-specific bounding drills, acceleration–deceleration perturbation exercises, unstable landing mechanics; 4 sets × 15 reps"
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "NPRS: melhora intragrupo do DPT (5,16 para 2,18) >= MCID de 2 do paper; a diferença entre grupos (1,01; IC95% 0,61-1,41) é significativa a favor do DPT, mas abaixo do MCID, então no máximo promissor.",
@@ -164,6 +184,10 @@
         "Weeks 11–12 | High-level reactive neuromuscular drills, sprint-specific proprioceptive tasks, advanced perturbation and agility exercises; 4 sets × 15–20 reps",
         "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "NPRS: melhora intragrupo do DPT (5,16 para 2,18) >= MCID de 2 do paper; a diferença entre grupos (1,01; IC95% 0,61-1,41) é significativa a favor do DPT, mas abaixo do MCID, então no máximo promissor.",
@@ -188,6 +212,10 @@
         "Isometric quadriceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps | Pain maintained <3/10 NPRS, correct movement pattern, no post-exercise symptom aggravation",
         "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
       ],
+      "especificidade": {
+        "nivel": "programa",
+        "trecho": "Isometric quadriceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps | Pain maintained <3/10 NPRS, correct movement pattern, no post-exercise symptom aggravation"
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "NPRS: melhora intragrupo do SP (5,28 para 3,19) >= MCID de 2 do paper; o SP foi inferior ao DPT (diferença de 1,01, abaixo do MCID), sem superioridade sobre o outro braço, então promissor.",
@@ -212,6 +240,10 @@
         "Progression to resisted band walks, unilateral mini squats, seated knee extension at 65–70% 1-RM; 3 sets × 12 reps | Ability to complete all exercises with stable alignment and minimal compensatory movement",
         "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
       ],
+      "especificidade": {
+        "nivel": "programa",
+        "trecho": "Progression to resisted band walks, unilateral mini squats, seated knee extension at 65–70% 1-RM; 3 sets × 12 reps | Ability to complete all exercises with stable alignment and minimal compensatory movement"
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "NPRS: melhora intragrupo do SP (5,28 para 3,19) >= MCID de 2 do paper; o SP foi inferior ao DPT (diferença de 1,01, abaixo do MCID), sem superioridade sobre o outro braço, então promissor.",
@@ -236,6 +268,10 @@
         "Increased resistance for hip abductors/external rotators; unilateral strengthening exercises at 70% 1-RM; 3 sets × 12 reps | Successful completion of previous level without pain increase or balance loss",
         "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "NPRS: melhora intragrupo do SP (5,28 para 3,19) >= MCID de 2 do paper; o SP foi inferior ao DPT (diferença de 1,01, abaixo do MCID), sem superioridade sobre o outro braço, então promissor.",
@@ -261,6 +297,10 @@
         "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
         "Participants performed 3 sets of 10–15 repetitions for each exercise"
       ],
+      "especificidade": {
+        "nivel": "programa",
+        "trecho": "Advanced closed kinetic chain strengthening, lateral band walks with higher resistance, squat progression at 75% 1-RM | Maintenance of dynamic knee control and exercise tolerance during functional tasks"
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "NPRS: melhora intragrupo do SP (5,28 para 3,19) >= MCID de 2 do paper; o SP foi inferior ao DPT (diferença de 1,01, abaixo do MCID), sem superioridade sobre o outro braço, então promissor.",
@@ -286,6 +326,10 @@
         "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
         "Participants performed 3 sets of 10–15 repetitions for each exercise"
       ],
+      "especificidade": {
+        "nivel": "programa",
+        "trecho": "Functional strengthening with increased load and complexity, unilateral squat/lunge variations at 75–80% 1-RM | Completion of exercises with symmetrical movement and controlled landing mechanics"
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "NPRS: melhora intragrupo do SP (5,28 para 3,19) >= MCID de 2 do paper; o SP foi inferior ao DPT (diferença de 1,01, abaixo do MCID), sem superioridade sobre o outro braço, então promissor.",
@@ -310,6 +354,10 @@
         "High-resistance functional strengthening and endurance-based repetitions at 80% 1-RM; 3–4 sets × 15 reps | Independent performance with proper neuromuscular control, pain-free functional execution, and readiness for sport-specific activity",
         "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "NPRS: melhora intragrupo do SP (5,28 para 3,19) >= MCID de 2 do paper; o SP foi inferior ao DPT (diferença de 1,01, abaixo do MCID), sem superioridade sobre o outro braço, então promissor.",

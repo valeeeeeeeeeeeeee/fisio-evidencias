@@ -1,8 +1,8 @@
 {
   "pmid": "42497292",
-  "quando": "2026-12-08T05:59:39+00:00",
-  "total": 35,
-  "exatos": 35,
+  "quando": "2026-12-08T14:44:44+00:00",
+  "total": 44,
+  "exatos": 44,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -28,6 +28,11 @@
       "resultado": "exato"
     },
     {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "Weeks 1–2 | Double-leg and single-leg balance on stable surface; foam-pad stance; low-level perturbation drills; 2–3 sets × 10 reps/30 sec hold",
+      "resultado": "exato"
+    },
+    {
       "caminho": "exercicios[1].trechos[0]",
       "trecho": "Weeks 3–4 | Single-leg stance on foam with eyes closed; wobble board weight shifts; multidirectional reach tasks; 3 sets × 12 reps",
       "resultado": "exato"
@@ -35,6 +40,11 @@
     {
       "caminho": "exercicios[1].trechos[1]",
       "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "Weeks 3–4 | Single-leg stance on foam with eyes closed; wobble board weight shifts; multidirectional reach tasks; 3 sets × 12 reps",
       "resultado": "exato"
     },
     {
@@ -48,6 +58,11 @@
       "resultado": "exato"
     },
     {
+      "caminho": "exercicios[2].especificidade.trecho",
+      "trecho": "Weeks 5–6 | Dynamic BOSU squats, reactive stepping drills, perturbation balance training; 3 sets × 12–15 reps",
+      "resultado": "exato"
+    },
+    {
       "caminho": "exercicios[3].trechos[0]",
       "trecho": "Weeks 7–8 | Single-leg hop-and-hold on unstable surfaces, multidirectional perturbation tasks, reactive agility drills; 3–4 sets × 15 reps",
       "resultado": "exato"
@@ -58,6 +73,11 @@
       "resultado": "exato"
     },
     {
+      "caminho": "exercicios[3].especificidade.trecho",
+      "trecho": "Weeks 7–8 | Single-leg hop-and-hold on unstable surfaces, multidirectional perturbation tasks, reactive agility drills; 3–4 sets × 15 reps",
+      "resultado": "exato"
+    },
+    {
       "caminho": "exercicios[4].trechos[0]",
       "trecho": "Weeks 9–10 | Sport-specific bounding drills, acceleration–deceleration perturbation exercises, unstable landing mechanics; 4 sets × 15 reps",
       "resultado": "exato"
@@ -65,6 +85,11 @@
     {
       "caminho": "exercicios[4].trechos[1]",
       "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].especificidade.trecho",
+      "trecho": "Weeks 9–10 | Sport-specific bounding drills, acceleration–deceleration perturbation exercises, unstable landing mechanics; 4 sets × 15 reps",
       "resultado": "exato"
     },
     {
@@ -88,6 +113,11 @@
       "resultado": "exato"
     },
     {
+      "caminho": "exercicios[6].especificidade.trecho",
+      "trecho": "Isometric quadriceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps | Pain maintained <3/10 NPRS, correct movement pattern, no post-exercise symptom aggravation",
+      "resultado": "exato"
+    },
+    {
       "caminho": "exercicios[7].trechos[0]",
       "trecho": "Progression to resisted band walks, unilateral mini squats, seated knee extension at 65–70% 1-RM; 3 sets × 12 reps | Ability to complete all exercises with stable alignment and minimal compensatory movement",
       "resultado": "exato"
@@ -95,6 +125,11 @@
     {
       "caminho": "exercicios[7].trechos[1]",
       "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[7].especificidade.trecho",
+      "trecho": "Progression to resisted band walks, unilateral mini squats, seated knee extension at 65–70% 1-RM; 3 sets × 12 reps | Ability to complete all exercises with stable alignment and minimal compensatory movement",
       "resultado": "exato"
     },
     {
@@ -123,6 +158,11 @@
       "resultado": "exato"
     },
     {
+      "caminho": "exercicios[9].especificidade.trecho",
+      "trecho": "Advanced closed kinetic chain strengthening, lateral band walks with higher resistance, squat progression at 75% 1-RM | Maintenance of dynamic knee control and exercise tolerance during functional tasks",
+      "resultado": "exato"
+    },
+    {
       "caminho": "exercicios[10].trechos[0]",
       "trecho": "Functional strengthening with increased load and complexity, unilateral squat/lunge variations at 75–80% 1-RM | Completion of exercises with symmetrical movement and controlled landing mechanics",
       "resultado": "exato"
@@ -135,6 +175,11 @@
     {
       "caminho": "exercicios[10].trechos[2]",
       "trecho": "Participants performed 3 sets of 10–15 repetitions for each exercise",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[10].especificidade.trecho",
+      "trecho": "Functional strengthening with increased load and complexity, unilateral squat/lunge variations at 75–80% 1-RM | Completion of exercises with symmetrical movement and controlled landing mechanics",
       "resultado": "exato"
     },
     {

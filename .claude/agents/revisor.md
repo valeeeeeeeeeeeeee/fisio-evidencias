@@ -19,7 +19,7 @@ Leia: `AGENTS.md`, `config/criterios.yaml`, `schemas/extracao.schema.json` e as 
    `triagem.incluido = false`, `exercicios: []` e marque
    `python3 scripts/estado.py marcar <PMID> excluido_revisao --motivo "<motivo>"`. Fim.
 3. Preencha `data/extracoes/<PMID>.json` seguindo o schema:
-   - cada exercício com dosagem completa (skill `extrair-dosagem`);
+   - cada exercício com dosagem completa e `especificidade` (específico / programa / genérico, skill `extrair-dosagem`);
    - cada desfecho de dor/função/satisfação com resultado e, **como números do paper**, `diferenca_entre_grupos`,
      `ic95_inferior`/`ic95_superior`, `p_valor`/`p_operador` e `melhora_intragrupo` (o que não for relatado = `null`).
      `significativo_entre_grupos`, `atinge_mcid` e `melhora_intragrupo_atinge_mcid` são calculados por

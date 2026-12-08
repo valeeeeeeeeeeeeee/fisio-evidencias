@@ -19,6 +19,21 @@ description: Como extrair exercícios e sua dosagem (séries, repetições, carg
 - Protocolo com fases que mudam a dosagem: um item por fase, preenchendo `fase` (ex.: "semanas 1-4").
 - `grupo` deve ser exatamente o `nome` de um item de `grupos`.
 
+## Especificidade (`especificidade` de cada item)
+Pergunta que decide: **dá para reproduzir só com o que o paper descreve?**
+
+| `nivel` | Quando | Exemplos |
+|---|---|---|
+| `especifico` | um movimento nomeado, com a execução descrita | agachamento 45° apertando uma bola entre os joelhos; alongamento da banda iliotibial |
+| `programa` | conjunto de exercícios que o paper **lista** pelo nome | "equilíbrio unipodal em espuma, hop-and-hold, passos reativos" |
+| `generico` | só modalidade, categoria, grupo muscular ou conceito | aeróbico, mente-corpo, Tai Chi, misto, "fortalecimento de quadril", "reabilitação supervisionada" |
+
+- `especifico` e `programa` exigem `especificidade.trecho`: a frase ou linha de tabela, literal, que descreve a
+  execução ou lista os exercícios. Sem esse trecho no texto-fonte, é `generico`. Nunca complete de memória
+  como o exercício é feito.
+- Ter dosagem não torna o item específico, e um item específico pode não ter dosagem.
+- Categoria agrupada em meta-análise é `generico`.
+
 ## Convenções de preenchimento
 | Campo | Exemplos de valor | Observação |
 |---|---|---|

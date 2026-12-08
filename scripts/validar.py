@@ -67,6 +67,10 @@ def regras_extracao(d: dict, paper: dict | None) -> list[str]:
         rot = f"exercicios[{i}] ({ex['nome']})"
         if nomes_grupos and ex["grupo"] is not None and ex["grupo"] not in nomes_grupos:
             erros.append(f"{rot}: grupo '{ex['grupo']}' não existe em 'grupos'")
+        esp = ex["especificidade"]
+        if esp["nivel"] != "generico" and not esp["trecho"]:
+            erros.append(f"{rot}: especificidade '{esp['nivel']}' exige o trecho que descreve a execução ou lista os "
+                         "exercícios; sem ele, é 'generico'")
         cls = ex["classificacao_satisfacao"]
         erros += erros_nivel(rot, cls["nivel"], cls["desfechos_base"], d["desfechos"])
     for i, de in enumerate(d["desfechos"]):
@@ -166,6 +170,13 @@ def regras_verificacao(d: dict) -> list[str]:
             ex = ext["exercicios"][c["exercicio"]]
             erros += erros_nivel(f"classificacao_corrigida exercicios[{c['exercicio']}] ({ex['nome']})", c["nivel"],
                                  ex["classificacao_satisfacao"]["desfechos_base"], ext["desfechos"])
+    if ext:
+        for c in d.get("especificidade_corrigida") or []:
+            if c["exercicio"] >= len(ext["exercicios"]):
+                erros.append(f"especificidade_corrigida: exercício {c['exercicio']} não existe na extração")
+            elif c["nivel"] != "generico" and not (ext["exercicios"][c["exercicio"]].get("especificidade") or {}).get("trecho"):
+                erros.append(f"especificidade_corrigida: exercicios[{c['exercicio']}] não tem trecho de execução na "
+                             "extração; se o paper descreve, é erro de extração (erros_de_extracao)")
     if q["instrumento"] == "PEDro" and q["nota"] is not None and q["nota"] > 10:
         erros.append("nota PEDro acima de 10")
     arq_n = CHECAGENS / f"{d['pmid']}.numeros.json"

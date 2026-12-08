@@ -2,7 +2,10 @@
   "pmid": "43060446",
   "tipo_estudo": "meta_analise",
   "fonte_texto": "texto_completo",
-  "triagem": {"incluido": true, "motivo": "Meta-análise de ECRs de exercício aquático vs controle sem exercício em idosos com osteoartrite de joelho (condição ativa); desfechos de dor e função; resultados agrupados relatados."},
+  "triagem": {
+    "incluido": true,
+    "motivo": "Meta-análise de ECRs de exercício aquático vs controle sem exercício em idosos com osteoartrite de joelho (condição ativa); desfechos de dor e função; resultados agrupados relatados."
+  },
   "condicao": "oa_joelho",
   "populacao": {
     "descricao": "Idosos (idade média dos estudos >= 60 anos) com osteoartrite de joelho em ECRs de exercício aquático vs cuidado usual, educação, lista de espera ou sem exercício.",
@@ -12,8 +15,16 @@
     "trecho": "Nine randomized controlled trials involving 499 participants from study populations meeting the prespecified mean-age criterion were included."
   },
   "grupos": [
-    {"nome": "Exercício aquático", "tipo": "exercicio", "n": null},
-    {"nome": "Controle sem exercício", "tipo": "controle", "n": null}
+    {
+      "nome": "Exercício aquático",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Controle sem exercício",
+      "tipo": "controle",
+      "n": null
+    }
   ],
   "exercicios": [
     {
@@ -32,10 +43,17 @@
         "Intervention duration ranged from 3 to 16 weeks, with two to five sessions per week and 40 to 60 min per session.",
         "The aquatic exercise interventions comprised aquatic aerobic exercise in four studies, aquatic resistance exercise in two studies, and combined aquatic aerobic and resistance exercise in three studies."
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "recomendado",
         "justificativa": "Efeito agrupado vs controle significativo e >= SMD 0,5 (regra provisória do projeto) para dor (SMD 0.91, IC95% 0.21 a 1.60) e função (SMD 0.70, IC95% 0.20 a 1.20). Certeza GRADE baixa e alta heterogeneidade; prescrição ótima não identificada.",
-        "desfechos_base": [0, 1]
+        "desfechos_base": [
+          0,
+          1
+        ]
       }
     }
   ],
@@ -51,7 +69,7 @@
       "significativo_entre_grupos": true,
       "diferenca_entre_grupos": 0.91,
       "ic95_inferior": 0.21,
-      "ic95_superior": 1.60,
+      "ic95_superior": 1.6,
       "p_valor": 0.011,
       "p_operador": "=",
       "basal_grupo": null,
@@ -72,9 +90,9 @@
       "comparacao": "exercício aquático vs controle sem exercício/baixa intensidade",
       "resultado": "SMD = 0.70, 95% CI 0.20 to 1.20; P = 0.006",
       "significativo_entre_grupos": true,
-      "diferenca_entre_grupos": 0.70,
-      "ic95_inferior": 0.20,
-      "ic95_superior": 1.20,
+      "diferenca_entre_grupos": 0.7,
+      "ic95_inferior": 0.2,
+      "ic95_superior": 1.2,
       "p_valor": 0.006,
       "p_operador": "=",
       "basal_grupo": null,
@@ -98,7 +116,7 @@
       "diferenca_entre_grupos": 0.44,
       "ic95_inferior": -0.75,
       "ic95_superior": 1.62,
-      "p_valor": 0.470,
+      "p_valor": 0.47,
       "p_operador": "=",
       "basal_grupo": null,
       "final_grupo": null,

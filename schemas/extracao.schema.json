@@ -50,7 +50,8 @@
       "items": {
         "type": "object", "additionalProperties": false,
         "required": ["nome", "descricao", "grupo", "series", "repeticoes", "carga", "frequencia_semanal",
-                     "duracao_semanas", "progressao", "supervisionado", "trechos", "classificacao_satisfacao"],
+                     "duracao_semanas", "progressao", "supervisionado", "trechos", "classificacao_satisfacao",
+                     "especificidade"],
         "properties": {
           "nome": {"type": "string", "description": "nome em português; termo original entre parênteses"},
           "descricao": {"type": "string"},
@@ -64,6 +65,16 @@
           "progressao": {"$ref": "#/$defs/texto_ou_nulo"},
           "supervisionado": {"$ref": "#/$defs/bool_ou_nulo"},
           "trechos": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/trecho"}},
+          "especificidade": {
+            "type": "object", "additionalProperties": false,
+            "required": ["nivel", "trecho"],
+            "properties": {
+              "nivel": {"enum": ["especifico", "programa", "generico"],
+                        "description": "dá para reproduzir só com o que o paper descreve? Skill extrair-dosagem"},
+              "trecho": {"type": ["string", "null"], "minLength": 1,
+                         "description": "trecho literal que descreve a execução (especifico) ou lista os exercícios (programa)"}
+            }
+          },
           "classificacao_satisfacao": {
             "type": "object", "additionalProperties": false,
             "required": ["nivel", "justificativa", "desfechos_base"],

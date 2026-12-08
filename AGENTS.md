@@ -69,6 +69,7 @@ direta de `data/papers.jsonl`.
 |---|---|
 | Commit e push no GitHub | Ao fim de `/pipeline` e `/aprovar`. O repositório é **público**: nunca envie planilhas (`*.xlsx`, `*.csv`), `data/textos/`, chaves ou dados pessoais. |
 | Criar a planilha no Google Drive | Logo depois que o usuário aprova no `/aprovar`, sem nova confirmação. |
+| Levar a planilha anterior para a lixeira do Drive | Só depois que a nova foi criada; só a versão anterior, nunca exclusão definitiva. |
 | Ativar condições do joelho | Ligar `ativa: true` em condições já listadas em `escopo.condicoes` (menisco, tendinopatia patelar, artroplastia) ou criar uma nova **do joelho**. Nunca sair do joelho. |
 | Ajustar termos de busca | Mudar `termos_mesh`, `termos_livres`, `termos_intervencao` e `max_por_condicao` quando a busca trouxer muito paper fora do escopo ou pouco paper útil. |
 
@@ -77,7 +78,7 @@ Toda mudança em `config/criterios.yaml` feita sem perguntar: commit separado co
 
 **Sempre exige aprovação do usuário:** aprovar papers para a planilha; mudar `anos`, `idioma`,
 `tipos_estudo`, `triagem`, `satisfacao`, `mcid` ou `verificacao`; mudar skills, scripts ou validações
-(via `/registrar-erro`); apagar dados ou arquivos no Drive.
+(via `/registrar-erro`); apagar dados ou outros arquivos no Drive.
 
 ## Skills por tarefa e melhoria contínua
 

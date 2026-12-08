@@ -43,6 +43,10 @@
         "It was lower-body-focused, 45 min long, and repeated twice a week, ensuring a minimum recovery interval of 48 h, for a duration of 12 weeks.",
         "The programme commenced with low-volume sessions in the first 4 weeks, progressively increasing the number of sets and repetitions once from week 5 to 8 with a second increase from week 9 to 12."
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "NPRS (primário): interação grupo x tempo significativa a favor do Aquatic-Plyo (p = 0.004) e melhora intragrupo pelas medianas de 6 para 4 (2 pontos, = MCID 2 do NPRS). Não é recomendado: diferença entre grupos em pontos não relatada (pelas medianas, cerca de 1 ponto, < MCID), e a melhora de 2 é diferença de medianas sem teste intragrupo relatado. PFDI e SF-36 sem MCID.",
@@ -71,6 +75,10 @@
         "Flexibility components (10 min)",
         "Proprioception and balance components (10 min)"
       ],
+      "especificidade": {
+        "nivel": "programa",
+        "trecho": "The exercises targeted quadriceps strength with isometric wall sits, short-arch knee extensions, and elastic bands-resisted knee raises."
+      },
       "classificacao_satisfacao": {
         "nivel": "nao_atende",
         "justificativa": "Braço comparador: NPRS 7 para 6 pelas medianas (1 ponto, < MCID 2) e a interação (p = 0.004) favoreceu o Aquatic-Plyo; não sustenta promissor.",

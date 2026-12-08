@@ -1,173 +1,181 @@
 {
- "pmid": "36070427",
- "tipo_estudo": "meta_analise",
- "fonte_texto": "abstract",
- "triagem": {
-  "incluido": true,
-  "motivo": "Meta-análise de ECRs em dor patelofemoral comparando exercício vs controle; desfechos dor e função"
- },
- "condicao": "patelofemoral",
- "populacao": {
-  "descricao": "Pessoas com dor patelofemoral; 65 ECRs (PEDro >= 7)",
-  "n_total": null,
-  "n_estudos": 65,
-  "idade_media": null,
-  "trecho": "We included 65 RCTs."
- },
- "grupos": [
-  {
-   "nome": "Exercício dirigido ao joelho",
-   "tipo": "exercicio",
-   "n": null
+  "pmid": "36070427",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "abstract",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Meta-análise de ECRs em dor patelofemoral comparando exercício vs controle; desfechos dor e função"
   },
-  {
-   "nome": "Exercício dirigido ao quadril e joelho",
-   "tipo": "exercicio",
-   "n": null
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "Pessoas com dor patelofemoral; 65 ECRs (PEDro >= 7)",
+    "n_total": null,
+    "n_estudos": 65,
+    "idade_media": null,
+    "trecho": "We included 65 RCTs."
   },
-  {
-   "nome": "Placebo/sham/espera",
-   "tipo": "controle",
-   "n": null
-  }
- ],
- "exercicios": [
-  {
-   "nome": "Exercício terapêutico dirigido ao joelho (knee-targeted exercise therapy)",
-   "descricao": "Programa de exercícios focado no joelho; componentes e dosagem não detalhados no abstract.",
-   "grupo": "Exercício dirigido ao joelho",
-   "series": null,
-   "repeticoes": null,
-   "carga": null,
-   "frequencia_semanal": null,
-   "duracao_semanas": null,
-   "progressao": null,
-   "supervisionado": null,
-   "trechos": [
-    "knee-targeted exercise therapy for pain (standardized mean difference [SMD], 1.16; 95% CI: 0.66, 1.66) and function (SMD, 1.19; 95% CI: 0.51, 1.88)"
-   ],
-   "classificacao_satisfacao": {
-    "nivel": "recomendado",
-    "justificativa": "Efeito agrupado a curto prazo vs placebo/sham/espera: dor SMD 1,16 (IC95% 0,66-1,66) e função SMD 1,19 (0,51-1,88), significativos e >= 0,5. Sem seguimento além de 3 meses.",
-    "desfechos_base": [
-     0,
-     1
-    ]
-   }
+  "grupos": [
+    {
+      "nome": "Exercício dirigido ao joelho",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Exercício dirigido ao quadril e joelho",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Placebo/sham/espera",
+      "tipo": "controle",
+      "n": null
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Exercício terapêutico dirigido ao joelho (knee-targeted exercise therapy)",
+      "descricao": "Programa de exercícios focado no joelho; componentes e dosagem não detalhados no abstract.",
+      "grupo": "Exercício dirigido ao joelho",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "knee-targeted exercise therapy for pain (standardized mean difference [SMD], 1.16; 95% CI: 0.66, 1.66) and function (SMD, 1.19; 95% CI: 0.51, 1.88)"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Efeito agrupado a curto prazo vs placebo/sham/espera: dor SMD 1,16 (IC95% 0,66-1,66) e função SMD 1,19 (0,51-1,88), significativos e >= 0,5. Sem seguimento além de 3 meses.",
+        "desfechos_base": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Exercício terapêutico dirigido ao quadril e joelho (hip-and-knee-targeted exercise therapy)",
+      "descricao": "Programa de exercícios para quadril e joelho; dosagem não detalhada no abstract.",
+      "grupo": "Exercício dirigido ao quadril e joelho",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "hip-and-knee-targeted exercise therapy for pain (SMD, 1.02; 95% CI: 0.58, 1.46) and function (SMD, 1.03; 95% CI: 0.61, 1.45)"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Superior ao exercício dirigido ao joelho a curto prazo: dor SMD 1,02 (IC95% 0,58-1,46), função SMD 1,03 (0,61-1,45), >= 0,5.",
+        "desfechos_base": [
+          2,
+          3
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor (SMD)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "curto prazo (≤3 meses)",
+      "comparacao": "exercício dirigido ao joelho vs placebo/sham/espera",
+      "resultado": "SMD 1.16; IC95% 0.66 a 1.66",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 1.16,
+      "ic95_inferior": 0.66,
+      "ic95_superior": 1.66,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 (regra provisória do projeto)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "knee-targeted exercise therapy for pain (standardized mean difference [SMD], 1.16; 95% CI: 0.66, 1.66)"
+    },
+    {
+      "instrumento": "Função (SMD)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "curto prazo (≤3 meses)",
+      "comparacao": "exercício dirigido ao joelho vs placebo/sham/espera",
+      "resultado": "SMD 1.19; IC95% 0.51 a 1.88",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 1.19,
+      "ic95_inferior": 0.51,
+      "ic95_superior": 1.88,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 (regra provisória do projeto)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "knee-targeted exercise therapy for pain (standardized mean difference [SMD], 1.16; 95% CI: 0.66, 1.66) and function (SMD, 1.19; 95% CI: 0.51, 1.88)"
+    },
+    {
+      "instrumento": "Dor (SMD)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "curto prazo (≤3 meses)",
+      "comparacao": "exercício quadril+joelho vs exercício dirigido ao joelho",
+      "resultado": "SMD 1.02; IC95% 0.58 a 1.46",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 1.02,
+      "ic95_inferior": 0.58,
+      "ic95_superior": 1.46,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 (regra provisória do projeto)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "hip-and-knee-targeted exercise therapy for pain (SMD, 1.02; 95% CI: 0.58, 1.46)"
+    },
+    {
+      "instrumento": "Função (SMD)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "curto prazo (≤3 meses)",
+      "comparacao": "exercício quadril+joelho vs exercício dirigido ao joelho",
+      "resultado": "SMD 1.03; IC95% 0.61 a 1.45",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 1.03,
+      "ic95_inferior": 0.61,
+      "ic95_superior": 1.45,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 (regra provisória do projeto)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "hip-and-knee-targeted exercise therapy for pain (SMD, 1.02; 95% CI: 0.58, 1.46) and function (SMD, 1.03; 95% CI: 0.61, 1.45)"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "não informado",
+    "trecho": null
   },
-  {
-   "nome": "Exercício terapêutico dirigido ao quadril e joelho (hip-and-knee-targeted exercise therapy)",
-   "descricao": "Programa de exercícios para quadril e joelho; dosagem não detalhada no abstract.",
-   "grupo": "Exercício dirigido ao quadril e joelho",
-   "series": null,
-   "repeticoes": null,
-   "carga": null,
-   "frequencia_semanal": null,
-   "duracao_semanas": null,
-   "progressao": null,
-   "supervisionado": null,
-   "trechos": [
-    "hip-and-knee-targeted exercise therapy for pain (SMD, 1.02; 95% CI: 0.58, 1.46) and function (SMD, 1.03; 95% CI: 0.61, 1.45)"
-   ],
-   "classificacao_satisfacao": {
-    "nivel": "recomendado",
-    "justificativa": "Superior ao exercício dirigido ao joelho a curto prazo: dor SMD 1,02 (IC95% 0,58-1,46), função SMD 1,03 (0,61-1,45), >= 0,5.",
-    "desfechos_base": [
-     2,
-     3
-    ]
-   }
-  }
- ],
- "desfechos": [
-  {
-   "instrumento": "Dor (SMD)",
-   "dominio": "dor",
-   "primario": null,
-   "momento": "curto prazo (≤3 meses)",
-   "comparacao": "exercício dirigido ao joelho vs placebo/sham/espera",
-   "resultado": "SMD 1.16; IC95% 0.66 a 1.66",
-   "significativo_entre_grupos": true,
-   "diferenca_entre_grupos": 1.16,
-   "ic95_inferior": 0.66,
-   "ic95_superior": 1.66,
-   "p_valor": null,
-   "p_operador": null,
-   "melhora_intragrupo": null,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 (regra provisória do projeto)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "knee-targeted exercise therapy for pain (standardized mean difference [SMD], 1.16; 95% CI: 0.66, 1.66)"
+  "financiamento_conflitos": {
+    "descricao": "não informado",
+    "trecho": null
   },
-  {
-   "instrumento": "Função (SMD)",
-   "dominio": "funcao",
-   "primario": null,
-   "momento": "curto prazo (≤3 meses)",
-   "comparacao": "exercício dirigido ao joelho vs placebo/sham/espera",
-   "resultado": "SMD 1.19; IC95% 0.51 a 1.88",
-   "significativo_entre_grupos": true,
-   "diferenca_entre_grupos": 1.19,
-   "ic95_inferior": 0.51,
-   "ic95_superior": 1.88,
-   "p_valor": null,
-   "p_operador": null,
-   "melhora_intragrupo": null,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 (regra provisória do projeto)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "knee-targeted exercise therapy for pain (standardized mean difference [SMD], 1.16; 95% CI: 0.66, 1.66) and function (SMD, 1.19; 95% CI: 0.51, 1.88)"
-  },
-  {
-   "instrumento": "Dor (SMD)",
-   "dominio": "dor",
-   "primario": null,
-   "momento": "curto prazo (≤3 meses)",
-   "comparacao": "exercício quadril+joelho vs exercício dirigido ao joelho",
-   "resultado": "SMD 1.02; IC95% 0.58 a 1.46",
-   "significativo_entre_grupos": true,
-   "diferenca_entre_grupos": 1.02,
-   "ic95_inferior": 0.58,
-   "ic95_superior": 1.46,
-   "p_valor": null,
-   "p_operador": null,
-   "melhora_intragrupo": null,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 (regra provisória do projeto)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "hip-and-knee-targeted exercise therapy for pain (SMD, 1.02; 95% CI: 0.58, 1.46)"
-  },
-  {
-   "instrumento": "Função (SMD)",
-   "dominio": "funcao",
-   "primario": null,
-   "momento": "curto prazo (≤3 meses)",
-   "comparacao": "exercício quadril+joelho vs exercício dirigido ao joelho",
-   "resultado": "SMD 1.03; IC95% 0.61 a 1.45",
-   "significativo_entre_grupos": true,
-   "diferenca_entre_grupos": 1.03,
-   "ic95_inferior": 0.61,
-   "ic95_superior": 1.45,
-   "p_valor": null,
-   "p_operador": null,
-   "melhora_intragrupo": null,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 (regra provisória do projeto)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "hip-and-knee-targeted exercise therapy for pain (SMD, 1.02; 95% CI: 0.58, 1.46) and function (SMD, 1.03; 95% CI: 0.61, 1.45)"
-  }
- ],
- "eventos_adversos": {
-  "descricao": "não informado",
-  "trecho": null
- },
- "financiamento_conflitos": {
-  "descricao": "não informado",
-  "trecho": null
- },
- "observacoes": "Extração só do abstract; dosagem não informada. Intervenção 'combined interventions' não incluída por não ser programa de exercício específico."
+  "observacoes": "Extração só do abstract; dosagem não informada. Intervenção 'combined interventions' não incluída por não ser programa de exercício específico."
 }

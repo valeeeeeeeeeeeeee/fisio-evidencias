@@ -17,6 +17,9 @@ Leia no texto-fonte, não na extração:
 3. **Direção do efeito:** a diferença favorece o exercício? (o script calcula significância e MCID, mas não a direção)
 4. **Possíveis omissões** de `data/checagens/<PMID>.numeros.json`: responda cada uma em `omissoes_revisadas`.
 5. **Grupo e população:** exercício no braço certo; condição e n coerentes com o texto.
+6. **Especificidade** (regra na skill `extrair-dosagem`): o trecho descreve mesmo a execução ou lista os exercícios
+   **daquele item**? Se o nível estiver errado, preencha `especificidade_corrigida`; não é motivo de reprovação.
+   Descrição de execução que o paper não traz é erro relevante.
 
 ## Erro relevante → `fidelidade.erros_de_extracao` → veredito `reprovado`
 Qualquer erro que mude **o que vai para a planilha**:

@@ -1,8 +1,8 @@
 {
   "pmid": "42895359",
-  "quando": "2026-12-08T05:58:33+00:00",
-  "total": 14,
-  "exatos": 14,
+  "quando": "2026-12-08T14:44:57+00:00",
+  "total": 15,
+  "exatos": 15,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -45,6 +45,11 @@
     {
       "caminho": "exercicios[1].trechos[4]",
       "trecho": "Proprioception and balance components (10 min)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "The exercises targeted quadriceps strength with isometric wall sits, short-arch knee extensions, and elastic bands-resisted knee raises.",
       "resultado": "exato"
     },
     {

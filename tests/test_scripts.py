@@ -51,7 +51,7 @@ def test_normalizar_unifica_aspas_tracos_e_espacos():
 def test_citacoes_da_extracao_sintetica_passam():
     res = checar_citacoes.checar(EXTRACAO, TEXTO)
     assert res["aprovado"], [i for i in res["itens"] if i["resultado"] != "exato"]
-    assert res["total"] == 6
+    assert res["total"] == 7
 
 
 def test_citacao_com_numero_trocado_reprova_mesmo_parecida():
@@ -241,9 +241,10 @@ def test_gerar_planilha(dados_tmp):
     res = gerar_planilha.gerar(marcar=True)
     assert res["exercicios"] == 1
     wb = load_workbook(res["arquivo"])
-    assert wb.sheetnames == ["Leia-me", "Exercícios", "Referências"]
-    linha = [c.value for c in wb["Exercícios"][2]]
-    assert linha[1] == "recomendado" and linha[6] == "10 por perna" and linha[11] == "não informado"
+    assert wb.sheetnames == ["Leia-me", "Específicos", "Programas", "Modalidades", "Referências"]
+    assert wb["Programas"].max_row == 1 and wb["Modalidades"].max_row == 1
+    linha = [c.value for c in wb["Específicos"][2]]
+    assert linha[1] == "recomendado" and linha[7] == "10 por perna" and linha[12] == "não informado"
     assert comum.ler_papers()["99999999"]["status"] == "na_planilha"
 
 
@@ -280,7 +281,7 @@ def test_planilha_inclui_reprovado_por_qualidade_com_motivo(dados_tmp):
     (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
     res = gerar_planilha.gerar()
     assert res["exercicios"] == 1
-    ws = load_workbook(res["arquivo"])["Exercícios"]
+    ws = load_workbook(res["arquivo"])["Específicos"]
     cab = [c.value for c in ws[1]]
     linha = dict(zip(cab, [c.value for c in ws[2]]))
     assert linha["Verificação"] == "reprovado" and "PEDro 2/10" in linha["Motivos/ressalvas"]
@@ -299,6 +300,27 @@ def test_planilha_exclui_dado_nao_confiavel(dados_tmp, mudar):
     (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
     assert gerar_planilha.motivo_exclusao(ver)
     assert gerar_planilha.gerar()["exercicios"] == 0
+
+
+def test_especificidade_exige_trecho(dados_tmp):
+    ext = copy.deepcopy(EXTRACAO)
+    ext["exercicios"][0]["especificidade"] = {"nivel": "especifico", "trecho": None}
+    _gravar_extracao(dados_tmp, ext)
+    assert any("especificidade" in e for e in validar.validar("extracao", "99999999"))
+    ext["exercicios"][0]["especificidade"] = {"nivel": "generico", "trecho": None}
+    _gravar_extracao(dados_tmp, ext)
+    assert not any("especificidade" in e for e in validar.validar("extracao", "99999999"))
+
+
+def test_planilha_mostra_especificidade_e_correcao_do_verificador(dados_tmp):
+    comum.adicionar_papers([_paper(status="aprovado_humano")])
+    _gravar_extracao(dados_tmp, EXTRACAO)
+    ver = _verificacao()
+    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[0][0][2] == "específico"
+    ver["especificidade_corrigida"] = [{"exercicio": 0, "nivel": "generico", "motivo": "teste"}]
+    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[0][0][2] == "modalidade"
 
 
 # ------------------------------------------------------------ casos de regressão

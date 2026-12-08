@@ -1,24 +1,82 @@
 {
- "pmid":"39985872","tipo_estudo":"meta_analise","fonte_texto":"abstract",
- "triagem":{"incluido":true,"motivo":"Revisão sistemática/meta-análise de exercícios em cadeia aberta após reconstrução do LCA, com desfechos clínicos (PROMs, função, retorno ao esporte); confirmado só com o abstract."},
- "condicao":"lca",
- "populacao":{"descricao":"Pacientes nas primeiras semanas de reabilitação após reconstrução do LCA","n_total":null,"n_estudos":null,"idade_media":null,"trecho":"To determine the effect of OKC exercises during the first weeks of rehabilitation after ACL-R."},
- "grupos":[{"nome":"Exercícios em cadeia cinética aberta (OKC)","tipo":"exercicio","n":null}],
- "exercicios":[{
-  "nome":"Exercícios em cadeia cinética aberta (open kinetic chain exercises)",
-  "descricao":"Exercícios em cadeia cinética aberta nas primeiras semanas após reconstrução do LCA, avaliados em meta-análise; tipos de exercício e dosagem não informados no abstract.",
-  "grupo":"Exercícios em cadeia cinética aberta (OKC)","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":null,"progressao":null,"supervisionado":null,
-  "trechos":["However, OKC was found to have beneficial effects on patient reported outcomes (PROMs), strength, function, and return to play, especially when performed at least four weeks after surgery in rehabilitation programs that began with CKC exercises."],
-  "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"O abstract não traz SMD, IC95% nem p; sem dados numéricos suficientes para verificar significância e MCID.","desfechos_base":[0]}
- }],
- "desfechos":[{
-  "instrumento":"PROMs agrupados (meta-análise)","dominio":"funcao","primario":null,"momento":"não informado","comparacao":"OKC vs sem OKC precoce (não detalhado)",
-  "resultado":"Efeito benéfico relatado qualitativamente, sem valores numéricos no abstract.",
-  "significativo_entre_grupos":null,"diferenca_entre_grupos":null,"ic95_inferior":null,"ic95_superior":null,"p_valor":null,"p_operador":null,"melhora_intragrupo":null,
-  "mcid_referencia":null,"atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
-  "trecho":"However, OKC was found to have beneficial effects on patient reported outcomes (PROMs), strength, function, and return to play"
- }],
- "eventos_adversos":{"descricao":"Abstract conclui que não há efeitos adversos.","trecho":"The evidence suggests that OKC exercises may provide benefits and no adverse effects in the early stages of rehabilitation after ACL-R"},
- "financiamento_conflitos":{"descricao":"não informado","trecho":null},
- "observacoes":"Apenas abstract disponível; qualidade metodológica dos estudos incluídos descrita como baixa e critérios PICOT heterogêneos; sem dados numéricos."
+  "pmid": "39985872",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "abstract",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Revisão sistemática/meta-análise de exercícios em cadeia aberta após reconstrução do LCA, com desfechos clínicos (PROMs, função, retorno ao esporte); confirmado só com o abstract."
+  },
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "Pacientes nas primeiras semanas de reabilitação após reconstrução do LCA",
+    "n_total": null,
+    "n_estudos": null,
+    "idade_media": null,
+    "trecho": "To determine the effect of OKC exercises during the first weeks of rehabilitation after ACL-R."
+  },
+  "grupos": [
+    {
+      "nome": "Exercícios em cadeia cinética aberta (OKC)",
+      "tipo": "exercicio",
+      "n": null
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Exercícios em cadeia cinética aberta (open kinetic chain exercises)",
+      "descricao": "Exercícios em cadeia cinética aberta nas primeiras semanas após reconstrução do LCA, avaliados em meta-análise; tipos de exercício e dosagem não informados no abstract.",
+      "grupo": "Exercícios em cadeia cinética aberta (OKC)",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "However, OKC was found to have beneficial effects on patient reported outcomes (PROMs), strength, function, and return to play, especially when performed at least four weeks after surgery in rehabilitation programs that began with CKC exercises."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "O abstract não traz SMD, IC95% nem p; sem dados numéricos suficientes para verificar significância e MCID.",
+        "desfechos_base": [
+          0
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "PROMs agrupados (meta-análise)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "não informado",
+      "comparacao": "OKC vs sem OKC precoce (não detalhado)",
+      "resultado": "Efeito benéfico relatado qualitativamente, sem valores numéricos no abstract.",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "However, OKC was found to have beneficial effects on patient reported outcomes (PROMs), strength, function, and return to play"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Abstract conclui que não há efeitos adversos.",
+    "trecho": "The evidence suggests that OKC exercises may provide benefits and no adverse effects in the early stages of rehabilitation after ACL-R"
+  },
+  "financiamento_conflitos": {
+    "descricao": "não informado",
+    "trecho": null
+  },
+  "observacoes": "Apenas abstract disponível; qualidade metodológica dos estudos incluídos descrita como baixa e critérios PICOT heterogêneos; sem dados numéricos."
 }

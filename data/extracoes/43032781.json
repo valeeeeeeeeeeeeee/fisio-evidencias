@@ -67,6 +67,10 @@
         "Cheung et al. (2014) | United States | 18/18 | 71.9/71.9 | MB/CON | 4t/w | 8w | WOMAC pain; function; Stiffness;",
         "Ni et al. (2010) | CHINA | 14/15 | 62.9/63.5 | MB/CON | 2-4t/w | 24w | WOMAC pain; function; Stiffness;"
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "recomendado",
         "justificativa": "MB vs controle: SMD dor −1,13 e função −1,28, IC95% sem zero, acima do SMD de 0,5 do projeto. Certeza GRADE moderada a baixa para dor e baixa a muito baixa para função.",
@@ -95,6 +99,10 @@
         "Wortley et al. (2013) | United States | 12/13/6 | 68.1/69.5/70.5 | MB/ST/CON | 2t/w | 10w | WOMAC pain; function; Stiffness;",
         "Jan et al. (2008) | CHINA | 34/30 | 63.3/62.8 | ST/CON | 3t/w | 8w | WOMAC pain; WOMAC function; Muscle strength;"
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "recomendado",
         "justificativa": "ST vs controle: SMD dor −0,68 e função −0,91, significativos e >= 0,5.",
@@ -123,6 +131,10 @@
         "Salacinski et al. (2012) | United States | 19/18 | 55.1/60.6 | AE/CON | 2t/w | 12w | WOMAC pain; function; Stiffness; Muscle strength;",
         "Wallis et al. (2017) | Australia | 23/23 | 68.0/67.0 | AE/CON | _ | 12w | WOMAC pain; Stiffness;"
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "recomendado",
         "justificativa": "AE vs controle: SMD dor −0,87 e função −0,87, significativos e >= 0,5.",
@@ -151,6 +163,10 @@
         "Bryk et al. (2016) | Brazil | 17/17 | 62.3/60.4 | BFRT/CON | 3t/w | 6w | NPRS; Quadriceps strength;",
         "Sari et al. (2023) | India | 14/14 | 61.4/57.7 | ST/BFRT | 2t/w | 6w | WOMAC pain; function; Stiffness;"
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "recomendado",
         "justificativa": "BFRT vs controle: SMD dor −0,93 (IC95% −1,66 a −0,19), >= 0,5; função não significativa. IC largo.",
@@ -177,6 +193,10 @@
         "Wang et al. (2021) | CHINA | 41/43/44 | 64.7/65.7/65.5 | ST/MB/MEx | 3t/w | 24w | WOMAC pain; function;",
         "Gomiero et al. (2018) | Brazil | 32/32 | 61.8/61.6 | ST/MEx | 2t/w | 16w | VAS;"
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "recomendado",
         "justificativa": "MEx vs controle: SMD dor −1,01 e função −1,43, significativos e >= 0,5; IC largos, poucos estudos (n=104).",

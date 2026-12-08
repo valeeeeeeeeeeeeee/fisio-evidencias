@@ -1,84 +1,109 @@
 {
- "pmid": "41186016",
- "tipo_estudo": "ECR",
- "fonte_texto": "abstract",
- "triagem": {"incluido": true, "motivo": "ECR em reconstrução de LCA; braço de pré-habilitação com exercício (neuromuscular e fortalecimento) difere do controle; desfechos de função e dor."},
- "condicao": "lca",
- "populacao": {
-  "descricao": "Homens submetidos a reconstrução primária unilateral do LCA",
-  "n_total": 90,
-  "n_estudos": null,
-  "idade_media": null,
-  "trecho": "A prospective randomized controlled trial was conducted with 90 male patients undergoing primary unilateral ACLR"
- },
- "grupos": [
-  {"nome": "Pré-habilitação", "tipo": "exercicio", "n": 45},
-  {"nome": "Sem reabilitação pré-operatória (programa domiciliar)", "tipo": "controle", "n": 45}
- ],
- "exercicios": [
-  {
-   "nome": "Programa de pré-habilitação de 8 semanas (prehabilitation programme)",
-   "descricao": "Programa pré-operatório de 8 semanas com treino neuromuscular, exercícios de fortalecimento e educação, seguido de reabilitação pós-operatória idêntica nos dois grupos. O grupo comparador recebeu programa domiciliar de exercícios por 8 semanas (conteúdo não detalhado). Séries, repetições, carga, frequência e progressão não informadas no abstract.",
-   "grupo": "Pré-habilitação",
-   "fase": "pré-operatório",
-   "series": null,
-   "repeticoes": null,
-   "carga": null,
-   "frequencia_semanal": null,
-   "duracao_semanas": "8",
-   "progressao": null,
-   "supervisionado": null,
-   "trechos": ["The prehabilitation group participated in an 8-week programme including neuromuscular training, strength exercises and education"],
-   "classificacao_satisfacao": {
-    "nivel": "nao_atende",
-    "justificativa": "IKDC aos 12 meses (primário): diferença declarada de 11,3 pontos (92,4 vs 77,1; a subtração dá 15,3, incoerência no abstract), abaixo do MCID de 11,5; sem p nem IC95% (apenas 'significantly better'). Dor 0,0 vs 1,0 sem escala definida. Dados insuficientes.",
-    "desfechos_base": [0]
-   }
-  }
- ],
- "desfechos": [
-  {
-   "instrumento": "IKDC subjetivo (0-100)",
-   "dominio": "funcao",
-   "primario": true,
-   "momento": "12 meses",
-   "comparacao": "pré-habilitação vs programa domiciliar (sem reabilitação pré-operatória)",
-   "resultado": "IKDC melhor em 11.3 points (92.4 vs. 77.1); descrito como significativamente melhor, sem p nem IC95%",
-   "significativo_entre_grupos": null,
-   "diferenca_entre_grupos": 11.3,
-   "ic95_inferior": null,
-   "ic95_superior": null,
-   "p_valor": null,
-   "p_operador": null,
-   "melhora_intragrupo": null,
-   "mcid_referencia": 11.5,
-   "mcid_fonte": "config/criterios.yaml (IKDC subjetivo)",
-   "atinge_mcid": false,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "IKDC scores improved by 11.3 points (92.4 vs. 77.1)"
+  "pmid": "41186016",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "abstract",
+  "triagem": {
+    "incluido": true,
+    "motivo": "ECR em reconstrução de LCA; braço de pré-habilitação com exercício (neuromuscular e fortalecimento) difere do controle; desfechos de função e dor."
   },
-  {
-   "instrumento": "Escala visual analógica (VAS) de dor",
-   "dominio": "dor",
-   "primario": false,
-   "momento": "12 meses",
-   "comparacao": "pré-habilitação vs programa domiciliar (sem reabilitação pré-operatória)",
-   "resultado": "dor menor (0.0 vs. 1.0); escala, p e IC95% não informados",
-   "significativo_entre_grupos": null,
-   "diferenca_entre_grupos": null,
-   "ic95_inferior": null,
-   "ic95_superior": null,
-   "p_valor": null,
-   "p_operador": null,
-   "melhora_intragrupo": null,
-   "mcid_referencia": null,
-   "mcid_fonte": null,
-   "atinge_mcid": null,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "pain scores were lower (0.0 vs. 1.0)"
-  }
- ],
- "eventos_adversos": {"descricao": "Não informado no abstract.", "trecho": null},
- "financiamento_conflitos": {"descricao": "Não informado no abstract.", "trecho": null},
- "observacoes": "Apenas abstract disponível. Grupo comparador descrito como 'non-preoperative rehabilitation group' mas também recebeu 'home-based exercise programme for 8 weeks'. Abstract diz 11.3 pontos de diferença no IKDC, mas 92.4 - 77.1 = 15.3; usado o número declarado (11.3). Amostra só de homens."
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "Homens submetidos a reconstrução primária unilateral do LCA",
+    "n_total": 90,
+    "n_estudos": null,
+    "idade_media": null,
+    "trecho": "A prospective randomized controlled trial was conducted with 90 male patients undergoing primary unilateral ACLR"
+  },
+  "grupos": [
+    {
+      "nome": "Pré-habilitação",
+      "tipo": "exercicio",
+      "n": 45
+    },
+    {
+      "nome": "Sem reabilitação pré-operatória (programa domiciliar)",
+      "tipo": "controle",
+      "n": 45
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Programa de pré-habilitação de 8 semanas (prehabilitation programme)",
+      "descricao": "Programa pré-operatório de 8 semanas com treino neuromuscular, exercícios de fortalecimento e educação, seguido de reabilitação pós-operatória idêntica nos dois grupos. O grupo comparador recebeu programa domiciliar de exercícios por 8 semanas (conteúdo não detalhado). Séries, repetições, carga, frequência e progressão não informadas no abstract.",
+      "grupo": "Pré-habilitação",
+      "fase": "pré-operatório",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": "8",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "The prehabilitation group participated in an 8-week programme including neuromuscular training, strength exercises and education"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "IKDC aos 12 meses (primário): diferença declarada de 11,3 pontos (92,4 vs 77,1; a subtração dá 15,3, incoerência no abstract), abaixo do MCID de 11,5; sem p nem IC95% (apenas 'significantly better'). Dor 0,0 vs 1,0 sem escala definida. Dados insuficientes.",
+        "desfechos_base": [
+          0
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "IKDC subjetivo (0-100)",
+      "dominio": "funcao",
+      "primario": true,
+      "momento": "12 meses",
+      "comparacao": "pré-habilitação vs programa domiciliar (sem reabilitação pré-operatória)",
+      "resultado": "IKDC melhor em 11.3 points (92.4 vs. 77.1); descrito como significativamente melhor, sem p nem IC95%",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": 11.3,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 11.5,
+      "mcid_fonte": "config/criterios.yaml (IKDC subjetivo)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "IKDC scores improved by 11.3 points (92.4 vs. 77.1)"
+    },
+    {
+      "instrumento": "Escala visual analógica (VAS) de dor",
+      "dominio": "dor",
+      "primario": false,
+      "momento": "12 meses",
+      "comparacao": "pré-habilitação vs programa domiciliar (sem reabilitação pré-operatória)",
+      "resultado": "dor menor (0.0 vs. 1.0); escala, p e IC95% não informados",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "mcid_fonte": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "pain scores were lower (0.0 vs. 1.0)"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Não informado no abstract.",
+    "trecho": null
+  },
+  "financiamento_conflitos": {
+    "descricao": "Não informado no abstract.",
+    "trecho": null
+  },
+  "observacoes": "Apenas abstract disponível. Grupo comparador descrito como 'non-preoperative rehabilitation group' mas também recebeu 'home-based exercise programme for 8 weeks'. Abstract diz 11.3 pontos de diferença no IKDC, mas 92.4 - 77.1 = 15.3; usado o número declarado (11.3). Amostra só de homens."
 }

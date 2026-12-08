@@ -2,7 +2,10 @@
   "pmid": "35988215",
   "tipo_estudo": "meta_analise",
   "fonte_texto": "abstract",
-  "triagem": {"incluido": true, "motivo": "Revisão sistemática com meta-análise de fortalecimento de abdutores/rotadores laterais do quadril vs quadríceps na dor patelofemoral; dor e função."},
+  "triagem": {
+    "incluido": true,
+    "motivo": "Revisão sistemática com meta-análise de fortalecimento de abdutores/rotadores laterais do quadril vs quadríceps na dor patelofemoral; dor e função."
+  },
   "condicao": "patelofemoral",
   "populacao": {
     "descricao": "Adultos com dor patelofemoral (14 estudos incluídos; n não informado no abstract)",
@@ -12,8 +15,16 @@
     "trecho": "All fourteen studies demonstrated that hip muscle strengthening improved pain and knee function."
   },
   "grupos": [
-    {"nome": "Fortalecimento de quadril", "tipo": "exercicio", "n": null},
-    {"nome": "Fortalecimento de quadríceps", "tipo": "exercicio", "n": null}
+    {
+      "nome": "Fortalecimento de quadril",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Fortalecimento de quadríceps",
+      "tipo": "exercicio",
+      "n": null
+    }
   ],
   "exercicios": [
     {
@@ -28,11 +39,20 @@
       "duracao_semanas": null,
       "progressao": null,
       "supervisionado": null,
-      "trechos": ["strengthening hip abductors and lateral rotators' have beneficial therapeutic effects than the conventional quadriceps exercises in improving knee pain and function both in the short- and long term"],
+      "trechos": [
+        "strengthening hip abductors and lateral rotators' have beneficial therapeutic effects than the conventional quadriceps exercises in improving knee pain and function both in the short- and long term"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "nao_atende",
         "justificativa": "O abstract só relata superioridade de forma qualitativa; não há tamanho de efeito agrupado, IC95%, p nem comparação com MCID/SMD.",
-        "desfechos_base": [0, 1]
+        "desfechos_base": [
+          0,
+          1
+        ]
       }
     }
   ],
@@ -76,7 +96,13 @@
       "trecho": "All fourteen studies demonstrated that hip muscle strengthening improved pain and knee function."
     }
   ],
-  "eventos_adversos": {"descricao": "Não informado", "trecho": null},
-  "financiamento_conflitos": {"descricao": "Não informado", "trecho": null},
+  "eventos_adversos": {
+    "descricao": "Não informado",
+    "trecho": null
+  },
+  "financiamento_conflitos": {
+    "descricao": "Não informado",
+    "trecho": null
+  },
   "observacoes": "Apenas abstract disponível (texto completo não obtido). Dosagem, instrumentos e dados numéricos da meta-análise não informados no abstract."
 }

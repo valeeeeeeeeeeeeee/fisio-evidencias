@@ -42,6 +42,10 @@
       "trechos": [
         "For pain, short-term combined aerobic and resistance exercise had the largest effect among the interventions (standardized mean difference [SMD] = -0.937, low certainty)."
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "nao_atende",
         "justificativa": "SMD acima de 0,5, mas o abstract não informa IC95% nem p, então a significância não pode ser confirmada; sem dosagem. Texto completo necessário.",
@@ -67,6 +71,10 @@
       "trechos": [
         "For function, short-term combined aerobic and resistance exercise had the largest effect estimates (SMD = -0.590, low certainty), followed by long-term aerobic exercise (SMD = -0.540, very low certainty)."
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "nao_atende",
         "justificativa": "SMD acima de 0,5, mas o abstract não informa IC95% nem p, então a significância não pode ser confirmada; sem dosagem. Texto completo necessário.",

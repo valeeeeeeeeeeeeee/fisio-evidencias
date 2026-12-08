@@ -27,7 +27,8 @@ Leia: `AGENTS.md`, a seção `verificacao` de `config/criterios.yaml`, `schemas/
    desfechos que sustentam cada nível e a direção do efeito. Erro relevante (muda a planilha) vai para
    `fidelidade.erros_de_extracao` e reprova; erro menor vai para `fidelidade.erros_menores` (no máximo "com ressalvas").
 4. Revise o nível de satisfação de cada exercício contra `config/criterios.yaml`. Se discordar, preencha
-   `classificacao_corrigida`; não edite o arquivo do revisor.
+   `classificacao_corrigida`; não edite o arquivo do revisor. Confira também a `especificidade` de cada um e, se
+   discordar, preencha `especificidade_corrigida`.
 5. Grave `data/verificacoes/<PMID>.json` e rode `python3 scripts/validar.py verificacao <PMID>` até passar.
 6. Marque o status conforme o veredito:
    `aprovado` → `verificado_ok` · `aprovado_com_ressalvas` → `verificado_ressalvas` · `reprovado` → `reprovado`

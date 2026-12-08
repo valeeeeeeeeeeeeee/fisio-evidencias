@@ -28,10 +28,13 @@ ORDEM_NIVEL = {"recomendado": 0, "promissor": 1, "nao_atende": 2}
 COR_NIVEL = {"recomendado": "E3F2E1", "promissor": "FFF6D6", "nao_atende": "EEEEEE"}
 ORDEM_CERTEZA = {"alta": 0, "moderada": 1, "baixa": 2, "muito_baixa": 3}
 ORDEM_VERIF = {"aprovado": 0, "com ressalvas": 1, "reprovado": 2}
+ROTULO_ESPEC = {"especifico": "específico", "programa": "programa descrito", "generico": "modalidade"}
+# Uma aba por especificidade; o que não for específico nem programa cai em Modalidades.
+ABAS_ESPEC = [("Específicos", "específico"), ("Programas", "programa descrito"), ("Modalidades", "modalidade")]
 ROTULO_VERIF = {"aprovado": "aprovado", "aprovado_com_ressalvas": "com ressalvas", "reprovado": "reprovado"}
 
 COLUNAS_EX = [
-    ("Condição", 22), ("Nível", 13), ("Exercício", 30), ("Descrição", 45), ("Fase/objetivo", 18),
+    ("Condição", 22), ("Nível", 13), ("Especificidade", 18), ("Exercício", 30), ("Descrição", 45), ("Fase/objetivo", 18),
     ("Séries", 10), ("Repetições", 14), ("Carga/intensidade", 22), ("Frequência/semana", 13),
     ("Duração (semanas)", 12), ("Progressão", 35), ("Supervisionado", 12), ("Efeito observado", 50),
     ("Qualidade", 16), ("Certeza", 12), ("Verificação", 18), ("Motivos/ressalvas", 60), ("Base do dado", 14),
@@ -91,6 +94,7 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list
             print(f"aviso: {pmid} fora da planilha ({excluir})", file=sys.stderr)
             continue
         correcoes = {c["exercicio"]: c["nivel"] for c in ver.get("classificacao_corrigida") or []}
+        corr_espec = {c["exercicio"]: c["nivel"] for c in ver.get("especificidade_corrigida") or []}
         q = ver["qualidade"]
         qualidade = (f"PEDro {q['nota']:g}/10" if q["instrumento"] == "PEDro" and q["nota"] is not None
                      else f"{q['instrumento']}: {q['classificacao']}")
@@ -111,8 +115,9 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list
                        f"{ext['desfechos'][k]['resultado']}"
                        for k in ex["classificacao_satisfacao"]["desfechos_base"] if k < len(ext["desfechos"])]
             sup = {True: "sim", False: "não", None: "não informado"}[ex["supervisionado"]]
+            espec = corr_espec.get(i, (ex.get("especificidade") or {}).get("nivel"))
             linhas_ex.append([
-                condicao, nivel, ex["nome"], ex["descricao"], _nd(ex.get("fase")),
+                condicao, nivel, ROTULO_ESPEC.get(espec, "não classificado"), ex["nome"], ex["descricao"], _nd(ex.get("fase")),
                 _nd(ex["series"]), _nd(ex["repeticoes"]), _nd(ex["carga"]), _nd(ex["frequencia_semanal"]),
                 _nd(ex["duracao_semanas"]), _nd(ex["progressao"]), sup, "\n".join(efeitos),
                 qualidade, ver["certeza"], verif, motivos, base, ref, doi, pmid,
@@ -122,8 +127,21 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list
             incluidos.append(pmid)
             linhas_ref.append([pmid, ref, p["titulo"], ext["tipo_estudo"], qualidade, ver["certeza"],
                                verif, motivos, base, doi])
-    linhas_ex.sort(key=lambda r: (ORDEM_NIVEL[r[1]], ORDEM_VERIF[r[15]], ORDEM_CERTEZA.get(r[14], 9), r[0], r[2]))
+    linhas_ex.sort(key=lambda r: (ORDEM_NIVEL[r[1]], ORDEM_VERIF[r[16]], ORDEM_CERTEZA.get(r[15], 9), r[0], r[3]))
     return linhas_ex, linhas_ref, incluidos
+
+
+def _aba_exercicios(ws, linhas: list[list]) -> None:
+    _cabecalho(ws, COLUNAS_EX)
+    for linha in linhas:
+        ws.append(linha)
+    ws.auto_filter.ref = ws.dimensions
+    for row in ws.iter_rows(min_row=2):
+        for c in row:
+            c.alignment = Alignment(wrap_text=True, vertical="top")
+        row[1].fill = PatternFill("solid", fgColor=COR_NIVEL[row[1].value])
+        cor_v = {"aprovado": "E3F2E1", "com ressalvas": "FFF6D6", "reprovado": "F8D7DA"}[row[16].value]
+        row[16].fill = PatternFill("solid", fgColor=cor_v)
 
 
 def gerar(marcar: bool = False) -> dict:
@@ -133,18 +151,12 @@ def gerar(marcar: bool = False) -> dict:
     linhas_ex, linhas_ref, incluidos = montar_linhas(papers, nomes_cond)
 
     wb = Workbook()
-    ws = wb.active
-    ws.title = "Exercícios"
-    _cabecalho(ws, COLUNAS_EX)
-    for linha in linhas_ex:
-        ws.append(linha)
-    ws.auto_filter.ref = ws.dimensions
-    for row in ws.iter_rows(min_row=2):
-        for c in row:
-            c.alignment = Alignment(wrap_text=True, vertical="top")
-        row[1].fill = PatternFill("solid", fgColor=COR_NIVEL[row[1].value])
-        cor_v = {"aprovado": "E3F2E1", "com ressalvas": "FFF6D6", "reprovado": "F8D7DA"}[row[15].value]
-        row[15].fill = PatternFill("solid", fgColor=cor_v)
+    wb.remove(wb.active)
+    for aba, rotulo in ABAS_ESPEC:
+        outros = {r for _, r in ABAS_ESPEC} - {rotulo}
+        linhas = [l for l in linhas_ex
+                  if l[2] == rotulo or (rotulo == "modalidade" and l[2] not in outros)]
+        _aba_exercicios(wb.create_sheet(aba), linhas)
 
     wr = wb.create_sheet("Referências")
     _cabecalho(wr, COLUNAS_REF)
@@ -164,6 +176,9 @@ def gerar(marcar: bool = False) -> dict:
         "Nível 'nao_atende': " + crit["satisfacao"]["nao_atende"],
         "Ordem: recomendado → promissor → nao_atende; dentro de cada nível, verificação (aprovado → reprovado) "
         "e certeza (alta → muito baixa).", "",
+        "Abas por especificidade: 'Específicos' = um movimento nomeado com a execução descrita; "
+        "'Programas' = conjunto cujos exercícios o paper lista; 'Modalidades' = só modalidade, categoria ou "
+        "grupo muscular. A aba não muda o nível; a ordem abaixo vale dentro de cada aba.", "",
         "Qualidade: escala PEDro (0-10) para ensaios clínicos; AMSTAR 2 para revisões sistemáticas.",
         "Certeza: estimativa no estilo GRADE para o estudo isolado (alta, moderada, baixa, muito baixa).",
         "Verificação: 'aprovado', 'com ressalvas' ou 'reprovado' pelo agente verificador. Estudos reprovados "
@@ -179,7 +194,7 @@ def gerar(marcar: bool = False) -> dict:
         wl.cell(row=wl.max_row, column=1).alignment = Alignment(wrap_text=True)
     wl["A1"].font = Font(bold=True, size=14)
     wl["A3"].font = Font(bold=True, color="B00020")
-    wb.move_sheet("Leia-me", offset=-2)
+    wb.move_sheet("Leia-me", offset=-(len(wb.sheetnames) - 1))
 
     wb.save(SAIDA)
     if marcar:

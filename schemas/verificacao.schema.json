@@ -83,6 +83,18 @@
         }
       }
     },
+    "especificidade_corrigida": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["exercicio", "nivel", "motivo"],
+        "properties": {
+          "exercicio": {"type": "integer", "minimum": 0},
+          "nivel": {"enum": ["especifico", "programa", "generico"]},
+          "motivo": {"type": "string"}
+        }
+      }
+    },
     "observacoes": {"type": "string"}
   }
 }

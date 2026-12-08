@@ -42,6 +42,10 @@
       "trechos": [
         "A 4-month twice-weekly physiotherapist-supervised exercise therapy program with education (SUPER [SUpervised exercise-therapy and Patient Education Rehabilitation]; n = 92)"
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "promissor",
         "justificativa": "KOOS4 (primário) em 4 meses: diferença entre grupos 4,8 (IC95% 1,4 a 8,2), significativa mas abaixo do MCID de 8; melhora intragrupo de 14,1 no SUPER atinge o MCID.",

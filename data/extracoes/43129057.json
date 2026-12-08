@@ -42,6 +42,10 @@
       "trechos": [
         "Frequency ranged from twice weekly to daily, sessions generally lasted 30–60 min, and programs extended from 4 weeks to 6 months. Intensity was regulated by using maximum heart rate percentages, heart-rate monitoring, or perceived exertion ratings."
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "nao_atende",
         "justificativa": "Efeito agrupado significativo em dor, AVD e sintomas, mas todos abaixo do MCID de 8 pontos do KOOS (dor 6,15; AVD 5,73; sintomas 3,05); QV e esporte/recreação não significativos. Heterogeneidade alta na dor (I2 75,8%).",

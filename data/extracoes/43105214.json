@@ -43,6 +43,10 @@
         "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months.",
         "Interventions varied in content, supervision, progression, home-exercise prescription, and therapist contact."
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "nao_atende",
         "justificativa": "Dor: MD 0,02 (IC95% -0,65 a 0,68; p = 0,960) e função: g 0,04 (IC95% -0,05 a 0,13), sem diferença vs treino focado no joelho e abaixo do MCID; sem melhora intragrupo agrupada. Certeza muito baixa (dor) e baixa (função).",
@@ -70,6 +74,10 @@
         "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months.",
         "Interventions varied in content, supervision, progression, home-exercise prescription, and therapist contact."
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "nao_atende",
         "justificativa": "Sem diferença vs treino não focado no joelho (dor MD 0,02, IC95% -0,65 a 0,68; função g 0,04, IC95% -0,05 a 0,13), abaixo do MCID; sem dados intragrupo agrupados.",

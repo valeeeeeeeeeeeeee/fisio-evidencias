@@ -1,8 +1,8 @@
 {
   "pmid": "42864886",
-  "quando": "2026-12-08T05:53:27+00:00",
-  "total": 18,
-  "exatos": 17,
+  "quando": "2026-12-08T14:44:53+00:00",
+  "total": 21,
+  "exatos": 20,
   "aproximados": 1,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -39,6 +39,11 @@
       "resultado": "exato"
     },
     {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "In the SQU-HA group, participants performed squats combined with hip adduction by squeezing an 18-cm diameter Swiss ball between their knees",
+      "resultado": "exato"
+    },
+    {
       "caminho": "exercicios[1].trechos[0]",
       "trecho": "Participants in the SQU group performed standard squats, standing with feet shoulder-width apart and angled outward at 20° to 30°, executing squats with knee flexion at 45°",
       "resultado": "exato"
@@ -64,6 +69,11 @@
       "resultado": "exato"
     },
     {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "Participants in the SQU group performed standard squats, standing with feet shoulder-width apart and angled outward at 20° to 30°, executing squats with knee flexion at 45°",
+      "resultado": "exato"
+    },
+    {
       "caminho": "exercicios[2].trechos[0]",
       "trecho": "The iliotibial band stretch progressed from 3 sets of 30 seconds per leg to a maximum of 3 sets of 60 seconds per leg, allowing for a 2-minute rest between sets.",
       "resultado": "exato"
@@ -71,6 +81,11 @@
     {
       "caminho": "exercicios[2].trechos[1]",
       "trecho": "Each participant performed the home-based exercise program 5 days a week, with 2 days of rest, for 8 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].especificidade.trecho",
+      "trecho": "participants were instructed to cross the painful leg behind the opposite leg and lean toward the opposite side",
       "resultado": "exato"
     },
     {

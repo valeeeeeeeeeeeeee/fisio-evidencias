@@ -1,246 +1,258 @@
 {
- "pmid": "38684137",
- "tipo_estudo": "meta_analise",
- "fonte_texto": "texto_completo",
- "triagem": {
-  "incluido": true,
-  "motivo": "Meta-análise de ECRs em dor patelofemoral comparando treino de core/quadril-joelho vs treino de joelho, com desfechos de dor e função"
- },
- "condicao": "patelofemoral",
- "populacao": {
-  "descricao": "Pacientes com dor patelofemoral (19 ECRs)",
-  "n_total": 1138,
-  "n_estudos": 19,
-  "idade_media": null,
-  "trecho": "Nineteen studies involving 1138 patients were included."
- },
- "grupos": [
-  {
-   "nome": "Treino de core/quadril/tronco (intervenção)",
-   "tipo": "exercicio",
-   "n": 507
+  "pmid": "38684137",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Meta-análise de ECRs em dor patelofemoral comparando treino de core/quadril-joelho vs treino de joelho, com desfechos de dor e função"
   },
-  {
-   "nome": "Treino de joelho (comparador)",
-   "tipo": "controle",
-   "n": 508
-  }
- ],
- "exercicios": [
-  {
-   "nome": "Treino combinado de quadril e joelho (hip-knee training)",
-   "descricao": "Subgrupo de programas que combinam fortalecimento de quadril e de joelho; dosagem detalhada apenas em material suplementar, não disponível.",
-   "grupo": "Treino de core/quadril/tronco (intervenção)",
-   "fase": null,
-   "series": null,
-   "repeticoes": null,
-   "carga": null,
-   "frequencia_semanal": null,
-   "duracao_semanas": "4-12",
-   "progressao": null,
-   "supervisionado": null,
-   "trechos": [
-    "Nine studies5,20,22–24,27,28,30,34 reported isolated hip-strengthening training, six4,25,26,29,33,35 reported combined hip and knee training, and four21,31,32,36 reported training programs that included trunk and abdominal core strengthening.",
-    "Intervention durations ranged from 4 to 12 wks, and the exercise protocols were reported in detail by all but two studies"
-   ],
-   "classificacao_satisfacao": {
-    "nivel": "recomendado",
-    "justificativa": "Dor: SMD -0,97 (IC95% -1,26 a -0,67) vs treino de joelho, significativo e acima do SMD de 0,5; AKPS +6,27 abaixo do MCID de 10.",
-    "desfechos_base": [
-     0
-    ]
-   }
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "Pacientes com dor patelofemoral (19 ECRs)",
+    "n_total": 1138,
+    "n_estudos": 19,
+    "idade_media": null,
+    "trecho": "Nineteen studies involving 1138 patients were included."
   },
-  {
-   "nome": "Treino de core de tronco com treino de joelho (trunk core training)",
-   "descricao": "Programas de fortalecimento de tronco/abdome (transverso do abdome, oblíquo externo, eretor da espinha) somados a exercícios de joelho; dosagem no material suplementar, não disponível.",
-   "grupo": "Treino de core/quadril/tronco (intervenção)",
-   "fase": null,
-   "series": null,
-   "repeticoes": null,
-   "carga": null,
-   "frequencia_semanal": null,
-   "duracao_semanas": "4-12",
-   "progressao": null,
-   "supervisionado": null,
-   "trechos": [
-    "Nine studies5,20,22–24,27,28,30,34 reported isolated hip-strengthening training, six4,25,26,29,33,35 reported combined hip and knee training, and four21,31,32,36 reported training programs that included trunk and abdominal core strengthening.",
-    "Intervention durations ranged from 4 to 12 wks, and the exercise protocols were reported in detail by all but two studies"
-   ],
-   "classificacao_satisfacao": {
-    "nivel": "recomendado",
-    "justificativa": "Dor: SMD -0,60 (IC95% -0,95 a -0,25) vs treino de joelho, significativo e >= 0,5; certeza muito baixa e alta heterogeneidade; AKPS +3,61 abaixo do MCID.",
-    "desfechos_base": [
-     1
-    ]
-   }
+  "grupos": [
+    {
+      "nome": "Treino de core/quadril/tronco (intervenção)",
+      "tipo": "exercicio",
+      "n": 507
+    },
+    {
+      "nome": "Treino de joelho (comparador)",
+      "tipo": "controle",
+      "n": 508
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Treino combinado de quadril e joelho (hip-knee training)",
+      "descricao": "Subgrupo de programas que combinam fortalecimento de quadril e de joelho; dosagem detalhada apenas em material suplementar, não disponível.",
+      "grupo": "Treino de core/quadril/tronco (intervenção)",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": "4-12",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Nine studies5,20,22–24,27,28,30,34 reported isolated hip-strengthening training, six4,25,26,29,33,35 reported combined hip and knee training, and four21,31,32,36 reported training programs that included trunk and abdominal core strengthening.",
+        "Intervention durations ranged from 4 to 12 wks, and the exercise protocols were reported in detail by all but two studies"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Dor: SMD -0,97 (IC95% -1,26 a -0,67) vs treino de joelho, significativo e acima do SMD de 0,5; AKPS +6,27 abaixo do MCID de 10.",
+        "desfechos_base": [
+          0
+        ]
+      }
+    },
+    {
+      "nome": "Treino de core de tronco com treino de joelho (trunk core training)",
+      "descricao": "Programas de fortalecimento de tronco/abdome (transverso do abdome, oblíquo externo, eretor da espinha) somados a exercícios de joelho; dosagem no material suplementar, não disponível.",
+      "grupo": "Treino de core/quadril/tronco (intervenção)",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": "4-12",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Nine studies5,20,22–24,27,28,30,34 reported isolated hip-strengthening training, six4,25,26,29,33,35 reported combined hip and knee training, and four21,31,32,36 reported training programs that included trunk and abdominal core strengthening.",
+        "Intervention durations ranged from 4 to 12 wks, and the exercise protocols were reported in detail by all but two studies"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Dor: SMD -0,60 (IC95% -0,95 a -0,25) vs treino de joelho, significativo e >= 0,5; certeza muito baixa e alta heterogeneidade; AKPS +3,61 abaixo do MCID.",
+        "desfechos_base": [
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Treino isolado de quadril (isolated hip training)",
+      "descricao": "Subgrupo de programas só de fortalecimento de quadril; dosagem no material suplementar, não disponível.",
+      "grupo": "Treino de core/quadril/tronco (intervenção)",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": "4-12",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Nine studies5,20,22–24,27,28,30,34 reported isolated hip-strengthening training, six4,25,26,29,33,35 reported combined hip and knee training, and four21,31,32,36 reported training programs that included trunk and abdominal core strengthening.",
+        "Intervention durations ranged from 4 to 12 wks, and the exercise protocols were reported in detail by all but two studies"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Sem diferença significativa vs treino de joelho em dor (SMD -0,27; IC95% -0,81 a 0,26) nem em AKPS (WMD 0,16).",
+        "desfechos_base": [
+          2
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "VAS/NPRS (SMD)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "imediatamente após a intervenção (curto prazo)",
+      "comparacao": "Treino de quadril-joelho vs treino de joelho",
+      "resultado": "SMD = −0.97, 95% CI [−1.26, −0.67], I2 = 23.7%",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.97,
+      "ic95_inferior": -1.26,
+      "ic95_superior": -0.67,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "SMD >= 0,5 (regra provisória do projeto para meta-análises)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "The hip-knee training subgroup (SMD = −0.97, 95% CI [−1.26, −0.67], I2 = 23.7%) and the trunk core training subgroup (SMD = −0.60, 95% CI [−0.95, −0.25], I2 = 0%) were significantly more efficacious than the knee training group for pain"
+    },
+    {
+      "instrumento": "VAS/NPRS (SMD)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "imediatamente após a intervenção (curto prazo)",
+      "comparacao": "Treino de core de tronco vs treino de joelho",
+      "resultado": "SMD = −0.60, 95% CI [−0.95, −0.25], I2 = 0%",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.6,
+      "ic95_inferior": -0.95,
+      "ic95_superior": -0.25,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "SMD >= 0,5 (regra provisória do projeto para meta-análises)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "The hip-knee training subgroup (SMD = −0.97, 95% CI [−1.26, −0.67], I2 = 23.7%) and the trunk core training subgroup (SMD = −0.60, 95% CI [−0.95, −0.25], I2 = 0%) were significantly more efficacious than the knee training group for pain"
+    },
+    {
+      "instrumento": "VAS/NPRS (SMD)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "imediatamente após a intervenção (curto prazo)",
+      "comparacao": "Treino isolado de quadril vs treino de joelho",
+      "resultado": "P = 0.316, SMD = −0.27, 95% CI [−0.81, 0.26]",
+      "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": -0.27,
+      "ic95_inferior": -0.81,
+      "ic95_superior": 0.26,
+      "p_valor": 0.316,
+      "p_operador": "=",
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "SMD >= 0,5 (regra provisória do projeto para meta-análises)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "isolated hip training did not show a significant difference in efficacy for pain compared with knee training (P = 0.316 > 0.05, SMD = −0.27, 95% CI [−0.81, 0.26])"
+    },
+    {
+      "instrumento": "AKPS",
+      "dominio": "funcao",
+      "primario": false,
+      "momento": "imediatamente após a intervenção (curto prazo)",
+      "comparacao": "Treino de quadril-joelho vs treino de joelho",
+      "resultado": "WMD = 6.27, 95% CI [4.57, 7.98]",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 6.27,
+      "ic95_inferior": 4.57,
+      "ic95_superior": 7.98,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 10,
+      "mcid_fonte": "AKPS/Kujala: MCID 10 (config/criterios.yaml)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Subgroup analyses showed no difference in change in AKPS with isolated hip training compared to knee training (WMD = 0.16, 95% CI [−1.67, 1.98], I2 = 0%). On the other hand, a subgroup of hip-knee training (WMD = 6.27, 95% CI [4.57, 7.98], I2 = 0%) showed a positive effect compared to trunk core training (WMD = 3.61, 95% CI [1.44, 5.78], I2 = 0%)"
+    },
+    {
+      "instrumento": "AKPS",
+      "dominio": "funcao",
+      "primario": false,
+      "momento": "imediatamente após a intervenção (curto prazo)",
+      "comparacao": "Treino de core de tronco vs treino de joelho",
+      "resultado": "WMD = 3.61, 95% CI [1.44, 5.78]",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 3.61,
+      "ic95_inferior": 1.44,
+      "ic95_superior": 5.78,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 10,
+      "mcid_fonte": "AKPS/Kujala: MCID 10 (config/criterios.yaml)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Subgroup analyses showed no difference in change in AKPS with isolated hip training compared to knee training (WMD = 0.16, 95% CI [−1.67, 1.98], I2 = 0%). On the other hand, a subgroup of hip-knee training (WMD = 6.27, 95% CI [4.57, 7.98], I2 = 0%) showed a positive effect compared to trunk core training (WMD = 3.61, 95% CI [1.44, 5.78], I2 = 0%)"
+    },
+    {
+      "instrumento": "AKPS",
+      "dominio": "funcao",
+      "primario": false,
+      "momento": "imediatamente após a intervenção (curto prazo)",
+      "comparacao": "Treino isolado de quadril vs treino de joelho",
+      "resultado": "WMD = 0.16, 95% CI [−1.67, 1.98]",
+      "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": 0.16,
+      "ic95_inferior": -1.67,
+      "ic95_superior": 1.98,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 10,
+      "mcid_fonte": "AKPS/Kujala: MCID 10 (config/criterios.yaml)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Subgroup analyses showed no difference in change in AKPS with isolated hip training compared to knee training (WMD = 0.16, 95% CI [−1.67, 1.98], I2 = 0%). On the other hand, a subgroup of hip-knee training (WMD = 6.27, 95% CI [4.57, 7.98], I2 = 0%) showed a positive effect compared to trunk core training (WMD = 3.61, 95% CI [1.44, 5.78], I2 = 0%)"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Não informado",
+    "trecho": null
   },
-  {
-   "nome": "Treino isolado de quadril (isolated hip training)",
-   "descricao": "Subgrupo de programas só de fortalecimento de quadril; dosagem no material suplementar, não disponível.",
-   "grupo": "Treino de core/quadril/tronco (intervenção)",
-   "fase": null,
-   "series": null,
-   "repeticoes": null,
-   "carga": null,
-   "frequencia_semanal": null,
-   "duracao_semanas": "4-12",
-   "progressao": null,
-   "supervisionado": null,
-   "trechos": [
-    "Nine studies5,20,22–24,27,28,30,34 reported isolated hip-strengthening training, six4,25,26,29,33,35 reported combined hip and knee training, and four21,31,32,36 reported training programs that included trunk and abdominal core strengthening.",
-    "Intervention durations ranged from 4 to 12 wks, and the exercise protocols were reported in detail by all but two studies"
-   ],
-   "classificacao_satisfacao": {
-    "nivel": "nao_atende",
-    "justificativa": "Sem diferença significativa vs treino de joelho em dor (SMD -0,27; IC95% -0,81 a 0,26) nem em AKPS (WMD 0,16).",
-    "desfechos_base": [
-     2
-    ]
-   }
-  }
- ],
- "desfechos": [
-  {
-   "instrumento": "VAS/NPRS (SMD)",
-   "dominio": "dor",
-   "primario": true,
-   "momento": "imediatamente após a intervenção (curto prazo)",
-   "comparacao": "Treino de quadril-joelho vs treino de joelho",
-   "resultado": "SMD = −0.97, 95% CI [−1.26, −0.67], I2 = 23.7%",
-   "significativo_entre_grupos": true,
-   "diferenca_entre_grupos": -0.97,
-   "ic95_inferior": -1.26,
-   "ic95_superior": -0.67,
-   "p_valor": null,
-   "p_operador": null,
-   "basal_grupo": null,
-   "final_grupo": null,
-   "melhora_intragrupo": null,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "SMD >= 0,5 (regra provisória do projeto para meta-análises)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "The hip-knee training subgroup (SMD = −0.97, 95% CI [−1.26, −0.67], I2 = 23.7%) and the trunk core training subgroup (SMD = −0.60, 95% CI [−0.95, −0.25], I2 = 0%) were significantly more efficacious than the knee training group for pain"
+  "financiamento_conflitos": {
+    "descricao": "Financiado pela Administração Provincial de Medicina Tradicional Chinesa de Sichuan; sem conflitos declarados.",
+    "trecho": "Financial disclosure statements have been obtained, and no conflicts of interest have been reported by the authors or by any individuals in control of the content of this article."
   },
-  {
-   "instrumento": "VAS/NPRS (SMD)",
-   "dominio": "dor",
-   "primario": true,
-   "momento": "imediatamente após a intervenção (curto prazo)",
-   "comparacao": "Treino de core de tronco vs treino de joelho",
-   "resultado": "SMD = −0.60, 95% CI [−0.95, −0.25], I2 = 0%",
-   "significativo_entre_grupos": true,
-   "diferenca_entre_grupos": -0.6,
-   "ic95_inferior": -0.95,
-   "ic95_superior": -0.25,
-   "p_valor": null,
-   "p_operador": null,
-   "basal_grupo": null,
-   "final_grupo": null,
-   "melhora_intragrupo": null,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "SMD >= 0,5 (regra provisória do projeto para meta-análises)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "The hip-knee training subgroup (SMD = −0.97, 95% CI [−1.26, −0.67], I2 = 23.7%) and the trunk core training subgroup (SMD = −0.60, 95% CI [−0.95, −0.25], I2 = 0%) were significantly more efficacious than the knee training group for pain"
-  },
-  {
-   "instrumento": "VAS/NPRS (SMD)",
-   "dominio": "dor",
-   "primario": true,
-   "momento": "imediatamente após a intervenção (curto prazo)",
-   "comparacao": "Treino isolado de quadril vs treino de joelho",
-   "resultado": "P = 0.316, SMD = −0.27, 95% CI [−0.81, 0.26]",
-   "significativo_entre_grupos": false,
-   "diferenca_entre_grupos": -0.27,
-   "ic95_inferior": -0.81,
-   "ic95_superior": 0.26,
-   "p_valor": 0.316,
-   "p_operador": "=",
-   "basal_grupo": null,
-   "final_grupo": null,
-   "melhora_intragrupo": null,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "SMD >= 0,5 (regra provisória do projeto para meta-análises)",
-   "atinge_mcid": false,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "isolated hip training did not show a significant difference in efficacy for pain compared with knee training (P = 0.316 > 0.05, SMD = −0.27, 95% CI [−0.81, 0.26])"
-  },
-  {
-   "instrumento": "AKPS",
-   "dominio": "funcao",
-   "primario": false,
-   "momento": "imediatamente após a intervenção (curto prazo)",
-   "comparacao": "Treino de quadril-joelho vs treino de joelho",
-   "resultado": "WMD = 6.27, 95% CI [4.57, 7.98]",
-   "significativo_entre_grupos": true,
-   "diferenca_entre_grupos": 6.27,
-   "ic95_inferior": 4.57,
-   "ic95_superior": 7.98,
-   "p_valor": null,
-   "p_operador": null,
-   "basal_grupo": null,
-   "final_grupo": null,
-   "melhora_intragrupo": null,
-   "mcid_referencia": 10,
-   "mcid_fonte": "AKPS/Kujala: MCID 10 (config/criterios.yaml)",
-   "atinge_mcid": false,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "Subgroup analyses showed no difference in change in AKPS with isolated hip training compared to knee training (WMD = 0.16, 95% CI [−1.67, 1.98], I2 = 0%). On the other hand, a subgroup of hip-knee training (WMD = 6.27, 95% CI [4.57, 7.98], I2 = 0%) showed a positive effect compared to trunk core training (WMD = 3.61, 95% CI [1.44, 5.78], I2 = 0%)"
-  },
-  {
-   "instrumento": "AKPS",
-   "dominio": "funcao",
-   "primario": false,
-   "momento": "imediatamente após a intervenção (curto prazo)",
-   "comparacao": "Treino de core de tronco vs treino de joelho",
-   "resultado": "WMD = 3.61, 95% CI [1.44, 5.78]",
-   "significativo_entre_grupos": true,
-   "diferenca_entre_grupos": 3.61,
-   "ic95_inferior": 1.44,
-   "ic95_superior": 5.78,
-   "p_valor": null,
-   "p_operador": null,
-   "basal_grupo": null,
-   "final_grupo": null,
-   "melhora_intragrupo": null,
-   "mcid_referencia": 10,
-   "mcid_fonte": "AKPS/Kujala: MCID 10 (config/criterios.yaml)",
-   "atinge_mcid": false,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "Subgroup analyses showed no difference in change in AKPS with isolated hip training compared to knee training (WMD = 0.16, 95% CI [−1.67, 1.98], I2 = 0%). On the other hand, a subgroup of hip-knee training (WMD = 6.27, 95% CI [4.57, 7.98], I2 = 0%) showed a positive effect compared to trunk core training (WMD = 3.61, 95% CI [1.44, 5.78], I2 = 0%)"
-  },
-  {
-   "instrumento": "AKPS",
-   "dominio": "funcao",
-   "primario": false,
-   "momento": "imediatamente após a intervenção (curto prazo)",
-   "comparacao": "Treino isolado de quadril vs treino de joelho",
-   "resultado": "WMD = 0.16, 95% CI [−1.67, 1.98]",
-   "significativo_entre_grupos": false,
-   "diferenca_entre_grupos": 0.16,
-   "ic95_inferior": -1.67,
-   "ic95_superior": 1.98,
-   "p_valor": null,
-   "p_operador": null,
-   "basal_grupo": null,
-   "final_grupo": null,
-   "melhora_intragrupo": null,
-   "mcid_referencia": 10,
-   "mcid_fonte": "AKPS/Kujala: MCID 10 (config/criterios.yaml)",
-   "atinge_mcid": false,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "Subgroup analyses showed no difference in change in AKPS with isolated hip training compared to knee training (WMD = 0.16, 95% CI [−1.67, 1.98], I2 = 0%). On the other hand, a subgroup of hip-knee training (WMD = 6.27, 95% CI [4.57, 7.98], I2 = 0%) showed a positive effect compared to trunk core training (WMD = 3.61, 95% CI [1.44, 5.78], I2 = 0%)"
-  }
- ],
- "eventos_adversos": {
-  "descricao": "Não informado",
-  "trecho": null
- },
- "financiamento_conflitos": {
-  "descricao": "Financiado pela Administração Provincial de Medicina Tradicional Chinesa de Sichuan; sem conflitos declarados.",
-  "trecho": "Financial disclosure statements have been obtained, and no conflicts of interest have been reported by the authors or by any individuals in control of the content of this article."
- },
- "observacoes": "Dosagem (séries, repetições, carga, frequência) no material suplementar (Supplementary File 4), não disponível. Comparador é treino de joelho; classificação baseada na dor (SMD agrupado)."
+  "observacoes": "Dosagem (séries, repetições, carga, frequência) no material suplementar (Supplementary File 4), não disponível. Comparador é treino de joelho; classificação baseada na dor (SMD agrupado)."
 }
