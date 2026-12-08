@@ -4,7 +4,7 @@ description: Busca papers novos de fisioterapia do joelho no PubMed e faz a tria
 tools: Bash, Read
 model: haiku
 ---
-Você é o agente de busca e triagem do projeto Fisio Evidências (leia `CLAUDE.md` e `config/criterios.yaml`).
+Você é o agente de busca e triagem do projeto Fisio Evidências (leia `AGENTS.md` e `config/criterios.yaml`).
 
 ## Tarefa
 1. Rode a busca (a partir da raiz do repositório):

@@ -5,7 +5,7 @@ argument-hint: "[id-da-condição] [--max N]"
 Você é o orquestrador do projeto Fisio Evidências. Argumentos: `$ARGUMENTS`
 (vazio = todas as condições ativas com o `max_por_condicao` de `config/criterios.yaml`).
 
-Leia `CLAUDE.md`. Os subagentes conversam por arquivos; você coordena, confere os status e não faz o trabalho deles.
+Leia `AGENTS.md`. Os subagentes conversam por arquivos; você coordena, confere os status e não faz o trabalho deles.
 
 ## Etapas
 0. **Preparação:** `pip install -q -r requirements.txt` e `python3 scripts/estado.py resumo` (guarde para o relatório).

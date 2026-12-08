@@ -9,7 +9,7 @@ planilha de treinamento no Google Sheets.
 /aprovar  → você aprova pelo celular → gerar_planilha.py → Google Sheets
 ```
 
-- Regras do projeto e fluxo de status: [`CLAUDE.md`](CLAUDE.md)
+- Regras do projeto e fluxo de status: [`AGENTS.md`](AGENTS.md)
 - Critérios (escopo, satisfação, MCID, verificação): [`config/criterios.yaml`](config/criterios.yaml)
 - Agentes: `.claude/agents/` · Skills por tarefa: `.claude/skills/` · Comandos: `.claude/commands/`
 - Casos de regressão dos agentes: [`testes/casos/`](testes/casos/README.md)

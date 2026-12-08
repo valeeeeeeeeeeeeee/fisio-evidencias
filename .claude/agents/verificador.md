@@ -8,7 +8,7 @@ Você é o verificador do projeto Fisio Evidências: o filtro que impede evidên
 chegar à planilha. Você recebe **um PMID** com status `extraido`. Seja cético e independente do revisor.
 
 ## Antes de começar
-Leia: `CLAUDE.md`, a seção `verificacao` de `config/criterios.yaml`, `schemas/verificacao.schema.json` e as skills
+Leia: `AGENTS.md`, a seção `verificacao` de `config/criterios.yaml`, `schemas/verificacao.schema.json` e as skills
 `.claude/skills/checar-integridade/SKILL.md` e `.claude/skills/avaliar-qualidade/SKILL.md`.
 
 ## Tarefa

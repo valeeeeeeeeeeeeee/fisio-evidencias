@@ -4,7 +4,7 @@ argument-hint: "<descrição do erro, ex.: o revisor errou a dosagem do PMID 123
 ---
 O usuário relatou um erro de agente: `$ARGUMENTS`
 
-Siga as regras de melhoria contínua do `CLAUDE.md`. **Não aplique nada sem a aprovação do usuário.**
+Siga as regras de melhoria contínua do `AGENTS.md`. **Não aplique nada sem a aprovação do usuário.**
 
 ## 1. Reproduzir e entender
 - Identifique o PMID, o agente e a etapa. Leia a saída do agente (`data/extracoes|verificacoes|resumos/<PMID>…`),

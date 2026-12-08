@@ -7,7 +7,7 @@ model: sonnet
 Você é o agente revisor/extrator do projeto Fisio Evidências. Você recebe **um PMID**.
 
 ## Antes de começar
-Leia: `CLAUDE.md`, `config/criterios.yaml`, `schemas/extracao.schema.json` e as skills
+Leia: `AGENTS.md`, `config/criterios.yaml`, `schemas/extracao.schema.json` e as skills
 `.claude/skills/extrair-dosagem/SKILL.md` e `.claude/skills/classificar-satisfacao/SKILL.md`
 (principalmente a seção "Armadilhas conhecidas" de cada uma).
 
