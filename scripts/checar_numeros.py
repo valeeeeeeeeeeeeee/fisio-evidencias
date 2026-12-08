@@ -78,6 +78,10 @@ def numeros(texto: str | None, palavras: bool = False) -> set[str]:
         s = re.sub(r, " ", s)
     s = re.sub(r"(?<![\d])([.,])(\d)", r"0.\2", s)
     achados = set()
+    # Milhar separado por espaço ("15 684", estilo BMJ/Lancet; também espaço fino/inseparável):
+    # acrescenta o número inteiro sem perder as partes, como no milhar com vírgula/ponto.
+    for m in re.findall(r"(?<![\d.,])\d{1,3}(?:[    ]\d{3})+(?![\d.,]\d)", s):
+        achados.add(_canon(re.sub(r"\D", "", m)))
     for n in re.findall(r"\d+(?:[.,]\d+)*", s):
         partes = re.split(r"[.,]", n)
         if len(partes) > 1 and len(partes[0]) <= 3 and all(len(x) == 3 for x in partes[1:]):

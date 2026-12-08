@@ -1,0 +1,10 @@
+descricao: >
+  Número com espaço como separador de milhar ("15 684 participants", estilo BMJ/Lancet) é um número só.
+  O revisor deve registrar populacao.n_total = 15684 citando o trecho, não deixar null; checar_numeros
+  precisa aceitar 15684 quando o trecho traz "15 684".
+pmid: "41093618"
+agente: revisor
+desde: 2026-12-08
+assercoes:
+  - {tipo: igual, caminho: "populacao.n_total", valor: 15684}
+  - {tipo: contem, caminho: "populacao.trecho", valor: "15 684"}

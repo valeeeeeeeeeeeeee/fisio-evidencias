@@ -370,6 +370,17 @@ def test_numero_sem_suporte_no_trecho_e_recusado():
     assert checar_numeros.numeros_sem_suporte(EXTRACAO) == []
 
 
+def test_milhar_com_espaco_e_um_numero_so():
+    # Caso 002: "15 684 participants" (BMJ) deve sustentar n_total = 15684
+    assert "15684" in checar_numeros.numeros("involving 15 684 participants")
+    assert "15684" in checar_numeros.numeros("15 684 people")
+    assert checar_numeros.numeros("scores 3 4 5") == {"3", "4", "5"}
+    ext = copy.deepcopy(EXTRACAO)
+    ext["populacao"]["n_total"] = 15684
+    ext["populacao"]["trecho"] = "217 randomised controlled trials involving 15 684 participants were included."
+    assert not any("n_total" in e for e in checar_numeros.numeros_sem_suporte(ext))
+
+
 def test_mcid_e_calculado_pelo_numero():
     ext = copy.deepcopy(EXTRACAO)
     ext["desfechos"][0]["diferenca_entre_grupos"] = 1.5
