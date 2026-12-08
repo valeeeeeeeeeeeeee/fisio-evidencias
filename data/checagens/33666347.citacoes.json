@@ -1,0 +1,41 @@
+{
+  "pmid": "33666347",
+  "quando": "2026-12-08T15:36:16+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 4499 studies were retrieved and 19 articles met the inclusion criteria.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Pilates, aerobic and strengthening exercise programmes performed for 8-12 weeks, 3-5 sessions per week; each session lasting 1 h appear to be effective.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Pilates, aerobic and strengthening exercise programmes performed for 8-12 weeks, 3-5 sessions per week; each session lasting 1 h appear to be effective.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "Pilates, aerobic and strengthening exercise programmes performed for 8-12 weeks, 3-5 sessions per week; each session lasting 1 h appear to be effective.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Beneficial effects of exercise were found on pain and strength.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "Exercise programmes appear to be safe and effective in knee osteoarthritis patients",
+      "resultado": "exato"
+    }
+  ]
+}

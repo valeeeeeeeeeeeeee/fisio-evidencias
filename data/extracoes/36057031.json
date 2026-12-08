@@ -1,0 +1,107 @@
+{
+ "pmid": "36057031",
+ "tipo_estudo": "revisao_sistematica",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Revisão sistemática de revisões sistemáticas: terapia por exercício vs meniscectomia artroscópica em lesão meniscal degenerativa, com desfechos de dor e função."
+ },
+ "condicao": "menisco",
+ "populacao": {
+  "descricao": "Pacientes de meia-idade com lesão meniscal degenerativa, em 13 revisões sistemáticas que compararam cirurgia artroscópica com fisioterapia/exercício ou placebo.",
+  "n_total": null,
+  "n_estudos": 13,
+  "trecho": "A total of 13 SRs were selected."
+ },
+ "grupos": [
+  {
+   "nome": "Terapia por exercício",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Cirurgia artroscópica (meniscectomia parcial/desbridamento)",
+   "tipo": "outro",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Programa de fisioterapia por exercício, supervisionado ou domiciliar (exercise therapy)",
+   "descricao": "Terapia por exercício dos ECRs incluídos nas revisões, sem protocolo padronizado: supervisionada ou não, domiciliar ou em academia, com grande variabilidade de duração e frequência. Exercícios individuais não descritos.",
+   "grupo": "Terapia por exercício",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Exercise, which was either supervised or unsupervised, based on home exercises or performed at the gym, showed a great variability in length and frequency"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem dados numéricos (diferença, IC95%, p) para o exercício; no longo prazo não houve diferença entre cirurgia e exercício, e no curto prazo a pequena vantagem foi da cirurgia.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Escores de dor (VAS, KOOS, WOMAC, Lysholm; variados entre as revisões)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "longo prazo",
+   "grupo": null,
+   "comparacao": "cirurgia artroscópica vs terapia por exercício",
+   "resultado": "Sem diferença entre cirurgia e exercício no longo prazo; valores numéricos não relatados no texto.",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_referencia": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "However, at long-term follow-up there were no differences in functional outcomes and pain scores between arthroscopic surgery and exercise therapy."
+  },
+  {
+   "instrumento": "Escores de função (KOOS, WOMAC, Lysholm; variados entre as revisões)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "longo prazo",
+   "grupo": null,
+   "comparacao": "cirurgia artroscópica vs terapia por exercício",
+   "resultado": "Sem diferença entre cirurgia e exercício no longo prazo; no curto prazo, pequena vantagem da cirurgia. Valores numéricos não relatados no texto.",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_referencia": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "However, at long-term follow-up there were no differences in functional outcomes and pain scores between arthroscopic surgery and exercise therapy."
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado.",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Não informado no texto disponível.",
+  "trecho": null
+ },
+ "observacoes": "Revisão de revisões; qualidade das 13 RS pelo AMSTAR 2: 7 moderada, 4 baixa, 2 criticamente baixa. Dosagem do exercício não padronizada nem especificada; sem números do efeito do exercício. Conclusão: tratamento conservador como primeira linha."
+}

@@ -1,0 +1,22 @@
+{
+  "pmid": "33715964",
+  "doi": "10.1016/j.asjsur.2021.02.007",
+  "quando": "2026-12-08T15:37:01+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effects of progressive resistance training for early postoperative fast-track total hip or knee arthroplasty: A systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Asian Journal of Surgery",
+      "editora": "Elsevier BV"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

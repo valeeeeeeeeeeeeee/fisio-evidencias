@@ -1,0 +1,36 @@
+{
+  "pmid": "38319181",
+  "quando": "2026-12-08T18:15:09+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "We enrolled 121 young adults (mean age, 29.7 years; 28% were female).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Patients were randomly assigned (1:1) to surgery (partial meniscectomy or meniscal repair) or 12-week supervised exercise therapy and education with the option of surgery later if needed.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Intention-to-treat analysis showed no statistically significant difference in change between groups from baseline to 12 months in KOOS4 scores (19.2 vs. 16.4 in the surgery vs. exercise groups; adjusted mean difference, 5.4 [95% confidence interval, −0.7 to 11.4]).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "No difference in serious adverse events was observed (four vs. seven in the surgery and exercise groups, respectively; P=0.40).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Funded by the Danish Council for Independent Research, IMK Almene Fond, Lundbeck Foundation, Spar Nord Foundation, Danish Rheumatism Association",
+      "resultado": "exato"
+    }
+  ]
+}

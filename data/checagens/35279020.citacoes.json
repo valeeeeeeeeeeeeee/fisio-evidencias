@@ -1,0 +1,31 @@
+{
+  "pmid": "35279020",
+  "quando": "2026-12-08T15:40:16+00:00",
+  "total": 4,
+  "exatos": 4,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Seven clinical trials met the eligibility criteria, and for the quantitative synthesis, 5 studies were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "the addition of unilateral training to standard rehabilitation improved the cross-education of quadriceps strength after ACL reconstruction",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The standardized mean difference for isometric quadriceps strength was 0.60 at 8 to 12 weeks (95% confidence interval, 0.29 to 0.92; P = .01; I2 = 6%).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "Only one study reported significant differences in knee function at 8 weeks, favoring the unilateral training group.",
+      "resultado": "exato"
+    }
+  ]
+}

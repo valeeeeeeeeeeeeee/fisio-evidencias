@@ -1,0 +1,27 @@
+{
+  "pmid": "34900334",
+  "quando": "2026-12-08T15:38:04+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ntation of results, outcomes were divided into short term (≤12-week follow-up), mid-term (˃12 weeks–≤12-month follow-up) and lo",
+        "re divided into short term (≤12-week follow-up), mid-term (˃12 weeks–≤12-month follow-up) and long term (˃12 months follow-up).",
+        "ths. The most frequent follow-up time points were 12 and 24–26 weeks. Two studies only assessed immediate postintervention outco"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ntation of results, outcomes were divided into short term (≤12-week follow-up), mid-term (˃12 weeks–≤12-month follow-up) and lo",
+        "re divided into short term (≤12-week follow-up), mid-term (˃12 weeks–≤12-month follow-up) and long term (˃12 months follow-up).",
+        "ths. The most frequent follow-up time points were 12 and 24–26 weeks. Two studies only assessed immediate postintervention outco"
+      ]
+    }
+  ]
+}

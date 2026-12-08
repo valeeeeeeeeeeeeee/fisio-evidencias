@@ -1,0 +1,18 @@
+{
+  "pmid": "40421598",
+  "quando": "2026-12-08T18:16:30+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        ", mean age 26 years) with a mean duration of symptoms of 41.6 months. Most trials were susceptible to bias, particularly selecti",
+        "strengthening exercise reduces pain compared to surgery at 12-month follow-up. Mean pain with surgery was 13.00 points on a 0 t",
+        "ned fully or partially to sport when compared to surgery at 12-month follow-up. The return to sport rate with surgery was 86% co"
+      ]
+    }
+  ]
+}

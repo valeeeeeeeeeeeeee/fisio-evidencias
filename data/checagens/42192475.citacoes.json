@@ -1,0 +1,66 @@
+{
+  "pmid": "42192475",
+  "quando": "2026-12-08T18:17:48+00:00",
+  "total": 11,
+  "exatos": 11,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "The revised primary connected network included 10 studies with 313 participants and 11 treatment nodes.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Heavy slow resistance (HSR) was used as the reference treatment because it is widely regarded as a contemporary loading-based standard in patellar tendinopathy rehabilitation",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Relative to HSR, eccentric overload showed the most favorable point estimate (SMD 0.33, 95% CI −0.87 to 1.52)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "followed by blood flow restriction training (0.26, −0.40 to 0.92)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "flywheel training (SMD −1.00, 95% CI −1.65 to −0.35)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[0]",
+      "trecho": "concentric exercise (SMD −2.59, 95% CI −4.16 to −1.01)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Relative to HSR, eccentric overload showed the most favorable point estimate (SMD 0.33, 95% CI −0.87 to 1.52)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "followed by blood flow restriction training (0.26, −0.40 to 0.92)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "flywheel training (SMD −1.00, 95% CI −1.65 to −0.35)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "concentric exercise (SMD −2.59, 95% CI −4.16 to −1.01)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.",
+      "resultado": "exato"
+    }
+  ]
+}

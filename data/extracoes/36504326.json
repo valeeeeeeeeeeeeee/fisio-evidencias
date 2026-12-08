@@ -1,0 +1,110 @@
+{
+  "pmid": "36504326",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": true, "motivo": "Q3: meta-análise de ECRs de exercícios de equilíbrio vs intervenções sem equilíbrio em PFP, com desfechos de dor e função; Q1 e Q2 (equilíbrio como desfecho) não entram na extração."},
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "Pessoas com dor patelofemoral nos 14 ECRs da questão Q3 (balance exercises vs intervenções sem exercícios de equilíbrio)",
+    "n_total": 907,
+    "n_estudos": 14,
+    "idade_media": null,
+    "trecho": "Of 14 included studies, 907 people with PFP were included (Additional file 5)."
+  },
+  "grupos": [
+    {"nome": "Intervenções com exercícios de equilíbrio", "tipo": "exercicio", "n": 439},
+    {"nome": "Intervenções sem exercícios de equilíbrio", "tipo": "controle", "n": 398}
+  ],
+  "exercicios": [
+    {
+      "nome": "Exercícios de equilíbrio / programas que incluem equilíbrio (balance exercises)",
+      "descricao": "Categoria agrupada: atividades que dificultam o controle do alinhamento entre centro de gravidade e base de apoio (ex.: apoio unipodal, superfícies instáveis, olhos fechados), isoladas ou dentro de programas multimodais. Dosagem não informada no corpo do texto (descrição dos estudos no material suplementar, não disponível).",
+      "grupo": "Intervenções com exercícios de equilíbrio",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Balance exercises were defined as activities which induce difficulties in controlling an adequate alignment between the centre of gravity and the base of support with the aim of improving postural control"
+      ],
+      "especificidade": {"nivel": "generico", "trecho": null},
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Pela regra de meta-análise: SMD agrupado da dor 0,82 (IC95% 0,30-1,33), significativo e >= 0,5. Ressalva: evidência de baixa certeza; nas análises de sensibilidade o efeito deixa de ser significativo (trim-and-fill) ou cai para 0,40 (sem outliers); os autores concluem evidência insuficiente. Função (PROMs) SMD 0,45 < 0,5.",
+        "desfechos_base": [0]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor (VAS, NPRS, KOOS dor; SMD agrupado)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "fim do tratamento",
+      "grupo": "Intervenções com exercícios de equilíbrio",
+      "comparacao": "exercícios de equilíbrio vs intervenções sem equilíbrio",
+      "resultado": "SMD 0.82, 95% CI 0.30–1.33",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 0.82,
+      "ic95_inferior": 0.30,
+      "ic95_superior": 1.33,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "low-level evidence indicated that balance interventions were largely effective to improve pain compared to non-balance interventions (SMD 0.82, 95% CI 0.30–1.33, Fig. 15 and Table 3)"
+    },
+    {
+      "instrumento": "Função por questionários (AKPS, KOS-ADLS, WOMAC, KOOS; SMD agrupado)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "fim do tratamento",
+      "grupo": "Intervenções com exercícios de equilíbrio",
+      "comparacao": "exercícios de equilíbrio vs intervenções sem equilíbrio",
+      "resultado": "SMD 0.45, 95% CI 0.13–0.78",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 0.45,
+      "ic95_inferior": 0.13,
+      "ic95_superior": 0.78,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "moderate level evidence indicated that balance interventions have a small effect in improving function compared to non-balance interventions (SMD 0.45, 95% CI 0.13–0.78, Fig. 16 and Table 3)"
+    },
+    {
+      "instrumento": "Função por testes funcionais (SMD agrupado)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "fim do tratamento",
+      "grupo": "Intervenções com exercícios de equilíbrio",
+      "comparacao": "exercícios de equilíbrio vs intervenções sem equilíbrio",
+      "resultado": "SMD 0.67, 95% CI − 0.04–1.38",
+      "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": 0.67,
+      "ic95_inferior": -0.04,
+      "ic95_superior": 1.38,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "very low level evidence indicated that balance interventions have a moderate and non-significant effect in improving function compared to non-balance interventions (SMD 0.67, 95% CI − 0.04–1.38, Fig. 17 and Table 3)"
+    }
+  ],
+  "eventos_adversos": {"descricao": "Não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Apoio financeiro da Universidade Federal de Santa Maria e da FAPERGS; conflitos não informados no texto disponível.", "trecho": "The authors would like to thank the Federal University of Santa Maria and the Rio Grande do Sul Research Foundation (FAPERGS) for the financial support."},
+  "observacoes": "Meta-análise com PEDro médio 3,6 nos ECRs do Q3 (36% alto risco de viés). Discrepância no paper: o abstract relata dor SMD 0,82 (IC95% 0,26-1,38) e função 0,44 (0,09-0,80); o corpo e a Tabela 3 trazem 0,82 (0,30-1,33) e 0,45 (0,13-0,78); usados os do corpo. Análises de sensibilidade da dor: trim-and-fill SMD 0.38 (IC -0.28 a 1.03, não significativo); sem outliers SMD 0.40 (0.04-0.76). Autores concluem evidência insuficiente para exercícios de equilíbrio em dor e função. Dosagem dos estudos no material suplementar (Additional file 5), não disponível."
+}

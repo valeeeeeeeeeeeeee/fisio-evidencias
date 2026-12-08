@@ -1,0 +1,198 @@
+{
+ "pmid": "40666246",
+ "tipo_estudo": "revisao_sistematica",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Revisão sistemática de programas de exercício (isométrico, excêntrico, carga progressiva) em tendinopatia patelar com desfechos de dor e função; sem síntese quantitativa."
+ },
+ "condicao": "tendinopatia_patelar",
+ "populacao": {
+  "descricao": "Atletas (vôlei e basquete) com tendinopatia patelar confirmada, 16 a 48 anos; 9 estudos clínicos",
+  "n_total": null,
+  "n_estudos": 9,
+  "idade_media": null,
+  "trecho": "Participants included in the studies had to have a clinically or imaging-confirmed diagnosis of patellar tendinopathy"
+ },
+ "grupos": [
+  {
+   "nome": "Isométrico",
+   "tipo": "exercicio",
+   "n": 20
+  },
+  {
+   "nome": "Excêntrico",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "PTLE",
+   "tipo": "exercicio",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Contração isométrica de extensão do joelho a 60° (isometric knee extension)",
+   "descricao": "Contração isométrica de extensão do joelho em máquina, a 60° de flexão, em 5 séries de 45 s a 80% da CIVM.",
+   "grupo": "Isométrico",
+   "fase": null,
+   "series": "5",
+   "repeticoes": "45 s de sustentação",
+   "carga": "80% da contração isométrica voluntária máxima",
+   "frequencia_semanal": null,
+   "duracao_semanas": "4",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Isometric group Leg extension machine: 5 sets × 45-s at 60° Knee Flex at 80% MVIC",
+    "demonstrated significantly greater immediate analgesia throughout the 4-week trial"
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "Isometric group Leg extension machine: 5 sets × 45-s at 60° Knee Flex at 80% MVIC"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem comparação entre grupos significativa e >= MCID: mudança na NRS de 1,8 (< MCID de 2) em Rio 2016; sem p ou IC para a diferença; momento da mudança pouco claro.",
+    "desfechos_base": [
+     2
+    ]
+   }
+  },
+  {
+   "nome": "Agachamento unilateral excêntrico em plano declinado de 25° (eccentric single-leg decline squat)",
+   "descricao": "Em pé sobre prancha declinada de 25°, agachamento unilateral descendo lentamente em 3-4 s; retorno com a perna não afetada ou com os braços.",
+   "grupo": "Excêntrico",
+   "fase": null,
+   "series": "3",
+   "repeticoes": "15",
+   "carga": "peso adicional (mochila com peso) conforme tolerância",
+   "frequencia_semanal": "2x/dia, 7 dias/semana",
+   "duracao_semanas": "24",
+   "progressao": "adicionar peso (mochila) conforme a tolerância melhora",
+   "supervisionado": null,
+   "trechos": [
+    "The typical protocol involves 3 sets of 15 repetitions.",
+    "These exercises are often performed twice daily, 7 days a week (11).",
+    "As tolerance improves, weight is added, such as a backpack with weights.",
+    "Progressive tendon-loading exercise therapy (PTLE) or eccentric exercise therapy (EET) for 24 weeks"
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "A typical protocol involves standing on a 25° decline board to increase the load on the patellar tendon."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Melhora intragrupo na VISA-P de 18 pontos (>= MCID 13) em 24 semanas, mas inferior ao PTLE; sem superioridade demonstrada.",
+    "desfechos_base": [
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Programa de carga tendínea progressiva (progressive tendon-loading exercise, PTLE)",
+   "descricao": "Programa em 4 estágios: (1) isométricos diários; (2) isométricos em dias alternados combinados com isotônicos; (3) pliométricos; (4) exercícios específicos do esporte. Dosagem numérica descrita para os estágios 1 e 2 (extensão de joelho).",
+   "grupo": "PTLE",
+   "fase": null,
+   "series": "Estágio 1: 5 repetições; estágio 2 (isotônico): 4 séries",
+   "repeticoes": "Estágio 1: 45 s de sustentação a 60° de flexão; estágio 2: 15 repetições entre 10° e 60°",
+   "carga": "Estágio 1: 70% da CIVM; estágio 2: progressiva (não quantificada)",
+   "frequencia_semanal": "Estágio 1: diário; estágio 2: isométrico em dias alternados, isotônico no segundo dia",
+   "duracao_semanas": "24",
+   "progressao": "Progressão por estágios (isométrico, isotônico, pliométrico, específico do esporte); no estágio 2 o isotônico aumenta progressivamente",
+   "supervisionado": null,
+   "trechos": [
+    "Progressive tendon-loading exercise therapy (PTLE) or eccentric exercise therapy (EET) for 24 weeks",
+    "Progressive tendon-loading exercise group(1) Isometric static exe(2) Isotonic (dynamic) exe(3) Plyometric exe(4) Sport- specific exe",
+    "Stage 1: Daily isometric exercises, including leg extensions with 5 repetitions of 45 s at mid-range (60° knee flexion), held at 70% of maximum voluntary contraction.",
+    "Stage 2: The isometric exercises from Stage 1 were performed on alternate days, combined with new isotonic exercises on the second day. The isotonic exercises included leg extensions with 4 sets of 15 repetitions between 10° and 60° of knee flexion, which progressively increased."
+   ],
+   "especificidade": {
+    "nivel": "programa",
+    "trecho": "Progressive tendon-loading exercise group(1) Isometric static exe(2) Isotonic (dynamic) exe(3) Plyometric exe(4) Sport- specific exe"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "VISA-P: diferença entre grupos de 9 pontos (IC95% 1-16; p = 0,023) a favor do PTLE, abaixo do MCID de 13; melhora intragrupo de 28 pontos (>= MCID).",
+    "desfechos_base": [
+     0
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VISA-P (0-100)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "24 semanas",
+   "grupo": "PTLE",
+   "comparacao": "PTLE vs terapia excêntrica (EET)",
+   "resultado": "28 vs. 18 points, adjusted mean between-group difference, 9 (95% CI 1–16); p = 0.023",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 9,
+   "ic95_inferior": 1,
+   "ic95_superior": 16,
+   "p_valor": 0.023,
+   "p_operador": "=",
+   "melhora_intragrupo": 28,
+   "mcid_referencia": 13,
+   "mcid_fonte": "config/criterios.yaml (VISA-P)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "the improvement in VISA-P score was significantly better for PTLE than for EET after 24 weeks (28 vs. 18 points, adjusted mean between-group difference, 9 (95% CI 1–16); p = 0.023"
+  },
+  {
+   "instrumento": "VISA-P (0-100)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "24 semanas",
+   "grupo": "Excêntrico",
+   "comparacao": "PTLE vs terapia excêntrica (EET)",
+   "resultado": "28 vs. 18 points, adjusted mean between-group difference, 9 (95% CI 1–16); p = 0.023",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": 18,
+   "mcid_referencia": 13,
+   "mcid_fonte": "config/criterios.yaml (VISA-P)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "the improvement in VISA-P score was significantly better for PTLE than for EET after 24 weeks (28 vs. 18 points, adjusted mean between-group difference, 9 (95% CI 1–16); p = 0.023"
+  },
+  {
+   "instrumento": "NRS dor (0-10)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "Pre-Tx, imediatamente pós e 4 semanas (momento exato da mudança de 1,8 vs 0,9 não é explicitado no texto)",
+   "grupo": "Isométrico",
+   "comparacao": "isométrico vs isotônico",
+   "resultado": "mean change = 1.8 ± 0.39 (isométrico) vs 0.9 ± 0.25 (isotônico); sem p ou IC da diferença",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": 1.8,
+   "mcid_referencia": 2,
+   "mcid_fonte": "config/criterios.yaml (NPRS)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": false,
+   "trecho": "more decline in pain seen in isometric group (mean change = 1.8 ± 0.39) than isotonic group (mean change = 0.9 ± 0.25)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado.",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Sem apoio financeiro e sem conflito de interesse declarados.",
+  "trecho": "Funding: The author(s) declare that no financial support was received for the research and/or publication of this article."
+ },
+ "observacoes": "Revisão sem meta-análise; resultados dos estudos primários descritos de forma heterogênea. Dry needling não extraído (intervenção passiva). Dimitrios 2012 sem diferença numérica entre grupos relatada; não extraído. Isométrico: dosagem e desfecho do ensaio Rio 2016 (n=20); outros ensaios usaram 70% CVM. Excêntrico: n não informado de forma única (Breda 2021 e 2022 parecem ser o mesmo ensaio, 76 participantes, contado duas vezes na revisão)."
+}

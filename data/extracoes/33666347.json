@@ -1,0 +1,142 @@
+{
+ "pmid": "33666347",
+ "tipo_estudo": "revisao_sistematica",
+ "fonte_texto": "abstract",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Revisão sistemática de programas de exercício vs nenhuma intervenção em osteoartrite de joelho, com desfechos de dor e função."
+ },
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Adultos com osteoartrite de joelho (19 estudos incluídos)",
+  "n_total": null,
+  "n_estudos": 19,
+  "idade_media": null,
+  "trecho": "A total of 4499 studies were retrieved and 19 articles met the inclusion criteria."
+ },
+ "grupos": [
+  {
+   "nome": "Programas de exercício",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Nenhuma intervenção",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Programa de Pilates (Pilates)",
+   "descricao": "Programa de Pilates; detalhes não informados no abstract.",
+   "grupo": "Programas de exercício",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "3-5 sessões/semana",
+   "duracao_semanas": "8-12",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Pilates, aerobic and strengthening exercise programmes performed for 8-12 weeks, 3-5 sessions per week; each session lasting 1 h appear to be effective."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Revisão só com abstract, sem diferença entre grupos, IC95% ou MCID; conclusão qualitativa, sem dados numéricos suficientes.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Programa aeróbico (aerobic exercise)",
+   "descricao": "Exercício aeróbico; modalidade não especificada.",
+   "grupo": "Programas de exercício",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "3-5 sessões/semana",
+   "duracao_semanas": "8-12",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Pilates, aerobic and strengthening exercise programmes performed for 8-12 weeks, 3-5 sessions per week; each session lasting 1 h appear to be effective."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Revisão só com abstract, sem diferença entre grupos, IC95% ou MCID; conclusão qualitativa, sem dados numéricos suficientes.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Programa de fortalecimento (strengthening exercise)",
+   "descricao": "Fortalecimento; exercícios específicos não informados.",
+   "grupo": "Programas de exercício",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "3-5 sessões/semana",
+   "duracao_semanas": "8-12",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Pilates, aerobic and strengthening exercise programmes performed for 8-12 weeks, 3-5 sessions per week; each session lasting 1 h appear to be effective."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Revisão só com abstract, sem diferença entre grupos, IC95% ou MCID; conclusão qualitativa, sem dados numéricos suficientes.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Dor (instrumentos não especificados)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "não informado",
+   "grupo": null,
+   "comparacao": "exercício vs nenhuma intervenção",
+   "resultado": "Beneficial effects of exercise were found on pain and strength.",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_referencia": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Beneficial effects of exercise were found on pain and strength."
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Programas de exercício parecem seguros (conclusão qualitativa).",
+  "trecho": "Exercise programmes appear to be safe and effective in knee osteoarthritis patients"
+ },
+ "financiamento_conflitos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "observacoes": "Só abstract disponível; sem dados numéricos nem dosagem por exercício."
+}

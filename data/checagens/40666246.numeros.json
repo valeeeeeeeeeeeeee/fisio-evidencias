@@ -1,0 +1,18 @@
+{
+  "pmid": "40666246",
+  "quando": "2026-12-08T18:20:30+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "h weights. These exercises are often performed twice daily, 7 days a week (11). Eccentric loading during these exercises may stimulat",
+        "up, and to have practiced volleyball or basketball at least three times per week.3.Type of Intervention: Studies investigating physiotherapy",
+        "with 5 sets commonly performed. This protocol is often done daily or several times per week. Isometric exercises may activate"
+      ]
+    }
+  ]
+}

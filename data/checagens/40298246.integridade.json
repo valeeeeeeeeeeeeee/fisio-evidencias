@@ -1,0 +1,22 @@
+{
+  "pmid": "40298246",
+  "doi": "10.2519/jospt.2025.13075",
+  "quando": "2026-12-08T18:16:18+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "The Effects of Structured Prehabilitation on Postoperative Outcomes Following Total Hip and Total Knee Arthroplasty: An Overview of Systematic Reviews and Meta-analyses of Randomized Controlled Trials",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Orthopaedic &amp; Sports Physical Therapy",
+      "editora": "Journal of Orthopaedic & Sports Physical Therapy (JOSPT)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

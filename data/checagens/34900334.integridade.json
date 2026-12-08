@@ -1,0 +1,24 @@
+{
+  "pmid": "34900334",
+  "doi": "10.1136/bmjsem-2021-001110",
+  "quando": "2026-12-08T15:38:00+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Management of patellar tendinopathy: a systematic review and network meta-analysis of randomised studies",
+      "similaridade_titulo": 1.0,
+      "revista": "BMJ Open Sport &amp; Exercise Medicine",
+      "editora": "BMJ"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "PubMed-not-MEDLINE",
+    "registros": [],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ressalvas"
+}

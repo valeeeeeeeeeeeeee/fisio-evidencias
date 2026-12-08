@@ -1,0 +1,26 @@
+{
+  "pmid": "39326908",
+  "quando": "2026-12-08T18:15:29+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Randomised controlled trial including 140 participants, with a degenerative meniscal tear and no or minimal radiographic OA changes.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Participants were randomised to either APM or 12 weeks of exercise therapy (1:1 ratio).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "No clinically relevant differences were found in patient-reported outcomes or isokinetic knee muscle strength.",
+      "resultado": "exato"
+    }
+  ]
+}

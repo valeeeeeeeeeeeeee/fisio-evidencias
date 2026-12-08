@@ -1,0 +1,51 @@
+{
+  "pmid": "37542832",
+  "veredito": "reprovado",
+  "motivos": [
+    "extração com erros: refazer",
+    "Estudo de associação: o objetivo e todos os resultados relatados são meta-regressões exploratórias volume x efeito, sem efeito agrupado do exercício vs controle; falha a pergunta 4 da triagem (compara intervenções, não estudo de associação). O revisor deveria ter marcado triagem.incluido = false",
+    "AMSTAR 2 criticamente baixa (5 domínios críticos não relatados no abstract: 2, 7, 9, 13, 15)",
+    "Extração baseada só no abstract"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Pergunta e critérios incluem componentes PICO", "atende": "parcial", "justificativa": "População (mulheres com DPF), intervenção (treinamento resistido) e desfechos definidos; comparador não descrito.", "trecho": "Eligible trials examined the effects of resistance training programs on pain (visual analogue scale or numerical pain scale) and function (Anterior Knee Pain Scale) in women with PFP."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Abstract não menciona PROSPERO ou protocolo.", "trecho": null},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Só 'eligible trials', sem justificar desenho.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Quatro bases desde o início até maio de 2023; sem informação de busca em registros, literatura cinzenta ou referências.", "trecho": "A systematic search was undertaken in four databases from inception to May 2023."},
+      {"item": "5. Seleção em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "6. Extração em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "7. Lista justificada de excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Só número de estudos e pacientes.", "trecho": null},
+      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "nao_informado", "justificativa": "Abstract não menciona ferramenta de risco de viés.", "trecho": null},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "parcial", "justificativa": "Modelo de efeitos aleatórios e meta-regressão univariável exploratória; sem detalhes de heterogeneidade, número de estudos por covariável ou ajuste para comparações múltiplas.", "trecho": "Meta-analysis was undertaken with a random-effects model."},
+      {"item": "12. Impacto do risco de viés na meta-análise", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "nao_informado", "justificativa": "Conclusões não mencionam risco de viés.", "trecho": null},
+      {"item": "14. Heterogeneidade explicada e discutida", "atende": "parcial", "justificativa": "A meta-regressão explora fontes de heterogeneidade (volume), mas a heterogeneidade não é quantificada no abstract.", "trecho": null},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null}
+    ]
+  },
+  "certeza": "muito_baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [
+      "Triagem: triagem.incluido = true para um estudo de associação. O objetivo é 'Analyze whether the effects ... were associated with the exercise volume prescribed' e os resultados são só coeficientes de meta-regressão exploratória (volume x efeito), sem efeito agrupado do treino vs controle. Isso falha a pergunta 4 da skill triar-elegibilidade; o revisor deve refazer com triagem.incluido = false, exercicios = [] e motivo 'estudo de associação' (status excluido_revisao).",
+      "Exercício 0, campo series: '17 a 27 por sessão; >45 por semana' não é a dosagem prescrita de nenhum grupo, e sim a faixa de volume associada a melhores resultados de função numa meta-regressão exploratória entre estudos. No campo de dosagem, a planilha mostraria isso como prescrição do programa; deveria ser null (não informado), com a associação só na descrição/observações."
+    ],
+    "erros_menores": [],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Pedido do revisor: confirmo que é estudo de associação. Apesar de se apresentar como revisão sistemática com meta-análise, a pergunta e todos os resultados do abstract são associações exploratórias entre o volume prescrito e o tamanho do efeito (meta-regressão univariável entre estudos, de natureza observacional), sem efeito agrupado do exercício vs controle. Por isso falha a pergunta 4 da triagem e deveria virar excluido_revisao. Se ficasse, o nível nao_atende e a especificidade 'generico' estão corretos (sem efeito agrupado nem MCID). AMSTAR 2 só pelo abstract: domínios críticos 2, 7, 9, 13 e 15 não relatados (nao_informado = falha), logo criticamente_baixa, o que também reprova. Certeza: alta -> muito_baixa (rebaixamentos: risco de viés/AMSTAR 2 criticamente baixa; evidência indireta, porque a associação dose-efeito entre estudos não é uma comparação randomizada; base só no abstract). Integridade ok (MEDLINE, DOI confere, sem retratação). Citações 4/4 exatas; checar_numeros sem omissões possíveis. Mesmo que a reprovação por qualidade fosse revertida pelo gerar_planilha --elegivel, os erros de triagem e de dosagem mantêm o paper reprovado."
+}

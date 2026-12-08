@@ -1,0 +1,46 @@
+{
+  "pmid": "33167714",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: só o abstract está disponível e os domínios críticos 2 (protocolo prévio), 7 (lista de excluídos), 13 (risco de viés na interpretação) e 15 (viés de publicação) não são relatados, o que conta como falha",
+    "Extração baseada só no abstract (sem texto completo aberto): sem dosagem do ciclismo"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "População (OA de joelho), intervenção (ciclismo estacionário), comparador (sem exercício) e desfechos (dor, função, rigidez) definidos.", "trecho": "To evaluate effects of stationary cycling exercise on pain, function and stiffness in individuals with knee osteoarthritis."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Abstract não menciona PROSPERO nem protocolo.", "trecho": null},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Só ECRs, sem justificativa no abstract.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Sete bases incluindo PEDro e CNKI, sem informação sobre literatura cinzenta, listas de referências ou restrição de idioma.", "trecho": "Systematic search conducted in seven databases (PubMed, Embase, Cochrane Library, Web of Science, EBSCO, PEDro, and CNKI) from inception to September 2020."},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "6. Extração de dados em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Abstract não descreve os estudos (dosagem, populações).", "trecho": null},
+      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "Ferramenta Cochrane de risco de viés e escala PEDro.", "trecho": "Methodological quality and risk bias were assessed by using the Physiotherapy Evidence Database scale and Cochrane Collaboration tool, respectively."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "WMD com modelo de efeitos aleatórios.", "trecho": "End-trial weighted mean difference (WMD) and 95% confidence interval (CI) were analyzed, and random-effects models were used."},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao_informado", "justificativa": "Sem análise de sensibilidade por risco de viés relatada.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "nao_informado", "justificativa": "Conclusões não mencionam o risco de viés dos estudos.", "trecho": null},
+      {"item": "14. Heterogeneidade explicada", "atende": "nao_informado", "justificativa": "Abstract não relata heterogeneidade.", "trecho": null},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "16. Conflitos de interesse declarados", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null}
+    ]
+  },
+  "certeza": "muito_baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Texto-fonte é só o abstract (Clinical Rehabilitation, SAGE, MEDLINE; integridade ok). Dosagem toda null, coerente com o abstract (não há dosagem nele). Números de dor (WMD 12,86; IC95% 6,90-18,81) e função (WMD 8,28; IC95% 2,44-14,11) conferem, comparação vs controle sem exercício, direção a favor do ciclismo. Classificação nao_atende mantida: o abstract não informa instrumento/escala da dor nem o MCID usado; a frase dos autores sugere implicitamente que dor e 'sport performance' (WMD 8,06; IC95% 0,92-15,20, provavelmente KOOS esporte, não extraído) superaram o MCID, mas isso não é declarado de forma explícita, e o IC de dor e esporte cruza valores típicos de MCID. Com o texto completo, a dor poderia chegar a recomendado; vale reobter o texto completo. Especificidade 'generico' correta. Certeza: alta -> rebaixada por risco de viés (AMSTAR 2 criticamente baixa), imprecisão (IC amplo que cruza MCID típico) e base só no abstract = muito_baixa. Reprovação apenas por qualidade (AMSTAR 2), não por integridade, citações ou extração."
+}

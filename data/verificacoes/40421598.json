@@ -1,0 +1,47 @@
+{
+ "pmid": "40421598",
+ "veredito": "reprovado",
+ "motivos": [
+  "AMSTAR 2 criticamente baixa: avaliada só pelo abstract, 4 domínios críticos não informados (2 protocolo, 7 lista de excluídos, 11 métodos da meta-análise, 15 viés de publicação); reprovação só por qualidade, não por extração",
+  "Extração baseada só no abstract (texto completo indisponível: Europe PMC com erro 500)",
+  "O 'recomendado' vem de 1 estudo com 39 participantes, certeza GRADE muito baixa segundo os próprios autores"
+ ],
+ "qualidade": {
+  "instrumento": "AMSTAR2",
+  "nota": null,
+  "classificacao": "criticamente_baixa",
+  "itens": [
+   {"item": "1. Pergunta e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "População, intervenção, comparadores e desfechos descritos.", "trecho": "We included randomized controlled trials of strengthening exercise interventions compared to placebo or sham intervention; no treatment, usual care, or minimal intervention; or other active intervention."},
+   {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "O abstract não menciona protocolo (provável por ser Cochrane, mas não consta no texto-fonte).", "trecho": null},
+   {"item": "3. Justificativa do desenho dos estudos incluídos", "atende": "nao_informado", "justificativa": "Só ECR, sem justificativa no abstract.", "trecho": null},
+   {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "CENTRAL, MEDLINE, Embase e dois registros de ensaios, sem restrição de idioma; lista de referências e literatura cinzenta não informadas.", "trecho": "We searched the Cochrane Central Register of Controlled Trials (CENTRAL), MEDLINE, Embase, and two trials registers to 5 September 2023, with no restrictions by language."},
+   {"item": "5. Seleção em duplicata", "atende": "sim", "justificativa": "Dois autores independentes.", "trecho": "Two review authors independently selected studies for inclusion, extracted data"},
+   {"item": "6. Extração em duplicata", "atende": "sim", "justificativa": "Dois autores independentes.", "trecho": "Two review authors independently selected studies for inclusion, extracted data"},
+   {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não consta no abstract.", "trecho": null},
+   {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Comparadores, n, população (atletas, sexo, idade, duração dos sintomas); sem detalhes de dosagem.", "trecho": "All trials included athletes (88% males, mean age 26 years) with a mean duration of symptoms of 41.6 months."},
+   {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "Risco de viés avaliado por domínio (sequência, sigilo, detecção, atrito, relato seletivo).", "trecho": "Most trials were susceptible to bias, particularly selection bias/random sequence (57.1%), selection bias/allocation concealment (42.8%), detection bias (28.5%), attrition bias (71.4%), and selective reporting biases (28.5%)."},
+   {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não consta no abstract.", "trecho": null},
+   {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "nao_informado", "justificativa": "Abstract relata MD e IC, mas não o modelo nem os métodos de síntese.", "trecho": null},
+   {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "parcial", "justificativa": "Rebaixamento GRADE por viés, sem análise de sensibilidade relatada.", "trecho": "very low-certainty evidence (downgraded twice for imprecision and once for bias)"},
+   {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "Conclusões tratam a evidência como muito incerta, com rebaixamento por viés.", "trecho": "We are very uncertain whether strengthening exercise reduces pain compared to no treatment."},
+   {"item": "14. Heterogeneidade explicada", "atende": "nao_informado", "justificativa": "Não consta no abstract.", "trecho": null},
+   {"item": "15. Viés de publicação investigado (crítico)", "atende": "nao_informado", "justificativa": "Não consta no abstract.", "trecho": null},
+   {"item": "16. Conflitos de interesse da revisão", "atende": "nao_informado", "justificativa": "Não consta no abstract.", "trecho": null}
+  ]
+ },
+ "certeza": "muito_baixa",
+ "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
+ "fidelidade": {
+  "citacoes_aprovadas": true,
+  "nao_encontrados": 0,
+  "erros_de_extracao": [],
+  "erros_menores": [
+   "desfechos[0].momento = 'fim do tratamento': o abstract não indica o momento do desfecho de dor vs nenhum tratamento (só o de função diz 'at the end of treatment'); deveria ser 'não informado'. Não muda dosagem, número nem nível."
+  ],
+  "omissoes_revisadas": [
+   {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Os trechos são duração média dos sintomas (41,6 meses) e seguimento de 12 meses da comparação com cirurgia; nenhum é duração do programa de exercício."}
+  ]
+ },
+ "concorda_classificacao": true,
+ "observacoes": "Texto-fonte conferido: data/textos/40421598.txt reproduz exatamente o título e o abstract do PMID 40421598 registrado em papers.jsonl (Lopes et al. 2025, Cochrane, DOI 10.1002/14651858.CD013078.pub2; Crossref confirma título com similaridade 1,0). Fidelidade: MD 34,94 (IC 20,94 a 48,94) em dor vs nenhum tratamento e MD 7,04 (IC -6,94 a 21,02) em função conferidos; direção favorece o exercício (dor 27,06 vs 62,00 no 0-100). Dosagem toda null: correto, o abstract não informa. Especificidade 'generico' correta. Nível 'recomendado' mantido: pela regra escrita (IC sem nulo e >= MCID 20 da EVA 0-100) o critério é atendido, embora o 'efeito agrupado' seja de 1 único estudo. Observação ao usuário (sem mudar o nível): o 'recomendado' se apoia em 1 ECR com 39 atletas, GRADE muito baixa, e o mesmo exercício não superou nenhum tratamento em função nem os comparadores ativos; a regra de satisfação não considera certeza nem número de estudos, o que pode valer uma revisão de critério. Certeza (estilo GRADE): alta -> rebaixada por risco de viés (AMSTAR 2 criticamente baixa e viés dos ensaios), imprecisão (39 participantes) e base só no abstract = muito_baixa (coincide com a avaliação dos autores). A reprovação é só por qualidade (AMSTAR 2 criticamente baixa pelo abstract); não há erro de extração relevante. Com texto completo, os itens 2, 7, 11 e 15 provavelmente seriam atendidos (revisão Cochrane), o que poderia mudar a classificação."
+}

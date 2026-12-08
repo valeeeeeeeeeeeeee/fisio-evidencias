@@ -1,0 +1,19 @@
+{
+  "pmid": "35996030",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "pergunta 2: o fator testado é a meniscectomia parcial artroscópica (APM); o exercício está nos dois braços (exercício vs APM + exercício)"},
+  "condicao": "menisco",
+  "populacao": {
+    "descricao": "Adultos com ruptura meniscal degenerativa em 4 ECRs",
+    "n_total": null,
+    "n_estudos": 4,
+    "trecho": "3743 articles were identified and 4 met the criteria."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Excluído na revisão: a conclusão é que adicionar APM ao exercício não traz benefício; APM é a intervenção avaliada, exercício é comum aos dois braços."
+}

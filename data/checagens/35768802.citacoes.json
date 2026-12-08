@@ -1,0 +1,66 @@
+{
+  "pmid": "35768802",
+  "quando": "2026-12-08T18:14:08+00:00",
+  "total": 11,
+  "exatos": 11,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 388 people with with knee osteoarthritis",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Bennell et al | F: 5/weekD: 12 weeksSupervised and home-based | With ankle cuff weights or elastic bands, 3 sets of 10 repetitions",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Jorge et al | F: 2/weekD: 12 weeksSupervised | The 1RM was used as the starting loadThe regime consisted of two sets of eight repetitions, with the first set utilising 50% of 1RM and the second set utilising 70% of 1RM.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[2]",
+      "trecho": "Yuenyongviwat et al | F: 2/weekD: 10 weeksSupervised | 4 sets- of 10 repetitions twice a day",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[3]",
+      "trecho": "Wang et al | F: 1/dayD: 6 weeksSupervised | 3 sets of 10 repetitionsprogression to a greater resistance level was possible when subjects could perform 20 repetitions",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[4]",
+      "trecho": "Subjects began by performing 50 percent of their one-repetition maximum. After then, a new 1 RM was measured every week, and the load was gradually raised",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[5]",
+      "trecho": "Elizabeth A. Sled et al | F:1/dayD: 3 to 4 times per week for 8 weeksUnsupervised – Home based | Progression to greater resistance levels occurred when participants could perform the exercise without fatigue for 20 repetitions",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Hip abductor strengthening had significantly reduced the VAS [ SMD = -0.60[-0.88, -0.33] p < 0.0001]at 95% CI",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "improved the WOMAC scores [SMD – 0.75[-1.05,-0.45] p < 0.0001] at 95% CI",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "Following exercise intervention, two studies concluded that the subjects in the intervention group complained of exacerbated knee pain along with back and hip discomfort [26, 27].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "## Funding\nNot applicable.",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "pmid": "40434939",
+  "quando": "2026-12-08T18:17:36+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Thirty-seven randomized controlled trials (1853 participants) were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Randomized controlled trials that assessed the effects of any resistance exercise in individuals with PFP were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "When the training volume was equalized, there were no differences between the groups.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The higher training volume group had improved pain intensity immediately after the intervention (SMD, -0.88; 95% CI: -1.39, -0.36)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "improved disability immediately after the intervention (SMD, 0.66; 95% CI: 0.19, 1.12)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "beyond the intervention period (MD, -1.66; 95% CI: -3.02, -0.31)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "beyond the intervention period (SMD, 1.03; 95% CI: 0.22, 1.84)",
+      "resultado": "exato"
+    }
+  ]
+}

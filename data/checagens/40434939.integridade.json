@@ -1,0 +1,22 @@
+{
+  "pmid": "40434939",
+  "doi": "10.2519/jospt.2025.13062",
+  "quando": "2026-12-08T18:17:33+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effect of Equalized and Nonequalized Resistance Training Volumes on Pain and Disability in Patients With Patellofemoral Pain: A Systematic Review With Meta-Analyses",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Orthopaedic &amp; Sports Physical Therapy",
+      "editora": "Journal of Orthopaedic & Sports Physical Therapy (JOSPT)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

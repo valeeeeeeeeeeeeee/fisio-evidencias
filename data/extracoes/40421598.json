@@ -1,0 +1,64 @@
+{
+ "pmid": "40421598",
+ "tipo_estudo": "revisao_sistematica",
+ "fonte_texto": "abstract",
+ "triagem": {"incluido": true, "motivo": "Revisão Cochrane de exercício de fortalecimento em tendinopatia patelar (condição ativa), com desfechos de dor e função; só abstract disponível (Europe PMC indisponível)."},
+ "condicao": "tendinopatia_patelar",
+ "populacao": {
+  "descricao": "Atletas com tendinopatia patelar crônica (88% homens, idade média 26 anos)",
+  "n_total": 211, "n_estudos": 7, "idade_media": "26 anos",
+  "trecho": "We included seven trials (211 participants with chronic patellar tendinopathy)"
+ },
+ "grupos": [
+  {"nome": "Exercício de fortalecimento", "tipo": "exercicio", "n": null},
+  {"nome": "Nenhum tratamento", "tipo": "controle", "n": null}
+ ],
+ "exercicios": [
+  {
+   "nome": "Exercício de fortalecimento (strengthening exercise: concêntrico, excêntrico, excêntrico-concêntrico, isométrico)",
+   "descricao": "Categoria agrupada de exercícios de fortalecimento (concêntricos, excêntricos, excêntrico-concêntricos e isométricos) comparada a nenhum tratamento, injeção de glicocorticoide, cirurgia, alongamento e ultrassom pulsado com fricção transversa. Dosagem não informada no abstract.",
+   "grupo": "Exercício de fortalecimento",
+   "fase": null, "series": null, "repeticoes": null, "carga": null,
+   "frequencia_semanal": null, "duracao_semanas": null, "progressao": null,
+   "supervisionado": null,
+   "trechos": ["Strengthening exercises include concentric, eccentric, eccentric-concentric, and isometric exercises designed to enhance the strength and power of muscles."],
+   "especificidade": {"nivel": "generico", "trecho": null},
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Dor vs nenhum tratamento: DM 34.94 pontos (0-100), IC95% 20.94 a 48.94, sem incluir o nulo e acima do MCID de 20; porém evidência de certeza muito baixa, 1 estudo (39 participantes). Função: sem diferença significativa.",
+    "desfechos_base": [0]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Dor (escala 0-100, 0 = sem dor)", "dominio": "dor", "primario": null,
+   "momento": "fim do tratamento", "grupo": "Exercício de fortalecimento",
+   "comparacao": "Exercício de fortalecimento vs nenhum tratamento",
+   "resultado": "MD 34.94 pontos melhor, IC95% 20.94 a 48.94; 1 estudo, 39 participantes; certeza muito baixa",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 34.94, "ic95_inferior": 20.94, "ic95_superior": 48.94,
+   "p_valor": null, "p_operador": null,
+   "basal_grupo": null, "final_grupo": null, "melhora_intragrupo": null,
+   "mcid_referencia": 20, "mcid_fonte": "config/criterios.yaml (EVA dor 0-100 mm)",
+   "atinge_mcid": true, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Mean pain with no treatment was 62.00 points on a 0 to 100 scale (0 = no pain) compared to 27.06 points with exercise (mean difference (MD) 34.94 points better, 95% confidence interval (CI) 20.94 better to 48.94 better; 1 study, 39 participants; very low-certainty evidence"
+  },
+  {
+   "instrumento": "Função (escala 0-100, 100 = melhor)", "dominio": "funcao", "primario": null,
+   "momento": "fim do tratamento", "grupo": "Exercício de fortalecimento",
+   "comparacao": "Exercício de fortalecimento vs nenhum tratamento",
+   "resultado": "MD 7.04 pontos melhor, IC95% -6.94 a 21.02; 2 estudos, 95 participantes; baixa certeza",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 7.04, "ic95_inferior": -6.94, "ic95_superior": 21.02,
+   "p_valor": null, "p_operador": null,
+   "basal_grupo": null, "final_grupo": null, "melhora_intragrupo": null,
+   "mcid_referencia": null, "mcid_fonte": null,
+   "atinge_mcid": null, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Mean function with no treatment was 65.00 points on a 0 to 100 scale (100 = best function) compared to 72.04 points with exercise (MD 7.04 points better, 95% CI 6.94 points worse to 21.02 points better; 2 studies, 95 participants; low-certainty evidence"
+  }
+ ],
+ "eventos_adversos": {"descricao": "Nenhum ensaio mediu eventos adversos.", "trecho": "No trials measured adverse events."},
+ "financiamento_conflitos": {"descricao": "Não informado no abstract.", "trecho": null},
+ "observacoes": "Extração só do abstract (Europe PMC retornou erro 500). Dosagem não disponível; todos os ensaios incluíram atletas. Classificação 'recomendado' pelo critério numérico, mas com certeza muito baixa (GRADE) e uma única comparação com 1 estudo; verificador deve olhar."
+}

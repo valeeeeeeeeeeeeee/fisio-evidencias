@@ -1,0 +1,22 @@
+{
+  "pmid": "38531745",
+  "doi": "10.1016/j.asjsur.2024.03.091",
+  "quando": "2026-12-08T18:15:22+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Long-term effects of exercise therapy versus arthroscopic partial meniscectomy for degenerative meniscal tear: A meta-analysis of randomized controlled trials",
+      "similaridade_titulo": 1.0,
+      "revista": "Asian Journal of Surgery",
+      "editora": "Elsevier BV"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

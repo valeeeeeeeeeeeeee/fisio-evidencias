@@ -1,0 +1,22 @@
+{
+  "pmid": "37542832",
+  "doi": "10.1016/j.ptsp.2023.07.006",
+  "quando": "2026-12-08T18:13:46+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Dose-response effect of lower limb resistance training volume on pain and function of women with patellofemoral pain: A systematic review and meta-regression",
+      "similaridade_titulo": 1.0,
+      "revista": "Physical Therapy in Sport",
+      "editora": "Elsevier BV"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

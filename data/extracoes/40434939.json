@@ -1,0 +1,38 @@
+{
+ "pmid":"40434939","tipo_estudo":"meta_analise","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"MA de ECRs de treinamento resistido (maior vs menor volume) em dor patelofemoral, com desfechos de dor e função; confirmado só pelo abstract"},
+ "condicao":"patelofemoral",
+ "populacao":{"descricao":"Indivíduos com dor patelofemoral (PFP) em 37 ECRs","n_total":1853,"n_estudos":37,"idade_media":null,"trecho":"Thirty-seven randomized controlled trials (1853 participants) were included."},
+ "grupos":[
+  {"nome":"Maior volume de treinamento resistido","tipo":"exercicio","n":null},
+  {"nome":"Menor volume de treinamento resistido","tipo":"exercicio","n":null},
+  {"nome":"Volume equalizado (experimental vs controle)","tipo":"exercicio","n":null}
+ ],
+ "exercicios":[
+  {"nome":"Treinamento resistido de maior volume (higher volume resistance training)",
+   "descricao":"Exercício resistido de qualquer tipo com maior volume total de treino, comparado a menor volume, em PFP. Sem detalhes de exercícios individuais no abstract.",
+   "grupo":"Maior volume de treinamento resistido","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":null,"progressao":null,"supervisionado":null,
+   "trechos":["Randomized controlled trials that assessed the effects of any resistance exercise in individuals with PFP were included."],
+   "especificidade":{"nivel":"generico","trecho":null},
+   "classificacao_satisfacao":{"nivel":"recomendado","justificativa":"Efeito agrupado significativo a favor do maior volume em dor (SMD -0,88; IC95% -1,39 a -0,36) e função (SMD 0,66; IC95% 0,19 a 1,12), ambos >= SMD 0,5. Certeza de evidência muito baixa.","desfechos_base":[0,1]}},
+  {"nome":"Treinamento resistido com volume equalizado (equalized volume resistance training)",
+   "descricao":"Exercício resistido experimental vs controle com volume total equalizado; sem diferença entre grupos.",
+   "grupo":"Volume equalizado (experimental vs controle)","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":null,"progressao":null,"supervisionado":null,
+   "trechos":["When the training volume was equalized, there were no differences between the groups."],
+   "especificidade":{"nivel":"generico","trecho":null},
+   "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"Sem diferença entre grupos com volume equalizado e sem dados numéricos no abstract.","desfechos_base":[]}}
+ ],
+ "desfechos":[
+  {"instrumento":"Intensidade da dor (pain intensity)","dominio":"dor","primario":null,"momento":"imediatamente após a intervenção","grupo":"Maior volume de treinamento resistido","comparacao":"maior vs menor volume","resultado":"SMD, -0.88; 95% CI: -1.39, -0.36","significativo_entre_grupos":true,"diferenca_entre_grupos":-0.88,"ic95_inferior":-1.39,"ic95_superior":-0.36,"p_valor":null,"p_operador":null,"melhora_intragrupo":null,"mcid_referencia":0.5,"mcid_fonte":"Regra provisória do projeto para SMD (config/criterios.yaml)","atinge_mcid":true,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"The higher training volume group had improved pain intensity immediately after the intervention (SMD, -0.88; 95% CI: -1.39, -0.36)"},
+  {"instrumento":"Incapacidade (disability)","dominio":"funcao","primario":null,"momento":"imediatamente após a intervenção","grupo":"Maior volume de treinamento resistido","comparacao":"maior vs menor volume","resultado":"SMD, 0.66; 95% CI: 0.19, 1.12","significativo_entre_grupos":true,"diferenca_entre_grupos":0.66,"ic95_inferior":0.19,"ic95_superior":1.12,"p_valor":null,"p_operador":null,"melhora_intragrupo":null,"mcid_referencia":0.5,"mcid_fonte":"Regra provisória do projeto para SMD (config/criterios.yaml)","atinge_mcid":true,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"improved disability immediately after the intervention (SMD, 0.66; 95% CI: 0.19, 1.12)"},
+  {"instrumento":"Intensidade da dor (pain intensity)","dominio":"dor","primario":null,"momento":"após o período de intervenção (beyond the intervention period)","grupo":"Maior volume de treinamento resistido","comparacao":"maior vs menor volume","resultado":"MD, -1.66; 95% CI: -3.02, -0.31","significativo_entre_grupos":true,"diferenca_entre_grupos":-1.66,"ic95_inferior":-3.02,"ic95_superior":-0.31,"p_valor":null,"p_operador":null,"melhora_intragrupo":null,"mcid_referencia":null,"mcid_fonte":"escala não informada no abstract","atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"beyond the intervention period (MD, -1.66; 95% CI: -3.02, -0.31)"},
+  {"instrumento":"Incapacidade (disability)","dominio":"funcao","primario":null,"momento":"após o período de intervenção (beyond the intervention period)","grupo":"Maior volume de treinamento resistido","comparacao":"maior vs menor volume","resultado":"SMD, 1.03; 95% CI: 0.22, 1.84","significativo_entre_grupos":true,"diferenca_entre_grupos":1.03,"ic95_inferior":0.22,"ic95_superior":1.84,"p_valor":null,"p_operador":null,"melhora_intragrupo":null,"mcid_referencia":0.5,"mcid_fonte":"Regra provisória do projeto para SMD (config/criterios.yaml)","atinge_mcid":true,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"beyond the intervention period (SMD, 1.03; 95% CI: 0.22, 1.84)"}
+ ],
+ "eventos_adversos":{"descricao":"não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Extração só do abstract; dosagem dos exercícios não informada. Certeza GRADE muito baixa. Desfecho de dor pós-intervenção em MD sem escala informada (MCID nulo). Os desfechos 0 e 1 sustentam o nível recomendado."
+}

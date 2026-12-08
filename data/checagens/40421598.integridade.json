@@ -1,0 +1,22 @@
+{
+  "pmid": "40421598",
+  "doi": "10.1002/14651858.CD013078.pub2",
+  "quando": "2026-12-08T18:16:27+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Exercise for patellar tendinopathy",
+      "similaridade_titulo": 1.0,
+      "revista": "Cochrane Database of Systematic Reviews",
+      "editora": "Wiley"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

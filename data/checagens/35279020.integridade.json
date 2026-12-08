@@ -1,0 +1,27 @@
+{
+  "pmid": "35279020",
+  "doi": "10.1123/jsr.2021-0204",
+  "quando": "2026-12-08T15:40:13+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effectiveness of Unilateral Training of the Uninjured Limb on Muscle Strength and Knee Function of Patients With Anterior Cruciate Ligament Reconstruction: A Systematic Review and Meta-Analysis of Cross-Education",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Sport Rehabilitation",
+      "editora": "Human Kinetics"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42020199950"
+      }
+    ],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

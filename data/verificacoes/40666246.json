@@ -1,0 +1,122 @@
+{
+ "pmid": "40666246",
+ "veredito": "reprovado",
+ "motivos": [
+  "AMSTAR 2 criticamente baixa (falhas críticas nos itens 4, 7 e 13): reprovação por qualidade, não por extração",
+  "Extração refeita conferida: dosagens do PTLE (estágios 1 e 2), do excêntrico (24 semanas) e do isométrico (Rio 2016: 5 x 45 s, 60°, 80% CVM, 4 semanas) batem com o texto; sem erros de extração relevantes",
+  "Ressalvas adicionais: revista fora do MEDLINE; erros menores (n do grupo isométrico é o n total do ensaio)"
+ ],
+ "qualidade": {
+  "instrumento": "AMSTAR2",
+  "nota": null,
+  "classificacao": "criticamente_baixa",
+  "itens": [
+   {
+    "item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO",
+    "atende": "sim",
+    "justificativa": "Critérios definidos por PICO (população, intervenção, comparação, desfechos).",
+    "trecho": "The eligibility criteria for this systematic review were defined using the PICO (Population, Intervention, Comparison, Outcome) framework (17)."
+   },
+   {
+    "item": "2. Protocolo registrado antes da revisão (crítico)",
+    "atende": "parcial",
+    "justificativa": "Registro PROSPERO CRD42022360057 existe, mas a data do registro em relação ao início não é informada e há desvios não justificados (janela de busca 2010 no resumo vs 1990 nos Métodos; bases diferentes no resumo e nos Métodos).",
+    "trecho": "This study was registered with PROSPERO (number CRD42022360057)."
+   },
+   {
+    "item": "3. Justificativa dos desenhos de estudo incluídos",
+    "atende": "nao",
+    "justificativa": "Inclui ECR e cross-over sem justificar; ainda incluiu um ensaio clínico controlado não randomizado (Dimitrios 2012) contra o próprio critério.",
+    "trecho": null
+   },
+   {
+    "item": "4. Busca abrangente (crítico)",
+    "atende": "nao",
+    "justificativa": "Os Métodos listam 8 bases, mas o resumo cita 4 (incluindo Google Scholar); só inglês e só texto completo; os próprios autores admitem ter usado um número limitado de publicações gratuitas.",
+    "trecho": "this review relied on a limited number of free online publications rather than comprehensive access to all pertinent literature"
+   },
+   {
+    "item": "5. Seleção de estudos em duplicata",
+    "atende": "sim",
+    "justificativa": "Dois revisores independentes.",
+    "trecho": "Two independent reviewers (D.M. and A.S.) screened the titles and abstracts"
+   },
+   {
+    "item": "6. Extração de dados em duplicata",
+    "atende": "sim",
+    "justificativa": "Dois revisores independentes.",
+    "trecho": "Two independent reviewers (F.S. and D.M.) extracted relevant data from the included studies."
+   },
+   {
+    "item": "7. Lista justificada de estudos excluídos (crítico)",
+    "atende": "nao",
+    "justificativa": "Só contagem por motivo; nenhuma lista dos 35 excluídos.",
+    "trecho": "The reasons for exclusion were as follows: 15 articles were reviews"
+   },
+   {
+    "item": "8. Descrição adequada dos estudos incluídos",
+    "atende": "parcial",
+    "justificativa": "Tabela 1 descreve população, intervenção e desfechos, mas com inconsistências (Breda 2021 e 2022 são o mesmo ensaio de 76 participantes, tratados como estudos separados; resultados de Breda descritos de forma contraditória no texto).",
+    "trecho": null
+   },
+   {
+    "item": "9. Avaliação adequada do risco de viés (crítico)",
+    "atende": "parcial",
+    "justificativa": "PEDro e McMaster aplicados, mas com pontuações pouco críveis (cross-over de sessão única e ensaio não randomizado com 'random allocation: yes'; cegamento de participantes 'yes' em todos os ensaios de exercício).",
+    "trecho": null
+   },
+   {
+    "item": "10. Fontes de financiamento dos estudos incluídos",
+    "atende": "nao_informado",
+    "justificativa": "Não relatado.",
+    "trecho": null
+   },
+   {
+    "item": "13. Risco de viés considerado na interpretação (crítico)",
+    "atende": "nao",
+    "justificativa": "Conclui que todos os estudos são de alta qualidade e que os resultados 'can be reliably used to guide clinical practice', sem discutir os vieses dos cross-over de sessão única, do ensaio não randomizado nem a dupla contagem do ensaio de Breda.",
+    "trecho": "The findings suggest that the results from isometric exercises and dry needling can be reliably used to guide clinical practice."
+   },
+   {
+    "item": "14. Heterogeneidade explicada",
+    "atende": "parcial",
+    "justificativa": "Cita heterogeneidade como motivo para não fazer meta-análise, sem explorá-la.",
+    "trecho": null
+   },
+   {
+    "item": "16. Conflitos de interesse dos autores da revisão",
+    "atende": "sim",
+    "justificativa": "Declarado ausência de conflitos e de financiamento.",
+    "trecho": "Funding: The author(s) declare that no financial support was received for the research and/or publication of this article."
+   }
+  ]
+ },
+ "certeza": "muito_baixa",
+ "integridade": {
+  "resultado_script": "ressalvas",
+  "bloqueios": [],
+  "ressalvas": [
+   "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+  ]
+ },
+ "fidelidade": {
+  "citacoes_aprovadas": true,
+  "nao_encontrados": 0,
+  "erros_de_extracao": [],
+  "erros_menores": [
+   "Grupo Isométrico com n = 20: é o N total do ensaio Rio 2016 ('N: 20 (18 M, 2F)'), que inclui o grupo isotônico; o n do braço isométrico não é dado na revisão. O n do grupo não vai para a planilha.",
+   "Exercício 1 (excêntrico): o desfecho-base (Breda, 18 pontos VISA-P em 24 semanas) não traz p nem IC intragrupo; a significância intragrupo exigida para 'promissor' vem de Dimitrios 2012 (grupo excêntrico +31 pontos, IC 26,8-36,1, em 24 semanas, mesma dosagem 3 x 15 em prancha declinada de 25°), que não está em desfechos_base. O nível não muda.",
+   "Exercício 1 (excêntrico): no ensaio de Breda 2021 o grupo EET incluía também exercícios específicos do esporte ('Eccentric exe group 3 sets × 15 reps single leg squat and sport specific exe'); a descrição não menciona. Não muda dosagem nem nível."
+  ],
+  "omissoes_revisadas": [
+   {
+    "exercicio": 0,
+    "campo": "frequencia_semanal",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Os três trechos sinalizados são: 'twice daily, 7 days a week (11)' (excêntrico, ref. 11); 'at least three times per week' (critério de elegibilidade: prática de vôlei/basquete); 'often done daily or several times per week' (descrição genérica dos Métodos, ref. 6, não um ensaio incluído). Nenhum dá a frequência do ensaio Rio 2016, de onde vêm dosagem e desfecho. null está correto."
+   }
+  ]
+ },
+ "concorda_classificacao": true,
+ "observacoes": "Segunda verificação, após refação da extração. Conferido no texto: isométrico = Rio 2016 (Tabela 1: 'Leg extension machine: 5 sets × 45-s at 60° Knee Flex at 80% MVIC'; '4-week trial'); frequência não informada para esse ensaio (null correto). Excêntrico: 3 x 15 em prancha declinada de 25° (Métodos com ref. 11, Tabela 1 de Breda 2021 e Dimitrios 2012), 2x/dia 7 dias (ref. 11), 24 semanas ('EET for 24 weeks'). PTLE: estágio 1 diário, 5 x 45 s a 60° e 70% CVM; estágio 2 isométrico em dias alternados + isotônico 4 x 15 entre 10° e 60°, progressivo; 24 semanas. Desfechos: VISA-P 28 vs 18, diferença 9 (IC95% 1-16; p = 0,023) a favor do PTLE em 24 semanas (direção correta); NRS 1,8 ± 0,39 vs 0,9 ± 0,25 no Rio 2016, com momento corretamente marcado como não explicitado. Níveis: concordo (isométrico nao_atende; excêntrico promissor, apoiado por Dimitrios 2012; PTLE promissor, superioridade entre grupos abaixo do MCID 13 com melhora intragrupo de 28 e p < 0,001). Especificidade: concordo com os três. Qualidade inalterada: revisão sem meta-análise (itens 11, 12 e 15 não se aplicam); AMSTAR 2 criticamente baixa por falhas críticas em 4 (só inglês e só texto completo sem justificativa; autores admitem 'a limited number of free online publications'), 7 (sem lista de excluídos) e 13 (conclui que os resultados 'can be reliably used to guide clinical practice' sem discutir vieses); 2 e 9 parciais. Certeza muito baixa: rebaixada por risco de viés (AMSTAR 2 criticamente baixa), imprecisão (ensaios pequenos; IC 1-16 da diferença do PTLE cruza o MCID) e evidência indireta (só atletas; desfechos de sessão única nos isométricos). Reprovação só por qualidade: integridade sem bloqueio, citações 18/18 e nenhum erro de extração relevante. Observação para o usuário: a definição de 'promissor' em config/criterios.yaml diz 'sem superioridade demonstrada entre grupos' e não prevê explicitamente superioridade significativa abaixo do MCID (caso do PTLE); vale explicitar."
+}

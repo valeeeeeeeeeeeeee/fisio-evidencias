@@ -1,0 +1,26 @@
+{
+  "pmid": "34406084",
+  "quando": "2026-12-08T15:25:29+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Data from a total of 271 patients were analyzed across 11 included studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "It should be noted that there were no major adverse complications related to BFR encountered in any of the included studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declared that they have no conflicts of interest in the authorship and publication of this contribution.",
+      "resultado": "exato"
+    }
+  ]
+}

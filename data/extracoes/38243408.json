@@ -1,0 +1,36 @@
+{
+ "pmid":"38243408","tipo_estudo":"meta_analise","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"Meta-análise em rede de ECRs em lesão meniscal degenerativa; fisioterapia por exercício vs ou combinada com meniscectomia parcial; dor e força."},
+ "condicao":"menisco",
+ "populacao":{"descricao":"Pessoas com patologia meniscal degenerativa não traumática; 10 ECRs","n_total":1411,"n_estudos":10,"idade_media":null,
+  "trecho":"From 2103 studies, 10 randomized clinical trials comprising 1411 individuals were included."},
+ "grupos":[
+  {"nome":"Intervenções de fisioterapia","tipo":"exercicio","n":null},
+  {"nome":"Meniscectomia parcial artroscópica (APM)","tipo":"controle","n":null},
+  {"nome":"APM + fisioterapia","tipo":"exercicio","n":null}],
+ "exercicios":[
+  {"nome":"Intervenções de fisioterapia baseadas em exercício (physical therapist interventions based on exercise programs)",
+   "descricao":"Programas de exercício conduzidos por fisioterapeuta, sem detalhamento no abstract, comparados à meniscectomia parcial artroscópica.",
+   "grupo":"Intervenções de fisioterapia","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":null,"progressao":null,"supervisionado":null,
+   "trechos":["Physical therapist interventions based on exercise programs demonstrate superior short-term outcomes in pain reduction and knee extensor strength compared to surgical treatment."],
+   "especificidade":{"nivel":"generico","trecho":null},
+   "classificacao_satisfacao":{"nivel":"recomendado","justificativa":"Dor em repouso aos 3 meses: SMD 0,73 (IC95% 0,20 a 1,26) a favor da fisioterapia vs APM, significativo e acima de SMD 0,5. Efeito some após 3 meses.","desfechos_base":[0]}},
+  {"nome":"Meniscectomia parcial + intervenções de fisioterapia (APM plus physical therapist interventions)",
+   "descricao":"Fisioterapia por exercício associada à meniscectomia parcial, comparada à meniscectomia isolada; sem detalhamento no abstract.",
+   "grupo":"APM + fisioterapia","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":null,"progressao":null,"supervisionado":null,
+   "trechos":["In cases where surgery is deemed necessary, including postsurgical, physical therapist interventions are highly recommended to enhance muscle strength and alleviate pain."],
+   "especificidade":{"nivel":"generico","trecho":null},
+   "classificacao_satisfacao":{"nivel":"recomendado","justificativa":"Dor em repouso aos 3 meses: SMD 0,59 (IC95% 0,15 a 1,03) a favor de APM + fisioterapia vs APM, significativo e acima de SMD 0,5. Sem diferença após 3 meses.","desfechos_base":[1]}}],
+ "desfechos":[
+  {"instrumento":"Dor em repouso (SMD)","dominio":"dor","primario":null,"momento":"3 meses","grupo":"Intervenções de fisioterapia","comparacao":"APM vs fisioterapia (positivo favorece fisioterapia)",
+   "resultado":"APM vs physical therapist interventions: 0.73 [95% CI = 0.20 to 1.26]","significativo_entre_grupos":true,"diferenca_entre_grupos":0.73,"ic95_inferior":0.20,"ic95_superior":1.26,"p_valor":null,"p_operador":null,"melhora_intragrupo":null,
+   "mcid_referencia":0.5,"mcid_fonte":"Regra provisória do projeto para SMD (config/criterios.yaml)","atinge_mcid":true,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"greater reductions in pain at rest (APM vs physical therapist interventions: 0.73 [95% CI = 0.20 to 1.26]"},
+  {"instrumento":"Dor em repouso (SMD)","dominio":"dor","primario":null,"momento":"3 meses","grupo":"APM + fisioterapia","comparacao":"APM vs APM + fisioterapia (positivo favorece APM + fisioterapia)",
+   "resultado":"APM vs APM plus physical therapist interventions: 0.59 [95% CI = 0.15 to 1.03]","significativo_entre_grupos":true,"diferenca_entre_grupos":0.59,"ic95_inferior":0.15,"ic95_superior":1.03,"p_valor":null,"p_operador":null,"melhora_intragrupo":null,
+   "mcid_referencia":0.5,"mcid_fonte":"Regra provisória do projeto para SMD (config/criterios.yaml)","atinge_mcid":true,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"APM vs APM plus physical therapist interventions: 0.59 [95% CI = 0.15 to 1.03]"}],
+ "eventos_adversos":{"descricao":"Não relatado em números; o abstract cita apenas menor risco de efeitos colaterais com o tratamento conservador.","trecho":"It offers comparable or superior short-term pain reduction and strength improvements, with a lower risk of side effects."},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Só abstract. Dosagem não informada. Qualidade: PEDro, 90% dos ECRs boa qualidade (sem AMSTAR 2 no abstract). Dor em repouso e força favorecem fisioterapia só aos 3 meses; sem diferença depois."
+}

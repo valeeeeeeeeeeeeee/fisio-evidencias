@@ -1,0 +1,41 @@
+{
+  "pmid": "39326908",
+  "veredito": "reprovado",
+  "motivos": [
+    "ECR com PEDro 3/10 (< 4): só o abstract está disponível e os itens de alocação sigilosa, grupos semelhantes no início, cegamento, seguimento > 85% e intenção de tratar não são relatados, o que conta como não atendido",
+    "Extração baseada só no abstract (sem texto completo aberto): sem dosagem do programa de exercícios nem valores numéricos de dor/função"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 3,
+    "classificacao": "ruim",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade especificados", "atende": "parcial", "justificativa": "Abstract cita lesão meniscal degenerativa com nenhuma ou mínima OA radiográfica, sem lista de critérios. Não pontua.", "trecho": "Randomised controlled trial including 140 participants, with a degenerative meniscal tear and no or minimal radiographic OA changes."},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Randomização 1:1 relatada.", "trecho": "Participants were randomised to either APM or 12 weeks of exercise therapy (1:1 ratio)."},
+      {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "4. Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Abstract não apresenta dados basais por grupo.", "trecho": null},
+      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Não relatado (e improvável em APM vs exercício).", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Abstract não menciona cegamento da leitura radiográfica nem dos avaliadores.", "trecho": null},
+      {"item": "8. Desfecho-chave em > 85% dos alocados", "atende": "nao_informado", "justificativa": "Abstract não informa quantos dos 140 foram avaliados aos 10 anos.", "trecho": null},
+      {"item": "9. Intenção de tratar", "atende": "nao_informado", "justificativa": "Tipo de análise não relatado; crossover para APM não informado.", "trecho": null},
+      {"item": "10. Comparação estatística entre grupos", "atende": "sim", "justificativa": "Diferença média ajustada entre grupos no desfecho primário.", "trecho": "The adjusted mean difference in change in the OARSI sum score was 0.39 (95% CI -0.19 to 0.97), with more progression in the APM group."},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Estimativa pontual com IC95% no desfecho primário.", "trecho": "The adjusted mean difference in change in the OARSI sum score was 0.39 (95% CI -0.19 to 0.97), with more progression in the APM group."}
+    ]
+  },
+  "certeza": "baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Texto-fonte é só o abstract (BJSM, BMJ, MEDLINE; integridade ok; NCT01002794 enviado em 2009-10-25 antes do início em 2009-11, registro prospectivo). Dosagem: só a duração de 12 semanas está no abstract e foi extraída corretamente para o braço de exercício; demais campos null, coerente. Desfecho de PROs: trecho e direção conferem (sem diferença clinicamente relevante entre grupos aos 10 anos; melhora em ambos), comparação APM vs exercício. Desfecho primário (progressão OARSI, estrutural) não extraído, adequado por não ser dor/função. Classificação nao_atende mantida: sem valores numéricos de dor/função nem MCID; especificidade 'generico' correta (componentes do programa não descritos). Certeza: alta -> rebaixada por risco de viés (PEDro <= 5) e base só no abstract = baixa (n=140 não rebaixa por imprecisão; sem IC dos PROs para julgar). Reprovação apenas por qualidade (PEDro 3 decorrente de itens não relatados no abstract), não por integridade, citações ou extração. Vale tentar reobter o texto completo (BJSM): com ele, vários itens do PEDro poderiam ser avaliados e a nota provavelmente subiria."
+}

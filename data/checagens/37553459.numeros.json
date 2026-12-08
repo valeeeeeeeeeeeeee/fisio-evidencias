@@ -1,0 +1,73 @@
+{
+  "pmid": "37553459",
+  "quando": "2026-12-08T18:13:55+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "d in another RCT slow resistance exercise of moderate load (55% of one repetition maximum) was no less effective than that of heavy load (90% of one",
+        "ion maximum) was no less effective than that of heavy load (90% of one repetition maximum) [24, 50]. There was adequate evidence (moderate strength)"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "here [47, 97, 98]. Topical GTN was used as one patch (5 mg) daily for 12 weeks in the included RCT [71]. Heavy slow resistanc"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "t Assessment; VISA). Follow-up was defined as short-term (≤ 12 weeks), mid-term (> 12 weeks to < 12 months) and long-term (≥ 12",
+        "llow-up was defined as short-term (≤ 12 weeks), mid-term (> 12 weeks to < 12 months) and long-term (≥ 12 months). The risk of bi",
+        "s were divided into three distinct intervals, short-term (≤ 12 weeks), mid-term (> 12 weeks to < 12 months) and long-term (≥ 12"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "d in another RCT slow resistance exercise of moderate load (55% of one repetition maximum) was no less effective than that of heavy load (90% of one",
+        "ion maximum) was no less effective than that of heavy load (90% of one repetition maximum) [24, 50]. There was adequate evidence (moderate strength)"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "here [47, 97, 98]. Topical GTN was used as one patch (5 mg) daily for 12 weeks in the included RCT [71]. Heavy slow resistanc"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "t Assessment; VISA). Follow-up was defined as short-term (≤ 12 weeks), mid-term (> 12 weeks to < 12 months) and long-term (≥ 12",
+        "llow-up was defined as short-term (≤ 12 weeks), mid-term (> 12 weeks to < 12 months) and long-term (≥ 12 months). The risk of bi",
+        "s were divided into three distinct intervals, short-term (≤ 12 weeks), mid-term (> 12 weeks to < 12 months) and long-term (≥ 12"
+      ]
+    },
+    {
+      "exercicio": 2,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "here [47, 97, 98]. Topical GTN was used as one patch (5 mg) daily for 12 weeks in the included RCT [71]. Heavy slow resistanc"
+      ]
+    },
+    {
+      "exercicio": 2,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "t Assessment; VISA). Follow-up was defined as short-term (≤ 12 weeks), mid-term (> 12 weeks to < 12 months) and long-term (≥ 12",
+        "llow-up was defined as short-term (≤ 12 weeks), mid-term (> 12 weeks to < 12 months) and long-term (≥ 12 months). The risk of bi",
+        "s were divided into three distinct intervals, short-term (≤ 12 weeks), mid-term (> 12 weeks to < 12 months) and long-term (≥ 12"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "pmid": "39636953",
+  "quando": "2026-12-08T18:16:10+00:00",
+  "total": 14,
+  "exatos": 14,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Twelve studies involving 753 patients with KOA were included in this work.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The treatment groups included patients groups that received IMMS, IKMS and ITMS.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "The treatment duration was 3–8 weeks, and the interventions included IMMS, IKMS, ITMS and standard KOA treatments.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "The treatment groups included patients groups that received IMMS, IKMS and ITMS.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "The treatment duration was 3–8 weeks, and the interventions included IMMS, IKMS, ITMS and standard KOA treatments.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "The treatment groups included patients groups that received IMMS, IKMS and ITMS.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "The treatment duration was 3–8 weeks, and the interventions included IMMS, IKMS, ITMS and standard KOA treatments.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Compared with the CG, statistically significant differences were observed among IMMS (MD = -0.74, 95% CI: -1.37 to -0.11), IKMS (MD = -1.33, 95% CI: -1.83 to -0.83) and ITMS (MD = -1.31, 95% CI: -1.90 to -0.71).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "Compared with the CG, statistically significant differences were observed among IMMS (MD = -0.74, 95% CI: -1.37 to -0.11), IKMS (MD = -1.33, 95% CI: -1.83 to -0.83) and ITMS (MD = -1.31, 95% CI: -1.90 to -0.71).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "Compared with the CG, statistically significant differences were observed among IMMS (MD = -0.74, 95% CI: -1.37 to -0.11), IKMS (MD = -1.33, 95% CI: -1.83 to -0.83) and ITMS (MD = -1.31, 95% CI: -1.90 to -0.71).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "Compared with the CG, IMMS (MD = -10.81, 95% CI: -16.82 to -4.80), IKMS (MD = -12.24, 95% CI: -17.29 to -7.19) and ITMS (MD = -9.00, 95% CI: -15.55 to -2.45) exhibited statistically significant differences.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "Compared with the CG, IMMS (MD = -10.81, 95% CI: -16.82 to -4.80), IKMS (MD = -12.24, 95% CI: -17.29 to -7.19) and ITMS (MD = -9.00, 95% CI: -15.55 to -2.45) exhibited statistically significant differences.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[5].trecho",
+      "trecho": "Compared with the CG, IMMS (MD = -10.81, 95% CI: -16.82 to -4.80), IKMS (MD = -12.24, 95% CI: -17.29 to -7.19) and ITMS (MD = -9.00, 95% CI: -15.55 to -2.45) exhibited statistically significant differences.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

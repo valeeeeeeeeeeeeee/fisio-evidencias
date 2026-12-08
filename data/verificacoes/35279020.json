@@ -1,0 +1,29 @@
+{
+"pmid":"35279020",
+"veredito":"reprovado",
+"motivos":["AMSTAR 2 criticamente baixa: avaliação só pelo abstract, com 5 domínios críticos não relatados (7, 9, 11, 13, 15)","Extração baseada só no abstract (sem texto completo)"],
+"qualidade":{"instrumento":"AMSTAR2","nota":null,"classificacao":"criticamente_baixa","itens":[
+{"item":"1. Questão de pesquisa com componentes PICO","atende":"sim","justificativa":"População (pós-reconstrução do LCA), intervenção (treino unilateral do membro não lesado), desfechos (força e função) definidos.","trecho":"To determine the effectiveness of unilateral training of the uninjured limb on muscle strength and knee function in patients with ACL reconstruction."},
+{"item":"2. Protocolo registrado antes da revisão","atende":"parcial","justificativa":"Registro PROSPERO citado; não é possível confirmar pelo abstract que foi anterior à condução nem desvios do protocolo.","trecho":"International Prospective Register of Systematic Reviews registration number: CRD42020199950."},
+{"item":"3. Justificativa dos desenhos de estudo incluídos","atende":"nao_informado","justificativa":"Inclui só ECRs, sem justificativa no abstract.","trecho":null},
+{"item":"4. Busca abrangente","atende":"parcial","justificativa":"Nove bases até março de 2021; busca em listas de referências, registros de ensaios e literatura cinzenta não relatada.","trecho":"An electronic search was performed in the MEDLINE, LILACS, CENTRAL, Embase, Scopus, Web of Science, CINAHL, SPORTDiscus, and PEDro databases from inception until March 2021."},
+{"item":"5. Seleção de estudos em duplicata","atende":"nao_informado","justificativa":"Não relatado no abstract.","trecho":null},
+{"item":"6. Extração de dados em duplicata","atende":"nao_informado","justificativa":"Não relatado no abstract.","trecho":null},
+{"item":"7. Lista justificada de estudos excluídos","atende":"nao_informado","justificativa":"Não relatado no abstract (falha crítica).","trecho":null},
+{"item":"8. Descrição adequada dos estudos incluídos","atende":"nao_informado","justificativa":"Abstract não descreve populações, intervenções nem dosagem dos estudos incluídos.","trecho":null},
+{"item":"9. Avaliação adequada do risco de viés","atende":"nao_informado","justificativa":"Abstract cita GRADE, mas não a ferramenta de risco de viés dos ECRs (falha crítica).","trecho":null},
+{"item":"10. Fontes de financiamento dos estudos incluídos","atende":"nao_informado","justificativa":"Não relatado no abstract.","trecho":null},
+{"item":"11. Métodos de meta-análise adequados","atende":"nao_informado","justificativa":"Relata SMD, IC95% e I2, mas não o modelo nem o método de combinação (falha crítica).","trecho":null},
+{"item":"12. Impacto do risco de viés no resultado da meta-análise","atende":"nao_informado","justificativa":"Não relatado no abstract.","trecho":null},
+{"item":"13. Risco de viés considerado na interpretação","atende":"nao_informado","justificativa":"Conclusão cita qualidade moderada a alta pelo GRADE, mas não discute o risco de viés dos estudos (falha crítica).","trecho":null},
+{"item":"14. Explicação da heterogeneidade","atende":"nao_informado","justificativa":"I2 = 6% relatado para força; heterogeneidade dos desfechos de função não discutida.","trecho":null},
+{"item":"15. Viés de publicação investigado","atende":"nao_informado","justificativa":"Não relatado no abstract (falha crítica); com 5 estudos, teste formal seria limitado.","trecho":null},
+{"item":"16. Conflitos de interesse da revisão","atende":"nao_informado","justificativa":"Não relatado no abstract.","trecho":null}
+]},
+"certeza":"muito_baixa",
+"integridade":{"resultado_script":"ok","bloqueios":[],"ressalvas":["Extração baseada só no abstract: registro, financiamento e conflitos não puderam ser conferidos no texto completo"]},
+"fidelidade":{"citacoes_aprovadas":true,"nao_encontrados":0,"erros_de_extracao":[],"erros_menores":[],
+"omissoes_revisadas":[{"exercicio":0,"campo":"duracao_semanas","conclusao":"nao_e_dosagem","justificativa":"'8 to 12 weeks' e '8, 24, and 26 weeks' são momentos de avaliação dos desfechos, não a duração do programa de treino; o abstract não informa a duração da intervenção."}]},
+"concorda_classificacao":true,
+"observacoes":"Fidelidade conferida: dosagem toda null corretamente (abstract não descreve o treino); SMD 0,60 (IC95% 0,29 a 0,92; P = .01; I2 = 6%) em 8-12 semanas está correto e favorece o treino unilateral; função: só 1 de 4 estudos com diferença significativa em 8 semanas, sem dado agrupado. Nível nao_atende correto: o único efeito agrupado significativo é em força isométrica do quadríceps, domínio que não está entre dor, função ou satisfação exigidos em criterios.yaml (embora SMD 0,60 >= 0,5). Especificidade 'generico' correta. Certeza muito_baixa: rebaixada por risco de viés (AMSTAR 2 criticamente baixa pela avaliação só do abstract), base só no abstract e evidência indireta (desfecho de força, não de dor/função); a certeza GRADE alta declarada pelos autores não pôde ser conferida. Reprovação só por qualidade; integridade e citações ok, sem erros de extração."
+}

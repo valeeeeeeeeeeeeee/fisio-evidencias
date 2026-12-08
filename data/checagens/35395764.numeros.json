@@ -1,0 +1,25 @@
+{
+  "pmid": "35395764",
+  "quando": "2026-12-08T18:12:48+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "sed on the Lachman test, generalised laxity, and/or a BMI > 30 kg/cm2 were excluded from the studyConducted by physician base",
+        "d on the Lachman test, a generalised laxity, and/or a BMI > 30 kg/cm2 were excluded from the studyConducted by physician base"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "sed on the Lachman test, generalised laxity, and/or a BMI > 30 kg/cm2 were excluded from the studyConducted by physician base",
+        "d on the Lachman test, a generalised laxity, and/or a BMI > 30 kg/cm2 were excluded from the studyConducted by physician base"
+      ]
+    }
+  ]
+}

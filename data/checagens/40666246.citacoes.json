@@ -1,0 +1,101 @@
+{
+  "pmid": "40666246",
+  "quando": "2026-12-08T18:20:30+00:00",
+  "total": 18,
+  "exatos": 18,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Participants included in the studies had to have a clinically or imaging-confirmed diagnosis of patellar tendinopathy",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Isometric group Leg extension machine: 5 sets × 45-s at 60° Knee Flex at 80% MVIC",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "demonstrated significantly greater immediate analgesia throughout the 4-week trial",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "Isometric group Leg extension machine: 5 sets × 45-s at 60° Knee Flex at 80% MVIC",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "The typical protocol involves 3 sets of 15 repetitions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "These exercises are often performed twice daily, 7 days a week (11).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[2]",
+      "trecho": "As tolerance improves, weight is added, such as a backpack with weights.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[3]",
+      "trecho": "Progressive tendon-loading exercise therapy (PTLE) or eccentric exercise therapy (EET) for 24 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "A typical protocol involves standing on a 25° decline board to increase the load on the patellar tendon.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "Progressive tendon-loading exercise therapy (PTLE) or eccentric exercise therapy (EET) for 24 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "Progressive tendon-loading exercise group(1) Isometric static exe(2) Isotonic (dynamic) exe(3) Plyometric exe(4) Sport- specific exe",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[2]",
+      "trecho": "Stage 1: Daily isometric exercises, including leg extensions with 5 repetitions of 45 s at mid-range (60° knee flexion), held at 70% of maximum voluntary contraction.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[3]",
+      "trecho": "Stage 2: The isometric exercises from Stage 1 were performed on alternate days, combined with new isotonic exercises on the second day. The isotonic exercises included leg extensions with 4 sets of 15 repetitions between 10° and 60° of knee flexion, which progressively increased.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].especificidade.trecho",
+      "trecho": "Progressive tendon-loading exercise group(1) Isometric static exe(2) Isotonic (dynamic) exe(3) Plyometric exe(4) Sport- specific exe",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "the improvement in VISA-P score was significantly better for PTLE than for EET after 24 weeks (28 vs. 18 points, adjusted mean between-group difference, 9 (95% CI 1–16); p = 0.023",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "the improvement in VISA-P score was significantly better for PTLE than for EET after 24 weeks (28 vs. 18 points, adjusted mean between-group difference, 9 (95% CI 1–16); p = 0.023",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "more decline in pain seen in isometric group (mean change = 1.8 ± 0.39) than isotonic group (mean change = 0.9 ± 0.25)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Funding: The author(s) declare that no financial support was received for the research and/or publication of this article.",
+      "resultado": "exato"
+    }
+  ]
+}

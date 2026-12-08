@@ -1,0 +1,27 @@
+{
+  "pmid": "35768802",
+  "doi": "10.1186/s12891-022-05557-6",
+  "quando": "2026-12-08T18:14:05+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Hip abductor strengthening in patients diagnosed with knee osteoarthritis – a systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "BMC Musculoskeletal Disorders",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42021256251"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

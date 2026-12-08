@@ -1,0 +1,22 @@
+{
+  "pmid": "34942594",
+  "doi": "10.1123/jsr.2021-0117",
+  "quando": "2026-12-08T15:38:03+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Management of Patellar Tendinopathy Through Monitoring, Load Control, and Therapeutic Exercise: A Systematic Review",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Sport Rehabilitation",
+      "editora": "Human Kinetics"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

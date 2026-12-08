@@ -1,0 +1,51 @@
+{
+  "pmid": "36504326",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "AMSTAR 2 baixa (uma falha crítica: busca restrita ao inglês sem justificativa, sem registros de ensaios nem literatura cinzenta)",
+    "Revista fora do MEDLINE (PubMed-not-MEDLINE), segundo checar_integridade.py",
+    "Efeito em dor não é robusto: trim-and-fill SMD 0,38 (IC -0,28 a 1,03, não significativo); sem outliers SMD 0,40 (< 0,5); autores concluem evidência insuficiente. Nível corrigido para nao_atende",
+    "Dosagem dos programas não disponível (material suplementar); exercício genérico"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "baixa",
+    "itens": [
+      {"item": "1. Questão e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "Q3 define população (PFP), intervenção (exercícios de equilíbrio), comparador (intervenções sem equilíbrio), desfechos (dor/função) e desenho (ECR).", "trecho": "Q3: studies were included if (i) investigation was conducted with people with PFP; (ii) investigated the effect of balance exercises or programmes which include balance exercises targeting people with PFP"},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "sim", "justificativa": "Registro a priori no PROSPERO; desvios do protocolo declarados (GRADE no lugar de van Tulder; Cochrane Library acrescentada).", "trecho": "a priori registered at PROSPERO (CRD42018091717)"},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "nao", "justificativa": "Restringe Q3 a ECR sem explicar a escolha.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "nao", "justificativa": "Seis bases e listas de referências/citações, mas restrição ao inglês sem justificativa e sem busca em registros de ensaios ou literatura cinzenta; não cumpre nem os requisitos de 'sim parcial' do AMSTAR 2.", "trecho": "Only English-language publications were considered."},
+      {"item": "5. Seleção em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes, terceiro revisor em discordâncias.", "trecho": "The selection was performed by two independent reviewers by titles, then by abstracts and lastly by full text"},
+      {"item": "6. Extração em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes.", "trecho": "Data extraction was performed by two independent reviewers, and disagreements were resolved by consensus."},
+      {"item": "7. Lista de excluídos com justificativa (crítico)", "atende": "sim", "justificativa": "Excluídos na leitura completa com motivos no Additional file 2.", "trecho": "Excluded studies during full-text screening are presented in Additional file 2 along with the reasons for exclusion."},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Características no Additional file 5; o corpo não descreve dosagem nem conteúdo dos programas.", "trecho": "A description of balance interventions is presented in Additional file 5."},
+      {"item": "9. Avaliação de risco de viés adequada (crítico)", "atende": "parcial", "justificativa": "PEDro reduzido a 6 itens (randomização, sigilo, comparabilidade, cegamento do avaliador, seguimento, ITT); não avalia cegamento do participante nem relato seletivo. Equivale a 'sim parcial'.", "trecho": "specific criteria from the Physiotherapy Evidence Database scale (PEDro) were used [67]: adequacy of randomisation, allocation concealment, between-group baseline comparability, blinding of assessors, adequate follow-up, and intention-to-treat analysis."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos relatadas", "atende": "nao_informado", "justificativa": "Diz extrair 'funding source', mas não relata no texto disponível.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "Efeitos aleatórios (DerSimonian-Laird), SMD (Hedges g), grupos múltiplos combinados, heterogeneidade explorada.", "trecho": "using random-effects modes estimated via the DerSimonian and Laird method"},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao", "justificativa": "Sem análise de sensibilidade ou subgrupo por risco de viés.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "GRADE rebaixa por risco de viés e a discussão/conclusão se apoiam no nível de evidência baixo.", "trecho": "Another limitation is that some results are based on low or very low level evidence which compromises the trustworthiness of the reported effects."},
+      {"item": "14. Heterogeneidade explicada/discutida", "atende": "sim", "justificativa": "I2 relatado, subgrupos e meta-regressão, heterogeneidade discutida nas limitações.", "trecho": "An important limitation of the findings is the heterogeneity which was present in all meta-analyses."},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "sim", "justificativa": "Egger, funnel plots, trim-and-fill e remoção de outliers.", "trecho": "The test proposed by Egger [45, 77] was used to evaluate the presence of publication bias for the meta-analyses including more than 10 studies [45]."},
+      {"item": "16. Conflitos de interesse da revisão e financiamento", "atende": "parcial", "justificativa": "Financiamento (UFSM, FAPERGS) relatado; declaração de conflitos não está no texto disponível.", "trecho": "The authors would like to thank the Federal University of Santa Maria and the Rio Grande do Sul Research Foundation (FAPERGS) for the financial support."}
+    ]
+  },
+  "certeza": "muito_baixa",
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": ["Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": false,
+  "classificacao_corrigida": [
+    {"exercicio": 0, "nivel": "nao_atende", "motivo": "O SMD da dor (0,82; IC 0,30-1,33) passa na regra só na análise principal: IC inferior < 0,5, trim-and-fill não significativo (0,38; IC -0,28 a 1,03), sem outliers 0,40 (< 0,5), I2 89%, certeza baixa pelos autores; função por PROMs 0,45 < 0,5 e por testes não significativa. Os autores concluem evidência insuficiente e que os resultados 'do not justify clinical application'. Critério aplicado com mais rigor: efeito não robusto não sustenta 'recomendado'."}
+  ],
+  "observacoes": "Conferi todos os números de Q3 no corpo e na Tabela 3: dor 0,82 (0,30-1,33), p 0,002, I2 89%; trim-and-fill 0,38 (-0,28-1,03); sem outliers 0,40 (0,04-0,76); função PROMs 0,45 (0,13-0,78); testes 0,67 (-0,04-1,38). Direção a favor do equilíbrio; momento fim do tratamento; n 439/398. O abstract traz ICs diferentes (0,26-1,38; 0,44 [0,09-0,80]; testes 0,73 [-0,16-1,61]); a extração usou o corpo/tabela e registrou a divergência (correto). Sem dosagem (Additional file 5 indisponível), sem possíveis omissões; especificidade 'generico' correta. AMSTAR 2: falha crítica no item 4 (inglês sem justificativa, sem registros/literatura cinzenta); item 9 parcial; fraquezas não críticas 3, 8, 10, 12, 16 -> baixa. Certeza (estudo isolado): alta -> rebaixada por risco de viés (36% dos ECR alto risco, PEDro médio 3,6), inconsistência (I2 89%), imprecisão (IC cruza 0,5 e efeito instável nas sensibilidades) e evidência indireta (programas multimodais heterogêneos, equilíbrio como componente) = muito_baixa."
+}

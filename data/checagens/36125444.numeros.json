@@ -1,0 +1,18 @@
+{
+  "pmid": "36125444",
+  "quando": "2026-12-08T18:12:29+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        ": 1 day to 1 month, g = 0.90; 95% CI: 0.18, 1.61; mid-term: 6 weeks to 3 months, g = 0.45; 95% CI: 0.06, 0.84). There were no s",
+        "functioning before (g = 1.23; 95% CI: 0.49, 1.97) and up to 3 months after TKA (short-term: 1 day to 1 month, g = 0.90; 95% CI:",
+        "9, 1.97) and up to 3 months after TKA (short-term: 1 day to 1 month, g = 0.90; 95% CI: 0.18, 1.61; mid-term: 6 weeks to 3 month"
+      ]
+    }
+  ]
+}

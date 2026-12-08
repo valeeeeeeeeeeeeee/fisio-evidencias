@@ -1,0 +1,83 @@
+{
+  "pmid": "33167714",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": true, "motivo": "Meta-análise de ECRs de ciclismo estacionário vs sem exercício em OA de joelho, com desfecho de dor e função (confirmado apenas com o abstract)."},
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Indivíduos com osteoartrite de joelho em 11 ECRs (meta-análise final com 8)",
+    "n_total": 724,
+    "n_estudos": 11,
+    "idade_media": null,
+    "trecho": "Eleven studies with 724 participants were found, of which the final meta-analysis was performed with eight."
+  },
+  "grupos": [
+    {"nome": "Ciclismo estacionário", "tipo": "exercicio", "n": null},
+    {"nome": "Controle sem exercício", "tipo": "controle", "n": null}
+  ],
+  "exercicios": [
+    {
+      "nome": "Ciclismo estacionário (stationary cycling exercise)",
+      "descricao": "Exercício em bicicleta estacionária, agrupado entre os ECRs; dosagem não informada no abstract.",
+      "grupo": "Ciclismo estacionário",
+      "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": null,
+      "duracao_semanas": null, "progressao": null, "supervisionado": null,
+      "trechos": ["Compared to a control (no exercise), stationary cycling exercise resulted in reduced pain (WMD 12.86, 95% CI 6.90-18.81) and improved sport performance (WMD 8.06, 95% CI 0.92-15.20)"],
+      "especificidade": {"nivel": "generico", "trecho": null},
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Efeito agrupado de dor significativo (WMD 12,86; IC95% 6,90-18,81), mas o abstract não informa o instrumento/escala nem MCID; sem MCID aplicável não é possível confirmar >= MCID. Função e rigidez significativas, porém abaixo do MCID segundo os autores.",
+        "desfechos_base": [0]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor (instrumento agrupado, não especificado)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "fim do estudo (end-trial)",
+      "comparacao": "ciclismo estacionário vs controle sem exercício",
+      "resultado": "WMD 12.86, 95% CI 6.90-18.81",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 12.86,
+      "ic95_inferior": 6.90,
+      "ic95_superior": 18.81,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "mcid_fonte": "Instrumento e escala não informados no abstract",
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "stationary cycling exercise resulted in reduced pain (WMD 12.86, 95% CI 6.90-18.81)"
+    },
+    {
+      "instrumento": "Função (instrumento agrupado, não especificado)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "fim do estudo (end-trial)",
+      "comparacao": "ciclismo estacionário vs controle sem exercício",
+      "resultado": "WMD 8.28, 95% CI 2.44-14.11; segundo os autores, não maior que o MCID",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 8.28,
+      "ic95_inferior": 2.44,
+      "ic95_superior": 14.11,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "mcid_fonte": "Instrumento não informado; autores afirmam que ficou abaixo do MCID",
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "function (WMD 8.28, 95% CI 2.44-14.11)"
+    }
+  ],
+  "eventos_adversos": {"descricao": "Não informado no abstract.", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Não informado no abstract.", "trecho": null},
+  "observacoes": "Extração só do abstract: sem dosagem, sem instrumento/escala da dor e sem MCID. Verificador: considerar se dor (WMD 12,86) atinge MCID conforme texto completo."
+}

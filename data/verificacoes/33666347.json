@@ -1,0 +1,46 @@
+{
+ "pmid": "33666347",
+ "veredito": "reprovado",
+ "motivos": [
+  "AMSTAR 2 criticamente baixa: falhas críticas nos itens 2 (protocolo), 7 (lista de excluídos), 9 (risco de viés) e 13 (risco de viés na interpretação), todos não relatados no abstract (único texto disponível)",
+  "Reprovação só por qualidade metodológica; integridade, citações e extração sem erros relevantes",
+  "Extração baseada só no abstract"
+ ],
+ "qualidade": {
+  "instrumento": "AMSTAR2",
+  "nota": null,
+  "classificacao": "criticamente_baixa",
+  "itens": [
+   {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "População, intervenção, comparador (nenhuma intervenção) e desenhos explicitados.", "trecho": "Eligible studies were randomized control trials or clinical control trials that compared an intervention consisting of an exercise programme in adult participants with knee osteoarthritis against no intervention."},
+   {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Abstract não menciona PROSPERO nem protocolo prévio.", "trecho": null},
+   {"item": "3. Justificativa para os desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Inclui ECR e ensaios controlados não randomizados sem justificativa no texto disponível.", "trecho": null},
+   {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Três bases, com restrição de idioma e de período (2010-2020); sem menção a referências, registros ou literatura cinzenta.", "trecho": "A systematic search was performed at Pubmed, Scopus and Web of Science databases, limiting the studies to English, French and Portuguese language, from 2010 to May 2020."},
+   {"item": "5. Seleção de estudos em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+   {"item": "6. Extração de dados em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+   {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+   {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Só o número de artigos incluídos.", "trecho": "A total of 4499 studies were retrieved and 19 articles met the inclusion criteria."},
+   {"item": "9. Técnica adequada de avaliação de risco de viés (crítico)", "atende": "nao_informado", "justificativa": "Nenhuma ferramenta de risco de viés citada.", "trecho": null},
+   {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+   {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "nao_informado", "justificativa": "Conclusões não ponderam risco de viés dos estudos.", "trecho": null},
+   {"item": "14. Explicação da heterogeneidade", "atende": "nao_informado", "justificativa": "Diz que a evidência é controversa para função, sem explicar a heterogeneidade.", "trecho": "Regarding function, functional performance and quality of life, evidence is controversial."},
+   {"item": "16. Conflitos de interesse dos autores da revisão", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null}
+  ]
+ },
+ "certeza": "muito_baixa",
+ "integridade": {
+  "resultado_script": "ok",
+  "bloqueios": [],
+  "ressalvas": []
+ },
+ "fidelidade": {
+  "citacoes_aprovadas": true,
+  "nao_encontrados": 0,
+  "erros_de_extracao": [],
+  "erros_menores": [
+   "Duração da sessão (1 h) citada no trecho não foi registrada na dosagem dos três programas; não muda o nível (nao_atende)."
+  ],
+  "omissoes_revisadas": []
+ },
+ "concorda_classificacao": true,
+ "observacoes": "Revisão sistemática sem meta-análise aparente (síntese qualitativa); itens 11, 12 e 15 do AMSTAR 2 não aplicáveis e omitidos. Só abstract disponível. Dosagem (8-12 semanas, 3-5 sessões/semana) confere com o texto, mas é conclusão agrupada para Pilates, aeróbico e fortalecimento, não por exercício. Direção do efeito (benefício em dor) confere. Nível nao_atende e especificidade generico corretos: sem diferença entre grupos, IC95% ou tamanho de efeito. Certeza: alta → muito_baixa (risco de viés: AMSTAR 2 criticamente baixa; inclui ensaios não randomizados; base só no abstract; sem dados de imprecisão/efeito). Integridade ok (MEDLINE, DOI confere, sem retratação). Reprovação só por qualidade, não por extração."
+}

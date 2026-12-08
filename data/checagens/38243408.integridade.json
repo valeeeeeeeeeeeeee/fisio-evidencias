@@ -1,0 +1,22 @@
+{
+  "pmid": "38243408",
+  "doi": "10.1093/ptj/pzae007",
+  "quando": "2026-12-08T18:14:51+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Physical Therapist Interventions Versus or Combined With Surgical Treatment in Nontraumatic Degenerative Meniscal Pathology: A Systematic Review and Network Meta-Analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Physical Therapy",
+      "editora": "Oxford University Press (OUP)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

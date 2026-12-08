@@ -1,0 +1,22 @@
+{
+  "pmid": "36057031",
+  "doi": "10.1007/s12306-022-00760-z",
+  "quando": "2026-12-08T15:41:06+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Arthroscopic surgery or exercise therapy for degenerative meniscal lesions: a systematic review of systematic reviews",
+      "similaridade_titulo": 1.0,
+      "revista": "MUSCULOSKELETAL SURGERY",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

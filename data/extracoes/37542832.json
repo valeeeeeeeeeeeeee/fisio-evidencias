@@ -1,0 +1,76 @@
+{
+ "pmid": "37542832",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "abstract",
+ "triagem": {
+  "incluido": false,
+  "motivo": "estudo de associação (pergunta 4): meta-regressões exploratórias volume x efeito, sem efeito agrupado exercício vs controle"
+ },
+ "condicao": "patelofemoral",
+ "populacao": {
+  "descricao": "Mulheres com dor patelofemoral (16 estudos)",
+  "n_total": 579,
+  "n_estudos": 16,
+  "idade_media": null,
+  "trecho": "16 studies (579 patients) were included"
+ },
+ "grupos": [
+  {
+   "nome": "Treinamento resistido de membros inferiores",
+   "tipo": "exercicio",
+   "n": null
+  }
+ ],
+ "exercicios": [],
+ "desfechos": [
+  {
+   "instrumento": "Dor (VAS ou NPRS)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "não informado",
+   "grupo": null,
+   "comparacao": "meta-regressão: frequência semanal vs efeito na dor",
+   "resultado": "Changes in knee pain were inversely associated with weekly training frequency (β = 0.5 ± 0.2, P = 0.012).",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Changes in knee pain were inversely associated with weekly training frequency (β = 0.5 ± 0.2, P = 0.012)."
+  },
+  {
+   "instrumento": "Anterior Knee Pain Scale",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "não informado",
+   "grupo": null,
+   "comparacao": "meta-regressão: séries por sessão vs efeito na função",
+   "resultado": "number of sets per session (β = 0.6 ± 0.2, P < 0.001)",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": null,
+   "atinge_mcid": null,
+   "trecho": "number of sets per session (β = 0.6 ± 0.2, P < 0.001)",
+   "melhora_intragrupo_atinge_mcid": null
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "observacoes": "Só abstract disponível. Meta-regressão exploratória de associação entre volume e efeito; sem efeito agrupado vs controle no abstract."
+}

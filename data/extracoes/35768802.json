@@ -1,0 +1,115 @@
+{
+  "pmid": "35768802",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Revisão sistemática/meta-análise de ECRs de fortalecimento de abdutores do quadril vs quadríceps/reabilitação de rotina/sem tratamento em OA de joelho; desfechos de dor e função."
+  },
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Adultos com osteoartrite de joelho (7 ECRs; 3 na meta-análise). n_total = soma dos 7 ECRs; o n agrupado da meta-análise não é informado.",
+    "n_total": 388,
+    "n_estudos": 7,
+    "idade_media": null,
+    "trecho": "A total of 388 people with with knee osteoarthritis"
+  },
+  "grupos": [
+    {
+      "nome": "Fortalecimento de abdutores do quadril",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Controle (quadríceps, reabilitação de rotina ou sem tratamento)",
+      "tipo": "controle",
+      "n": null
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Fortalecimento dos abdutores do quadril (hip abductor strengthening)",
+      "descricao": "Fortalecimento de abdutores do quadril em decúbito lateral ou em pé, com caneleira, pesos livres ou faixa elástica (TheraBand), agrupado entre os ECRs; dosagem varia entre os estudos (Tabela 3). Supervisionado na maioria dos estudos; Bennell supervisionado e domiciliar; Sled domiciliar sem supervisão.",
+      "grupo": "Fortalecimento de abdutores do quadril",
+      "fase": null,
+      "series": "2-4",
+      "repeticoes": "8-20 (8 a 10 por série na maioria; progressão até 20)",
+      "carga": "Início em 50% de 1RM (50-70% de 1RM em Jorge); peso de caneleira, faixa elástica ou 10RM conforme o estudo",
+      "frequencia_semanal": "2x/semana a diária (Tabela 3: 2/semana, 5/semana, 1/dia; Sled 3-4x/semana)",
+      "duracao_semanas": "6 a 12 semanas (Tabela 3); a Discussão cita 6 semanas a 3 meses",
+      "progressao": "Novo 1RM medido toda semana com aumento gradual da carga (Singh); aumento da resistência quando o paciente consegue 20 repetições (Wang, Sled)",
+      "supervisionado": true,
+      "trechos": [
+        "Bennell et al | F: 5/weekD: 12 weeksSupervised and home-based | With ankle cuff weights or elastic bands, 3 sets of 10 repetitions",
+        "Jorge et al | F: 2/weekD: 12 weeksSupervised | The 1RM was used as the starting loadThe regime consisted of two sets of eight repetitions, with the first set utilising 50% of 1RM and the second set utilising 70% of 1RM.",
+        "Yuenyongviwat et al | F: 2/weekD: 10 weeksSupervised | 4 sets- of 10 repetitions twice a day",
+        "Wang et al | F: 1/dayD: 6 weeksSupervised | 3 sets of 10 repetitionsprogression to a greater resistance level was possible when subjects could perform 20 repetitions",
+        "Subjects began by performing 50 percent of their one-repetition maximum. After then, a new 1 RM was measured every week, and the load was gradually raised",
+        "Elizabeth A. Sled et al | F:1/dayD: 3 to 4 times per week for 8 weeksUnsupervised – Home based | Progression to greater resistance levels occurred when participants could perform the exercise without fatigue for 20 repetitions"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Meta-análise com efeito agrupado significativo a favor do fortalecimento de abdutores em dor (VAS, SMD -0,60, IC95% -0,88 a -0,33) e função (WOMAC, SMD -0,75, IC95% -1,05 a -0,45), ambos >= 0,5 (SMD de referência do projeto).",
+        "desfechos_base": [
+          0,
+          1
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "VAS dor",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "6 a 12 semanas (variável entre estudos)",
+      "comparacao": "Fortalecimento de abdutores vs controle (meta-análise de 3 ECRs)",
+      "resultado": "SMD = -0.60 [-0.88, -0.33], p < 0.0001",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.6,
+      "ic95_inferior": -0.88,
+      "ic95_superior": -0.33,
+      "p_valor": 0.0001,
+      "p_operador": "<",
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Hip abductor strengthening had significantly reduced the VAS [ SMD = -0.60[-0.88, -0.33] p < 0.0001]at 95% CI"
+    },
+    {
+      "instrumento": "WOMAC função",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "6 a 12 semanas (variável entre estudos)",
+      "comparacao": "Fortalecimento de abdutores vs controle (meta-análise de 3 ECRs)",
+      "resultado": "SMD - 0.75 [-1.05, -0.45], p < 0.0001",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.75,
+      "ic95_inferior": -1.05,
+      "ic95_superior": -0.45,
+      "p_valor": 0.0001,
+      "p_operador": "<",
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "improved the WOMAC scores [SMD – 0.75[-1.05,-0.45] p < 0.0001] at 95% CI"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Dois estudos relataram piora da dor no joelho, além de desconforto lombar e no quadril no grupo de intervenção; em outro, desconforto muscular em ambos os grupos.",
+    "trecho": "Following exercise intervention, two studies concluded that the subjects in the intervention group complained of exacerbated knee pain along with back and hip discomfort [26, 27]."
+  },
+  "financiamento_conflitos": {
+    "descricao": "Financiamento: não se aplica. Conflitos de interesse: declaração 'Not applicable' (o paper não afirma ausência de conflitos).",
+    "trecho": "## Funding\nNot applicable."
+  },
+  "observacoes": "Meta-análise de apenas 3 dos 7 ECRs (PEDro >= 6, VAS e WOMAC função); resultados agrupados sem separar braços por dosagem. Dosagem tirada das linhas da Tabela 3 (a frase-resumo da Discussão '3 a 5 vezes por semana, 2 a 3 séries' contradiz a tabela e não foi usada). Supervisionado=true vale para a maioria; Sled é domiciliar sem supervisão e Bennell é supervisionado e domiciliar. O texto também fala em 'mean difference' no lugar de SMD nos Resultados."
+}

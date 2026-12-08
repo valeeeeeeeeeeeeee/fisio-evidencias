@@ -1,0 +1,46 @@
+{
+  "pmid": "39636953",
+  "veredito": "reprovado",
+  "motivos": [
+    "Revisão sistemática com AMSTAR 2 criticamente baixa (3 falhas críticas: sem lista de excluídos com justificativa, risco de viés não considerado na interpretação, viés de publicação não investigado)",
+    "Reprovação só por qualidade: integridade ok, citações e números conferidos, sem erros de extração"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "População (OA de joelho), intervenções (IMMS/IKMS/ITMS), comparador (tratamento padrão) e desfechos (VAS, WOMAC, torque) definidos.", "trecho": "The treatment groups included patients groups that received IMMS, IKMS and ITMS. The control group (CG) received standard KOA treatments other than RTs, such as physical therapy, rehabilitation or pharmacotherapy."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "parcial", "justificativa": "Registro PROSPERO citado, mas o texto não informa data de registro nem desvios do protocolo.", "trecho": "PROSPERO registration number: CRD42023448579"},
+      {"item": "3. Justificativa da seleção dos desenhos de estudo", "atende": "nao", "justificativa": "Inclui só ECR sem justificar a escolha.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Cinco bases e palavras-chave relatadas, mas restrição de idioma (chinês/inglês) sem justificativa, sem literatura cinzenta, registros de ensaios ou busca em referências.", "trecho": "Published randomised controlled trials (RCTs) with language restrictions to Chinese and English."},
+      {"item": "5. Seleção em duplicata", "atende": "sim", "justificativa": "Triagem independente por dois autores.", "trecho": "Independent literature search was independently conducted by YJ and JW."},
+      {"item": "6. Extração em duplicata", "atende": "sim", "justificativa": "Extração independente por dois autores.", "trecho": "Data extraction was also independently performed by YJ and JW"},
+      {"item": "7. Lista de estudos excluídos com justificativa (crítico)", "atende": "nao", "justificativa": "Só fluxograma com números; não há lista dos 172 artigos excluídos na leitura completa com motivos.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "parcial", "justificativa": "Tabela 1 traz n, idade, duração e desfechos, mas não descreve dosagem das intervenções nem o controle em detalhe.", "trecho": null},
+      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "Ferramenta Cochrane RoB com os sete domínios, relatada por estudo (Tabela 2).", "trecho": "The Cochrane Risk of Bias tool was used for quality assessment."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relatadas.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "parcial", "justificativa": "NMA frequentista com efeitos aleatórios e testes de inconsistência, mas sem avaliação de heterogeneidade e com pooling de WOMAC total em MD sem informar se as versões/escalas eram iguais.", "trecho": "A random-effects model was applied to analyse all outcome measures."},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao", "justificativa": "Sem análise de sensibilidade por risco de viés.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "nao", "justificativa": "Discussão e conclusão recomendam IKMS sem considerar que a maioria dos ECRs não descreve randomização, sigilo nem cegamento; limitações citam só amostra pequena e heterogeneidade de protocolos.", "trecho": null},
+      {"item": "14. Explicação da heterogeneidade", "atende": "nao", "justificativa": "Heterogeneidade não avaliada nem discutida quantitativamente.", "trecho": null},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "nao", "justificativa": "Sem funnel plot ou teste de viés de publicação/pequenos estudos.", "trecho": null},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Financiamento declarado (fundação estadual e hospital) e ausência de conflitos.", "trecho": "The authors declare no competing interests."}
+    ]
+  },
+  "certeza": "muito_baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferência: os 6 desfechos (VAS e WOMAC total, cada RT vs CG) batem com o texto e as Tabelas 3-4; a direção favorece RT (texto e SUCRA, CG último), embora a nota das tabelas descreva o sinal de forma confusa. Dosagem null correta: o paper não traz séries/repetições/carga; duração 3-8 semanas confere por categoria (Tabela 1). Especificidade 'generico' correta. Ponto (1) do revisor: o paper não declara a escala da VAS; usar MCID 2 (0-10) é inferência de escala, mas está transparente em mcid_fonte e a conclusão não depende dela (MD -0,74 a -1,33 fica abaixo do MCID em 0-10 e em 0-100), então não é erro de extração nem muda o nível. Ponto (2): WOMAC total sem MCID na config nem no paper -> atinge_mcid null -> nao_atende, conforme a regra; não apliquei o MCID do WOMAC função. Observação para o usuário: a config não tem MCID para WOMAC total; se quiser cobrir esse desfecho, seria preciso aprovar um valor (e o paper nem informa a versão/escala do WOMAC, o que impediria aplicá-lo aqui de qualquer forma). Certeza: alta -> rebaixada 2 por risco de viés (AMSTAR 2 criticamente baixa e ECRs incluídos majoritariamente sem randomização/sigilo/cegamento descritos), 1 por imprecisão (estudos pequenos, comparações com poucos ECRs) e evidência indireta (controles heterogêneos incluindo farmacoterapia, protocolos de RT sem dosagem) -> muito_baixa. Reprovação só por qualidade (não é 'extração com erros: refazer')."
+}

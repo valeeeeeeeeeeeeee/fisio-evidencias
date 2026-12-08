@@ -1,0 +1,49 @@
+{
+  "pmid": "36057031",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "AMSTAR 2 baixa: protocolo não registrado nem descrito (falha crítica no item 2).",
+    "Revisão de revisões sem estimativas numéricas próprias; exercício sem dosagem padronizada; único exercício classificado como não atende (não entra como recomendado/promissor)."
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "baixa",
+    "itens": [
+      {"item": "1. Pergunta e critérios incluem componentes PICO", "atende": "parcial", "justificativa": "População, intervenção, comparador e desfechos (dor e função) definidos; prazo de seguimento não especificado nos critérios.", "trecho": "Comparison of the surgical treatment to conservative care (physical therapy) or placebo;Evaluation of the outcome must include pain and functionality with any validated score."},
+      {"item": "2. Protocolo estabelecido antes da revisão (crítico)", "atende": "nao", "justificativa": "Apenas afirma que os métodos foram definidos como protocolo; sem registro (PROSPERO), sem conteúdo descrito nem relato de desvios.", "trecho": "Review methods were defined as a protocol during the study conceptualization."},
+      {"item": "3. Justificativa do desenho dos estudos incluídos", "atende": "sim", "justificativa": "Explica a inclusão só de RS.", "trecho": "To retain a high level of evidence, only SRs were included."},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "PubMed e Google Scholar com string publicada e busca em referências; restrição a inglês não justificada, sem literatura cinzenta, sem outras bases (Embase, Cochrane).", "trecho": "The literature search was performed in December 2019, based on the PubMed (including Medline) and Google Scholar electronic databases"},
+      {"item": "5. Seleção em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes.", "trecho": "final study selection was performed independently by two reviewers (R.M. and P.G.)"},
+      {"item": "6. Extração em duplicata", "atende": "sim", "justificativa": "Dois autores extraíram de forma independente.", "trecho": "Two review authors independently extracted the following data for each study"},
+      {"item": "7. Lista de excluídos com justificativa (crítico)", "atende": "sim", "justificativa": "Tabela 1 lista os excluídos na leitura do texto completo com o motivo.", "trecho": "A complete list of the papers selected but excluded during full text examination can be found in Table 1."},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "parcial", "justificativa": "Tabela 2 traz n, intervenções, controle, desfechos e seguimento, mas sem detalhar o protocolo de exercício.", "trecho": null},
+      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "Qualidade das RS incluídas avaliada com AMSTAR 2 por dois revisores (instrumento adequado para revisão de revisões).", "trecho": "The AMSTAR 2 tool [21] was employed to assess the methodological quality of the SRs included in the study."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relata o financiamento dos estudos primários nem das RS.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "parcial", "justificativa": "Não se aplica: a revisão não fez meta-análise própria; apenas resume as meta-análises das RS (o schema não tem 'não se aplica').", "trecho": null},
+      {"item": "12. Impacto do risco de viés na meta-análise", "atende": "parcial", "justificativa": "Não se aplica (sem meta-análise própria).", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "A conclusão pondera a qualidade moderada/baixa das RS.", "trecho": "These conclusions rely on moderate/low methodological quality evidence"},
+      {"item": "14. Heterogeneidade explicada e discutida", "atende": "sim", "justificativa": "Discute heterogeneidade de técnica cirúrgica, protocolos de exercício, desfechos e sobreposição de ECRs.", "trecho": "Another source of error comes from the great heterogeneity in treatment definition, as highlighted in the results section."},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "parcial", "justificativa": "Não se aplica (sem meta-análise própria); não discute viés de publicação.", "trecho": null},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "nao_informado", "justificativa": "Declarações de financiamento/conflito não constam no texto disponível.", "trecho": null}
+    ]
+  },
+  "certeza": "muito_baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "frequencia_semanal", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Os valores (1-2x, 2x, 3x/semana) são exemplos dos protocolos de ECRs diferentes, citados para mostrar a variabilidade; não há uma frequência única do exercício da revisão. null está correto e a descrição registra a variabilidade."},
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "outro_grupo_ou_contexto", "justificativa": "6, 8, 11 e 12 semanas são de ECRs distintos listados como exemplo de heterogeneidade; não há duração única atribuível ao exercício. null está correto."}
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferido no texto completo: trechos corretos; a descrição do exercício (supervisionado ou não, domiciliar ou academia, duração/frequência variáveis) e os resultados (sem diferença no longo prazo; pequena vantagem da cirurgia no curto prazo, abaixo do clinicamente relevante segundo Thorlund) batem com o texto; direção do efeito correta. Nível 'nao_atende' correto: a comparação é cirurgia vs exercício, sem superioridade do exercício nem números de efeito ou de melhora intragrupo. Especificidade 'generico' correta (sem exercícios individuais). AMSTAR 2 da própria revisão de revisões: 1 falha crítica (item 2, protocolo não registrado/descrito) → baixa; itens 11, 12 e 15 marcados 'parcial' por não se aplicarem (sem meta-análise própria; o schema não tem opção 'não se aplica'). Certeza: alta → muito_baixa, com rebaixamentos por risco de viés (AMSTAR 2 baixa; RS incluídas de qualidade moderada a criticamente baixa), evidência indireta (exercício heterogêneo e não especificado, comparado com cirurgia) e imprecisão (nenhuma estimativa numérica, IC ou MCID relatados). Financiamento/conflito não constam no texto obtido."
+}

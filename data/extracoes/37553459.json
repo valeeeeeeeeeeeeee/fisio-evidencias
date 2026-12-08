@@ -1,0 +1,113 @@
+{
+  "pmid": "37553459",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": true, "motivo": "Revisão sistemática com NMA; resultados da tendinopatia patelar apresentados separadamente (isotônico vs isométrico; ranking de exercícios na NMA)."},
+  "condicao": "tendinopatia_patelar",
+  "populacao": {
+    "descricao": "Adultos com tendinopatia patelar (subconjunto patelar da revisão, que também inclui Aquiles e GTPS)",
+    "n_total": 1109,
+    "n_estudos": 31,
+    "idade_media": "28 anos",
+    "trecho": "31 in patellar tendinopathy (n = 1109 patients, mean age 28 years)"
+  },
+  "grupos": [
+    {"nome": "Exercício isométrico", "tipo": "exercicio", "n": null},
+    {"nome": "Exercício isotônico", "tipo": "exercicio", "n": null},
+    {"nome": "Exercício de resistência lenta de carga moderada", "tipo": "exercicio", "n": null}
+  ],
+  "exercicios": [
+    {
+      "nome": "Exercício isométrico (isometric exercise)",
+      "descricao": "Contrações musculares sem movimento do membro; avaliado para alívio imediato da dor após a sessão, versus isotônico.",
+      "grupo": "Exercício isométrico",
+      "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": null, "duracao_semanas": null,
+      "progressao": null, "supervisionado": null,
+      "trechos": ["Isometric exercise types involving muscle contractions which result in no movement of a limb."],
+      "especificidade": {"nivel": "generico", "trecho": null},
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Isométrico vs isotônico, EVA dor imediata: MD 1,03, IC95% -2,57 a 0,5, p = 0,19; não significativo e abaixo do MCRD de 1,5 pontos do paper. Evidência de baixa certeza.",
+        "desfechos_base": [0]
+      }
+    },
+    {
+      "nome": "Exercício isotônico (isotonic exercise)",
+      "descricao": "Contrações com movimento do membro (concêntrico/excêntrico); comparador do isométrico na dor imediata pós-intervenção.",
+      "grupo": "Exercício isotônico",
+      "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": null, "duracao_semanas": null,
+      "progressao": null, "supervisionado": null,
+      "trechos": ["Isotonic—eccentric exercise types involving muscle contractions which result in movement of a limb and lengthening of the muscle unit."],
+      "especificidade": {"nivel": "generico", "trecho": null},
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Sem diferença entre isotônico e isométrico na EVA imediata (p = 0,19; MD 1,03 < MCRD 1,5). Recomendação de 12 semanas é opinião dos autores, sem dado numérico por exercício.",
+        "desfechos_base": [0]
+      }
+    },
+    {
+      "nome": "Exercício de resistência lenta de carga moderada (moderate-load slow resistance exercise)",
+      "descricao": "Exercício isotônico lento com fases excêntrica e concêntrica, a 55% de 1RM; em um ECR incluído não foi menos eficaz que a carga pesada (90% de 1RM).",
+      "grupo": "Exercício de resistência lenta de carga moderada",
+      "series": null, "repeticoes": null, "carga": "55% de 1RM (moderada), comparada a 90% de 1RM (pesada)", "frequencia_semanal": null, "duracao_semanas": null,
+      "progressao": null, "supervisionado": null,
+      "trechos": ["in another RCT slow resistance exercise of moderate load (55% of one repetition maximum) was no less effective than that of heavy load (90% of one repetition maximum)"],
+      "especificidade": {"nivel": "generico", "trecho": null},
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Na NMA, maior probabilidade de ser o melhor para EVA de curto prazo (22%), mas apenas ranking sem diferença, IC ou MCID; baixa/muito baixa certeza e um único estudo.",
+        "desfechos_base": [1]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "EVA dor (0-10)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "imediatamente pós-intervenção (curto prazo)",
+      "grupo": null,
+      "comparacao": "isométrico vs isotônico",
+      "resultado": "MD 1.03, 95% CI (-2.57, 0.5), I2 = 70%, P = 0.19, 3 estudos; baixa certeza",
+      "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": 1.03,
+      "ic95_inferior": -2.57,
+      "ic95_superior": 0.5,
+      "p_valor": 0.19,
+      "p_operador": "=",
+      "melhora_intragrupo": null,
+      "mcid_referencia": 1.5,
+      "mcid_fonte": "MCRD de 1,5 pontos para EVA dor declarado no paper",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "We found low strength evidence for no differences in pain VAS immediately post-intervention with isometric versus isotonic exercise in patients with patellar tendinopathy [MD 1.03, 95% CI (− 2.57, 0.5), I2 = 70%, P = 0.19, 3 studies]"
+    },
+    {
+      "instrumento": "EVA dor (NMA, ranking)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "curto prazo (≤ 12 semanas)",
+      "grupo": null,
+      "comparacao": "NMA: resistência lenta de carga moderada vs demais tratamentos",
+      "resultado": "Maior probabilidade (22%) de ser o tratamento mais eficaz; sem diferença, IC ou p relatados",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "mcid_fonte": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "For pain VAS, slow resistance exercise of moderate load had the highest probability (22%) of being the most effective treatment, closely followed by eccentric exercise plus topical GTN"
+    }
+  ],
+  "eventos_adversos": {"descricao": "Não informado para os exercícios na tendinopatia patelar.", "trecho": null},
+  "financiamento_conflitos": {
+    "descricao": "Financiado por Medical Research Council; sem conflitos de interesse declarados.",
+    "trecho": "This work was funded by Medical Research Council Grant MR/R020515/1 (NLM)."
+  },
+  "observacoes": "Revisão de três tendinopatias; só o subconjunto patelar foi extraído. Os ensaios de ESWT/GTN/ácido hialurônico testam adjuntos ao mesmo exercício, então não geram exercício classificável. Dosagem dos ECRs individuais está no material suplementar, não disponível. Todos os itens são categorias agrupadas (genérico)."
+}

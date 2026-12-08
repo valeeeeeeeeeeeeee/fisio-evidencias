@@ -1,0 +1,22 @@
+{
+  "pmid": "33167714",
+  "doi": "10.1177/0269215520971795",
+  "quando": "2026-12-08T15:35:18+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Stationary cycling exercise for knee osteoarthritis: A systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Clinical Rehabilitation",
+      "editora": "SAGE Publications"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

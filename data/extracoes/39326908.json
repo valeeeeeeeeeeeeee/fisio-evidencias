@@ -1,0 +1,26 @@
+{
+ "pmid":"39326908","tipo_estudo":"ECR","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"Ex vs APM: exercício difere entre braços; desfechos de dor e função; ECR com resultados (confirmado só pelo abstract)"},
+ "condicao":"menisco",
+ "populacao":{"descricao":"Adultos com lesão meniscal degenerativa e nenhuma ou mínima alteração radiográfica de OA; seguimento de 10 anos","n_total":140,"n_estudos":null,"idade_media":null,
+  "trecho":"Randomised controlled trial including 140 participants, with a degenerative meniscal tear and no or minimal radiographic OA changes."},
+ "grupos":[{"nome":"Terapia por exercício","tipo":"exercicio","n":null},{"nome":"Meniscectomia parcial artroscópica (APM)","tipo":"controle","n":null}],
+ "exercicios":[{
+  "nome":"Programa de terapia por exercício (exercise therapy)","descricao":"Terapia por exercício por 12 semanas; componentes não descritos no abstract.",
+  "grupo":"Terapia por exercício","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":"12","progressao":null,"supervisionado":null,
+  "trechos":["Participants were randomised to either APM or 12 weeks of exercise therapy (1:1 ratio)."],
+  "especificidade":{"nivel":"generico","trecho":null},
+  "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"Abstract sem dados numéricos de dor/função: só relata ausência de diferenças clinicamente relevantes entre os grupos e melhora em ambos, sem valores.","desfechos_base":[0]}
+ }],
+ "desfechos":[{
+  "instrumento":"Desfechos relatados pelo paciente (dor e função do joelho)","dominio":"funcao","primario":false,"momento":"10 anos","grupo":null,
+  "comparacao":"APM vs terapia por exercício",
+  "resultado":"No clinically relevant differences were found in patient-reported outcomes or isokinetic knee muscle strength. Both treatments were associated with improved patient-reported pain and knee function.",
+  "significativo_entre_grupos":null,"diferenca_entre_grupos":null,"ic95_inferior":null,"ic95_superior":null,"p_valor":null,"p_operador":null,
+  "basal_grupo":null,"final_grupo":null,"melhora_intragrupo":null,"mcid_referencia":null,"mcid_fonte":null,"atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+  "trecho":"No clinically relevant differences were found in patient-reported outcomes or isokinetic knee muscle strength."
+ }],
+ "eventos_adversos":{"descricao":"Não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"Não informado","trecho":null},
+ "observacoes":"Apenas abstract disponível; seguimento de 10 anos do OMEX. Dosagem e dados numéricos de PROs não disponíveis. Registro NCT01002794."
+}
