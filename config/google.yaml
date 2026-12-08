@@ -1,3 +1,11 @@
 # Preenchido automaticamente pelo comando /aprovar.
-pasta_id: null      # pasta "Fisio Evidências" no Google Drive
-versoes: []         # cada envio da planilha: {data, id, link, exercicios}
+pasta_id: 1MJ5u8RMAsu3cAFkemavP6dJWlu5q3Bgp      # pasta "Fisio Evidências" no Google Drive
+versoes:            # cada envio da planilha: {data, id, link, exercicios}
+  - data: 2026-12-08
+    id: 1vf_p7A-stpoJhg4Or8uzgRmm69PGDqjiAUoCKYHaUNs
+    link: https://docs.google.com/spreadsheets/d/1vf_p7A-stpoJhg4Or8uzgRmm69PGDqjiAUoCKYHaUNs/edit
+    exercicios: 16
+  - data: 2026-12-08
+    id: 17iBhf51k02RgShc0opsx-4NnYsCNwLav4k9od_yTBpo
+    link: https://docs.google.com/spreadsheets/d/17iBhf51k02RgShc0opsx-4NnYsCNwLav4k9od_yTBpo/edit
+    exercicios: 28

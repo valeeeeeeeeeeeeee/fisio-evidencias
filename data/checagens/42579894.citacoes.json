@@ -1,6 +1,6 @@
 {
   "pmid": "42579894",
-  "quando": "2026-12-08T03:15:35+00:00",
+  "quando": "2026-12-08T04:01:20+00:00",
   "total": 5,
   "exatos": 5,
   "aproximados": 0,
@@ -14,7 +14,7 @@
     },
     {
       "caminho": "exercicios[0].trechos[0]",
-      "trecho": "Overall, education resulted in worse short-term pain and function compared to exercise (mean difference [MD]: 1.46; 95% confidence interval [CI], 0.6 to 2.56 and standardized MD [SMD]: -0.87; 95% CI, -1.57 to -0.17, respectively)",
+      "trecho": "Overall, education resulted in worse short-term pain and function compared to exercise",
       "resultado": "exato"
     },
     {
