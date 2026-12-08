@@ -30,3 +30,8 @@ versoes:            # cada envio da planilha: {data, id, link, exercicios[, na_l
     id: 1GLHi_vScaL8HD4XNJCa41Ruga_bicgaXEtBouNDsR5c
     link: https://docs.google.com/spreadsheets/d/1GLHi_vScaL8HD4XNJCa41Ruga_bicgaXEtBouNDsR5c/edit
     exercicios: 56
+    na_lixeira: true
+  - data: 2026-12-08
+    id: 1wmVNCEPevionbZUBAuGC2Vz4j6t8m4UpFoEu7qObWuY
+    link: https://docs.google.com/spreadsheets/d/1wmVNCEPevionbZUBAuGC2Vz4j6t8m4UpFoEu7qObWuY/edit
+    exercicios: 95
