@@ -13,3 +13,7 @@ versoes:            # cada envio da planilha: {data, id, link, exercicios}
     id: 1kr9ZzFj-uKHNbxlQvUsLIWORywjElWONEddRVxoa7dk
     link: https://docs.google.com/spreadsheets/d/1kr9ZzFj-uKHNbxlQvUsLIWORywjElWONEddRVxoa7dk/edit
     exercicios: 30
+  - data: 2026-12-08
+    id: 1300TCO_26Mw1nyVERY3ePQwkFaCctvMwQdg-JbxD9I4
+    link: https://docs.google.com/spreadsheets/d/1300TCO_26Mw1nyVERY3ePQwkFaCctvMwQdg-JbxD9I4/edit
+    exercicios: 56
