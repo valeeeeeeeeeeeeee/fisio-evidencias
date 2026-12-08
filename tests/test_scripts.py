@@ -211,6 +211,59 @@ def test_jats_para_texto_inclui_tabelas_e_ignora_referencias():
     assert "Reference X" not in txt
 
 
+class _HttpSoFalhas:
+    """Simula fontes fora do ar: todo GET para um host da lista lança o RetryError do 500 persistente."""
+    def __init__(self, hosts_fora):
+        self.hosts_fora = hosts_fora
+        self.urls = []
+
+    def get(self, url, **kw):
+        import requests
+        self.urls.append(url)
+        if url.split("/")[2] in self.hosts_fora:
+            raise requests.exceptions.RetryError("too many 500 error responses")
+        raise AssertionError(f"GET inesperado: {url}")
+
+
+def _paper_pmc(dados_tmp):
+    p = {"pmid": "99999999", "titulo": "Synthetic BFR trial", "doi": "10.0000/synthetic.1",
+         "pmcid": "PMC0000001", "abstract": "Synthetic abstract.", "status": "triado", "condicao": "lca"}
+    comum.adicionar_papers([p])
+    return p
+
+
+def test_obter_texto_cai_para_abstract_se_europepmc_falha(dados_tmp, monkeypatch):
+    monkeypatch.delenv("UNPAYWALL_EMAIL", raising=False)
+    p = _paper_pmc(dados_tmp)
+    res = obter_texto.obter("99999999", p, _HttpSoFalhas({"www.ebi.ac.uk"}))
+    assert res["fonte_texto"] == "abstract"
+    assert any("www.ebi.ac.uk" in a for a in res["avisos"])
+    assert "Synthetic abstract." in (comum.TEXTOS / "99999999.txt").read_text(encoding="utf-8")
+    assert comum.ler_papers()["99999999"]["fonte_texto"] == "abstract"
+
+
+def test_obter_texto_tenta_unpaywall_se_europepmc_falha(dados_tmp, monkeypatch):
+    monkeypatch.setenv("UNPAYWALL_EMAIL", "teste@example.org")
+    chamadas = []
+    def unpaywall_falso(doi, http, email, avisos=None):
+        chamadas.append(doi)
+        return "Full text. " * 300, "https://example.org/paper.pdf"
+    monkeypatch.setattr(obter_texto, "texto_unpaywall", unpaywall_falso)
+    p = _paper_pmc(dados_tmp)
+    res = obter_texto.obter("99999999", p, _HttpSoFalhas({"www.ebi.ac.uk"}))
+    assert chamadas == ["10.0000/synthetic.1"]
+    assert res["fonte_texto"] == "texto_completo"
+    assert any("www.ebi.ac.uk" in a for a in res["avisos"])
+
+
+def test_obter_texto_sobrevive_a_falha_do_unpaywall(dados_tmp, monkeypatch):
+    monkeypatch.setenv("UNPAYWALL_EMAIL", "teste@example.org")
+    p = _paper_pmc(dados_tmp)
+    res = obter_texto.obter("99999999", p, _HttpSoFalhas({"www.ebi.ac.uk", "api.unpaywall.org"}))
+    assert res["fonte_texto"] == "abstract"
+    assert {a.split()[0] for a in res["avisos"]} == {"www.ebi.ac.uk", "api.unpaywall.org"}
+
+
 def test_achar_registros():
     regs = checar_integridade.achar_registros("Registered at NCT01234567 and RBR-6xyz12 (CRD42023456789).")
     assert {r["registro"] for r in regs} == {"ClinicalTrials.gov", "ReBEC", "PROSPERO"}

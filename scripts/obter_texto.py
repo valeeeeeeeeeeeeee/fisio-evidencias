@@ -16,6 +16,8 @@ import os
 import sys
 import xml.etree.ElementTree as ET
 
+import requests
+
 from comum import TEXTOS, atualizar_paper, imprimir_json, ler_papers, sessao_http
 
 EUROPEPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
@@ -94,10 +96,21 @@ def pdf_para_texto(dados: bytes) -> str:
     return "\n".join((pag.extract_text() or "") for pag in leitor.pages)
 
 
-def texto_unpaywall(doi: str, http, email: str) -> tuple[str, str] | None:
+def _get(http, url: str, avisos: list[str], **kw):
+    """GET que não derruba o script: erro de rede (inclusive 500 persistente) vira aviso e devolve None,
+    para seguir para a próxima fonte (Europe PMC → Unpaywall → abstract)."""
+    try:
+        return http.get(url, **kw)
+    except requests.RequestException as e:
+        avisos.append(f"{url.split('/')[2]} indisponível ({type(e).__name__}); fonte pulada")
+        return None
+
+
+def texto_unpaywall(doi: str, http, email: str, avisos: list[str] | None = None) -> tuple[str, str] | None:
     """PDF de acesso aberto via Unpaywall. Devolve (texto, url) ou None."""
-    r = http.get(f"{UNPAYWALL}/{doi}", params={"email": email}, timeout=30)
-    if r.status_code != 200:
+    avisos = [] if avisos is None else avisos
+    r = _get(http, f"{UNPAYWALL}/{doi}", avisos, params={"email": email}, timeout=30)
+    if r is None or r.status_code != 200:
         return None
     info = r.json()
     locais = ([info["best_oa_location"]] if info.get("best_oa_location") else []) + (info.get("oa_locations") or [])
@@ -119,9 +132,10 @@ def obter(pmid: str, paper: dict, http) -> dict:
     destino = TEXTOS / f"{pmid}.txt"
     fonte = "abstract"
     texto = None
+    avisos: list[str] = []
     if paper.get("pmcid"):
-        r = http.get(f"{EUROPEPMC}/{paper['pmcid']}/fullTextXML", timeout=60)
-        if r.status_code == 200 and r.text.strip().startswith("<"):
+        r = _get(http, f"{EUROPEPMC}/{paper['pmcid']}/fullTextXML", avisos, timeout=60)
+        if r is not None and r.status_code == 200 and r.text.strip().startswith("<"):
             try:
                 texto = jats_para_texto(r.text)
                 fonte = "texto_completo"
@@ -129,7 +143,7 @@ def obter(pmid: str, paper: dict, http) -> dict:
                 texto = None
     email = os.environ.get("UNPAYWALL_EMAIL")
     if (texto is None or len(texto) < MIN_TEXTO) and paper.get("doi") and email:
-        achado = texto_unpaywall(paper["doi"], http, email)
+        achado = texto_unpaywall(paper["doi"], http, email, avisos)
         if achado and len(achado[0]) >= MIN_TEXTO:
             texto = f"# {paper['titulo']}\n(fonte: PDF de acesso aberto via Unpaywall: {achado[1]})\n\n{achado[0]}\n"
             fonte = "texto_completo"
@@ -138,7 +152,10 @@ def obter(pmid: str, paper: dict, http) -> dict:
         fonte = "abstract"
     destino.write_text(texto, encoding="utf-8")
     atualizar_paper(pmid, fonte_texto=fonte)
-    return {"pmid": pmid, "fonte_texto": fonte, "arquivo": str(destino), "caracteres": len(texto)}
+    saida = {"pmid": pmid, "fonte_texto": fonte, "arquivo": str(destino), "caracteres": len(texto)}
+    if avisos:
+        saida["avisos"] = avisos   # ex.: texto completo existe no PMC, mas não pôde ser baixado agora
+    return saida
 
 
 def main() -> int:
