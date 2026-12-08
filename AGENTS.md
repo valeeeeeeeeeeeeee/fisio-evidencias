@@ -12,6 +12,15 @@ planilha, mensagens) é em **português do Brasil**. Os trechos citados ficam no
 A planilha é material de apoio para fisioterapeuta habilitado. Não é prescrição
 para paciente sem avaliação. Toda saída final deve carregar esse aviso.
 
+## Para quem escrevemos
+
+- **Leitor:** fisioterapeuta formado. Use linguagem técnica sem explicar termos como MCID, PEDro,
+  ECR, IC 95% ou SMD.
+- **Resumos curtos** (meia página, para ler no celular): conclusão em até 2 linhas, tabela de exercícios
+  com dosagem, qualidade/certeza e ressalvas. Sem seção de método nem discussão longa.
+- **Sem prioridade clínica:** trate todos os perfis de paciente e tipos de exercício igualmente; a ordem
+  da planilha segue o nível de evidência, não o tipo de paciente.
+
 ## Fluxo e status de cada paper (`data/papers.jsonl`)
 
 ```
@@ -45,7 +54,24 @@ Nunca edite `data/papers.jsonl` à mão: use `python3 scripts/estado.py`.
    formato, citações) é checado pelos scripts de `scripts/`, não "de cabeça".
 4. **Os agentes trocam dados por arquivos** (`data/…`), nunca só pela conversa.
 5. Critérios de inclusão, de satisfação e de verificação ficam em `config/criterios.yaml`.
-   **Nenhum agente afrouxa esses critérios** nem as regras do verificador sem aprovação explícita do usuário.
+   **Nenhum agente afrouxa esses critérios** nem as regras do verificador sem aprovação explícita do usuário
+   (exceções da busca: veja a seção abaixo).
+
+## O que os agentes fazem sem perguntar
+
+| Pode fazer sozinho | Como |
+|---|---|
+| Commit e push no GitHub | Ao fim de `/pipeline` e `/aprovar`. O repositório é **público**: nunca envie planilhas (`*.xlsx`, `*.csv`), `data/textos/`, chaves ou dados pessoais. |
+| Criar a planilha no Google Drive | Logo depois que o usuário aprova no `/aprovar`, sem nova confirmação. |
+| Ativar condições do joelho | Ligar `ativa: true` em condições já listadas em `escopo.condicoes` (menisco, tendinopatia patelar, artroplastia) ou criar uma nova **do joelho**. Nunca sair do joelho. |
+| Ajustar termos de busca | Mudar `termos_mesh`, `termos_livres`, `termos_intervencao` e `max_por_condicao` quando a busca trouxer muito paper fora do escopo ou pouco paper útil. |
+
+Toda mudança em `config/criterios.yaml` feita sem perguntar: commit separado com mensagem
+`busca: <o que mudou e por quê>` e uma linha no relatório final ("Mudei a busca: …").
+
+**Sempre exige aprovação do usuário:** aprovar papers para a planilha; mudar `anos`, `idioma`,
+`tipos_estudo`, `triagem`, `satisfacao`, `mcid` ou `verificacao`; mudar skills, scripts ou validações
+(via `/registrar-erro`); apagar dados ou arquivos no Drive.
 
 ## Skills por tarefa e melhoria contínua
 

@@ -38,6 +38,7 @@ O nível final de cada exercício é o do verificador quando houver `classificac
 ```
 
 ## Regras
+- **Curto:** no máximo meia página; "Em uma frase" com até 2 linhas; leitor é fisioterapeuta formado (não explique termos técnicos).
 - Dado `null` aparece como "não informado". Não complete dosagem.
 - Não aumente a força da evidência: se a certeza é baixa, diga que é baixa.
 - Se nenhum exercício ficou recomendado ou promissor, não escreva o resumo; responda "sem recomendação" para o orquestrador.

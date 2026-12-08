@@ -26,6 +26,7 @@ Leia `AGENTS.md`. Os subagentes conversam por arquivos; você coordena, confere 
 
 ## Relatório final (em português, curto, legível no celular)
 - Papers por etapa: encontrados → triados → extraídos → aprovados/ressalvas/reprovados → resumidos.
+- Se a busca foi ajustada nesta rodada (condição ativada ou termos mudados): "Mudei a busca: …" com o motivo.
 - Tabela dos **resumidos aguardando sua aprovação**: PMID, título curto, nº de exercícios recomendados/promissores, qualidade, verificação.
 - Reprovações com o motivo principal.
 - **Erros de agente** encontrados (refações, validações que falharam várias vezes), com a sugestão:
