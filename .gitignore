@@ -2,6 +2,7 @@
 data/textos/*
 !data/textos/.gitkeep
 data/*.lock
+data/atividade.jsonl
 data/*.tmp
 testes/casos/*/saida.json
 __pycache__/

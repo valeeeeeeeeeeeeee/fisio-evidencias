@@ -7,6 +7,8 @@ Uso:
   python3 scripts/estado.py marcar PMID STATUS [--motivo "texto"]
   python3 scripts/estado.py aprovar PMID [PMID ...]      # só papers 'resumido'
   python3 scripts/estado.py rejeitar PMID [--motivo "texto"]
+  python3 scripts/estado.py inicio PMID AGENTE [--etapa "texto"]   # avisa o painel (PMID "-" = sem paper)
+  python3 scripts/estado.py fim PMID AGENTE                         # idem; marcar status já encerra
 """
 from __future__ import annotations
 
@@ -15,7 +17,7 @@ import json
 import sys
 from collections import Counter
 
-from comum import STATUS, atualizar_paper, ler_papers
+from comum import STATUS, atualizar_paper, ler_papers, registrar_atividade
 
 
 def main() -> int:
@@ -35,7 +37,17 @@ def main() -> int:
     r = sub.add_parser("rejeitar")
     r.add_argument("pmid")
     r.add_argument("--motivo", required=True)
+    for nome in ("inicio", "fim"):
+        x = sub.add_parser(nome)
+        x.add_argument("pmid")
+        x.add_argument("agente")
+        x.add_argument("--etapa")
     args = ap.parse_args()
+
+    if args.cmd in ("inicio", "fim"):
+        registrar_atividade(args.pmid, args.agente, args.cmd, args.etapa)
+        print(f"{args.agente} {args.cmd}: {args.pmid}")
+        return 0
 
     papers = ler_papers()
     if args.cmd == "resumo":

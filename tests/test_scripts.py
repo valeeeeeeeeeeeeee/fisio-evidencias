@@ -236,3 +236,28 @@ def test_comparar_caso_assercoes():
     assert av({"tipo": "existe_exercicio", "valor": "abdução de quadril"}, EXTRACAO)[0]
     assert av({"tipo": "nivel_exercicio", "exercicio": "abdução", "valor": "recomendado"}, EXTRACAO)[0]
     assert av({"tipo": "nao_contem", "caminho": "exercicios.*.nome", "valor": "TENS"}, EXTRACAO)[0]
+
+
+# ------------------------------------------------------------ painel
+
+def test_painel_mostra_agente_trabalhando_e_encerra_ao_marcar(dados_tmp, monkeypatch):
+    import painel
+    from datetime import datetime, timezone
+    monkeypatch.setattr(comum, "ATIVIDADE", dados_tmp / "atividade.jsonl")
+    comum.adicionar_papers([_paper(status="triado")])
+    comum.registrar_atividade("99999999", "revisor", "inicio")
+    tela = painel.montar(comum.ler_papers(), comum.ler_atividade())
+    assert "revisor      trabalhando: 99999999" in tela.replace("\033[32m", "").replace("\033[0m", "")
+    comum.atualizar_paper("99999999", "extraido")
+    tela = painel.montar(comum.ler_papers(), comum.ler_atividade())
+    assert "trabalhando" not in tela and "Extraídos, aguardando verificador" in tela
+
+
+def test_painel_ignora_trabalho_abandonado(dados_tmp, monkeypatch):
+    import painel
+    from datetime import datetime, timedelta, timezone
+    ativ = [{"quando": "2026-01-01T10:00:00+00:00", "pmid": "1", "agente": "verificador", "acao": "inicio"}]
+    tarde = datetime(2026, 1, 1, 12, 0, tzinfo=timezone.utc)
+    assert painel.trabalhos_ativos(ativ, [], tarde)["verificador"] == []
+    cedo = datetime(2026, 1, 1, 10, 5, tzinfo=timezone.utc)
+    assert len(painel.trabalhos_ativos(ativ, [], cedo)["verificador"]) == 1

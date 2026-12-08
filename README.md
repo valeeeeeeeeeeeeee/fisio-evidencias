@@ -32,6 +32,10 @@ claude
 ```
 Antes de cada uso: `git pull` (traz o que foi feito pela nuvem/celular).
 
+**Painel ao vivo:** divida o terminal (Windows Terminal: Alt+Shift+D · tmux: Ctrl+B depois %) e rode
+`python scripts/painel.py` num lado e `claude` no outro. O painel mostra o que cada agente está fazendo,
+quantos papers há em cada etapa e o que aguarda sua aprovação. Não gasta tokens.
+
 ## Rede necessária (ambiente na nuvem)
 `eutils.ncbi.nlm.nih.gov`, `www.ebi.ac.uk`, `api.crossref.org`, `clinicaltrials.gov`.
 Opcional: variável `NCBI_API_KEY` (sobe o limite do PubMed de 3 para 10 req/s).

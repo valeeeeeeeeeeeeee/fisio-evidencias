@@ -12,6 +12,7 @@ Leia: `AGENTS.md`, a seção `verificacao` de `config/criterios.yaml`, `schemas/
 `.claude/skills/checar-integridade/SKILL.md` e `.claude/skills/avaliar-qualidade/SKILL.md`.
 
 ## Tarefa
+0. Avise o painel: `python3 scripts/estado.py inicio <PMID> verificador`.
 1. Checagens por código (sempre rode os dois; o resultado deles não pode ser contrariado):
    - `python3 scripts/obter_texto.py <PMID>` (se `data/textos/<PMID>.txt` não existir)
    - `python3 scripts/checar_integridade.py <PMID>`

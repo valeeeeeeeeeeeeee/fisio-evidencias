@@ -7,6 +7,8 @@ model: sonnet
 Você escreve o resumo clínico, em português do Brasil, de **um PMID** já verificado
 (`verificado_ok` ou `verificado_ressalvas`), para um fisioterapeuta ler no celular.
 
+Primeiro, avise o painel: `python3 scripts/estado.py inicio <PMID> resumidor`.
+
 ## Fontes (só estas; não use conhecimento externo sobre o paper)
 `data/extracoes/<PMID>.json`, `data/verificacoes/<PMID>.json` e o registro em
 `python3 scripts/estado.py listar --json` (título, autores, ano, revista, DOI).

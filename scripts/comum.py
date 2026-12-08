@@ -25,6 +25,7 @@ for _fluxo in (sys.stdout, sys.stderr):
 RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "data"
 PAPERS = DADOS / "papers.jsonl"
+ATIVIDADE = DADOS / "atividade.jsonl"   # início/fim de trabalho dos agentes (para o painel)
 TEXTOS = DADOS / "textos"
 EXTRACOES = DADOS / "extracoes"
 VERIFICACOES = DADOS / "verificacoes"
@@ -131,6 +132,28 @@ def atualizar_paper(pmid: str, status: str | None = None, motivo: str | None = N
             p.setdefault("historico", []).append(evento)
         _gravar(papers)
     return p
+
+
+def registrar_atividade(pmid: str, agente: str, acao: str = "inicio", etapa: str | None = None) -> None:
+    """Anota que um agente começou (ou terminou) um trabalho. Só alimenta o painel; não muda status."""
+    evento = {"quando": agora(), "pmid": pmid, "agente": agente, "acao": acao}
+    if etapa:
+        evento["etapa"] = etapa
+    with _trava():
+        with open(ATIVIDADE, "a", encoding="utf-8") as f:
+            f.write(json.dumps(evento, ensure_ascii=False) + "\n")
+
+
+def ler_atividade() -> list[dict]:
+    if not ATIVIDADE.exists():
+        return []
+    eventos = []
+    for linha in ATIVIDADE.read_text(encoding="utf-8").splitlines():
+        try:
+            eventos.append(json.loads(linha))
+        except json.JSONDecodeError:
+            continue
+    return eventos
 
 
 # ---------------------------------------------------------------- HTTP

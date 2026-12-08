@@ -94,6 +94,9 @@ As sessões na nuvem são temporárias. Ao fim de `/pipeline` e `/aprovar`, faç
 ## Scripts (Python 3, `pip install -r requirements.txt`)
 
 `pubmed_search.py` · `obter_texto.py` · `checar_integridade.py` · `checar_citacoes.py` ·
-`validar.py` · `estado.py` · `gerar_planilha.py` · `comparar_caso.py`. Testes: `python3 -m pytest tests`.
+`validar.py` · `estado.py` · `gerar_planilha.py` · `comparar_caso.py` · `painel.py`. Testes: `python3 -m pytest tests`.
+
+**Painel ao vivo:** `python3 scripts/painel.py` num terminal ao lado mostra o que cada agente está fazendo.
+Todo agente, ao começar um PMID, roda `python3 scripts/estado.py inicio <PMID> <agente>` (marcar o status já encerra).
 
 No Windows, se `python3` não existir no terminal, use `python` no lugar (mesmos scripts e argumentos).
