@@ -195,18 +195,32 @@ def main() -> int:
     if args.uma_vez:
         print(montar(ler_papers(), ler_atividade(), largura=shutil.get_terminal_size().columns))
         return 0
+    # Tela alternativa (como o top/less): cada quadro substitui o anterior e nada vai para o histórico.
+    sys.stdout.write("\033[?1049h\033[?25l")
     try:
         while True:
+            tamanho = shutil.get_terminal_size()
             try:
-                tela = montar(ler_papers(), ler_atividade(), largura=shutil.get_terminal_size().columns)
+                tela = montar(ler_papers(), ler_atividade(), largura=tamanho.columns)
             except Exception as erro:  # arquivo sendo gravado no meio da leitura: tenta de novo
                 tela = f"(lendo os dados… {erro})"
-            sys.stdout.write("\033[H\033[J" + tela + "\n")
+            sys.stdout.write("\033[H\033[2J" + caber(tela, tamanho.lines))
             sys.stdout.flush()
             time.sleep(args.intervalo)
     except KeyboardInterrupt:
-        print()
+        pass
+    finally:
+        sys.stdout.write("\033[?25h\033[?1049l")
+        sys.stdout.flush()
     return 0
+
+
+def caber(tela: str, altura: int) -> str:
+    """Corta a tela para caber na altura do terminal; se passar, o terminal rola e o topo se repete."""
+    linhas = tela.split("\n")
+    if len(linhas) <= altura - 1:
+        return tela
+    return "\n".join(linhas[:max(altura - 2, 1)] + [c("… (aumente o terminal para ver o resto)", "cinza")])
 
 
 if __name__ == "__main__":
