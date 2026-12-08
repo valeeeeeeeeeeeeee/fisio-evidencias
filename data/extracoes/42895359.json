@@ -2,63 +2,81 @@
   "pmid": "42895359",
   "tipo_estudo": "ECR",
   "fonte_texto": "texto_completo",
-  "triagem": {"incluido": true, "motivo": "ECR em adolescentes com dor patelofemoral, com braço de pliometria aquática e braço de exercícios convencionais; desfechos de dor, incapacidade e força."},
+  "triagem": {
+    "incluido": true,
+    "motivo": "PFPS (condição ativa); exercício difere entre os braços (pliometria aquática vs exercícios convencionais); desfechos de dor e incapacidade; ECR com resultados."
+  },
   "condicao": "patelofemoral",
   "populacao": {
-    "descricao": "Adolescentes (10 a 18 anos) com dor patelofemoral",
+    "descricao": "Adolescentes de 10 a 18 anos com dor patelofemoral (56 participantes), ambulatório de fisioterapia universitário (Prince Sattam bin Abdulaziz University)",
     "n_total": 56,
     "n_estudos": null,
-    "idade_media": "14,86 (controle) e 15,28 (pliometria aquática) anos",
-    "trecho": "The study included 56 adolescents diagnosed with PFPS"
+    "idade_media": null,
+    "trecho": "The study included 56 adolescents diagnosed with PFPS, using the ICD classification system"
   },
   "grupos": [
-    {"nome": "Pliometria aquática (Aquatic-Plyo)", "tipo": "exercicio", "n": 28},
-    {"nome": "Exercícios convencionais em solo (controle)", "tipo": "controle", "n": 28}
+    {
+      "nome": "Aquatic-Plyo",
+      "tipo": "exercicio",
+      "n": 28
+    },
+    {
+      "nome": "Controle (exercícios convencionais)",
+      "tipo": "exercicio",
+      "n": 28
+    }
   ],
   "exercicios": [
     {
-      "nome": "Programa de pliometria aquática (Aquatic-Plyo)",
-      "descricao": "10 exercícios pliométricos de membros inferiores em piscina, com imersão na altura da cintura, precedidos de aquecimento de 10 min (flexibilidade, exercício cardiorrespiratório leve, corrida livre na água) e seguidos de desaquecimento de 5 min (caminhada e alongamento estático). Especificação individual dos exercícios na Tabela SI (material suplementar, não disponível).",
-      "grupo": "Pliometria aquática (Aquatic-Plyo)",
-      "fase": null,
-      "series": null,
-      "repeticoes": null,
-      "carga": "Imersão na altura da cintura; água a 30-31 C",
-      "frequencia_semanal": "2x/semana (intervalo mínimo de 48 h)",
-      "duracao_semanas": "12",
-      "progressao": "Volume baixo nas semanas 1-4, com aumento de séries e repetições nas semanas 5-8 e novo aumento nas semanas 9-12",
-      "supervisionado": true,
-      "trechos": [
-        "It was lower-body-focused, 45 min long, and repeated twice a week, ensuring a minimum recovery interval of 48 h, for a duration of 12 weeks.",
-        "The programme commenced with low-volume sessions in the first 4 weeks, progressively increasing the number of sets and repetitions once from week 5 to 8 with a second increase from week 9 to 12.",
-        "The Aquatic-Plyo training was conducted in a 3x4 water pool under the guidance of a trained physical therapist"
-      ],
-      "classificacao_satisfacao": {
-        "nivel": "promissor",
-        "justificativa": "Superior ao controle em dor (NPRS, p = 0,004) e PFDI (p = 0,03), mas a diferença entre as mudanças das medianas de NPRS (-2 vs -1 = 1 ponto) fica abaixo do MCID de 2; a melhora intragrupo do NPRS (mediana 6 para 4) atinge o MCID de 2. PFDI sem MCID de referência.",
-        "desfechos_base": [0, 1]
-      }
-    },
-    {
-      "nome": "Programa de exercícios convencionais em solo (standard exercises)",
-      "descricao": "Sessão de cerca de 45 min: fortalecimento (15 min; isometria na parede, extensão curta de joelho, elevação de joelho com elástico, ponte, clamshell, caminhada lateral com elástico, pranchas), flexibilidade (10 min; mobilização patelar, alongamentos, rolo de espuma) e propriocepção/equilíbrio (10 min; apoio unipodal, perturbações, agilidade, saltos baixos). Séries, repetições e carga não informadas.",
-      "grupo": "Exercícios convencionais em solo (controle)",
+      "nome": "Pliometria aquática (aquatic plyometrics, Aquatic-Plyo)",
+      "descricao": "10 exercícios pliométricos de membros inferiores em piscina (imersão na altura da cintura, água a 30-31 °C), com aquecimento de 10 min, cerca de 25 a 30 min de exercícios e 5 min de volta à calma. Séries, repetições e progressão por exercício estão na Tabela SI (material suplementar, não disponível).",
+      "grupo": "Aquatic-Plyo",
       "fase": null,
       "series": null,
       "repeticoes": null,
       "carga": null,
-      "frequencia_semanal": "2x/semana",
+      "frequencia_semanal": "duas vezes por semana (twice a week), com intervalo mínimo de recuperação de 48 h",
+      "duracao_semanas": "12",
+      "progressao": "Volume baixo nas primeiras 4 semanas; aumento de séries e repetições nas semanas 5 a 8 e novo aumento nas semanas 9 a 12 (valores não informados no corpo do texto)",
+      "supervisionado": true,
+      "trechos": [
+        "It was lower-body-focused, 45 min long, and repeated twice a week, ensuring a minimum recovery interval of 48 h, for a duration of 12 weeks.",
+        "The programme commenced with low-volume sessions in the first 4 weeks, progressively increasing the number of sets and repetitions once from week 5 to 8 with a second increase from week 9 to 12."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "NPRS (primário): interação grupo x tempo significativa a favor do Aquatic-Plyo (p = 0.004) e melhora intragrupo pelas medianas de 6 para 4 (2 pontos, = MCID 2 do NPRS). Não é recomendado: diferença entre grupos em pontos não relatada (pelas medianas, cerca de 1 ponto, < MCID), e a melhora de 2 é diferença de medianas sem teste intragrupo relatado. PFDI e SF-36 sem MCID.",
+        "desfechos_base": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Programa convencional em solo (standard exercises: fortalecimento, flexibilidade e propriocepção)",
+      "descricao": "Sessão de cerca de 45 min: aquecimento de 5 min (bicicleta ou elíptico e alongamentos dinâmicos), bloco central de 35 min, volta à calma de 5 min. Bloco central: fortalecimento 15 min (isometria de agachamento na parede, extensão curta de joelho, elevação de joelho com faixa elástica, ponte, clamshell, caminhada lateral com faixa, pranchas), flexibilidade 10 min (mobilização patelar, alongamentos estáticos, rolo de espuma) e propriocepção/equilíbrio 10 min (apoio unipodal, perturbações, agilidade, saltos baixos). Séries, repetições e carga não informadas.",
+      "grupo": "Controle (exercícios convencionais)",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": "duas vezes por semana (twice weekly)",
       "duracao_semanas": "12",
       "progressao": null,
       "supervisionado": true,
       "trechos": [
-        "The control group participants engaged in a standard exercise regimen that lasted approximately 45 min, overseen by a paediatric physical therapist with more than 10 years of professional experience.",
-        "Both arms completed 45-min sessions twice weekly for 12 weeks."
+        "Both arms completed 45-min sessions twice weekly for 12 weeks.",
+        "The core exercise segment spanned 35 min and comprised the following:",
+        "Strengthening components (15 min)",
+        "Flexibility components (10 min)",
+        "Proprioception and balance components (10 min)"
       ],
       "classificacao_satisfacao": {
         "nivel": "nao_atende",
-        "justificativa": "Melhora intragrupo do NPRS (mediana 7 para 6 = 1 ponto) abaixo do MCID de 2; PFDI sem MCID de referência; sem comparação a favor deste grupo.",
-        "desfechos_base": [0, 1]
+        "justificativa": "Braço comparador: NPRS 7 para 6 pelas medianas (1 ponto, < MCID 2) e a interação (p = 0.004) favoreceu o Aquatic-Plyo; não sustenta promissor.",
+        "desfechos_base": [
+          3
+        ]
       }
     }
   ],
@@ -67,66 +85,96 @@
       "instrumento": "NPRS (0-10)",
       "dominio": "dor",
       "primario": true,
-      "momento": "12 semanas",
-      "comparacao": "Pliometria aquática vs exercícios convencionais",
-      "resultado": "Medianas (IQR) pré/pós: controle 7 (6-9) para 6 (6-7); pliometria aquática 6 (6-8) para 4 (3-5). Interação grupo x tempo F1,54 = 9,08; p = 0,004; η2p = 0,14. Diferença entre as mudanças das medianas: cerca de 1 ponto (calculada a partir das medianas; o paper não informa diferença média nem IC).",
+      "momento": "12 semanas (fim da intervenção)",
+      "comparacao": "Aquatic-Plyo vs exercícios convencionais (interação grupo x tempo)",
+      "resultado": "Interação grupo x tempo significativa a favor do Aquatic-Plyo (F1,54 = 9.08; p = 0.004; η2p = 0.14); medianas (IQR) do Aquatic-Plyo 6 (6–8) antes e 4 (3–5) depois; diferença entre grupos em pontos e IC95% não relatados",
       "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": 0.004,
+      "p_operador": "=",
+      "melhora_intragrupo": null,
       "mcid_referencia": 2,
-      "mcid_fonte": "config/criterios.yaml (NPRS 0-10)",
-      "atinge_mcid": false,
+      "mcid_fonte": "config/criterios.yaml (NPRS)",
+      "atinge_mcid": null,
       "melhora_intragrupo_atinge_mcid": true,
-      "trecho": "Post-intervention, the NPRS scores were 6 (6–7) for the control group and 4 (3–5) for the Aquatic-Plyo group."
+      "trecho": "The median (IQR) NPRS scores for the control and Aquatic-Plyo group pre-intervention were 7 (6–9) and 6 (6–8), respectively. Post-intervention, the NPRS scores were 6 (6–7) for the control group and 4 (3–5) for the Aquatic-Plyo group. A significant large group-by-time interaction effect on pain (F1,54 = 9.08 ; p = 0.004; η2p = 0.14) was identified",
+      "grupo": "Aquatic-Plyo",
+      "basal_grupo": 6,
+      "final_grupo": 4
     },
     {
-      "instrumento": "PFDI (Patellofemoral Disability Index, 0-50)",
+      "instrumento": "PFDI (0-50; maior = mais incapacidade)",
       "dominio": "funcao",
       "primario": false,
-      "momento": "12 semanas",
-      "comparacao": "Pliometria aquática vs exercícios convencionais",
-      "resultado": "Média (DP) pré/pós: controle 24,89 (4,78) para 20,11 (3,75); pliometria aquática 23,82 (5,10) para 16,25 (4,22). Interação p = 0,03; η2p = 0,08. Intragrupo p < 0,001 nos dois grupos.",
+      "momento": "12 semanas (fim da intervenção)",
+      "comparacao": "Aquatic-Plyo vs exercícios convencionais (interação grupo x tempo)",
+      "resultado": "Interação grupo x tempo significativa a favor do Aquatic-Plyo (F1,54 = 4.99; p = 0.03; η2p = 0.08); diferença em pontos e IC95% não relatados; sem MCID",
       "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": 0.03,
+      "p_operador": "=",
+      "melhora_intragrupo": null,
       "mcid_referencia": null,
       "mcid_fonte": null,
       "atinge_mcid": null,
       "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "Post | 20.11 (3.75) | 16.25 (4.22)"
+      "trecho": "A significant moderate group-by-time interaction effect on disability (F1,54 = 4.99 ; p = 0.03; η2p = 0.08) and HRQoL (F1,54 = 5.49 ; p = 0.023; η2p = 0.09) was indicated by the mixed-model ANOVA."
     },
     {
-      "instrumento": "SF-36 (qualidade de vida relacionada à saúde, 0-100)",
+      "instrumento": "SF-36 (0-100)",
       "dominio": "outro",
       "primario": false,
-      "momento": "12 semanas",
-      "comparacao": "Pliometria aquática vs exercícios convencionais",
-      "resultado": "Média (DP) pré/pós: controle 75,14 (5,98) para 79,21 (6,71); pliometria aquática 77,11 (5,10) para 84,61 (5,85). Interação p = 0,023; η2p = 0,09.",
+      "momento": "12 semanas (fim da intervenção)",
+      "comparacao": "Aquatic-Plyo vs exercícios convencionais (interação grupo x tempo)",
+      "resultado": "Interação grupo x tempo significativa a favor do Aquatic-Plyo (F1,54 = 5.49; p = 0.023; η2p = 0.09); qualidade de vida geral, não é dor/função/satisfação",
       "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": 0.023,
+      "p_operador": "=",
+      "melhora_intragrupo": null,
       "mcid_referencia": null,
       "mcid_fonte": null,
       "atinge_mcid": null,
       "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "Post | 79.21 (6.71) | 84.61 (5.85)"
+      "trecho": "A significant moderate group-by-time interaction effect on disability (F1,54 = 4.99 ; p = 0.03; η2p = 0.08) and HRQoL (F1,54 = 5.49 ; p = 0.023; η2p = 0.09) was indicated by the mixed-model ANOVA."
     },
     {
-      "instrumento": "Torque concentrico de pico do quadriceps a 120 graus/s (Nm)",
-      "dominio": "forca",
+      "instrumento": "NPRS (0-10)",
+      "dominio": "dor",
       "primario": true,
-      "momento": "12 semanas",
-      "comparacao": "Pliometria aquática vs exercícios convencionais",
-      "resultado": "Média (DP) pré/pós: controle 37,42 (4,72) para 39,12 (5,56); pliometria aquática 38,13 (5,57) para 43,92 (4,68). Interação p = 0,006; η2p = 0,13.",
+      "momento": "12 semanas (fim da intervenção)",
+      "comparacao": "Aquatic-Plyo vs exercícios convencionais (interação grupo x tempo)",
+      "resultado": "Medianas (IQR) do controle 7 (6–9) antes e 6 (6–7) depois; mesma interação grupo x tempo (p = 0.004) a favor do Aquatic-Plyo",
       "significativo_entre_grupos": true,
-      "mcid_referencia": null,
-      "mcid_fonte": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": 0.004,
+      "p_operador": "=",
+      "melhora_intragrupo": null,
+      "mcid_referencia": 2,
+      "mcid_fonte": "config/criterios.yaml (NPRS)",
       "atinge_mcid": null,
-      "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "Post | 39.12 (5.56) | 43.92 (4.68)"
+      "melhora_intragrupo_atinge_mcid": false,
+      "trecho": "The median (IQR) NPRS scores for the control and Aquatic-Plyo group pre-intervention were 7 (6–9) and 6 (6–8), respectively. Post-intervention, the NPRS scores were 6 (6–7) for the control group and 4 (3–5) for the Aquatic-Plyo group. A significant large group-by-time interaction effect on pain (F1,54 = 9.08 ; p = 0.004; η2p = 0.14) was identified",
+      "grupo": "Controle (exercícios convencionais)",
+      "basal_grupo": 7,
+      "final_grupo": 6
     }
   ],
   "eventos_adversos": {
-    "descricao": "Nenhum evento adverso relatado; pliometria aquática bem tolerada.",
-    "trecho": "no adverse effects were reported"
+    "descricao": "Apenas para o grupo Aquatic-Plyo: bem tolerado, sem efeitos adversos relatados. Eventos adversos do grupo controle não descritos.",
+    "trecho": "The Aquatic-Plyo training was well tolerated by adolescents, who successfully completed all exercises in each session, and no adverse effects were reported."
   },
   "financiamento_conflitos": {
-    "descricao": "Financiado pela Prince Sattam bin Abdulaziz University; sem conflitos de interesse declarados.",
+    "descricao": "Financiado pela universidade (Prince Sattam bin Abdulaziz University); autores declaram não ter conflitos de interesse.",
     "trecho": "The authors have no conflicts of interest to declare."
   },
-  "observacoes": "Dosagem individual dos 10 exercícios aquáticos (séries, repetições) está na Tabela SI (material suplementar, não disponível). Desfecho de dor reportado em medianas; diferença entre grupos em unidades de NPRS não informada pelo paper. Registro prospectivo: NCT07679464 (ClinicalTrials.gov)."
+  "observacoes": "Dosagem por exercício (séries, repetições) está na Tabela SI, material suplementar não disponível. O estudo está registrado como NCT07679464 e ocorreu de junho de 2023 a maio de 2024. Alocação por alternância dentro de estratos. Melhora intragrupo do NPRS no Aquatic-Plyo vem de medianas (6 para 4); o paper não relata teste intragrupo."
 }

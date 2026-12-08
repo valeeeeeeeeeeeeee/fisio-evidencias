@@ -2,45 +2,52 @@
   "pmid": "43105214",
   "veredito": "aprovado_com_ressalvas",
   "motivos": [
-    "AMSTAR 2 baixa: uma falha crítica (item 7, lista justificada de estudos excluídos não disponível no texto; só contagem por categoria de motivo)",
-    "Revista fora do MEDLINE (PubMed-not-MEDLINE), apontado por checar_integridade.py",
-    "Dosagem dos programas só em tabelas suplementares não disponíveis: séries, repetições, carga e frequência ficam como não informadas",
-    "Nenhum exercício atende o critério de satisfação: sem diferença entre grupos e sem melhora intragrupo agrupada relatada"
+    "AMSTAR 2 baixa: uma falha crítica (item 7, sem lista dos estudos excluídos com justificativa individual; só contagem por motivo)",
+    "Revista fora do MEDLINE (PubMed-not-MEDLINE, Frontiers in Medicine), apontado pelo checar_integridade",
+    "Certeza muito baixa: GRADE do próprio paper muito baixa para dor (I² 83%) e baixa para função; NKT é uma categoria heterogênea de programas, sem dosagem no texto principal",
+    "Erros menores de extração (n por grupo e 'primario' em null embora o texto os informe), sem efeito na planilha"
   ],
   "qualidade": {
     "instrumento": "AMSTAR2",
     "nota": null,
     "classificacao": "baixa",
     "itens": [
-      {"item": "1. Pergunta e critérios com componentes PICO", "atende": "sim", "justificativa": "Critérios definidos pelo PICOS (população PFP, NKT vs KT, dor/função, ECR).", "trecho": "Eligibility criteria were defined according to the PICOS framework."},
-      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "parcial", "justificativa": "Registro PROSPERO citado; o texto não informa a data do registro nem os desvios do protocolo. Equivale a 'sim parcial', sem falha crítica.", "trecho": "The protocol was registered in PROSPERO (CRD420261373541)."},
-      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "nao", "justificativa": "Inclui só ECRs sem explicar a escolha do desenho.", "trecho": null},
-      {"item": "4. Busca abrangente (crítico)", "atende": "sim", "justificativa": "Oito bases, sem restrição de idioma ou ano, listas de referências, literatura cinzenta e registros de ensaios; estratégias completas no suplemento.", "trecho": "Supplementary searches included reference lists, gray-literature sources, trial registries, and PROSPERO."},
-      {"item": "5. Seleção em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes.", "trecho": "Two reviewers independently screened records, assessed full texts, and extracted data"},
-      {"item": "6. Extração em duplicata", "atende": "sim", "justificativa": "Extração em duplicata independente.", "trecho": "Two reviewers independently screened records, assessed full texts, and extracted data"},
-      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "O texto disponível dá só a contagem por categoria de motivo (n=2 desenho, n=2 intervenção/comparador), sem identificar os estudos excluídos. Se a lista existir no suplemento, não foi possível conferir.", "trecho": "four were excluded because of ineligible study design (n = 2) or intervention/comparator (n = 2)"},
-      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "parcial", "justificativa": "A Tabela 1 traz n, idade, sexo, programa e exposição; a dosagem detalhada fica no suplemento (Tabela S2).", "trecho": "Study-level characteristics used to support NKT/KT classification are detailed in Supplementary Table S2."},
-      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "RoB 2 em duplicata, nos cinco domínios.", "trecho": "Two reviewers independently assessed risk of bias using RoB 2"},
-      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relata o financiamento dos ECRs incluídos.", "trecho": null},
-      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "Efeitos aleatórios com REML e Hartung-Knapp, IC de predição, MD e Hedges g conforme a escala, braço comparador compartilhado contado uma vez.", "trecho": "Between-study variance (τ2) was estimated by restricted maximum likelihood (REML), Hartung–Knapp inference was used for pooled effects"},
-      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "parcial", "justificativa": "Todos os ECRs da síntese foram classificados com 'some concerns'; sem análise de sensibilidade por risco de viés, mas o efeito foi considerado no GRADE.", "trecho": "All 11 trials contributing to quantitative synthesis were rated as having some concerns"},
-      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "Certeza rebaixada por risco de viés em todos os desfechos e discutida nas conclusões.", "trecho": "Pain was downgraded one level for risk of bias and two levels for inconsistency"},
-      {"item": "14. Explicação da heterogeneidade", "atende": "sim", "justificativa": "Leave-one-out, subgrupos e discussão das fontes de heterogeneidade na dor.", "trecho": "Heterogeneity was lowest after omission of Baldon 2014 (38) (I2 = 63.1%; MD = 0.18, 95% CI −0.33 to 0.68)"},
-      {"item": "15. Viés de publicação investigado (crítico)", "atende": "sim", "justificativa": "Funil, Egger e trim-and-fill, com discussão do Egger P = 0,020 na função.", "trecho": "For the standardized function outcomes, conventional Egger regression yielded P = 0.020 for overall function"},
-      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Financiamento institucional declarado; sem conflitos.", "trecho": "This research was supported by the Peking University Third Hospital Fund for Interdisciplinary Research"}
+      {"item": "1. Pergunta e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "Critérios definidos por PICOS (população PFP, NKT, KT, dor/função, ECR).", "trecho": "Eligibility criteria were defined according to the PICOS framework."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "parcial", "justificativa": "Protocolo registrado no PROSPERO, mas o texto não informa se o registro precedeu a condução da revisão nem lista desvios do protocolo (a análise Hartung-Knapp modificada é declarada post hoc).", "trecho": "The protocol was registered in PROSPERO (CRD420261373541)."},
+      {"item": "3. Justificativa para os desenhos de estudo incluídos", "atende": "nao", "justificativa": "Só ECRs incluídos, sem explicar por quê.", "trecho": "randomized controlled trials were eligible, including parallel-group trials and usable pre-crossover data from randomized crossover trials."},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Oito bases, sem restrição de idioma/ano, listas de referências, literatura cinzenta, registros de ensaios, busca até setembro de 2026, estratégia em suplemento; não relata consulta a especialistas (requisito do 'sim' pleno). Parcial não é falha crítica.", "trecho": "Supplementary searches included reference lists, gray-literature sources, trial registries, and PROSPERO."},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes na triagem.", "trecho": "Two reviewers independently screened records, assessed full texts, and extracted data"},
+      {"item": "6. Extração de dados em duplicata", "atende": "sim", "justificativa": "Extração por dois revisores independentes.", "trecho": "Two reviewers independently screened records, assessed full texts, and extracted data"},
+      {"item": "7. Lista de estudos excluídos com justificativa (crítico)", "atende": "nao", "justificativa": "Só há contagem por motivo das 4 exclusões em texto completo; nenhuma lista dos estudos excluídos com justificativa individual no texto, e os suplementos citados (S1-S4) não incluem essa lista.", "trecho": "four were excluded because of ineligible study design (n = 2) or intervention/comparator (n = 2)."},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Tabela 1 traz população, n, programa, sessões e desfecho, mas não a dosagem das intervenções (remetida ao suplemento S2).", "trecho": "Study-level characteristics used to support NKT/KT classification are detailed in Supplementary Table S2."},
+      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "RoB 2 em duplicata, cinco domínios.", "trecho": "Two reviewers independently assessed risk of bias using RoB 2"},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relata o financiamento dos ECRs incluídos.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "Efeitos aleatórios REML com Hartung-Knapp, MD para escala comum e Hedges' g para instrumentos diferentes, braços compartilhados contados uma vez, sensibilidade para correlação pré-pós.", "trecho": "Random-effects models used restricted maximum likelihood estimation with Hartung–Knapp inference."},
+      {"item": "12. Impacto do risco de viés no resultado da meta-análise", "atende": "nao", "justificativa": "Todos os ECRs da síntese com 'some concerns'; nenhuma análise de sensibilidade por risco de viés.", "trecho": "All 11 trials contributing to quantitative synthesis were rated as having some concerns; none was at high risk overall."},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "Rebaixamento GRADE por risco de viés em todos os desfechos e conclusões condicionadas à certeza baixa/muito baixa.", "trecho": "Pain was downgraded one level for risk of bias and two levels for inconsistency"},
+      {"item": "14. Explicação e discussão da heterogeneidade", "atende": "sim", "justificativa": "Heterogeneidade da dor investigada por leave-one-out e subgrupos e discutida.", "trecho": "pain effects showed substantial between-study heterogeneity, which was not fully explained by sensitivity or exploratory subgroup analyses."},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "sim", "justificativa": "Funil, Egger e trim-and-fill, com discussão das limitações.", "trecho": "Egger's regression showed no evidence of funnel-plot asymmetry for overall pain"},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Financiamento institucional e ausência de conflitos declarados.", "trecho": "This research was supported by the Peking University Third Hospital Fund for Interdisciplinary Research (No. BYSYJC2026009)."}
     ]
   },
   "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ressalvas",
     "bloqueios": [],
-    "ressalvas": ["Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"]
+    "ressalvas": [
+      "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+    ]
   },
   "fidelidade": {
     "citacoes_aprovadas": true,
     "nao_encontrados": 0,
-    "erros_de_extracao": []
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "grupos[].n = null, mas o texto informa NKT n = 430 e KT n = 391 na síntese de dor geral ('Eleven trials involving 821 participants (NKT, n = 430; KT, n = 391)'); não entra na planilha",
+      "desfechos[].primario = null, mas a Tabela 2 chama dor e função de 'the four primary outcomes'; não muda nível nem planilha"
+    ],
+    "omissoes_revisadas": []
   },
   "concorda_classificacao": true,
-  "observacoes": "Conferi no texto: dor geral MD 0,02 (IC95% -0,65 a 0,68; I2 83%), dor proximal MD -0,05 (-0,75 a 0,66), função geral g 0,04 (-0,05 a 0,13; P = 0,386), função proximal g 0,03 (-0,07 a 0,13), n = 877 / 821 / 809 e duração de 3 semanas a 3 meses. Tudo bate. Omissão menor e sem impacto: o texto dá n por grupo na análise geral (NKT 430, KT 391), que a extração deixou null. Mantive nao_atende nos dois programas: não houve diferença entre grupos, e o paper não traz melhora intragrupo agrupada para sustentar 'promissor'. Certeza: parti de alta (revisão de ECRs) e rebaixei por risco de viés (AMSTAR 2 baixa e todos os ECRs com 'some concerns'), por inconsistência (I2 83-86% na dor, sem explicação) e por evidência indireta (programas heterogêneos dentro de NKT/KT, dosagem indisponível, instrumentos de função com construtos diferentes): muito baixa. Está alinhada ao GRADE do próprio paper (muito baixa para dor, baixa para função). AMSTAR 2: falha crítica no item 7 e fraquezas não críticas nos itens 3 e 10, o que dá baixa (ressalva)."
+  "observacoes": "Scripts: integridade 'ressalvas' (PubMed-not-MEDLINE; DOI e título batem com Crossref, sem retratação; PROSPERO CRD420261373541), citações 12/12 exatas, números sem problemas e sem possíveis omissões. Conferi no texto os 4 desfechos: dor MD 0,02 (IC -0,65 a 0,68; P = 0,960), dor proximal MD -0,05 (-0,75 a 0,66; P = 0,887), função g 0,04 (-0,05 a 0,13; P = 0,386), função proximal g 0,03 (-0,07 a 0,13; P = 0,525): todos corretos, mesmo momento (fim do contraste randomizado) e comparação NKT vs KT. Direção: MD negativa favorece NKT e g positivo favorece NKT; os efeitos são nulos e os IC excluem o MCID (2 pontos; SMD 0,5) nas duas direções, então 'nao_atende' para os dois exercícios está correto (sem diferença entre grupos, sem dado intragrupo agrupado). Dosagem null é limitação do paper (dosagem só no suplemento S2; Tabela 1 dá só duração e nº de sessões por ECR, variando de 9 a 36), não omissão; duração 3 semanas a 3 meses confere. Eventos adversos de fato não relatados. AMSTAR 2: uma falha crítica (item 7) -> baixa; item 2 parcial (registro PROSPERO sem data relativa à condução) e item 4 parcial (sem consulta a especialistas) não são falhas críticas pela regra. Certeza: começa alta; -1 risco de viés (AMSTAR 2 baixa; ECRs com 'some concerns'); -1 inconsistência (dor I² 83-86% sem explicação); -1 evidência indireta (NKT é categoria heterogênea de programas quadril/core/pé sem dosagem, e instrumentos de função com constructos diferentes); imprecisão não rebaixada (n 821, IC excluem o MCID). Resultado muito_baixa, coerente com o GRADE do paper para dor (muito baixa; função baixa). Revista Frontiers Media SA: não há sinais de revista predatória além da ausência do MEDLINE (editora conhecida, revisores e editor nomeados)."
 }

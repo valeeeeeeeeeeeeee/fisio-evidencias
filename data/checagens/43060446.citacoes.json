@@ -1,8 +1,8 @@
 {
   "pmid": "43060446",
-  "quando": "2026-12-08T03:16:53+00:00",
-  "total": 8,
-  "exatos": 8,
+  "quando": "2026-12-08T05:58:32+00:00",
+  "total": 9,
+  "exatos": 9,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -18,6 +18,11 @@
       "resultado": "exato"
     },
     {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "The aquatic exercise interventions comprised aquatic aerobic exercise in four studies, aquatic resistance exercise in two studies, and combined aquatic aerobic and resistance exercise in three studies.",
+      "resultado": "exato"
+    },
+    {
       "caminho": "desfechos[0].trecho",
       "trecho": "aquatic exercise significantly reduced pain compared with control conditions in older adults with knee osteoarthritis (SMD = 0.91, 95% CI 0.21 to 1.60; P = 0.011)",
       "resultado": "exato"
@@ -29,7 +34,7 @@
     },
     {
       "caminho": "desfechos[2].trecho",
-      "trecho": "not statistically significant compared with control conditions (SMD = 0.44, 95% CI −0.75 to 1.62; P = 0.470)",
+      "trecho": "the improvement in walking ability associated with aquatic exercise was not statistically significant compared with control conditions (SMD = 0.44, 95% CI −0.75 to 1.62; P = 0.470)",
       "resultado": "exato"
     },
     {

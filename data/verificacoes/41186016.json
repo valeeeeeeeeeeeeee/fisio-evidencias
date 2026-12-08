@@ -2,10 +2,9 @@
   "pmid": "41186016",
   "veredito": "reprovado",
   "motivos": [
-    "ECR com PEDro 2/10 (< 4): pelo texto disponível (só abstract, sem PMCID), apenas alocação aleatória e comparação entre grupos são verificáveis; os demais itens não são informados e não pontuam",
-    "Desfecho primário incoerente: o abstract diz 'IKDC scores improved by 11.3 points (92.4 vs. 77.1)', mas 92,4 - 77,1 = 15,3; não dá para saber se a diferença entre grupos é 11,3 (< MCID 11,5) ou 15,3",
-    "Sem p, IC95% nem medida de variabilidade para o IKDC; a significância vem só da frase 'significantly better'",
-    "Grupo controle descrito de forma contraditória ('non-preoperative rehabilitation group' vs 'home-based exercise programme for 8 weeks')",
+    "ECR com PEDro 2/10 (< 4) pelo texto disponível (só abstract, sem PMCID): apenas alocação aleatória e comparação entre grupos são verificáveis; os demais itens não são relatados e não pontuam",
+    "Desfecho primário incoerente no próprio abstract: 'IKDC scores improved by 11.3 points (92.4 vs. 77.1)', mas 92,4 - 77,1 = 15,3; não se sabe se 11,3 é a diferença entre grupos, a diferença nas mudanças ou a melhora intragrupo",
+    "Sem p, IC95% nem medida de variabilidade para nenhum desfecho; a significância vem só da frase 'significantly better'",
     "Extração baseada só no abstract; ECR sem registro identificado"
   ],
   "qualidade": {
@@ -14,16 +13,16 @@
     "classificacao": "ruim",
     "itens": [
       {"item": "1. Critérios de elegibilidade (não pontua)", "atende": "parcial", "justificativa": "Só 'male patients undergoing primary unilateral ACLR'; critérios completos não relatados.", "trecho": "90 male patients undergoing primary unilateral ACLR"},
-      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Declarada alocação aleatória.", "trecho": "randomly assigned to either a prehabilitation group (45 patients) or a non-preoperative rehabilitation group (45 patients)"},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Alocação aleatória declarada.", "trecho": "randomly assigned to either a prehabilitation group (45 patients) or a non-preoperative rehabilitation group (45 patients)"},
       {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
-      {"item": "4. Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Sem dados de linha de base no abstract.", "trecho": null},
-      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Não relatado (e improvável em estudo de exercício).", "trecho": null},
+      {"item": "4. Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Sem dados de linha de base; a incoerência 11,3 vs 15,3 pode até sugerir desequilíbrio basal no IKDC.", "trecho": null},
+      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Não relatado (improvável em estudo de exercício).", "trecho": null},
       {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
       {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
       {"item": "8. Desfecho-chave em > 85% dos alocados", "atende": "nao_informado", "justificativa": "n analisado aos 12 meses não relatado.", "trecho": null},
       {"item": "9. Intenção de tratar", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
-      {"item": "10. Comparação estatística entre grupos", "atende": "sim", "justificativa": "Relata comparação entre grupos com diferença significativa (sem p explícito).", "trecho": "the prehabilitation group demonstrated significantly better outcomes compared to the non-preoperative group"},
-      {"item": "11. Medidas de efeito e variabilidade", "atende": "nao", "justificativa": "Há médias pontuais, mas nenhuma medida de variabilidade (DP, IC).", "trecho": "IKDC scores improved by 11.3 points (92.4 vs. 77.1)"}
+      {"item": "10. Comparação estatística entre grupos", "atende": "sim", "justificativa": "Relata comparação entre grupos com diferença significativa (sem p explícito) e cita os testes usados.", "trecho": "the prehabilitation group demonstrated significantly better outcomes compared to the non-preoperative group"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "nao", "justificativa": "Só médias pontuais; nenhuma medida de variabilidade (DP, IC).", "trecho": "IKDC scores improved by 11.3 points (92.4 vs. 77.1)"}
     ]
   },
   "certeza": "muito_baixa",
@@ -37,18 +36,12 @@
   "fidelidade": {
     "citacoes_aprovadas": true,
     "nao_encontrados": 0,
-    "erros_de_extracao": [
-      "Justificativa da classificação usa diferença de 15,3 pontos no IKDC (calculada de 92,4 vs 77,1), mas o texto declara 'improved by 11.3 points'; a magnitude informada pelos autores (11,3) fica abaixo do MCID de 11,5 e a incoerência não foi tratada na classificação",
-      "Grupo controle rotulado como 'Sem reabilitação pré-operatória', mas o abstract diz que ele 'received a home-based exercise programme for 8 weeks'; o rótulo omite que o controle também fez exercício (a ambiguidade foi anotada só em observacoes)"
-    ]
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Desfecho IKDC: 'atinge_mcid: false' afirmado com base em 11,3 tratado como diferença entre grupos, mas o abstract é ambíguo (11,3 pode ser diferença nas mudanças ou melhora intragrupo; as médias finais diferem 15,3, acima do MCID 11,5). O mais fiel seria 'atinge_mcid: null'. Não muda a linha da planilha: o nível continua 'nao_atende' por falta de p/IC95%, e a incoerência está registrada em 'resultado' e 'observacoes'."
+    ],
+    "omissoes_revisadas": []
   },
-  "concorda_classificacao": false,
-  "classificacao_corrigida": [
-    {
-      "exercicio": 0,
-      "nivel": "nao_atende",
-      "motivo": "Sem p nem IC95% para a diferença entre grupos e magnitude incoerente no próprio abstract (11,3 declarado, abaixo do MCID 11,5, vs 15,3 calculado). Não dá para afirmar significância com p < 0,05/IC e magnitude >= MCID: dados insuficientes. Dor 0,0 vs 1,0 sem escala definida também não demonstra MCID."
-    }
-  ],
-  "observacoes": "Só o abstract disponível (pmcid null; obter_texto só baixa texto completo de OA no Europe PMC). Checagens por código: integridade = ressalvas (sem registro de ensaio; MEDLINE; DOI ok; sem retratação); citações 4/4 exatas. PEDro 2/10 pelo texto disponível: itens não relatados não pontuam (skill avaliar-qualidade), o que leva à reprovação obrigatória (PEDro < 4). Certeza: começa alta e rebaixa por risco de viés (PEDro <= 5), imprecisão (n = 90, sem IC) e base só no abstract, além de incoerência no desfecho primário (11,3 vs 15,3) -> muito baixa. Dados conferidos no texto: n = 90 (45/45) correto; duração de 8 semanas correta; IKDC 92,4 vs 77,1 transcrito corretamente; dor 0,0 vs 1,0 correto; dosagem (séries, carga, frequência) corretamente registrada como não informada. Amostra só de homens (evidência indireta para mulheres). Se o texto completo for obtido, a avaliação PEDro deve ser refeita: a reprovação aqui decorre em parte de falta de relato no abstract."
+  "concorda_classificacao": true,
+  "observacoes": "Extração refeita conferida contra o abstract (único texto disponível; pmcid null). Scripts: integridade = ressalvas (sem registro de ensaio; MEDLINE; DOI ok na Crossref; sem retratação); citações 4/4 exatas; checar_numeros aprovado, sem possíveis omissões. Dados conferidos: n = 90 (45/45) correto; duração de 8 semanas correta e do grupo certo (pré-habilitação); séries, repetições, carga, frequência e progressão corretamente null (não relatados); IKDC 92,4 vs 77,1 e '11.3 points' transcritos corretamente, momento 12 meses e comparação entre grupos corretos; dor 0,0 vs 1,0 correta (VAS citada nos métodos, sem amplitude da escala); direção do efeito favorece a pré-habilitação, como extraído. O comparador agora está rotulado corretamente como programa domiciliar de exercício (erro da extração anterior corrigido). Sobre a incoerência apontada pelo revisor: 92,4 - 77,1 = 15,3, não 11,3; a explicação mais provável é que 11,3 seja a diferença nas mudanças desde o basal (o que implicaria desequilíbrio basal de ~4 pontos) ou a melhora intragrupo, ou um erro de digitação; sem o texto completo não dá para decidir, e em nenhuma das leituras há p ou IC95%, então o nível 'nao_atende' (dados insuficientes) se sustenta. Certeza: começa alta e rebaixa por risco de viés (PEDro <= 5), imprecisão (n = 90, sem IC) e base só no abstract -> muito baixa; a incoerência no desfecho primário reforça. Amostra só de homens (evidência indireta para mulheres). A reprovação decorre em grande parte de falta de relato no abstract: se o texto completo for obtido, refazer a avaliação PEDro."
 }

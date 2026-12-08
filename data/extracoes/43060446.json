@@ -2,121 +2,144 @@
   "pmid": "43060446",
   "tipo_estudo": "meta_analise",
   "fonte_texto": "texto_completo",
-  "triagem": {
-    "incluido": true,
-    "motivo": "Meta-análise de ECRs de exercício aquático em idosos com osteoartrite de joelho; desfechos de dor e função."
-  },
+  "triagem": {"incluido": true, "motivo": "Meta-análise de ECRs de exercício aquático vs controle sem exercício em idosos com osteoartrite de joelho (condição ativa); desfechos de dor e função; resultados agrupados relatados."},
   "condicao": "oa_joelho",
   "populacao": {
-    "descricao": "Idosos (idade média >= 60 anos) com osteoartrite de joelho; 9 ECRs",
+    "descricao": "Idosos (idade média dos estudos >= 60 anos) com osteoartrite de joelho em ECRs de exercício aquático vs cuidado usual, educação, lista de espera ou sem exercício.",
     "n_total": 499,
     "n_estudos": 9,
-    "idade_media": "60,46 a 71,0 anos (médias dos grupos)",
+    "idade_media": null,
     "trecho": "Nine randomized controlled trials involving 499 participants from study populations meeting the prespecified mean-age criterion were included."
   },
   "grupos": [
-    {
-      "nome": "Exercício aquático",
-      "tipo": "exercicio",
-      "n": null
-    },
-    {
-      "nome": "Controle (cuidado usual, educação, lista de espera ou sem exercício)",
-      "tipo": "controle",
-      "n": null
-    }
+    {"nome": "Exercício aquático", "tipo": "exercicio", "n": null},
+    {"nome": "Controle sem exercício", "tipo": "controle", "n": null}
   ],
   "exercicios": [
     {
-      "nome": "Programa de exercício aquático (aquatic exercise program: aeróbico, resistido ou combinado)",
-      "descricao": "Programa estruturado de exercício aquático ativo: aeróbico (4 estudos), resistido (2) ou combinado (3). Dosagem agrupada entre estudos; séries, repetições, carga e progressão não informadas na meta-análise.",
+      "nome": "Programa de exercício aquático (aquatic exercise): aeróbico, resistido ou combinado",
+      "descricao": "Programas estruturados de exercício aquático ativo: aeróbico em quatro estudos, resistido em dois e combinado aeróbico + resistido em três. Dosagem por exercício individual, séries, repetições e carga não informadas na revisão; protocolos variaram entre os estudos.",
       "grupo": "Exercício aquático",
       "fase": null,
       "series": null,
       "repeticoes": null,
       "carga": null,
-      "frequencia_semanal": "2 a 5 sessões/semana (40 a 60 min por sessão)",
+      "frequencia_semanal": "duas a cinco sessões por semana (two to five sessions per week); sessões de 40 a 60 min",
       "duracao_semanas": "3 a 16",
       "progressao": null,
       "supervisionado": null,
       "trechos": [
-        "Intervention duration ranged from 3 to 16 weeks, with two to five sessions per week and 40 to 60 min per session."
+        "Intervention duration ranged from 3 to 16 weeks, with two to five sessions per week and 40 to 60 min per session.",
+        "The aquatic exercise interventions comprised aquatic aerobic exercise in four studies, aquatic resistance exercise in two studies, and combined aquatic aerobic and resistance exercise in three studies."
       ],
       "classificacao_satisfacao": {
         "nivel": "recomendado",
-        "justificativa": "Efeito agrupado significativo em dor (SMD 0,91; IC95% 0,21-1,60) e função (SMD 0,70; IC95% 0,20-1,20), ambos >= 0,5 (regra de SMD do projeto). Ressalvas: certeza GRADE baixa, alta heterogeneidade (I2 > 86%) e significância sensível a um estudo na função.",
-        "desfechos_base": [
-          0,
-          1
-        ]
+        "justificativa": "Efeito agrupado vs controle significativo e >= SMD 0,5 (regra provisória do projeto) para dor (SMD 0.91, IC95% 0.21 a 1.60) e função (SMD 0.70, IC95% 0.20 a 1.20). Certeza GRADE baixa e alta heterogeneidade; prescrição ótima não identificada.",
+        "desfechos_base": [0, 1]
       }
     }
   ],
   "desfechos": [
     {
-      "instrumento": "Dor (VAS, WOMAC, KOOS, BPI agrupados em SMD)",
+      "instrumento": "Dor (escalas agrupadas: VAS, WOMAC, KOOS, BPI)",
       "dominio": "dor",
       "primario": null,
       "momento": "fim da intervenção (3 a 16 semanas)",
-      "comparacao": "exercício aquático vs controles sem exercício",
-      "resultado": "SMD = 0,91, IC95% 0,21 a 1,60; P = 0,011; I2 = 88,1%",
+      "grupo": null,
+      "comparacao": "exercício aquático vs controle sem exercício/baixa intensidade",
+      "resultado": "SMD = 0.91, 95% CI 0.21 to 1.60; P = 0.011",
       "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 0.91,
+      "ic95_inferior": 0.21,
+      "ic95_superior": 1.60,
+      "p_valor": 0.011,
+      "p_operador": "=",
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
       "mcid_referencia": 0.5,
-      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "mcid_fonte": "Regra provisória do projeto para meta-análises com SMD (config/criterios.yaml); o paper não define MCID agrupado.",
       "atinge_mcid": true,
       "melhora_intragrupo_atinge_mcid": null,
       "trecho": "aquatic exercise significantly reduced pain compared with control conditions in older adults with knee osteoarthritis (SMD = 0.91, 95% CI 0.21 to 1.60; P = 0.011)"
     },
     {
-      "instrumento": "Função física (WOMAC, KOOS, VAS etc. agrupados em SMD)",
+      "instrumento": "Função física (escalas agrupadas: WOMAC, KOOS, entre outras)",
       "dominio": "funcao",
       "primario": null,
       "momento": "fim da intervenção (3 a 16 semanas)",
-      "comparacao": "exercício aquático vs controles sem exercício",
-      "resultado": "SMD = 0,70, IC95% 0,20 a 1,20; P = 0,006; I2 = 86,5%",
+      "grupo": null,
+      "comparacao": "exercício aquático vs controle sem exercício/baixa intensidade",
+      "resultado": "SMD = 0.70, 95% CI 0.20 to 1.20; P = 0.006",
       "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 0.70,
+      "ic95_inferior": 0.20,
+      "ic95_superior": 1.20,
+      "p_valor": 0.006,
+      "p_operador": "=",
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
       "mcid_referencia": 0.5,
-      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "mcid_fonte": "Regra provisória do projeto para meta-análises com SMD (config/criterios.yaml); o paper não define MCID agrupado.",
       "atinge_mcid": true,
       "melhora_intragrupo_atinge_mcid": null,
       "trecho": "aquatic exercise significantly improved physical function compared with control conditions in older adults with knee osteoarthritis (SMD = 0.70, 95% CI 0.20 to 1.20; P = 0.006)"
     },
     {
-      "instrumento": "Capacidade de caminhada (TUG, 6MWT, etc., SMD)",
+      "instrumento": "Capacidade de marcha (stride length, TUG, velocidade 2 km, TC6)",
       "dominio": "outro",
       "primario": null,
-      "momento": "fim da intervenção",
-      "comparacao": "exercício aquático vs controles",
-      "resultado": "SMD = 0,44, IC95% -0,75 a 1,62; P = 0,470; I2 = 95,0%",
+      "momento": "fim da intervenção (3 a 16 semanas)",
+      "grupo": null,
+      "comparacao": "exercício aquático vs controle sem exercício/baixa intensidade",
+      "resultado": "SMD = 0.44, 95% CI −0.75 to 1.62; P = 0.470 (não significativo)",
       "significativo_entre_grupos": false,
-      "mcid_referencia": null,
-      "mcid_fonte": null,
-      "atinge_mcid": null,
+      "diferenca_entre_grupos": 0.44,
+      "ic95_inferior": -0.75,
+      "ic95_superior": 1.62,
+      "p_valor": 0.470,
+      "p_operador": "=",
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para meta-análises com SMD (config/criterios.yaml).",
+      "atinge_mcid": false,
       "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "not statistically significant compared with control conditions (SMD = 0.44, 95% CI −0.75 to 1.62; P = 0.470)"
+      "trecho": "the improvement in walking ability associated with aquatic exercise was not statistically significant compared with control conditions (SMD = 0.44, 95% CI −0.75 to 1.62; P = 0.470)"
     },
     {
-      "instrumento": "Equilíbrio (Romberg, apoio unipodal; SMD)",
+      "instrumento": "Equilíbrio (Romberg ou apoio unipodal olhos abertos)",
       "dominio": "outro",
       "primario": null,
-      "momento": "fim da intervenção",
-      "comparacao": "exercício aquático vs controles",
-      "resultado": "SMD = 0,93, IC95% 0,54 a 1,32; P < 0,001; I2 = 57,7% (2 estudos; Hartung-Knapp: IC95% -2,98 a 4,84)",
+      "momento": "fim da intervenção (3 a 16 semanas)",
+      "grupo": null,
+      "comparacao": "exercício aquático vs controle sem exercício/baixa intensidade",
+      "resultado": "SMD = 0.93, 95% CI 0.54 to 1.32; P < 0.001 (apenas dois estudos; com ajuste de Hartung-Knapp o IC cruza o nulo)",
       "significativo_entre_grupos": true,
-      "mcid_referencia": null,
-      "mcid_fonte": null,
-      "atinge_mcid": null,
+      "diferenca_entre_grupos": 0.93,
+      "ic95_inferior": 0.54,
+      "ic95_superior": 1.32,
+      "p_valor": 0.001,
+      "p_operador": "<",
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para meta-análises com SMD (config/criterios.yaml).",
+      "atinge_mcid": true,
       "melhora_intragrupo_atinge_mcid": null,
       "trecho": "suggested a potential benefit of aquatic exercise for balance (SMD = 0.93, 95% CI 0.54 to 1.32; P < 0.001; I² = 57.7%; Figure 6)"
     }
   ],
   "eventos_adversos": {
-    "descricao": "Eventos adversos predominantemente leves; nenhum evento grave relacionado à intervenção descrito.",
+    "descricao": "Eventos adversos predominantemente leves; nenhum evento grave relacionado à intervenção descrito. Relato incompleto entre os estudos.",
     "trecho": "reported adverse events were predominantly minor, with no serious intervention-related adverse events described"
   },
   "financiamento_conflitos": {
-    "descricao": "Sem financiamento; sem conflito de interesse.",
+    "descricao": "Sem financiamento; sem conflitos de interesse declarados.",
     "trecho": "The author(s) declared that financial support was not received for this work and/or its publication."
   },
-  "observacoes": "Dosagem agrupada; detalhes por estudo no material suplementar (Appendix 2, Table S6), não disponível. Certeza GRADE baixa para dor/função. Revisão registrada no PROSPERO; RoB 2: 8 estudos com algumas preocupações, 1 alto risco. Verificador deve avaliar AMSTAR 2."
+  "observacoes": "Meta-análise com SMD; certeza GRADE baixa para dor, função e equilíbrio, muito baixa para marcha; alta heterogeneidade (I² 88,1% dor; 86,5% função). Significância da função sensível à exclusão de Kunduracilar 2018. Dosagem por exercício não relatada; tabelas de características em material suplementar não disponível. Nenhum subgrupo (tipo, duração, frequência, duração da sessão) mostrou modificação de efeito."
 }

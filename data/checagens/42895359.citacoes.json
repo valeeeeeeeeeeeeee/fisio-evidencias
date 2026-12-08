@@ -1,15 +1,15 @@
 {
   "pmid": "42895359",
-  "quando": "2026-12-08T03:16:12+00:00",
-  "total": 12,
-  "exatos": 12,
+  "quando": "2026-12-08T05:58:33+00:00",
+  "total": 14,
+  "exatos": 14,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
   "itens": [
     {
       "caminho": "populacao.trecho",
-      "trecho": "The study included 56 adolescents diagnosed with PFPS",
+      "trecho": "The study included 56 adolescents diagnosed with PFPS, using the ICD classification system",
       "resultado": "exato"
     },
     {
@@ -23,43 +23,53 @@
       "resultado": "exato"
     },
     {
-      "caminho": "exercicios[0].trechos[2]",
-      "trecho": "The Aquatic-Plyo training was conducted in a 3x4 water pool under the guidance of a trained physical therapist",
-      "resultado": "exato"
-    },
-    {
       "caminho": "exercicios[1].trechos[0]",
-      "trecho": "The control group participants engaged in a standard exercise regimen that lasted approximately 45 min, overseen by a paediatric physical therapist with more than 10 years of professional experience.",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "exercicios[1].trechos[1]",
       "trecho": "Both arms completed 45-min sessions twice weekly for 12 weeks.",
       "resultado": "exato"
     },
     {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "The core exercise segment spanned 35 min and comprised the following:",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[2]",
+      "trecho": "Strengthening components (15 min)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[3]",
+      "trecho": "Flexibility components (10 min)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[4]",
+      "trecho": "Proprioception and balance components (10 min)",
+      "resultado": "exato"
+    },
+    {
       "caminho": "desfechos[0].trecho",
-      "trecho": "Post-intervention, the NPRS scores were 6 (6–7) for the control group and 4 (3–5) for the Aquatic-Plyo group.",
+      "trecho": "The median (IQR) NPRS scores for the control and Aquatic-Plyo group pre-intervention were 7 (6–9) and 6 (6–8), respectively. Post-intervention, the NPRS scores were 6 (6–7) for the control group and 4 (3–5) for the Aquatic-Plyo group. A significant large group-by-time interaction effect on pain (F1,54 = 9.08 ; p = 0.004; η2p = 0.14) was identified",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[1].trecho",
-      "trecho": "Post | 20.11 (3.75) | 16.25 (4.22)",
+      "trecho": "A significant moderate group-by-time interaction effect on disability (F1,54 = 4.99 ; p = 0.03; η2p = 0.08) and HRQoL (F1,54 = 5.49 ; p = 0.023; η2p = 0.09) was indicated by the mixed-model ANOVA.",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[2].trecho",
-      "trecho": "Post | 79.21 (6.71) | 84.61 (5.85)",
+      "trecho": "A significant moderate group-by-time interaction effect on disability (F1,54 = 4.99 ; p = 0.03; η2p = 0.08) and HRQoL (F1,54 = 5.49 ; p = 0.023; η2p = 0.09) was indicated by the mixed-model ANOVA.",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[3].trecho",
-      "trecho": "Post | 39.12 (5.56) | 43.92 (4.68)",
+      "trecho": "The median (IQR) NPRS scores for the control and Aquatic-Plyo group pre-intervention were 7 (6–9) and 6 (6–8), respectively. Post-intervention, the NPRS scores were 6 (6–7) for the control group and 4 (3–5) for the Aquatic-Plyo group. A significant large group-by-time interaction effect on pain (F1,54 = 9.08 ; p = 0.004; η2p = 0.14) was identified",
       "resultado": "exato"
     },
     {
       "caminho": "eventos_adversos.trecho",
-      "trecho": "no adverse effects were reported",
+      "trecho": "The Aquatic-Plyo training was well tolerated by adolescents, who successfully completed all exercises in each session, and no adverse effects were reported.",
       "resultado": "exato"
     },
     {

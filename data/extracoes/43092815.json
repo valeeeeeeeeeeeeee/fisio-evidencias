@@ -2,130 +2,21 @@
   "pmid": "43092815",
   "tipo_estudo": "ECR",
   "fonte_texto": "texto_completo",
-  "triagem": {"incluido": true, "motivo": "ECR crossover em adultos com osteoartrite de joelho; ambos os braços realizam sit-to-stand com vibração muscular local; mede mobilidade funcional (5xSTS, TUG), força e senso de posição articular. Incluído no limite do critério; nenhum exercício atende satisfação."},
+  "triagem": {"incluido": false, "motivo": "pergunta 2: o fator testado é o padrão de vibração local (contínua vs intermitente); o exercício de sentar-e-levantar é igual nos dois protocolos. Pergunta 3: desfecho principal é senso de posição articular e hemodinâmica, não dor/função/satisfação."},
   "condicao": "oa_joelho",
   "populacao": {
-    "descricao": "Adultos de 50-80 anos com osteoartrite de joelho radiográfica (Kellgren-Lawrence I-III), 29 mulheres e 11 homens",
+    "descricao": "Adultos com osteoartrite de joelho (Kellgren-Lawrence I-III), estudo crossover de sessão única",
     "n_total": 40,
     "n_estudos": null,
     "idade_media": "66,6 ± 5,5 anos",
     "trecho": "This randomized crossover study compared immediate responses to different local muscle vibration protocols in 40 adults with knee osteoarthritis."
   },
   "grupos": [
-    {"nome": "Vibração contínua primeiro", "tipo": "exercicio", "n": 20},
-    {"nome": "Vibração intermitente primeiro", "tipo": "exercicio", "n": 20}
+    {"nome": "Vibração contínua primeiro", "tipo": "outro", "n": 20},
+    {"nome": "Vibração intermitente primeiro", "tipo": "outro", "n": 20}
   ],
-  "exercicios": [
-    {
-      "nome": "Sit-to-stand com vibração muscular local intermitente (sit-to-stand with intermittent local muscle vibration)",
-      "descricao": "Quatro ciclos de sit-to-stand de 30 s com metrônomo (10 s sentado, 5 s transição para ficar em pé, 10 s em pé, 5 s transição para sentar). Vibração de 30 Hz no vasto medial do lado afetado, ligada apenas nas fases estáticas (sentado e em pé) e desligada nas transições. Sessão única, efeito imediato.",
-      "grupo": "Vibração contínua primeiro",
-      "fase": null,
-      "series": "4 ciclos de 30 s",
-      "repeticoes": "1 sit-to-stand por ciclo (120 s no total)",
-      "carga": null,
-      "frequencia_semanal": "sessão única",
-      "duracao_semanas": null,
-      "progressao": null,
-      "supervisionado": null,
-      "trechos": [
-        "Each intervention comprised four 30 s sit-to-stand cycles paced by a metronome.",
-        "Intermittent LMV remained on during the seated hold and the standing hold."
-      ],
-      "classificacao_satisfacao": {
-        "nivel": "nao_atende",
-        "justificativa": "Sem desfecho de dor, função ou satisfação com diferença significativa entre protocolos: 5xSTS e TUG sem diferenças pareadas significativas; a diferença em JPS (senso de posição) não é desfecho de dor/função/satisfação e não tem MCID. Estudo de sessão única, sem grupo exercício-sem-vibração.",
-        "desfechos_base": [0, 2, 3]
-      }
-    },
-    {
-      "nome": "Sit-to-stand com vibração muscular local contínua (sit-to-stand with continuous local muscle vibration)",
-      "descricao": "Mesmos quatro ciclos de sit-to-stand de 30 s, com vibração de 30 Hz no vasto medial do lado afetado ligada durante todo o ciclo (120 s de vibração). Sessão única, efeito imediato.",
-      "grupo": "Vibração contínua primeiro",
-      "fase": null,
-      "series": "4 ciclos de 30 s",
-      "repeticoes": "1 sit-to-stand por ciclo (120 s no total)",
-      "carga": null,
-      "frequencia_semanal": "sessão única",
-      "duracao_semanas": null,
-      "progressao": null,
-      "supervisionado": null,
-      "trechos": [
-        "Each intervention comprised four 30 s sit-to-stand cycles paced by a metronome.",
-        "Continuous LMV remained on throughout the cycle."
-      ],
-      "classificacao_satisfacao": {
-        "nivel": "nao_atende",
-        "justificativa": "5xSTS e TUG sem diferenças pareadas significativas; força aumentou vs basal, mas força não basta e não houve diferença entre protocolos. Sem desfecho de dor/função/satisfação com benefício demonstrado.",
-        "desfechos_base": [1, 2, 3]
-      }
-    }
-  ],
-  "desfechos": [
-    {
-      "instrumento": "Erro de senso de posição articular do joelho (JPS, IMU), 20°/40°/60°",
-      "dominio": "outro",
-      "primario": true,
-      "momento": "imediatamente após a intervenção",
-      "comparacao": "vibração intermitente vs contínua",
-      "resultado": "1,96° vs 2,87°, 2,17° vs 3,20° e 2,78° vs 4,72° (intermitente vs contínua); p = 0,017, 0,019 e < 0,001",
-      "significativo_entre_grupos": true,
-      "mcid_referencia": null,
-      "mcid_fonte": "Paper: limiar clinicamente importante validado indisponível",
-      "atinge_mcid": null,
-      "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "JPS errors were smaller after intermittent LMV than after continuous LMV at 20° (p = 0.017), 40° (p = 0.019), and 60° (p < 0.001; Table 2)."
-    },
-    {
-      "instrumento": "Força isométrica de extensores do joelho (dinamômetro manual, kg)",
-      "dominio": "forca",
-      "primario": false,
-      "momento": "imediatamente após a intervenção",
-      "comparacao": "vibração contínua vs intermitente",
-      "resultado": "16,66 ± 4,64 kg basal; 18,02 ± 5,62 contínua; 17,73 ± 5,01 intermitente; entre protocolos p = 1,000",
-      "significativo_entre_grupos": false,
-      "mcid_referencia": null,
-      "mcid_fonte": null,
-      "atinge_mcid": null,
-      "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "The comparison between protocols was not significant (p = 1.000)."
-    },
-    {
-      "instrumento": "Five-times sit-to-stand (5xSTS, s)",
-      "dominio": "funcao",
-      "primario": false,
-      "momento": "imediatamente após a intervenção",
-      "comparacao": "basal vs contínua vs intermitente",
-      "resultado": "Efeito global p = 0,041; sem diferenças pareadas significativas",
-      "significativo_entre_grupos": false,
-      "mcid_referencia": null,
-      "mcid_fonte": null,
-      "atinge_mcid": null,
-      "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "The overall assessment effect for 5xSTS was significant (p = 0.041), although neither 5xSTS nor TUG times showed significant pairwise differences (Table 4)."
-    },
-    {
-      "instrumento": "Timed Up and Go (TUG, s)",
-      "dominio": "funcao",
-      "primario": false,
-      "momento": "imediatamente após a intervenção",
-      "comparacao": "basal vs contínua vs intermitente",
-      "resultado": "Sem diferenças pareadas significativas",
-      "significativo_entre_grupos": false,
-      "mcid_referencia": null,
-      "mcid_fonte": null,
-      "atinge_mcid": null,
-      "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "Functional mobility showed no significant pairwise differences."
-    }
-  ],
-  "eventos_adversos": {
-    "descricao": "Nenhum evento adverso relatado.",
-    "trecho": "No adverse events were reported during the whole study."
-  },
-  "financiamento_conflitos": {
-    "descricao": "Financiado pelo National Health Research Institutes, Taiwan; dispositivo de vibração montado em laboratório, sem fabricante comercial.",
-    "trecho": "This research was funded by the National Health Research Institutes, Taiwan, grant number NHRI-EX115-11510EI."
-  },
-  "observacoes": "Estudo de sessão única, sem grupo exercício-sem-vibração ou sham; o contraste testado é o padrão de vibração (tempo e duração total diferem), não o exercício. Registro NCT06616896. Assessor e fisioterapeuta não cegados. Tabelas 2-4 não estão no texto."
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "Nenhum evento adverso relatado.", "trecho": "No adverse events were reported during the whole study."},
+  "financiamento_conflitos": {"descricao": "Financiado pelo National Health Research Institutes, Taiwan; sem conflito com fabricante informado.", "trecho": "This research was funded by the National Health Research Institutes, Taiwan, grant number NHRI-EX115-11510EI."}
 }

@@ -1,8 +1,8 @@
 {
   "pmid": "42560220",
-  "quando": "2026-12-08T03:14:47+00:00",
-  "total": 5,
-  "exatos": 5,
+  "quando": "2026-12-08T05:48:40+00:00",
+  "total": 1,
+  "exatos": 1,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -10,26 +10,6 @@
     {
       "caminho": "populacao.trecho",
       "trecho": "random assignment of 84 service members with PFPS to 1 of 2 groups",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "exercicios[0].trechos[0]",
-      "trecho": "NMES with exercise and exercise alone were performed at home on alternating days and omitted on in-clinic days",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "exercicios[0].trechos[1]",
-      "trecho": "Over the 9-week intervention",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "desfechos[0].trecho",
-      "trecho": "both groups demonstrated similar improvements in pain as measured by the AKPS and VAS scales",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "desfechos[1].trecho",
-      "trecho": "both groups demonstrated similar improvements in pain as measured by the AKPS and VAS scales",
       "resultado": "exato"
     }
   ]

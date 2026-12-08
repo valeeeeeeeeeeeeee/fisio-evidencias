@@ -2,41 +2,103 @@
   "pmid": "42864886",
   "veredito": "aprovado_com_ressalvas",
   "motivos": [
-    "ECR com PEDro 5/10 (regular): sem cegamento de avaliador descrito, perdas de cerca de 21% (38 elegíveis/randomizados, 30 analisados) e análise só de quem completou.",
-    "Registro retrospectivo: NCT06681961 enviado em 2024-11-04, com início do estudo em 2017-11-27 (aprovação ética CMUH106).",
-    "Dor (VAS, PSS) foi desfecho secundário/de apoio; o primário era EMG e o cálculo amostral usou a diferença de onset VMO-VL.",
-    "A diferença entre grupos na VAS (cerca de 10,6 mm, calculada das médias pós-teste; o paper não relata a diferença ajustada nem IC) fica abaixo do MCID de 20 mm.",
-    "Amostra pequena (n = 30 analisados) e sem seguimento após 8 semanas."
+    "PEDro 5/10 (regular): sem cegamento claro de participantes, terapeutas ou avaliadores ('single-blinded' sem dizer quem), análise só dos que completaram (30 de 38 elegíveis, cerca de 79%) e sem intenção de tratar.",
+    "Registro retrospectivo: NCT06681961 com primeiro envio em 2024-11-04, estudo iniciado em 2017-11-27 (comitê de ética e financiamento de 2017).",
+    "Desfechos clínicos (VAS, PSS) são secundários; o cálculo amostral (16 no total) foi feito para o desfecho EMG. Amostra pequena (n = 30).",
+    "Incoerência no n: o abstract diz 30 randomizados; os métodos dizem que 38 atenderam aos critérios e que 30 completaram após perdas, sem detalhar as perdas por grupo.",
+    "SQU-HA promissor confirmado: VAS 54,3 -> 24,3 mm (redução de 30,0 mm, P < 0,001 intragrupo), acima do MCID de 20 mm declarado pelo paper. A superioridade sobre o SQU é significativa (ANCOVA P = 0,005), mas a diferença entre grupos não é relatada em mm e, pelas médias da Tabela 2, fica em torno de 11-12 mm, abaixo do MCID; logo não chega a recomendado."
   ],
   "qualidade": {
     "instrumento": "PEDro",
     "nota": 5,
     "classificacao": "regular",
     "itens": [
-      {"item": "1. Critérios de elegibilidade (não pontua)", "atende": "sim", "justificativa": "Idade, tempo de sintomas, VAS mínima e critérios de exclusão descritos.", "trecho": "38 met the specific inclusion criteria: age 20 to 45 years, symptoms for at least 3 months, and a pain level of 30 mm or greater on a 100-mm VAS."},
-      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Sequência gerada por computador.", "trecho": "generated the random allocation sequence using a computer-based random number generator."},
-      {"item": "3. Alocação sigilosa", "atende": "sim", "justificativa": "Envelopes opacos selados numerados, abertos após a avaliação inicial.", "trecho": "The group assignments were placed inside sequentially numbered opaque sealed envelopes (containers) that were opened consecutively by the treating physical therapist only after a participant met all inclusion criteria and completed baseline testing."},
-      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Sem diferença em demografia, VAS, PSS e inclinação patelar na linha de base.", "trecho": "However, there were no differences in clinical outcomes (VAS, PSS, and patellar tilt) between the 2 PFPS groups at baseline."},
-      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "O texto diz 'single-blinded' sem dizer quem foi cegado; os participantes sabiam qual exercício faziam.", "trecho": "This single-blinded, randomized controlled trial employed a parallel-group design."},
-      {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "O fisioterapeuta que abria os envelopes orientava e ajustava o programa.", "trecho": null},
-      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Todas as medidas feitas pelo mesmo pesquisador, sem declaração de cegamento do avaliador; VAS e PSS são autorrelatadas por participantes não cegos.", "trecho": "All outcome measurements were conducted by the same researcher."},
-      {"item": "8. Desfecho em > 85% dos alocados", "atende": "nao", "justificativa": "38 elegíveis e randomizados, 30 completaram (cerca de 79%); o fluxograma (Figure 1) não está no texto extraído para confirmar o número randomizado.", "trecho": "After accounting for dropouts due to time constraints and incomplete follow-up, 30 participants (n = 15 per group) completed the study."},
-      {"item": "9. Intenção de tratar", "atende": "nao", "justificativa": "Análise apenas dos que completaram; sem menção a ITT ou imputação.", "trecho": null},
-      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "ANCOVA entre grupos para VAS e PSS.", "trecho": "the ANCOVA results demonstrated that the SQU-HA group showed significantly greater improvements in VAS scores (F(1,27) = 9.488, P = 0.005, η2 = 0.260)"},
-      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Médias e DP pré e pós por grupo (Table 2).", "trecho": "VAS (mm) | 54.3 ± 11.0 | 24.3 ± 7.7 | < 0.001* | 53.2 ± 14.1 | 34.9 ± 14.2 | < 0.001* | 9.488 | 0.005* | 0.260"}
+      {
+        "item": "1. Critérios de elegibilidade",
+        "atende": "sim",
+        "justificativa": "Idade, tempo de sintomas, VAS mínimo e exclusões explicitados.",
+        "trecho": "38 met the specific inclusion criteria: age 20 to 45 years, symptoms for at least 3 months, and a pain level of 30 mm or greater on a 100-mm VAS"
+      },
+      {
+        "item": "2. Alocação aleatória",
+        "atende": "sim",
+        "justificativa": "Sequência gerada por computador por pesquisador independente.",
+        "trecho": "generated the random allocation sequence using a computer-based random number generator"
+      },
+      {
+        "item": "3. Alocação sigilosa",
+        "atende": "sim",
+        "justificativa": "Envelopes opacos, selados e numerados, abertos só após a avaliação basal.",
+        "trecho": "The group assignments were placed inside sequentially numbered opaque sealed envelopes (containers) that were opened consecutively by the treating physical therapist only after a participant met all inclusion criteria and completed baseline testing."
+      },
+      {
+        "item": "4. Grupos semelhantes no início",
+        "atende": "sim",
+        "justificativa": "Tabela 1 sem diferenças em demografia, VAS, PSS e inclinação patelar entre os grupos de DPF.",
+        "trecho": "However, there were no differences in clinical outcomes (VAS, PSS, and patellar tilt) between the 2 PFPS groups at baseline."
+      },
+      {
+        "item": "5. Participantes cegos",
+        "atende": "nao_informado",
+        "justificativa": "O texto diz 'single-blinded' sem especificar quem foi cegado; cegamento do participante não está descrito.",
+        "trecho": "This single-blinded, randomized controlled trial employed a parallel-group design."
+      },
+      {
+        "item": "6. Terapeutas cegos",
+        "atende": "nao",
+        "justificativa": "O fisioterapeuta que tratava abria os envelopes de alocação e ajustava a dosagem.",
+        "trecho": "opened consecutively by the treating physical therapist"
+      },
+      {
+        "item": "7. Avaliadores cegos",
+        "atende": "nao_informado",
+        "justificativa": "Todas as medidas feitas pelo mesmo pesquisador, sem declaração de cegamento; a VAS é autorrelatada e o cegamento do participante não é descrito.",
+        "trecho": "All outcome measurements were conducted by the same researcher."
+      },
+      {
+        "item": "8. Desfecho em > 85% dos alocados",
+        "atende": "nao",
+        "justificativa": "38 elegíveis randomizados (pelos métodos) e 30 completaram: cerca de 79%. O abstract fala em 30 randomizados, mas os métodos descrevem perdas; sem garantia de > 85%.",
+        "trecho": "After accounting for dropouts due to time constraints and incomplete follow-up, 30 participants (n = 15 per group) completed the study."
+      },
+      {
+        "item": "9. Intenção de tratar",
+        "atende": "nao",
+        "justificativa": "Análise só dos que completaram; sem ITT nem imputação.",
+        "trecho": null
+      },
+      {
+        "item": "10. Comparação entre grupos",
+        "atende": "sim",
+        "justificativa": "ANCOVA entre grupos para VAS e PSS.",
+        "trecho": "the ANCOVA results demonstrated that the SQU-HA group showed significantly greater improvements in VAS scores (F(1,27) = 9.488, P = 0.005, η2 = 0.260)"
+      },
+      {
+        "item": "11. Medidas de efeito e variabilidade",
+        "atende": "sim",
+        "justificativa": "Médias ± DP antes e depois por grupo na Tabela 2.",
+        "trecho": "VAS (mm) | 54.3 ± 11.0 | 24.3 ± 7.7 | < 0.001* | 53.2 ± 14.1 | 34.9 ± 14.2 | < 0.001* | 9.488 | 0.005* | 0.260"
+      }
     ]
   },
   "certeza": "baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],
-    "ressalvas": []
+    "ressalvas": [
+      "Registro retrospectivo: NCT06681961 enviado em 2024-11-04, com início do estudo em 2017-11-27.",
+      "n incoerente: abstract diz 30 randomizados; métodos indicam 38 elegíveis e 30 que completaram, sem fluxo de perdas por grupo no texto."
+    ]
   },
   "fidelidade": {
     "citacoes_aprovadas": true,
     "nao_encontrados": 0,
-    "erros_de_extracao": []
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Agachamentos (SQU-HA e SQU): o descanso de 2 min entre as 3 séries ('The home-based exercise program consisted of 3 sets with resting 2 minutes between sets') não foi registrado na descrição/progressão, embora o mesmo descanso tenha sido registrado para o alongamento. Séries, repetições, frequência, duração e progressão estão corretas."
+    ],
+    "omissoes_revisadas": []
   },
   "concorda_classificacao": true,
-  "observacoes": "Script de integridade ok (MEDLINE, DOI confere, sem retratação); citações 10/10 exatas. Ressalvas adicionadas pelo verificador: PEDro 5 e registro retrospectivo (NCT06681961 enviado em 2024, estudo iniciado em 2017), o que impede checar troca de desfecho. Financiamento público (Ministério de Ciência e Tecnologia de Taiwan), sem conflito declarado. Certeza: alta, rebaixada por risco de viés (PEDro 5, sem ITT, perdas de cerca de 21%, desfecho autorrelatado sem cegamento) e imprecisão (n = 30, sem IC da diferença entre grupos) = baixa. Fidelidade conferida no texto: 3x10 a 3x20, 5x/semana por 8 semanas, bola de 18 cm, VAS 54,3 para 24,3 e 53,2 para 34,9, ANCOVA P = 0,005, PSS P = 0,220, idades 30,9 e 33,6: tudo correto. Detalhe menor sem impacto: a posição dos pés (largura dos ombros, 20 a 30 graus) só é descrita no texto para o SQU; a extração a estende ao SQU-HA, o que é plausível ('hip adduction ... the principal difference') mas não literal. n_total = 30 são os que completaram (38 elegíveis). Classificação: SQU-HA promissor está correto, porque há superioridade estatística mas a diferença entre grupos (cerca de 10,6 mm, não ajustada e calculada pelo revisor) fica abaixo do MCID de 20 mm, enquanto a melhora intragrupo (30 mm, P < 0,001) atinge o MCID, citado também pelo próprio paper. SQU nao_atende está correto: melhora intragrupo de 18,3 mm, abaixo de 20 mm; PSS sem MCID de referência. Dor foi desfecho secundário (primário: EMG)."
+  "observacoes": "Conferido no texto completo: dosagem dos dois agachamentos e do alongamento (3 x 10 -> 3 x 20, 2 s de descida + 2 s de pausa, 5x/semana, 8 semanas, ajuste a cada 2 semanas; alongamento 3 x 30 -> 60 s por perna) bate com o paper; 45 graus de flexão no SQU-HA é sustentado pela limitação ('monitoring of the 45° knee flexion range'). Números dos desfechos conferidos na Tabela 2 e na Discussão: VAS SQU-HA 54,3 -> 24,3 (30,0 mm; t = 12,915, P < 0,001), SQU 53,2 -> 34,9 (18,3 mm), ANCOVA VAS P = 0,005 a favor do SQU-HA (direção correta), PSS sem diferença entre grupos (P = 0,220), todos em 8 semanas. A melhora intragrupo de 30,0 mm é relatada diretamente pelo paper, então não faltam basal_grupo/final_grupo; usar o par 54,3/24,3 daria o mesmo valor e o mesmo nível. A significância intragrupo (P < 0,001) não está registrada no desfecho nem na justificativa do nível, mas existe no texto e não muda o nível. Níveis: SQU-HA promissor (intragrupo >= MCID e significativo; diferença entre grupos não relatada em mm, cerca de 11-12 mm pelas médias, < MCID), SQU não atende (18,3 < 20), alongamento não atende (cointervenção idêntica). Certeza: alta -> baixa (risco de viés: PEDro 5, registro retrospectivo, sem ITT; imprecisão: n = 30 e desfecho clínico secundário fora do cálculo amostral). Sem eventos adversos relatados; financiamento público (Taiwan MoST), sem conflito declarado."
 }

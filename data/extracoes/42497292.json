@@ -1,138 +1,439 @@
 {
- "pmid": "42497292",
- "tipo_estudo": "ECR",
- "fonte_texto": "texto_completo",
- "triagem": {
-  "incluido": true,
-  "motivo": "ECR em dor patelofemoral com dois braços de exercício supervisionado e desfechos de dor (NPRS) e funcionais."
- },
- "condicao": "patelofemoral",
- "populacao": {
-  "descricao": "Corredores velocistas recreacionais com dor patelofemoral unilateral, 18-30 anos",
-  "n_total": 60,
-  "n_estudos": null,
-  "idade_media": "21,37 ± 2,06 (DPT) e 21,27 ± 2,13 (SP) anos",
-  "trecho": "A total of 60 recreational sprinters diagnosed with patellofemoral pain syndrome were enrolled and randomized equally into the Dynamic Proprioceptive Training (DPT; n = 30) and Strengthening Program (SP; n = 30) groups."
- },
- "grupos": [
-  {
-   "nome": "Treino proprioceptivo dinâmico (DPT)",
-   "tipo": "exercicio",
-   "n": 30
+  "pmid": "42497292",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Dor patelofemoral (condição ativa); dois braços de exercício diferentes comparados (propriocepção dinâmica vs fortalecimento); desfecho de dor (NPRS), equilíbrio e salto; ECR com resultados."
   },
-  {
-   "nome": "Programa de fortalecimento (SP)",
-   "tipo": "exercicio",
-   "n": 30
-  }
- ],
- "exercicios": [
-  {
-   "nome": "Treino proprioceptivo dinâmico progressivo (dynamic proprioceptive training)",
-   "descricao": "Programa multicomponente com aquecimento (bicicleta/esteira), treino proprioceptivo e neuromuscular em superfícies instáveis (apoio unipodal com perturbação sobre espuma, agachamento unipodal em BOSU, alcances multidirecionais em prancha de equilíbrio, passos reativos, saltos com retenção, saltos em bounding, agilidade com perturbação) e desaceleração com alongamentos. Progressão em 6 blocos de 2 semanas.",
-   "grupo": "Treino proprioceptivo dinâmico (DPT)",
-   "fase": "semanas 1-12",
-   "series": "2-3 (semanas 1-2) a 4 (semanas 9-12)",
-   "repeticoes": "10 reps ou 30 s de sustentação (semanas 1-2) a 15-20 reps (semanas 11-12)",
-   "carga": "superfícies instáveis progressivas; carga externa não informada",
-   "frequencia_semanal": "3x/semana (sessões de 45-60 min)",
-   "duracao_semanas": "12",
-   "progressao": "Avançar apenas com dor < 3/10 NPRS, movimento correto, controle postural estável e sem compensações",
-   "supervisionado": true,
-   "trechos": [
-    "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
-    "Advancement to higher exercise difficulty levels was permitted only when participants maintained pain below 3/10 on the Numeric Pain Rating Scale during exercise, demonstrated correct movement quality, stable postural control, and absence of compensatory movement patterns.",
-    "Weeks 1–2 | Double-leg and single-leg balance on stable surface; foam-pad stance; low-level perturbation drills; 2–3 sets × 10 reps/30 sec hold",
-    "Weeks 11–12 | High-level reactive neuromuscular drills, sprint-specific proprioceptive tasks, advanced perturbation and agility exercises; 4 sets × 15–20 reps",
-    "Specific exercises included: (a) single-leg stance with perturbation on foam pads with eyes open and eyes closed; (b) dynamic single-leg squats on BOSU balls"
-   ],
-   "classificacao_satisfacao": {
-    "nivel": "promissor",
-    "justificativa": "Melhora intragrupo do NPRS de 5,16 para 2,18 (2,98 pontos, >= MCID de 2). Superior ao SP com significância (DM 1,01; IC95% 0,61-1,41), porém < MCID de 2, então não é recomendado.",
-    "desfechos_base": [
-     0
-    ]
-   }
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "Corredores de velocidade recreacionais (sprinters), 18-30 anos, com dor patelofemoral unilateral",
+    "n_total": 60,
+    "n_estudos": null,
+    "idade_media": null,
+    "trecho": "A total of 60 recreational sprinters diagnosed with patellofemoral pain syndrome were enrolled and randomized equally into the Dynamic Proprioceptive Training (DPT; n = 30) and Strengthening Program (SP; n = 30) groups."
   },
-  {
-   "nome": "Programa de fortalecimento convencional progressivo (strengthening program)",
-   "descricao": "Aquecimento, fortalecimento em cadeia aberta e fechada de quadríceps (ênfase no VMO), abdutores e rotadores externos do quadril e estabilizadores do core: isométrico de quadríceps, elevação da perna estendida, extensão de joelho sentado, mini-agachamentos, caminhada lateral com faixa, clamshell e extensão de quadril em prono; desaquecimento com alongamentos.",
-   "grupo": "Programa de fortalecimento (SP)",
-   "fase": "semanas 1-12",
-   "series": "3 (3-4 nas semanas 11-12)",
-   "repeticoes": "10-15",
-   "carga": "60% a 80% de 1RM estimada",
-   "frequencia_semanal": "3x/semana (sessões de 45-60 min)",
-   "duracao_semanas": "12",
-   "progressao": "Avançar apenas com dor < 3/10 NPRS, movimento correto, controle postural estável e sem compensações; carga de 60% para 80% de 1RM",
-   "supervisionado": true,
-   "trechos": [
-    "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
-    "Advancement to higher exercise difficulty levels was permitted only when participants maintained pain below 3/10 on the Numeric Pain Rating Scale during exercise, demonstrated correct movement quality, stable postural control, and absence of compensatory movement patterns.",
-    "Isometric quadriceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps",
-    "High-resistance functional strengthening and endurance-based repetitions at 80% 1-RM; 3–4 sets × 15 reps",
-    "Participants performed 3 sets of 10–15 repetitions for each exercise with 60–90 seconds of rest between sets."
-   ],
-   "classificacao_satisfacao": {
-    "nivel": "promissor",
-    "justificativa": "Melhora intragrupo do NPRS de 5,28 para 3,19 (2,09 pontos, >= MCID de 2), sem superioridade sobre o outro exercício (foi inferior ao DPT).",
-    "desfechos_base": [
-     1
-    ]
-   }
-  }
- ],
- "desfechos": [
-  {
-   "instrumento": "NPRS (0-10)",
-   "dominio": "dor",
-   "primario": true,
-   "momento": "12 semanas",
-   "comparacao": "DPT vs SP (DPT: 5,16 para 2,18)",
-   "resultado": "DM entre grupos 1,01 pontos (IC95% 0,61-1,41) a favor do DPT; interação grupo x tempo p < 0,001",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 2,
-   "mcid_fonte": "MCID de 2 pontos declarado no paper",
-   "atinge_mcid": false,
-   "melhora_intragrupo_atinge_mcid": true,
-   "trecho": "between-group differences favored DPT for pain reduction (MD = 1.01 NPRS points, 95% CI: 0.61–1.41)"
+  "grupos": [
+    {
+      "nome": "Treino proprioceptivo dinâmico (DPT)",
+      "tipo": "exercicio",
+      "n": 30
+    },
+    {
+      "nome": "Programa de fortalecimento (SP)",
+      "tipo": "exercicio",
+      "n": 30
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Treino proprioceptivo dinâmico, semanas 1-2 (dynamic proprioceptive training)",
+      "descricao": "Equilíbrio bipodal e unipodal em superfície estável, apoio sobre almofada de espuma e exercícios de perturbação de baixo nível. Cada sessão inclui aquecimento (bicicleta ou esteira), fase proprioceptiva/neuromuscular e alongamento final.",
+      "grupo": "Treino proprioceptivo dinâmico (DPT)",
+      "fase": "Semanas 1-2",
+      "series": "2-3",
+      "repeticoes": "10 repetições ou 30 s de sustentação",
+      "carga": null,
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "12",
+      "progressao": "Avançar quando a dor se mantém abaixo de 3/10 na NPRS, com padrão de movimento correto e sem agravamento dos sintomas após o exercício.",
+      "supervisionado": true,
+      "trechos": [
+        "Weeks 1–2 | Double-leg and single-leg balance on stable surface; foam-pad stance; low-level perturbation drills; 2–3 sets × 10 reps/30 sec hold",
+        "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+        "Advancement to higher exercise difficulty levels was permitted only when participants maintained pain below 3/10 on the Numeric Pain Rating Scale during exercise, demonstrated correct movement quality, stable postural control, and absence of compensatory movement patterns."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "NPRS: melhora intragrupo do DPT (5,16 para 2,18) >= MCID de 2 do paper; a diferença entre grupos (1,01; IC95% 0,61-1,41) é significativa a favor do DPT, mas abaixo do MCID, então no máximo promissor.",
+        "desfechos_base": [
+          3
+        ]
+      }
+    },
+    {
+      "nome": "Treino proprioceptivo dinâmico, semanas 3-4 (dynamic proprioceptive training)",
+      "descricao": "Apoio unipodal sobre espuma com olhos fechados, transferências de peso em prancha de equilíbrio (wobble board) e tarefas de alcance multidirecional.",
+      "grupo": "Treino proprioceptivo dinâmico (DPT)",
+      "fase": "Semanas 3-4",
+      "series": "3",
+      "repeticoes": "12",
+      "carga": null,
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "12",
+      "progressao": "Avançar quando completa todos os exercícios com alinhamento estável e compensações mínimas.",
+      "supervisionado": true,
+      "trechos": [
+        "Weeks 3–4 | Single-leg stance on foam with eyes closed; wobble board weight shifts; multidirectional reach tasks; 3 sets × 12 reps",
+        "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "NPRS: melhora intragrupo do DPT (5,16 para 2,18) >= MCID de 2 do paper; a diferença entre grupos (1,01; IC95% 0,61-1,41) é significativa a favor do DPT, mas abaixo do MCID, então no máximo promissor.",
+        "desfechos_base": [
+          3
+        ]
+      }
+    },
+    {
+      "nome": "Treino proprioceptivo dinâmico, semanas 5-6 (dynamic proprioceptive training)",
+      "descricao": "Agachamentos dinâmicos em BOSU, passos reativos e treino de equilíbrio com perturbação.",
+      "grupo": "Treino proprioceptivo dinâmico (DPT)",
+      "fase": "Semanas 5-6",
+      "series": "3",
+      "repeticoes": "12-15",
+      "carga": null,
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "12",
+      "progressao": "Avançar após completar o nível anterior sem aumento de dor ou perda de equilíbrio.",
+      "supervisionado": true,
+      "trechos": [
+        "Weeks 5–6 | Dynamic BOSU squats, reactive stepping drills, perturbation balance training; 3 sets × 12–15 reps",
+        "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "NPRS: melhora intragrupo do DPT (5,16 para 2,18) >= MCID de 2 do paper; a diferença entre grupos (1,01; IC95% 0,61-1,41) é significativa a favor do DPT, mas abaixo do MCID, então no máximo promissor.",
+        "desfechos_base": [
+          3
+        ]
+      }
+    },
+    {
+      "nome": "Treino proprioceptivo dinâmico, semanas 7-8 (dynamic proprioceptive training)",
+      "descricao": "Salto unipodal com estabilização (hop-and-hold) em superfícies instáveis, tarefas de perturbação multidirecional e treino de agilidade reativa.",
+      "grupo": "Treino proprioceptivo dinâmico (DPT)",
+      "fase": "Semanas 7-8",
+      "series": "3-4",
+      "repeticoes": "15",
+      "carga": null,
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "12",
+      "progressao": "Avançar mantendo controle dinâmico do joelho e tolerância ao exercício durante tarefas funcionais.",
+      "supervisionado": true,
+      "trechos": [
+        "Weeks 7–8 | Single-leg hop-and-hold on unstable surfaces, multidirectional perturbation tasks, reactive agility drills; 3–4 sets × 15 reps",
+        "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "NPRS: melhora intragrupo do DPT (5,16 para 2,18) >= MCID de 2 do paper; a diferença entre grupos (1,01; IC95% 0,61-1,41) é significativa a favor do DPT, mas abaixo do MCID, então no máximo promissor.",
+        "desfechos_base": [
+          3
+        ]
+      }
+    },
+    {
+      "nome": "Treino proprioceptivo dinâmico, semanas 9-10 (dynamic proprioceptive training)",
+      "descricao": "Saltos em bounding específicos do esporte, exercícios de perturbação de aceleração-desaceleração e aterrissagens em condição instável.",
+      "grupo": "Treino proprioceptivo dinâmico (DPT)",
+      "fase": "Semanas 9-10",
+      "series": "4",
+      "repeticoes": "15",
+      "carga": null,
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "12",
+      "progressao": "Avançar com execução simétrica e mecânica de aterrissagem controlada.",
+      "supervisionado": true,
+      "trechos": [
+        "Weeks 9–10 | Sport-specific bounding drills, acceleration–deceleration perturbation exercises, unstable landing mechanics; 4 sets × 15 reps",
+        "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "NPRS: melhora intragrupo do DPT (5,16 para 2,18) >= MCID de 2 do paper; a diferença entre grupos (1,01; IC95% 0,61-1,41) é significativa a favor do DPT, mas abaixo do MCID, então no máximo promissor.",
+        "desfechos_base": [
+          3
+        ]
+      }
+    },
+    {
+      "nome": "Treino proprioceptivo dinâmico, semanas 11-12 (dynamic proprioceptive training)",
+      "descricao": "Exercícios neuromusculares reativos de alto nível, tarefas proprioceptivas específicas de sprint e exercícios avançados de perturbação e agilidade.",
+      "grupo": "Treino proprioceptivo dinâmico (DPT)",
+      "fase": "Semanas 11-12",
+      "series": "4",
+      "repeticoes": "15-20",
+      "carga": null,
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "12",
+      "progressao": "Critério final: desempenho independente com controle neuromuscular adequado, execução sem dor e prontidão para atividade esportiva.",
+      "supervisionado": true,
+      "trechos": [
+        "Weeks 11–12 | High-level reactive neuromuscular drills, sprint-specific proprioceptive tasks, advanced perturbation and agility exercises; 4 sets × 15–20 reps",
+        "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "NPRS: melhora intragrupo do DPT (5,16 para 2,18) >= MCID de 2 do paper; a diferença entre grupos (1,01; IC95% 0,61-1,41) é significativa a favor do DPT, mas abaixo do MCID, então no máximo promissor.",
+        "desfechos_base": [
+          3
+        ]
+      }
+    },
+    {
+      "nome": "Programa de fortalecimento, semanas 1-2 (strengthening program)",
+      "descricao": "Contrações isométricas de quadríceps, elevação da perna estendida, mini-agachamentos e ostra (clamshell). Aquecimento e alongamento final iguais aos do outro grupo.",
+      "grupo": "Programa de fortalecimento (SP)",
+      "fase": "Semanas 1-2",
+      "series": "3",
+      "repeticoes": "10",
+      "carga": "60% de 1-RM",
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "12",
+      "progressao": "Avançar quando a dor se mantém abaixo de 3/10 na NPRS, com padrão de movimento correto e sem agravamento dos sintomas após o exercício.",
+      "supervisionado": true,
+      "trechos": [
+        "Isometric quadriceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps | Pain maintained <3/10 NPRS, correct movement pattern, no post-exercise symptom aggravation",
+        "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "NPRS: melhora intragrupo do SP (5,28 para 3,19) >= MCID de 2 do paper; o SP foi inferior ao DPT (diferença de 1,01, abaixo do MCID), sem superioridade sobre o outro braço, então promissor.",
+        "desfechos_base": [
+          4
+        ]
+      }
+    },
+    {
+      "nome": "Programa de fortalecimento, semanas 3-4 (strengthening program)",
+      "descricao": "Caminhada lateral com faixa elástica, mini-agachamentos unilaterais e extensão de joelho sentado. Aquecimento e alongamento final iguais aos do outro grupo.",
+      "grupo": "Programa de fortalecimento (SP)",
+      "fase": "Semanas 3-4",
+      "series": "3",
+      "repeticoes": "12",
+      "carga": "65-70% de 1-RM",
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "12",
+      "progressao": "Avançar quando completa todos os exercícios com alinhamento estável e compensações mínimas.",
+      "supervisionado": true,
+      "trechos": [
+        "Progression to resisted band walks, unilateral mini squats, seated knee extension at 65–70% 1-RM; 3 sets × 12 reps | Ability to complete all exercises with stable alignment and minimal compensatory movement",
+        "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "NPRS: melhora intragrupo do SP (5,28 para 3,19) >= MCID de 2 do paper; o SP foi inferior ao DPT (diferença de 1,01, abaixo do MCID), sem superioridade sobre o outro braço, então promissor.",
+        "desfechos_base": [
+          4
+        ]
+      }
+    },
+    {
+      "nome": "Programa de fortalecimento, semanas 5-6 (strengthening program)",
+      "descricao": "Maior resistência para abdutores e rotadores externos do quadril; fortalecimento unilateral. Aquecimento e alongamento final iguais aos do outro grupo.",
+      "grupo": "Programa de fortalecimento (SP)",
+      "fase": "Semanas 5-6",
+      "series": "3",
+      "repeticoes": "12",
+      "carga": "70% de 1-RM",
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "12",
+      "progressao": "Avançar após completar o nível anterior sem aumento de dor ou perda de equilíbrio.",
+      "supervisionado": true,
+      "trechos": [
+        "Increased resistance for hip abductors/external rotators; unilateral strengthening exercises at 70% 1-RM; 3 sets × 12 reps | Successful completion of previous level without pain increase or balance loss",
+        "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "NPRS: melhora intragrupo do SP (5,28 para 3,19) >= MCID de 2 do paper; o SP foi inferior ao DPT (diferença de 1,01, abaixo do MCID), sem superioridade sobre o outro braço, então promissor.",
+        "desfechos_base": [
+          4
+        ]
+      }
+    },
+    {
+      "nome": "Programa de fortalecimento, semanas 7-8 (strengthening program)",
+      "descricao": "Fortalecimento avançado em cadeia fechada, caminhada lateral com faixa de maior resistência e progressão do agachamento. Aquecimento e alongamento final iguais aos do outro grupo.",
+      "grupo": "Programa de fortalecimento (SP)",
+      "fase": "Semanas 7-8",
+      "series": "3",
+      "repeticoes": "10-15",
+      "carga": "75% de 1-RM",
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "12",
+      "progressao": "Avançar mantendo controle dinâmico do joelho e tolerância ao exercício durante tarefas funcionais.",
+      "supervisionado": true,
+      "trechos": [
+        "Advanced closed kinetic chain strengthening, lateral band walks with higher resistance, squat progression at 75% 1-RM | Maintenance of dynamic knee control and exercise tolerance during functional tasks",
+        "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+        "Participants performed 3 sets of 10–15 repetitions for each exercise"
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "NPRS: melhora intragrupo do SP (5,28 para 3,19) >= MCID de 2 do paper; o SP foi inferior ao DPT (diferença de 1,01, abaixo do MCID), sem superioridade sobre o outro braço, então promissor.",
+        "desfechos_base": [
+          4
+        ]
+      }
+    },
+    {
+      "nome": "Programa de fortalecimento, semanas 9-10 (strengthening program)",
+      "descricao": "Fortalecimento funcional com maior carga e complexidade; variações unilaterais de agachamento e avanço (lunge). Aquecimento e alongamento final iguais aos do outro grupo.",
+      "grupo": "Programa de fortalecimento (SP)",
+      "fase": "Semanas 9-10",
+      "series": "3",
+      "repeticoes": "10-15",
+      "carga": "75-80% de 1-RM",
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "12",
+      "progressao": "Avançar com execução simétrica e mecânica de aterrissagem controlada.",
+      "supervisionado": true,
+      "trechos": [
+        "Functional strengthening with increased load and complexity, unilateral squat/lunge variations at 75–80% 1-RM | Completion of exercises with symmetrical movement and controlled landing mechanics",
+        "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+        "Participants performed 3 sets of 10–15 repetitions for each exercise"
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "NPRS: melhora intragrupo do SP (5,28 para 3,19) >= MCID de 2 do paper; o SP foi inferior ao DPT (diferença de 1,01, abaixo do MCID), sem superioridade sobre o outro braço, então promissor.",
+        "desfechos_base": [
+          4
+        ]
+      }
+    },
+    {
+      "nome": "Programa de fortalecimento, semanas 11-12 (strengthening program)",
+      "descricao": "Fortalecimento funcional de alta resistência e repetições de resistência muscular. Aquecimento e alongamento final iguais aos do outro grupo.",
+      "grupo": "Programa de fortalecimento (SP)",
+      "fase": "Semanas 11-12",
+      "series": "3-4",
+      "repeticoes": "15",
+      "carga": "80% de 1-RM",
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "12",
+      "progressao": "Critério final: desempenho independente com controle neuromuscular adequado, execução sem dor e prontidão para atividade esportiva.",
+      "supervisionado": true,
+      "trechos": [
+        "High-resistance functional strengthening and endurance-based repetitions at 80% 1-RM; 3–4 sets × 15 reps | Independent performance with proper neuromuscular control, pain-free functional execution, and readiness for sport-specific activity",
+        "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "NPRS: melhora intragrupo do SP (5,28 para 3,19) >= MCID de 2 do paper; o SP foi inferior ao DPT (diferença de 1,01, abaixo do MCID), sem superioridade sobre o outro braço, então promissor.",
+        "desfechos_base": [
+          4
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "NPRS (0-10)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "12 semanas",
+      "comparacao": "DPT vs fortalecimento",
+      "resultado": "Diferença entre grupos de 1.01 pontos da NPRS a favor do DPT (IC95% 0.61-1.41) aos 12 semanas.",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 1.01,
+      "ic95_inferior": 0.61,
+      "ic95_superior": 1.41,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 2,
+      "mcid_fonte": "MCID de 2 pontos declarado pelo paper",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "At 12 weeks, between-group differences favored DPT for pain reduction (MD = 1.01 NPRS points, 95% CI: 0.61–1.41)"
+    },
+    {
+      "instrumento": "Y-Balance Test composto (cm)",
+      "dominio": "outro",
+      "primario": true,
+      "momento": "12 semanas",
+      "comparacao": "DPT vs fortalecimento",
+      "resultado": "Diferença entre grupos de 5.73 cm a favor do DPT (IC95% 4.31-7.15) aos 12 semanas.",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 5.73,
+      "ic95_inferior": 4.31,
+      "ic95_superior": 7.15,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "mcid_fonte": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "At 12 weeks, between-group differences favored DPT for pain reduction (MD = 1.01 NPRS points, 95% CI: 0.61–1.41), dynamic balance (MD = 5.73 cm, 95% CI: 4.31–7.15), and hop performance (MD = 35.84 mm, 95% CI: 16.84–54.85)."
+    },
+    {
+      "instrumento": "Salto unipodal para distância (single-hop, mm)",
+      "dominio": "funcao",
+      "primario": true,
+      "momento": "12 semanas",
+      "comparacao": "DPT vs fortalecimento",
+      "resultado": "Diferença entre grupos de 35.84 mm a favor do DPT (IC95% 16.84-54.85) aos 12 semanas.",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 35.84,
+      "ic95_inferior": 16.84,
+      "ic95_superior": 54.85,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "mcid_fonte": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "At 12 weeks, between-group differences favored DPT for pain reduction (MD = 1.01 NPRS points, 95% CI: 0.61–1.41), dynamic balance (MD = 5.73 cm, 95% CI: 4.31–7.15), and hop performance (MD = 35.84 mm, 95% CI: 16.84–54.85)."
+    },
+    {
+      "instrumento": "NPRS (0-10)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "12 semanas",
+      "comparacao": "basal vs 12 semanas dentro do braço",
+      "grupo": "Treino proprioceptivo dinâmico (DPT)",
+      "resultado": "NPRS do DPT: 5.16 no basal e 2.18 aos 12 semanas.",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": 5.16,
+      "final_grupo": 2.18,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 2,
+      "mcid_fonte": "MCID de 2 pontos declarado pelo paper",
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": true,
+      "trecho": "In the DPT group, NPRS scores decreased from 5.16 ± 0.65 at baseline to 3.62 ± 0.70 at 6 weeks and 2.18 ± 0.74 at 12 weeks"
+    },
+    {
+      "instrumento": "NPRS (0-10)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "12 semanas",
+      "comparacao": "basal vs 12 semanas dentro do braço",
+      "grupo": "Programa de fortalecimento (SP)",
+      "resultado": "NPRS do SP: 5.28 no basal e 3.19 no final.",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": 5.28,
+      "final_grupo": 3.19,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 2,
+      "mcid_fonte": "MCID de 2 pontos declarado pelo paper",
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": true,
+      "trecho": "The SP group showed a comparatively attenuated trajectory, declining from 5.28 ± 0.77 to 4.27 ± 0.77 and 3.19 ± 0.85 at the respective timepoints."
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Nenhum evento adverso e nenhuma perda de seguimento registrados.",
+    "trecho": "All participants completed the 12-week intervention with no dropouts or adverse events recorded."
   },
-  {
-   "instrumento": "NPRS (0-10)",
-   "dominio": "dor",
-   "primario": true,
-   "momento": "12 semanas",
-   "comparacao": "SP intragrupo (basal vs 12 semanas)",
-   "resultado": "5,28 ± 0,77 para 3,19 ± 0,85 (redução de 2,09; 39,6%)",
-   "significativo_entre_grupos": false,
-   "mcid_referencia": 2,
-   "mcid_fonte": "MCID de 2 pontos declarado no paper",
-   "atinge_mcid": false,
-   "melhora_intragrupo_atinge_mcid": true,
-   "trecho": "The SP group showed a comparatively attenuated trajectory, declining from 5.28 ± 0.77 to 4.27 ± 0.77 and 3.19 ± 0.85 at the respective timepoints."
+  "financiamento_conflitos": {
+    "descricao": "Financiamento de universidade (Princess Nourah bint Abdulrahman University, Arábia Saudita); o financiador não teve papel direto adicional no estudo. Sem vínculo com fabricante.",
+    "trecho": "The funder had no additional direct role in the study design, data collection and analysis, the decision to publish, or the preparation of the manuscript."
   },
-  {
-   "instrumento": "Y-Balance Test composite",
-   "dominio": "outro",
-   "primario": true,
-   "momento": "12 semanas",
-   "comparacao": "DPT vs SP",
-   "resultado": "DM 5,73 cm (IC95% 4,31-7,15) a favor do DPT; sem MCID definido",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": null,
-   "mcid_fonte": null,
-   "atinge_mcid": null,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "dynamic balance (MD = 5.73 cm, 95% CI: 4.31–7.15)"
-  }
- ],
- "eventos_adversos": {
-  "descricao": "Nenhum evento adverso registrado.",
-  "trecho": "All participants completed the 12-week intervention with no dropouts or adverse events recorded."
- },
- "financiamento_conflitos": {
-  "descricao": "Financiamento institucional (Princess Nourah bint Abdulrahman University); financiador sem papel no estudo. Conflitos de interesse não localizados no texto.",
-  "trecho": "The funder had no additional direct role in the study design, data collection and analysis, the decision to publish, or the preparation of the manuscript."
- },
- "observacoes": "Estudo com desfechos NPRS, Y-Balance e hop; sem instrumentos de função autorrelatada. Registro prospectivo CTRI/2025/07/090253."
+  "observacoes": "Ambos os braços são exercício. NPRS aos 12 semanas: diferença entre grupos significativa a favor do DPT (1,01; IC95% 0,61-1,41), abaixo do MCID de 2 do paper; p da comparação entre grupos não relatado (p_valor = null). Melhora intragrupo registrada por braço via basal e final (desfechos 3 e 4); o cálculo é feito por script. Sem MCID de referência para Y-Balance e salto. Sem seguimento além de 12 semanas. Séries e repetições das semanas 7-10 do fortalecimento vêm da descrição geral nos métodos (3 séries de 10-15 repetições por exercício); a Tabela 1 não detalha essas fases."
 }

@@ -1,0 +1,37 @@
+{
+  "pmid": "42895359",
+  "quando": "2026-12-08T05:58:33+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "series",
+      "trechos_no_texto": [
+        "c plyometrics. The Aquatic-Plyo training was conducted in a 3x4 water pool under the guidance of a trained physical therapi"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "c plyometrics. The Aquatic-Plyo training was conducted in a 3x4 water pool under the guidance of a trained physical therapi"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "series",
+      "trechos_no_texto": [
+        "c plyometrics. The Aquatic-Plyo training was conducted in a 3x4 water pool under the guidance of a trained physical therapi"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "c plyometrics. The Aquatic-Plyo training was conducted in a 3x4 water pool under the guidance of a trained physical therapi"
+      ]
+    }
+  ]
+}

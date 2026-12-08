@@ -1,8 +1,8 @@
 {
   "pmid": "43128404",
-  "quando": "2026-12-08T03:18:26+00:00",
-  "total": 10,
-  "exatos": 10,
+  "quando": "2026-12-08T05:58:41+00:00",
+  "total": 2,
+  "exatos": 2,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -13,48 +13,8 @@
       "resultado": "exato"
     },
     {
-      "caminho": "exercicios[0].trechos[0]",
-      "trecho": "(Lo et al., 2024) | Not reported | Device: VR Shinecon 5.0.Game: Virtual garden.Elements: Virtual flowers blooming, timer, 3 levels, scoreboard. | Active control (Same exercise without VR) | 12 weeks, 5x/week",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "exercicios[0].trechos[1]",
-      "trecho": "(Patel and Patel, 2026) | II-III | Device: Procus ONE VR headset.Game: Skydive360 (stepping tasks).Elements: Goal-oriented, real-time visual feedback. | Active control (NME + conventional) | 6 weeks, 3x/week",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "desfechos[0].trecho",
-      "trecho": "A random-effects model showed a significant reduction in pain (SMD = -0.75, 95% CI: -1.21 to -0.28, P < 0.001)",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "desfechos[1].trecho",
-      "trecho": "The random-effects model demonstrated a statistically significant improvement (SMD = -1.13, 95% CI: -2.11 to -0.15, P = 0.024)",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "desfechos[2].trecho",
-      "trecho": "The random-effects model showed a reduction in TUG time (MD = -1.20, 95% CI: -2.16 to -0.23, P = 0.015)",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "desfechos[3].trecho",
-      "trecho": "The random-effects model showed a positive effect (SMD = 0.44, 95% CI: 0.13 to 0.75)",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "desfechos[4].trecho",
-      "trecho": "The primary random-effects model showed a mean difference of MD = 2.33 (95% CI: -0.14 to 4.81, P = 0.065)",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "eventos_adversos.trecho",
-      "trecho": "Data extracted included the first author, publication date, country, patient age, sample size, height, weight, BMI, intervention measures, treatment duration, favored scale directions, adherence rates, and adverse events (Supplementary Table S2).",
-      "resultado": "exato"
-    },
-    {
       "caminho": "financiamento_conflitos.trecho",
-      "trecho": "Funding: The author(s) declared that financial support was not received for this work and/or its publication.",
+      "trecho": "The author(s) declared that financial support was not received for this work and/or its publication.",
       "resultado": "exato"
     }
   ]

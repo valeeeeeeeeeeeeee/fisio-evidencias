@@ -1,22 +1,18 @@
 {
- "pmid":"42560220","tipo_estudo":"ECR","fonte_texto":"abstract",
- "triagem":{"incluido":true,"motivo":"ECR em dor patelofemoral com exercício em casa em ambos os braços; só o abstract está disponível, sem dosagem."},
- "condicao":"patelofemoral",
- "populacao":{"descricao":"84 militares com síndrome da dor patelofemoral","n_total":84,"n_estudos":null,"idade_media":null,"trecho":"random assignment of 84 service members with PFPS to 1 of 2 groups"},
- "grupos":[
-  {"nome":"BFR sham (20 mmHg) + NMES + exercício","tipo":"controle","n":null},
-  {"nome":"BFR 80% de oclusão + NMES + exercício","tipo":"exercicio","n":null}
- ],
- "exercicios":[
-  {"nome":"Programa de exercício domiciliar associado a NMES (home exercise with NMES)","descricao":"Exercício realizado em casa em dias alternados, associado a NMES, comum aos dois grupos; os exercícios específicos não estão descritos no abstract. O fator testado é o BFR.","grupo":"BFR sham (20 mmHg) + NMES + exercício","fase":null,"series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":"9","progressao":null,"supervisionado":false,
-   "trechos":["NMES with exercise and exercise alone were performed at home on alternating days and omitted on in-clinic days","Over the 9-week intervention"],
-   "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"O abstract relata melhora semelhante de dor (AKPS e VAS) nos dois grupos, sem valores numéricos, MCID ou p; o contraste testado é o BFR, não o exercício. Dados insuficientes.","desfechos_base":[0,1]}}
- ],
- "desfechos":[
-  {"instrumento":"AKPS","dominio":"dor","primario":null,"momento":"9 semanas","comparacao":"BFR 80% vs BFR sham","resultado":"Melhora semelhante nos dois grupos; valores não informados no abstract","significativo_entre_grupos":false,"mcid_referencia":10,"mcid_fonte":"config/criterios.yaml (Kujala / AKPS)","atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,"trecho":"both groups demonstrated similar improvements in pain as measured by the AKPS and VAS scales"},
-  {"instrumento":"VAS","dominio":"dor","primario":null,"momento":"9 semanas","comparacao":"BFR 80% vs BFR sham","resultado":"Melhora semelhante nos dois grupos; valores não informados no abstract","significativo_entre_grupos":false,"mcid_referencia":null,"mcid_fonte":null,"atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,"trecho":"both groups demonstrated similar improvements in pain as measured by the AKPS and VAS scales"}
- ],
- "eventos_adversos":{"descricao":"não informado no abstract","trecho":null},
- "financiamento_conflitos":{"descricao":"não informado no abstract","trecho":null},
- "observacoes":"Análise secundária; apenas abstract disponível. Dosagem do exercício não informada. Escala da VAS (mm ou cm) não informada, por isso sem MCID."
+  "pmid": "42560220",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "pergunta 2: o fator testado é BFR com NMES (80% de oclusão vs sham de 20 mmHg); exercício e NMES são iguais nos dois braços, então o efeito do exercício não pode ser atribuído"},
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "Militares com dor patelofemoral (análise secundária de ECR)",
+    "n_total": 84,
+    "trecho": "random assignment of 84 service members with PFPS to 1 of 2 groups"
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "Não informado no abstract.", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Não informado no abstract.", "trecho": null},
+  "observacoes": "Extração só do abstract. Braços: sham (20 mmHg) vs BFR (80% de oclusão), ambos com NMES e exercício; o fator testado é o BFR."
 }
