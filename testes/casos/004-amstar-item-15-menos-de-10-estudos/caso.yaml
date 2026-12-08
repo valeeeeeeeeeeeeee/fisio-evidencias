@@ -1,0 +1,12 @@
+descricao: >
+  AMSTAR 2, item 15 (viés de publicação) numa revisão COM meta-análise e menos de 10 estudos por desfecho, sem
+  teste de viés de publicação: decisão D1 do usuário = 'nao' (falha crítica). Não é 'parcial' (o item 15 não tem
+  "sim parcial") nem 'nao_aplicavel' (houve meta-análise), mesmo que a justificativa dos autores seja correta.
+  Mesmo padrão do 43128404. texto.txt traz só os trechos necessários (acesso aberto, Frontiers).
+pmid: "43129057"
+agente: verificador
+desde: 2026-12-08
+assercoes:
+  - {tipo: igual, caminho: "qualidade.instrumento", valor: "AMSTAR2"}
+  - {tipo: contem, caminho: "qualidade.itens.14.item", valor: "15"}
+  - {tipo: igual, caminho: "qualidade.itens.14.atende", valor: "nao"}

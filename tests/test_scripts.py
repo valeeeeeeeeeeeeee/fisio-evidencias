@@ -111,10 +111,39 @@ def test_grupo_inexistente_e_campo_faltando(dados_tmp):
     assert any("series" in e for e in validar.validar("extracao", "99999999"))
 
 
+# Trechos do texto sintético que sustentam cada item PEDro com 'sim'.
+TRECHOS_PEDRO = {
+    1: "Sixty participants (mean age 27 years) with patellofemoral pain were randomised",
+    2: "were randomised to hip and knee strengthening (n = 30) or knee strengthening only (n = 30)",
+    3: "Allocation was concealed using sequentially numbered, sealed opaque envelopes",
+    4: "Groups were similar at baseline for age, sex, pain and function.",
+    5: "participants and therapists were not blinded",
+    6: "participants and therapists were not blinded",
+    7: "The outcome assessor was blinded to group allocation",
+    8: "All randomised participants completed the final assessment",
+    9: "were analysed in the groups to which they were allocated",
+    10: "the between-group difference in pain (NPRS 0-10) was 2.4 points",
+    11: "2.4 points (95% CI 1.1 to 3.7; p < 0.001)",
+}
+ORDEM_PONTOS_PEDRO = [2, 10, 11, 4, 7, 8, 9, 3, 6, 5]   # quais itens pontuam primeiro, para nota = N
+
+
+def _itens_pedro(nota: int) -> list[dict]:
+    sim = {1, *ORDEM_PONTOS_PEDRO[:nota]}
+    return [{"item": f"{n}. item PEDro", "atende": "sim" if n in sim else "nao", "justificativa": "",
+             "trecho": TRECHOS_PEDRO[n] if n in sim else None} for n in range(1, 12)]
+
+
+def _classe_pedro(nota: int) -> str:
+    return "excelente" if nota >= 9 else "boa" if nota >= 6 else "regular" if nota >= 4 else "ruim"
+
+
 def _verificacao(veredito="aprovado", nota=7):
+    """Avaliação PEDro completa e coerente: itens 1-11, nota = itens 2-11 com 'sim', classificação calculada."""
     return {
         "pmid": "99999999", "veredito": veredito, "motivos": [],
-        "qualidade": {"instrumento": "PEDro", "nota": nota, "classificacao": "boa", "itens": []},
+        "qualidade": {"instrumento": "PEDro", "nota": nota, "classificacao": _classe_pedro(nota),
+                      "itens": _itens_pedro(nota)},
         "certeza": "moderada",
         "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
         "fidelidade": {"citacoes_aprovadas": True, "nao_encontrados": 0, "erros_de_extracao": []},
@@ -122,28 +151,43 @@ def _verificacao(veredito="aprovado", nota=7):
     }
 
 
-def _gravar_checagens(integridade="ok", citacoes=True):
-    (comum.CHECAGENS / "99999999.integridade.json").write_text(json.dumps({"resultado": integridade}))
+def _gravar_checagens(integridade="ok", citacoes=True, ver=None, registros=None,
+                      tipos=("Randomized Controlled Trial",), fonte_texto=None):
+    """Grava as checagens que validar.py exige e o paper (ECR por padrão) em papers.jsonl."""
+    p = _paper()
+    p["tipos_publicacao"] = list(tipos)
+    if fonte_texto:
+        p["fonte_texto"] = fonte_texto
+    comum.PAPERS.write_text(json.dumps(p) + "\n", encoding="utf-8")   # sobrescreve: cada chamada define o paper
+    (comum.CHECAGENS / "99999999.integridade.json").write_text(
+        json.dumps({"resultado": integridade, "checagens": {"registros": registros or []}}))
     (comum.CHECAGENS / "99999999.citacoes.json").write_text(json.dumps({"aprovado": citacoes}))
     (comum.CHECAGENS / "99999999.numeros.json").write_text(json.dumps({"possiveis_omissoes": []}))
+    (comum.CHECAGENS / "99999999.citacoes_qualidade.json").write_text(
+        json.dumps(checar_citacoes.checar_qualidade(ver or _verificacao(), TEXTO)))
+
+
+def _validar_ver(ver, **kw) -> list[str]:
+    """Grava a verificação e as checagens coerentes com ela; devolve os erros de validar.py."""
+    _gravar_checagens(ver=ver, **kw)
+    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    return validar.validar("verificacao", "99999999")
 
 
 def test_verificacao_coerente_passa(dados_tmp):
-    _gravar_checagens()
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
-    assert validar.validar("verificacao", "99999999") == []
+    assert _validar_ver(_verificacao()) == []
 
 
 def test_verificador_nao_pode_aprovar_pedro_baixo_nem_contrariar_script(dados_tmp):
-    _gravar_checagens(integridade="bloqueado")
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao(nota=3)))
-    erros = validar.validar("verificacao", "99999999")
+    erros = _validar_ver(_verificacao(nota=3), integridade="bloqueado")
     assert any("PEDro 3 < 4" in e for e in erros)
     assert any("o script deu 'bloqueado'" in e for e in erros)
 
 
 def _itens(atendem: dict[int, str], ate: int) -> list[dict]:
-    return [{"item": f"{n}. item", "atende": atendem.get(n, "sim"), "justificativa": ""} for n in range(1, ate + 1)]
+    return [{"item": f"{n}. item", "atende": v, "justificativa": "",
+             "trecho": "trecho" if v in ("sim", "parcial") else None}
+            for n in range(1, ate + 1) for v in [atendem.get(n, "sim")]]
 
 
 def test_nota_pedro_tem_de_bater_com_os_itens():
@@ -157,7 +201,7 @@ def test_nota_pedro_tem_de_bater_com_os_itens():
 def test_amstar_nao_informado_em_dominio_critico_conta_como_falha():
     # caso 001: revisão só com abstract, domínios críticos não relatados
     q = {"instrumento": "AMSTAR2", "nota": None, "classificacao": "baixa",
-         "itens": _itens({2: "nao_informado", 7: "nao_informado", 13: "parcial"}, 16)}
+         "itens": _itens({2: "nao_informado", 7: "nao_informado", 4: "parcial"}, 16)}
     assert any("exige 'criticamente_baixa'" in e for e in validar.regras_qualidade(q))
     q["classificacao"] = "criticamente_baixa"
     assert validar.regras_qualidade(q) == []
@@ -488,15 +532,12 @@ def test_significancia_e_calculada_pelo_p_e_ic():
 
 
 def test_verificacao_exige_ressalvas_e_reprova_erro_de_extracao(dados_tmp):
-    _gravar_checagens()
     _gravar_extracao(dados_tmp, EXTRACAO)
-    ver = _verificacao(nota=5)
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
-    assert any("aprovado_com_ressalvas" in e for e in validar.validar("verificacao", "99999999"))
+    erros = _validar_ver(_verificacao(nota=5))
+    assert any("aprovado_com_ressalvas" in e for e in erros) and not any("desatualizado" in e for e in erros)
     ver = _verificacao()
     ver["fidelidade"]["erros_de_extracao"] = ["dosagem errada"]
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
-    assert any("deveria ser 'reprovado'" in e for e in validar.validar("verificacao", "99999999"))
+    assert any("deveria ser 'reprovado'" in e for e in _validar_ver(ver))
 
 
 def test_correcao_do_verificador_segue_regras_de_nivel(dados_tmp):
@@ -607,3 +648,230 @@ def test_melhora_intragrupo_calculada_de_basal_e_final():
     assert checar_numeros.erros_mcid(ext, {"NPRS": 2}) == []
     de.update(final_grupo=5.5)
     assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, {"NPRS": 2}))
+
+
+# ------------------------------------------------------------ qualidade (PEDro / AMSTAR 2)
+
+def _amstar(atendem: dict[int, str], classificacao: str) -> dict:
+    return {"instrumento": "AMSTAR2", "nota": None, "classificacao": classificacao, "itens": _itens(atendem, 16)}
+
+
+def test_pedro_so_aceita_sim_nao_e_nao_informado():
+    for valor in ("parcial", "nao_aplicavel"):
+        q = {"instrumento": "PEDro", "nota": 9, "classificacao": "excelente", "itens": _itens({3: valor}, 11)}
+        assert any("não existe na escala PEDro" in e for e in validar.regras_qualidade(q)), valor
+    q = {"instrumento": "PEDro", "nota": 9, "classificacao": "excelente", "itens": _itens({3: "nao_informado"}, 11)}
+    assert validar.regras_qualidade(q) == []
+
+
+def test_amstar_parcial_so_nos_itens_com_sim_parcial():
+    # já furou o validador: 'parcial' no item 11 (caso 003, PMID 43032781)
+    assert any("item 11: 'parcial' só existe" in e
+               for e in validar.regras_qualidade(_amstar({11: "parcial"}, "alta")))
+    assert validar.regras_qualidade(_amstar({2: "parcial", 4: "parcial", 7: "parcial", 8: "parcial",
+                                             9: "parcial"}, "alta")) == []
+
+
+def test_amstar_nao_aplicavel_so_em_11_12_15_sem_meta_analise():
+    sem_meta = {11: "nao_aplicavel", 12: "nao_aplicavel", 15: "nao_aplicavel"}
+    assert validar.regras_qualidade(_amstar(sem_meta, "alta"), houve_meta_analise=False) == []
+    assert any("tem meta-análise" in e
+               for e in validar.regras_qualidade(_amstar(sem_meta, "alta"), houve_meta_analise=True))
+    assert any("item 3: 'nao_aplicavel' só vale" in e
+               for e in validar.regras_qualidade(_amstar({3: "nao_aplicavel"}, "alta")))
+    # item 15 'nao_aplicavel' com o item 11 avaliado (houve meta-análise): incoerente (D1: < 10 estudos → 'nao')
+    assert any("são todos 'nao_aplicavel'" in e
+               for e in validar.regras_qualidade(_amstar({15: "nao_aplicavel"}, "alta")))
+
+
+@pytest.mark.parametrize("itens, msg", [
+    ([], "itens vazio"),
+    (_itens({}, 3), "faltando [4, 5, 6, 7, 8, 9, 10, 11]"),
+    (_itens({}, 11) + _itens({}, 1), "repetidos [1]"),
+    (_itens({}, 12), "fora da escala [12]"),
+])
+def test_pedro_incompleto_ou_repetido_e_recusado(itens, msg):
+    q = {"instrumento": "PEDro", "nota": 10, "classificacao": "excelente", "itens": itens}
+    assert any(msg in e for e in validar.regras_qualidade(q)), validar.regras_qualidade(q)
+
+
+def test_amstar_precisa_dos_16_itens_e_instrumento_outro_e_recusado():
+    assert any("itens 1 a 16" in e for e in validar.regras_qualidade(
+        {"instrumento": "AMSTAR2", "nota": None, "classificacao": "alta", "itens": _itens({}, 15)}))
+    q = {"instrumento": "outro", "nota": None, "classificacao": "boa", "itens": _itens({}, 11)}
+    assert any("'outro' não é aceito" in e for e in validar.regras_qualidade(q))
+    assert validar.erros_schema(dict(_verificacao(), qualidade=q), "verificacao.schema.json")
+
+
+def test_instrumento_tem_de_combinar_com_o_tipo_de_publicacao():
+    pedro = {"instrumento": "PEDro", "nota": 10, "classificacao": "excelente", "itens": _itens({}, 11)}
+    assert validar.regras_qualidade(pedro, ["Journal Article", "Randomized Controlled Trial"]) == []
+    assert any("use AMSTAR2" in e for e in validar.regras_qualidade(pedro, ["Systematic Review"]))
+    # ECR e revisão ao mesmo tempo: vale AMSTAR 2
+    assert any("use AMSTAR2" in e for e in validar.regras_qualidade(
+        pedro, ["Randomized Controlled Trial", "Network Meta-Analysis"]))
+    assert any("use PEDro" in e for e in validar.regras_qualidade(_amstar({}, "alta"), ["Randomized Controlled Trial"]))
+
+
+def test_nota_pedro_obrigatoria_e_amstar_sem_nota():
+    q = {"instrumento": "PEDro", "nota": None, "classificacao": "excelente", "itens": _itens({}, 11)}
+    assert any("nota PEDro obrigatória" in e for e in validar.regras_qualidade(q))
+    q = _amstar({}, "alta")
+    q["nota"] = 12
+    assert any("use nota = null" in e for e in validar.regras_qualidade(q))
+
+
+@pytest.mark.parametrize("nota, esperado", [(10, "excelente"), (9, "excelente"), (8, "boa"), (6, "boa"),
+                                            (5, "regular"), (4, "regular"), (3, "ruim"), (0, "ruim")])
+def test_classificacao_pedro_calculada(nota, esperado):
+    q = _verificacao(nota=nota)["qualidade"]
+    assert validar.classificar_qualidade(q) == esperado
+    assert validar.regras_qualidade(q) == []
+
+
+@pytest.mark.parametrize("atendem, esperado", [
+    ({}, "alta"),
+    ({3: "nao"}, "alta"),                                   # uma fraqueza não crítica
+    ({3: "nao", 10: "nao_informado"}, "moderada"),          # mais de uma
+    ({7: "nao", 3: "nao", 10: "nao"}, "baixa"),             # uma falha crítica (fraquezas não importam)
+    ({2: "nao_informado", 15: "nao"}, "criticamente_baixa"),
+    ({2: "parcial", 4: "parcial", 7: "parcial", 9: "parcial"}, "alta"),   # 'parcial' não é falha
+])
+def test_classificacao_amstar_calculada(atendem, esperado):
+    assert validar.classificar_qualidade(_amstar(atendem, "x")) == esperado
+
+
+def test_classificacao_diferente_da_calculada_e_recusada():
+    # já furaram o validador: PEDro nota 3 'boa', AMSTAR 2 'alta' com 9 fraquezas, classificação 'otima'
+    q = _verificacao(nota=3)["qualidade"]
+    q["classificacao"] = "boa"
+    assert any("difere da calculada 'ruim'" in e for e in validar.regras_qualidade(q))
+    nove = {n: "nao" for n in (1, 3, 5, 6, 8, 10, 12, 14, 16)}
+    assert any("exige 'moderada'" in e for e in validar.regras_qualidade(_amstar(nove, "alta")))
+    assert validar.regras_qualidade(_amstar(nove, "moderada")) == []
+    q = _verificacao(nota=8)["qualidade"]
+    q["classificacao"] = "otima"
+    assert any("difere da calculada 'boa'" in e for e in validar.regras_qualidade(q))
+    # maiúsculas e espaços são normalizados
+    assert validar.regras_qualidade(_amstar({2: "nao", 4: "nao"}, " Criticamente Baixa ")) == []
+
+
+def test_sim_e_parcial_exigem_trecho():
+    q = _verificacao(nota=8)["qualidade"]
+    q["itens"][6]["trecho"] = ""     # item 7 'sim'
+    assert any("item 7: 'sim' exige o trecho" in e for e in validar.regras_qualidade(q))
+    q = _amstar({4: "parcial"}, "alta")
+    q["itens"][3]["trecho"] = None
+    assert any("item 4: 'parcial' exige o trecho" in e for e in validar.regras_qualidade(q))
+
+
+def test_veredito_minimo_pelas_ressalvas(dados_tmp):
+    # PEDro 4-5
+    assert any("aprovado_com_ressalvas" in e for e in _validar_ver(_verificacao(nota=4)))
+    # fonte só abstract (registrada no paper)
+    erros = _validar_ver(_verificacao(), fonte_texto="abstract")
+    assert any("aprovado_com_ressalvas" in e and "abstract" in e for e in erros)
+
+
+def test_veredito_minimo_integridade_com_ressalvas(dados_tmp):
+    ver = _verificacao()
+    ver["integridade"].update(resultado_script="ressalvas", ressalvas=["registro retrospectivo (NCT01234567)"])
+    assert any("aprovado_com_ressalvas" in e for e in _validar_ver(ver, integridade="ressalvas"))
+    ver["veredito"] = "aprovado_com_ressalvas"
+    assert _validar_ver(ver, integridade="ressalvas") == []
+
+
+def _ver_amstar(atendem: dict[int, str], classificacao: str) -> dict:
+    ver = _verificacao()
+    ver["qualidade"] = _amstar(atendem, classificacao)
+    for it in ver["qualidade"]["itens"]:
+        if it["trecho"]:
+            it["trecho"] = TRECHOS_PEDRO[1]          # qualquer trecho que exista no texto sintético
+    return ver
+
+
+def test_amstar_baixa_nao_pode_ser_aprovado(dados_tmp):
+    ver = _ver_amstar({7: "nao"}, "baixa")
+    erros = _validar_ver(ver, tipos=["Systematic Review"])
+    assert any("aprovado_com_ressalvas" in e and "AMSTAR 2 baixa" in e for e in erros)
+    ver["veredito"] = "aprovado_com_ressalvas"
+    assert _validar_ver(ver, tipos=["Systematic Review"]) == []
+
+
+def test_trecho_de_qualidade_inexistente_reprova(dados_tmp):
+    ver = _verificacao()
+    ver["qualidade"]["itens"][2]["trecho"] = "Randomisation was performed by a central web-based system"
+    assert not checar_citacoes.checar_qualidade(ver, TEXTO)["aprovado"]
+    erros = _validar_ver(ver)
+    assert any("deveria ser 'reprovado'" in e and "trecho inexistente" in e for e in erros)
+    assert any("inclua em motivos" in e for e in erros)
+    ver["veredito"] = "reprovado"
+    ver["motivos"] = [validar.MOTIVO_TRECHO_QUALIDADE]
+    assert _validar_ver(ver) == []
+
+
+def test_checagem_dos_trechos_de_qualidade_ausente_ou_desatualizada(dados_tmp):
+    _gravar_checagens()
+    (comum.CHECAGENS / "99999999.citacoes_qualidade.json").unlink()
+    ver = _verificacao()
+    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    assert any("--verificacao não foi executado" in e for e in validar.validar("verificacao", "99999999"))
+    _gravar_checagens(ver=_verificacao(nota=5))      # checagem feita sobre outra versão dos itens
+    assert any("desatualizado" in e for e in validar.validar("verificacao", "99999999"))
+
+
+def test_checar_citacoes_cli_grava_checagem_da_verificacao(dados_tmp, monkeypatch):
+    (comum.TEXTOS / "99999999.txt").write_text(TEXTO, encoding="utf-8")
+    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
+    monkeypatch.setattr(sys, "argv", ["checar_citacoes.py", "99999999", "--verificacao"])
+    assert checar_citacoes.main() == 0
+    res = json.loads((comum.CHECAGENS / "99999999.citacoes_qualidade.json").read_text(encoding="utf-8"))
+    assert res["aprovado"] and res["total"] == 8 and res["itens"][0]["caminho"] == "qualidade.itens[0].trecho"
+    assert not (comum.CHECAGENS / "99999999.citacoes.json").exists()
+
+
+def test_registro_retrospectivo_do_nct():
+    assert checar_integridade.data_parcial("2024-09") == date(2024, 9, 1)
+    assert checar_integridade.data_parcial("2024-09-15") == date(2024, 9, 15)
+    regs = [{"registro": "ClinicalTrials.gov", "id": "NCT07679464", "primeiro_envio": "2026-06-25",
+             "data_inicio": "2023-06"},
+            {"registro": "ClinicalTrials.gov", "id": "NCT01234567", "primeiro_envio": "2023-05-30",
+             "data_inicio": "2023-06"},
+            {"registro": "ClinicalTrials.gov", "id": "NCT07654321", "primeiro_envio": "2023-06-01",
+             "data_inicio": "2023-06"},       # mesmo dia (início parcial = dia 1): não é retrospectivo
+            {"registro": "PROSPERO", "id": "CRD42023456789"}]
+    r = checar_integridade.ressalvas_registro(regs)
+    assert len(r) == 1 and r[0].startswith("registro retrospectivo (NCT07679464)")
+
+
+def test_prospero_encontrado_impede_item_2_nao_informado(dados_tmp):
+    prospero = [{"registro": "PROSPERO", "id": "CRD420251177632"}]
+    ver = _ver_amstar({2: "nao_informado", 7: "nao"}, "criticamente_baixa")
+    ver["veredito"] = "reprovado"
+    erros = _validar_ver(ver, tipos=["Systematic Review"], registros=prospero)
+    assert any("PROSPERO (CRD420251177632)" in e for e in erros)
+    ver = _ver_amstar({2: "parcial", 7: "nao"}, "baixa")
+    ver["veredito"] = "aprovado_com_ressalvas"
+    assert _validar_ver(ver, tipos=["Systematic Review"], registros=prospero) == []
+
+
+def test_certeza_nao_pode_passar_do_teto(dados_tmp):
+    ver = _verificacao(nota=8)
+    ver["certeza"] = "alta"
+    assert _validar_ver(ver) == []                    # sem rebaixamentos e sem teto: alta é possível
+    ver["rebaixamentos"] = [{"dominio": "imprecisao", "motivo": "n = 60"},
+                            {"dominio": "evidencia_indireta", "motivo": "população jovem"},
+                            {"dominio": "imprecisao", "motivo": "IC cruza o MCID"}]   # domínio repetido conta 1
+    assert any("acima do teto 'baixa'" in e for e in _validar_ver(ver))
+    ver["certeza"] = "baixa"
+    assert _validar_ver(ver) == []
+    # arquivos antigos (sem rebaixamentos): só o teto 'moderada'
+    ver = _verificacao(nota=5)
+    ver.update(certeza="alta", veredito="aprovado_com_ressalvas")
+    assert any("acima do teto 'moderada'" in e and "PEDro 5 <= 5" in e for e in _validar_ver(ver))
+    ver = _verificacao(nota=8)
+    ver.update(certeza="alta", veredito="aprovado_com_ressalvas")
+    assert any("acima do teto 'moderada'" in e for e in _validar_ver(ver, fonte_texto="abstract"))
+    with pytest.raises(AssertionError):
+        assert not validar.erros_schema(dict(ver, rebaixamentos=[{"dominio": "outro", "motivo": "x"}]),
+                                        "verificacao.schema.json")

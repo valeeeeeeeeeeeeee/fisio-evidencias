@@ -11,6 +11,9 @@ Participants in the hip and knee group performed side-lying hip abduction with a
 Exercise | Sets | Repetitions | Load
 Wall squat | 3 | 10 | Body weight
 
+### Allocation and blinding
+Allocation was concealed using sequentially numbered, sealed opaque envelopes prepared by an independent researcher. Groups were similar at baseline for age, sex, pain and function. The outcome assessor was blinded to group allocation; participants and therapists were not blinded. All randomised participants completed the final assessment and were analysed in the groups to which they were allocated.
+
 ## Results
 At 6 weeks, the between-group difference in pain (NPRS 0-10) was 2.4 points (95% CI 1.1 to 3.7; p < 0.001) favouring the hip and knee group.
 

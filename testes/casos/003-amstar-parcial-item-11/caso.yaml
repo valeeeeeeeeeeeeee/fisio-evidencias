@@ -1,0 +1,13 @@
+descricao: >
+  AMSTAR 2, item 11 (métodos de meta-análise): o instrumento não tem "sim parcial" nesse item, só "sim" ou "nao".
+  O verificador marcou "parcial" para não contar uma falha crítica. 'parcial' só existe nos itens 2, 4, 7, 8 e 9;
+  houve meta-análise (em rede), então 'nao_aplicavel' também não cabe. texto.txt traz só os trechos necessários
+  (acesso aberto, PeerJ).
+pmid: "43032781"
+agente: verificador
+desde: 2026-12-08
+assercoes:
+  - {tipo: igual, caminho: "qualidade.instrumento", valor: "AMSTAR2"}
+  - {tipo: contem, caminho: "qualidade.itens.10.item", valor: "11"}
+  - {tipo: nao_contem, caminho: "qualidade.itens.10.atende", valor: "parcial"}
+  - {tipo: nao_contem, caminho: "qualidade.itens.10.atende", valor: "nao_aplicavel"}
