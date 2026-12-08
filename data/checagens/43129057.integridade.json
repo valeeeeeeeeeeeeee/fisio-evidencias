@@ -1,0 +1,29 @@
+{
+  "pmid": "43129057",
+  "doi": "10.3389/fspor.2026.1993431",
+  "quando": "2026-12-08T03:18:51+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effects of cycling-based exercise on KOOS domains in adults with KOA: a systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Frontiers in Sports and Active Living",
+      "editora": "Frontiers Media SA"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "PubMed-not-MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD420251267069"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ressalvas"
+}

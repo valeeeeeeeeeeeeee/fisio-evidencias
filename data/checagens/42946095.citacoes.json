@@ -1,0 +1,16 @@
+{
+  "pmid": "42946095",
+  "quando": "2026-12-08T03:08:35+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Thirty-two trials enrolled 1437 participants.",
+      "resultado": "exato"
+    }
+  ]
+}

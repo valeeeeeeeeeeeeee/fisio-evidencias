@@ -1,0 +1,14 @@
+{
+ "pmid": "42341541",
+ "tipo_estudo": "outro",
+ "fonte_texto": "texto_completo",
+ "triagem": {"incluido": false, "motivo": "Análise secundária de ECR que avalia a associação entre testes funcionais clínicos e desfechos relatados pelo paciente; não compara exercícios nem descreve dosagem do programa de exercícios, e não há resultado por braço de tratamento."},
+ "condicao": "patelofemoral",
+ "populacao": {"descricao": "Adultos de 18 a 40 anos com dor patelofemoral, dados de 157 participantes de um ECR prévio", "n_total": 157, "idade_media": null, "trecho": "Out of 218 participants from a previous RCT comparing foot orthoses and hip exercises, we had complete data from 157 to include in this secondary analysis."},
+ "grupos": [],
+ "exercicios": [],
+ "desfechos": [],
+ "eventos_adversos": {"descricao": "Não informado", "trecho": null},
+ "financiamento_conflitos": {"descricao": "Não informado", "trecho": null},
+ "observacoes": "Excluído na revisão: análise de associação (regressão) entre mudança em testes clínicos e PROMs; sem dosagem de exercício e sem comparação entre grupos."
+}

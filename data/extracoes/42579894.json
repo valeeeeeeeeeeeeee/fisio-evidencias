@@ -1,0 +1,58 @@
+{
+ "pmid": "42579894",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "abstract",
+ "triagem": {"incluido": true, "motivo": "Revisão sistemática com meta-análise de ECRs em dor patelofemoral/OA patelofemoral; exercício é o comparador principal, com desfechos de dor e função."},
+ "condicao": "patelofemoral",
+ "populacao": {"descricao": "Pessoas com dor patelofemoral (19 ECRs) ou osteoartrite patelofemoral (1 ECR)", "n_total": null, "n_estudos": 20,
+  "idade_media": null,
+  "trecho": "Twenty randomized controlled trials were included (19 PFP, 1 PFOA), with 11 trials contributing to 6 meta-analyses."},
+ "grupos": [
+  {"nome": "Educação", "tipo": "outro", "n": null},
+  {"nome": "Exercício", "tipo": "exercicio", "n": null}
+ ],
+ "exercicios": [
+  {
+   "nome": "Exercício terapêutico como comparador da educação (exercise)",
+   "descricao": "Intervenção de exercício não especificada no abstract, usada como comparador da educação nos ECRs incluídos. Sem detalhes de exercícios individuais.",
+   "grupo": "Exercício",
+   "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": null, "duracao_semanas": null,
+   "progressao": null, "supervisionado": null,
+   "trechos": ["Overall, education resulted in worse short-term pain and function compared to exercise (mean difference [MD]: 1.46; 95% confidence interval [CI], 0.6 to 2.56 and standardized MD [SMD]: -0.87; 95% CI, -1.57 to -0.17, respectively)"],
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Efeito agrupado de curto prazo na função favorece o exercício sobre a educação: SMD -0,87 (IC95% -1,57 a -0,17), significativo e >= 0,5 (regra provisória de SMD). Dor: MD 1,46 (IC95% 0,6 a 2,56), significativo, mas escala não informada no abstract e MCID não aplicável. Certeza baixa a muito baixa; exercício não especificado e sem dosagem.",
+    "desfechos_base": [1]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Dor autorreferida (escala não informada no abstract)", "dominio": "dor", "primario": null,
+   "momento": "curto prazo", "comparacao": "educação vs exercício",
+   "resultado": "MD 1,46; IC95% 0,6 a 2,56 (educação pior)",
+   "significativo_entre_grupos": true, "mcid_referencia": null, "mcid_fonte": "Escala não informada no abstract; MCID não aplicado",
+   "atinge_mcid": null, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "education resulted in worse short-term pain and function compared to exercise (mean difference [MD]: 1.46; 95% confidence interval [CI], 0.6 to 2.56"
+  },
+  {
+   "instrumento": "Função autorreferida (SMD)", "dominio": "funcao", "primario": null,
+   "momento": "curto prazo", "comparacao": "educação vs exercício",
+   "resultado": "SMD -0,87; IC95% -1,57 a -0,17 (educação pior)",
+   "significativo_entre_grupos": true, "mcid_referencia": 0.5, "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": true, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "standardized MD [SMD]: -0.87; 95% CI, -1.57 to -0.17, respectively"
+  },
+  {
+   "instrumento": "Dor autorreferida (escala não informada no abstract)", "dominio": "dor", "primario": null,
+   "momento": "curto prazo", "comparacao": "educação por profissional de saúde vs exercício",
+   "resultado": "MD 0,80; IC95% -0,19 a 1,78 (sem diferença)",
+   "significativo_entre_grupos": false, "mcid_referencia": null, "mcid_fonte": "Escala não informada no abstract",
+   "atinge_mcid": null, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "education delivered by a health professional showed no differences compared with exercise (pain MD: 0.80; 95% CI, -0.19 to 1.78"
+  }
+ ],
+ "eventos_adversos": {"descricao": "Não informado no abstract.", "trecho": null},
+ "financiamento_conflitos": {"descricao": "Não informado no abstract.", "trecho": null},
+ "observacoes": "Extração só do abstract (sem texto completo). O exercício é o comparador, sem dosagem nem descrição; todas as comparações têm certeza baixa a muito baixa. Verificador deve avaliar se um 'exercício' genérico justifica entrar na planilha."
+}

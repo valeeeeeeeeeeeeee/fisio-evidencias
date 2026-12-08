@@ -1,0 +1,41 @@
+{
+  "pmid": "43092815",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "PEDro 6/10 (boa); registro prospectivo (NCT06616896, postado em 27/09/2024, recrutamento a partir de 10/2024); MEDLINE; texto completo; financiamento público (NHRI, Taiwan), dispositivo montado em laboratório.",
+    "Ressalva (mais rigoroso que o mínimo): avaliador e fisioterapeuta não cegos; o JPS depende do posicionamento passivo pelo examinador.",
+    "Ressalva: Tabelas 1-4 ausentes do texto obtido; SD/IC do JPS e comparabilidade basal por sequência não puderam ser conferidos; sem declaração de conflito de interesse no texto.",
+    "Ressalva: sessão única, efeito imediato, sem braço exercício-sem-vibração; contraste mistura padrão e tempo total de vibração (120 s vs 80 s)."
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 6,
+    "classificacao": "boa",
+    "itens": [
+      {"item": "1 Critérios de elegibilidade (não pontua)", "atende": "sim", "justificativa": "Idade, grau KL I-III e exclusões especificados.", "trecho": "Eligible participants were 50–80 years old with radiographic Kellgren–Lawrence grade I–III OA."},
+      {"item": "2 Alocação aleatória", "atende": "sim", "justificativa": "Ordem dos protocolos randomizada 1:1 por lista computadorizada.", "trecho": "We randomly assigned participants in a 1:1 ratio to receive continuous LMV first or intermittent LMV first."},
+      {"item": "3 Alocação sigilosa", "atende": "sim", "justificativa": "Envelopes opacos, selados e numerados preparados por pesquisador independente.", "trecho": "An independent researcher generated a computer-based randomization list and prepared sequentially numbered, opaque, sealed envelopes."},
+      {"item": "4 Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Tabela 1 (basal por sequência) não está no texto obtido; nenhuma frase afirma a semelhança. Em crossover cada participante é o próprio controle, mas não pontua sem relato.", "trecho": "Table 1 summarizes baseline characteristics by randomized sequence."},
+      {"item": "5 Participantes cegos", "atende": "nao", "justificativa": "Apenas não foram informados das hipóteses; não há cegamento do protocolo recebido.", "trecho": "Participants did not receive information about the physiological hypotheses or expected outcomes for either protocol."},
+      {"item": "6 Terapeutas cegos", "atende": "nao", "justificativa": "Fisioterapeuta sabia o protocolo.", "trecho": "The assessor and treating physical therapist knew which protocol each participant received."},
+      {"item": "7 Avaliadores cegos", "atende": "nao", "justificativa": "Avaliador não cego; o analista estava cego apenas à sequência, não ao protocolo, e o JPS depende do examinador.", "trecho": "The assessor and treating physical therapist knew which protocol each participant received."},
+      {"item": "8 Desfecho-chave em > 85% dos alocados", "atende": "sim", "justificativa": "JPS (primário) em 35/40 = 87,5%; 5xSTS/TUG em 40/40.", "trecho": "JPS, prefrontal NIRS, and muscle NIRS analyses each included 35 participants."},
+      {"item": "9 Intenção de tratar / todos receberam o alocado", "atende": "sim", "justificativa": "Todos completaram os dois protocolos conforme alocados.", "trecho": "All participants completed both protocols and contributed to at least one outcome analysis (Figure 1)."},
+      {"item": "10 Comparação entre grupos", "atende": "sim", "justificativa": "Comparação entre protocolos com p para JPS.", "trecho": "JPS errors were smaller after intermittent LMV than after continuous LMV at 20° (p = 0.017), 40° (p = 0.019), and 60° (p < 0.001; Table 2)."},
+      {"item": "11 Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Médias ± DP relatadas para desfechos-chave hemodinâmicos e de força (JPS com DP só na Tabela 2, ausente).", "trecho": "Continuous LMV produced greater increases in muscle HbO2 than intermittent LMV (5.53 ± 6.02 versus 2.32 ± 2.98 μM; p = 0.003)."}
+    ]
+  },
+  "certeza": "baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferidos no texto: dosagem (4 ciclos de 30 s, 10 s sentado/5 s/10 s em pé/5 s, 30 Hz no vasto medial, 120 s; vibração ligada 120 s vs 80 s), valores de JPS (1,96 vs 2,87; 2,17 vs 3,20; 2,78 vs 4,72; p 0,017/0,019/<0,001), força (16,66/18,02/17,73 kg; p entre protocolos 1,000), 5xSTS (efeito global p = 0,041 sem diferenças pareadas), n = 40 (29 F/11 M, 66,6 ± 5,5 anos): todos corretos. Pequenas imprecisões não relevantes: os dois exercícios estão atribuídos ao grupo 'Vibração contínua primeiro' (no crossover todos recebem ambos); supervisionado = null embora um fisioterapeuta conduzisse a sessão. Classificação: concordo com nao_atende nos dois exercícios (JPS não é dor/função/satisfação e não tem MCID validado, como o próprio paper admite; 5xSTS/TUG sem diferença pareada; força não basta). Certeza GRADE: alta -> moderada (imprecisão, n = 40) -> baixa (evidência indireta: sessão única, efeito imediato, desfecho primário substituto, sem braço exercício isolado). Não rebaixei por risco de viés (PEDro 6), mas a falta de cegamento do avaliador pesa. Elegibilidade no limite: a intervenção testada é o padrão de vibração, não o exercício."
+}

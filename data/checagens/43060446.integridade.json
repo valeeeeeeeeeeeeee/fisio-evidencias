@@ -1,0 +1,29 @@
+{
+  "pmid": "43060446",
+  "doi": "10.3389/fphys.2026.1970396",
+  "quando": "2026-12-08T03:16:50+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effects of aquatic exercise on pain, physical function, walking ability, and balance in older adults with knee osteoarthritis: a systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Frontiers in Physiology",
+      "editora": "Frontiers Media SA"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "PubMed-not-MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD420261480443"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ressalvas"
+}

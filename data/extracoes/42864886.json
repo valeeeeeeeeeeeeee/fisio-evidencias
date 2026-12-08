@@ -1,0 +1,106 @@
+{
+  "pmid": "42864886",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": true, "motivo": "ECR em humanos com dor patelofemoral, dois braços de exercício domiciliar, desfechos de dor (VAS) e PSS."},
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "Adultos de 20 a 45 anos com dor patelofemoral unilateral há pelo menos 3 meses, VAS >= 30 mm; 30 completaram o estudo, mais 15 voluntários saudáveis como grupo de referência (sem intervenção).",
+    "n_total": 30,
+    "n_estudos": null,
+    "idade_media": "SQU-HA 30,9 anos; SQU 33,6 anos",
+    "trecho": "After accounting for dropouts due to time constraints and incomplete follow-up, 30 participants (n = 15 per group) completed the study."
+  },
+  "grupos": [
+    {"nome": "SQU-HA (agachamento com adução de quadril)", "tipo": "exercicio", "n": 15},
+    {"nome": "SQU (agachamento convencional)", "tipo": "exercicio", "n": 15},
+    {"nome": "Grupo de referência saudável", "tipo": "outro", "n": 15}
+  ],
+  "exercicios": [
+    {
+      "nome": "Agachamento com adução isométrica de quadril (squat with hip adduction, bola suíça entre os joelhos)",
+      "descricao": "Agachamento domiciliar com flexão de joelho a 45 graus, pés na largura dos ombros e abertos 20 a 30 graus, apertando uma bola suíça de 18 cm entre os joelhos. Descida em 2 s e sustentação de 2 s embaixo. Associado a alongamento da banda iliotibial idêntico ao do outro grupo (3 séries de 30 s por perna, progredindo até 3 de 60 s).",
+      "grupo": "SQU-HA (agachamento com adução de quadril)",
+      "fase": null,
+      "series": "3",
+      "repeticoes": "10, progredindo até 20",
+      "carga": "Peso corporal (bola suíça de 18 cm entre os joelhos); ajustada a cada 2 semanas para que as últimas repetições fossem desafiadoras",
+      "frequencia_semanal": "5x/semana",
+      "duracao_semanas": "8",
+      "progressao": "Dosagem ajustada individualmente a cada 2 semanas pelo fisioterapeuta; repetições de 3x10 até no máximo 3x20.",
+      "supervisionado": false,
+      "trechos": [
+        "In the SQU-HA group, participants performed squats combined with hip adduction by squeezing an 18-cm diameter Swiss ball between their knees (Figure 2B).",
+        "The number of repetitions increased from 3 sets of 10 to a maximum of 3 sets of 20 [25].",
+        "Each participant performed the home-based exercise program 5 days a week, with 2 days of rest, for 8 weeks."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "VAS: diferença entre grupos significativa a favor do SQU-HA (ANCOVA P = 0,005), mas a diferença pós-teste (24,3 vs 34,9 mm, cerca de 10,6 mm) fica abaixo do MCID de 20 mm; a melhora intragrupo foi de 30 mm (>= 20 mm). PSS sem diferença entre grupos (P = 0,220). Desfecho primário do estudo era EMG, não dor.",
+        "desfechos_base": [0, 1]
+      }
+    },
+    {
+      "nome": "Agachamento convencional domiciliar (standard squat)",
+      "descricao": "Agachamento com pés na largura dos ombros e abertos 20 a 30 graus, flexão de joelho a 45 graus, descida em 2 s e sustentação de 2 s embaixo. Associado ao mesmo alongamento da banda iliotibial do outro grupo.",
+      "grupo": "SQU (agachamento convencional)",
+      "fase": null,
+      "series": "3",
+      "repeticoes": "10, progredindo até 20",
+      "carga": "Peso corporal; ajustada a cada 2 semanas para que as últimas repetições fossem desafiadoras",
+      "frequencia_semanal": "5x/semana",
+      "duracao_semanas": "8",
+      "progressao": "Dosagem ajustada individualmente a cada 2 semanas pelo fisioterapeuta; repetições de 3x10 até no máximo 3x20.",
+      "supervisionado": false,
+      "trechos": [
+        "Participants in the SQU group performed standard squats, standing with feet shoulder-width apart and angled outward at 20° to 30°, executing squats with knee flexion at 45°, as described by Kernozek et al [23] (Figure 2A).",
+        "The number of repetitions increased from 3 sets of 10 to a maximum of 3 sets of 20 [25].",
+        "Each participant performed the home-based exercise program 5 days a week, with 2 days of rest, for 8 weeks."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Braço comparador: melhora intragrupo de VAS de 18,3 mm, abaixo do MCID de 20 mm, e inferior ao SQU-HA entre grupos. PSS sem MCID de referência no critério.",
+        "desfechos_base": [0, 1]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "VAS dor (0-100 mm)",
+      "dominio": "dor",
+      "primario": false,
+      "momento": "8 semanas (pós-intervenção)",
+      "comparacao": "SQU-HA vs SQU",
+      "resultado": "SQU-HA 54,3 para 24,3 mm (melhora de 30 mm); SQU 53,2 para 34,9 mm (melhora de 18,3 mm); ANCOVA F(1,27) = 9,488, P = 0,005, eta2 = 0,260; diferença pós-teste aproximada de 10,6 mm",
+      "significativo_entre_grupos": true,
+      "mcid_referencia": 20,
+      "mcid_fonte": "config/criterios.yaml (20 mm); o paper também cita MCID de 20 mm",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": true,
+      "trecho": "VAS (mm) | 54.3 ± 11.0 | 24.3 ± 7.7 | < 0.001* | 53.2 ± 14.1 | 34.9 ± 14.2 | < 0.001* | 9.488 | 0.005* | 0.260"
+    },
+    {
+      "instrumento": "Patellofemoral pain severity scale (PSS, 0-90)",
+      "dominio": "dor",
+      "primario": false,
+      "momento": "8 semanas (pós-intervenção)",
+      "comparacao": "SQU-HA vs SQU",
+      "resultado": "SQU-HA 42,8 para 20,2; SQU 40,3 para 24,1; ANCOVA F = 1,575, P = 0,220 (sem diferença entre grupos)",
+      "significativo_entre_grupos": false,
+      "mcid_referencia": null,
+      "mcid_fonte": "sem MCID na lista do projeto nem no paper",
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "PSS (score) | 42.8 ± 7.1 | 20.2 ± 5.5 | < 0.001* | 40.3 ± 9.9 | 24.1 ± 10.2 | < 0.001* | 1.575 | 0.220 | 0.055"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Não informado.",
+    "trecho": null
+  },
+  "financiamento_conflitos": {
+    "descricao": "Financiado pelo Ministério de Ciência e Tecnologia de Taiwan; sem conflito de interesse declarado. Registro NCT06681961.",
+    "trecho": "Conflict of interest: None declared"
+  },
+  "observacoes": "Desfechos primários do estudo eram parâmetros de EMG (calculo amostral no VMO-VL onset difference); dor e função foram desfechos de apoio. Sem seguimento após as 8 semanas. O alongamento da banda iliotibial foi idêntico nos dois grupos e não é avaliado isoladamente. Função não foi medida com instrumento próprio (apenas PSS)."
+}

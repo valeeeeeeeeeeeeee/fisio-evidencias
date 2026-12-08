@@ -1,0 +1,260 @@
+{
+ "pmid": "43114992",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "ECR em dor patelofemoral, com braço de exercício de fortalecimento (com ou sem BFRT) e desfechos de dor e função."
+ },
+ "condicao": "patelofemoral",
+ "populacao": {
+  "descricao": "Adultos de 18 a 40 anos com síndrome da dor patelofemoral não traumática (>2 semanas), IMC 18,5-29,9",
+  "n_total": 50,
+  "idade_media": "26,1 anos (Grupo I) e 25,8 anos (Grupo II)",
+  "trecho": "Fifty individuals diagnosed with PFPS were recruited from orthopedic outpatient clinics"
+ },
+ "grupos": [
+  {
+   "nome": "Fortalecimento (Group I)",
+   "tipo": "exercicio",
+   "n": 25
+  },
+  {
+   "nome": "Fortalecimento + BFRT (Group II)",
+   "tipo": "exercicio",
+   "n": 25
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Contração isométrica de quadríceps (isometric quadriceps contractions)",
+   "descricao": "Em decúbito dorsal com rolo sob o joelho, pressionar o rolo para baixo contraindo o quadríceps isometricamente por 5 s.",
+   "grupo": "Fortalecimento (Group I)",
+   "series": "3",
+   "repeticoes": "20 (contração sustentada por 5 s)",
+   "carga": "peso corporal",
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "6",
+   "progressao": "sem progressão de carga; progressão pela conclusão das sessões supervisionadas mantendo a boa execução",
+   "supervisionado": true,
+   "trechos": [
+    "Isometric quadriceps contractions: Supine positioning with a cylindrical roll positioned beneath the knee; participants applied downward pressure against the roll to achieve isometric quadriceps contraction sustained for 5 seconds",
+    "Each exercise was performed for 20 repetitions across 3 sets, with 30 seconds of rest between sets",
+    "All participants underwent supervised treatment consisting of three sessions weekly for six consecutive weeks",
+    "progression was achieved by completing the scheduled supervised sessions while maintaining proper exercise form",
+    "All exercises were performed using bodyweight only, with no external weights or resistance bands applied"
+   ],
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Melhora intragrupo >= MCID (EVA dor -3,79 cm, MCID 2; Kujala +41,52, MCID 10) em 6 semanas no grupo só de fortalecimento. Não há superioridade sobre o grupo comparador: o grupo com BFRT foi melhor, mas a diferença entre grupos ficou abaixo do MCID (EVA 1,11; Kujala 7,92). O programa é avaliado em bloco, não por exercício isolado.",
+    "desfechos_base": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "nome": "Elevação da perna estendida (straight leg raise)",
+   "descricao": "Em decúbito dorsal, quadril neutro, joelho estendido e tornozelo em dorsiflexão; elevar o membro a cerca de 45° de flexão de quadril e baixar de forma controlada.",
+   "grupo": "Fortalecimento (Group I)",
+   "series": "3",
+   "repeticoes": "20",
+   "carga": "peso corporal",
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "6",
+   "progressao": "sem progressão de carga; progressão pela conclusão das sessões supervisionadas mantendo a boa execução",
+   "supervisionado": true,
+   "trechos": [
+    "Straight leg raise (SLR): Supine position, hip maintained in neutral, knee in full extension, ankle dorsiflexed; participants elevated the limb to approximately 45° hip flexion and performed controlled lowering",
+    "Each exercise was performed for 20 repetitions across 3 sets, with 30 seconds of rest between sets",
+    "All participants underwent supervised treatment consisting of three sessions weekly for six consecutive weeks",
+    "progression was achieved by completing the scheduled supervised sessions while maintaining proper exercise form",
+    "All exercises were performed using bodyweight only, with no external weights or resistance bands applied"
+   ],
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Melhora intragrupo >= MCID (EVA dor -3,79 cm, MCID 2; Kujala +41,52, MCID 10) em 6 semanas no grupo só de fortalecimento. Não há superioridade sobre o grupo comparador: o grupo com BFRT foi melhor, mas a diferença entre grupos ficou abaixo do MCID (EVA 1,11; Kujala 7,92). O programa é avaliado em bloco, não por exercício isolado.",
+    "desfechos_base": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "nome": "Extensão de joelho em arco curto (short arc knee extension)",
+   "descricao": "Em decúbito dorsal com rolo sob o joelho, estender o joelho da posição fletida até a extensão completa e retornar.",
+   "grupo": "Fortalecimento (Group I)",
+   "series": "3",
+   "repeticoes": "20",
+   "carga": "peso corporal",
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "6",
+   "progressao": "sem progressão de carga; progressão pela conclusão das sessões supervisionadas mantendo a boa execução",
+   "supervisionado": true,
+   "trechos": [
+    "Short arc knee extension: Supine with cylindrical roll positioned beneath the knee; participants performed knee extension from flexed position to complete extension and returned",
+    "Each exercise was performed for 20 repetitions across 3 sets, with 30 seconds of rest between sets",
+    "All participants underwent supervised treatment consisting of three sessions weekly for six consecutive weeks",
+    "progression was achieved by completing the scheduled supervised sessions while maintaining proper exercise form",
+    "All exercises were performed using bodyweight only, with no external weights or resistance bands applied"
+   ],
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Melhora intragrupo >= MCID (EVA dor -3,79 cm, MCID 2; Kujala +41,52, MCID 10) em 6 semanas no grupo só de fortalecimento. Não há superioridade sobre o grupo comparador: o grupo com BFRT foi melhor, mas a diferença entre grupos ficou abaixo do MCID (EVA 1,11; Kujala 7,92). O programa é avaliado em bloco, não por exercício isolado.",
+    "desfechos_base": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "nome": "Abdução de quadril em decúbito lateral (side-lying hip abduction)",
+   "descricao": "Em decúbito lateral, tronco neutro, membro contralateral fletido; membro testado com rotação neutra e joelho estendido, realizando abdução do quadril.",
+   "grupo": "Fortalecimento (Group I)",
+   "series": "3",
+   "repeticoes": "20",
+   "carga": "peso corporal",
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "6",
+   "progressao": "sem progressão de carga; progressão pela conclusão das sessões supervisionadas mantendo a boa execução",
+   "supervisionado": true,
+   "trechos": [
+    "Side lying hip abduction: Side-lying position with trunk in neutral alignment and contralateral limb flexed for stabilization; tested limb positioned with neutral hip rotation and knee extended, performing hip abduction",
+    "Each exercise was performed for 20 repetitions across 3 sets, with 30 seconds of rest between sets",
+    "All participants underwent supervised treatment consisting of three sessions weekly for six consecutive weeks",
+    "progression was achieved by completing the scheduled supervised sessions while maintaining proper exercise form",
+    "All exercises were performed using bodyweight only, with no external weights or resistance bands applied"
+   ],
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Melhora intragrupo >= MCID (EVA dor -3,79 cm, MCID 2; Kujala +41,52, MCID 10) em 6 semanas no grupo só de fortalecimento. Não há superioridade sobre o grupo comparador: o grupo com BFRT foi melhor, mas a diferença entre grupos ficou abaixo do MCID (EVA 1,11; Kujala 7,92). O programa é avaliado em bloco, não por exercício isolado.",
+    "desfechos_base": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "nome": "Programa de fortalecimento com restrição de fluxo sanguíneo (strengthening with blood flow restriction, BFRT)",
+   "descricao": "Mesmo programa de fortalecimento do Grupo I (4 exercícios) com manguito pneumático na coxa proximal inflado a 60% da pressão de oclusão do membro (LOP) durante as séries e esvaziado nos intervalos.",
+   "grupo": "Fortalecimento + BFRT (Group II)",
+   "series": "3",
+   "repeticoes": "20 por exercício",
+   "carga": "peso corporal; manguito a 60% da LOP",
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "6",
+   "progressao": "sem progressão de carga; progressão pela conclusão das sessões supervisionadas mantendo a boa execução",
+   "supervisionado": true,
+   "trechos": [
+    "Group II (BFRT group) performed the same strengthening program and warm-up as Group I, with the addition of active BFRT applied to the trained limb",
+    "Each exercise was performed for 20 repetitions across 3 sets, with 30 seconds of rest between sets",
+    "All participants underwent supervised treatment consisting of three sessions weekly for six consecutive weeks",
+    "progression was achieved by completing the scheduled supervised sessions while maintaining proper exercise form",
+    "Throughout exercise execution, cuff pressure was maintained at 60% of LOP"
+   ],
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Melhora intragrupo >= MCID (EVA -4,85 cm, MCID 2; Kujala +49,20, MCID 10). Superioridade sobre fortalecimento isolado é significativa, mas abaixo do MCID (EVA 1,11 cm; Kujala 7,92), então não atinge 'recomendado'. Por ser exercício + X, no máximo promissor.",
+    "desfechos_base": [
+     4,
+     5
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "EVA dor (0-10 cm)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "6 semanas",
+   "comparacao": "Fortalecimento + BFRT vs fortalecimento isolado",
+   "resultado": "DM 1,11 cm (IC95% 0,76 a 1,45), p = 0,001, a favor do BFRT; EVA final 3,33 vs 2,22",
+   "significativo_entre_grupos": true,
+   "mcid_referencia": 2,
+   "mcid_fonte": "config/criterios.yaml NPRS 0-10 (EVA 0-10 cm equiparada); o paper não declara MCID",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "Post II | 3.33 ± 0.59 | 2.22 ± 0.62 | 1.11 | 0.76: 1.45 | 0.001 | 0.466"
+  },
+  {
+   "instrumento": "Kujala (0-100)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "6 semanas",
+   "comparacao": "Fortalecimento + BFRT vs fortalecimento isolado",
+   "resultado": "DM -7,92 (IC95% -12,60 a -3,24), p = 0,001, a favor do BFRT; sem diferença significativa em 3 semanas (p = 0,13)",
+   "significativo_entre_grupos": true,
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml Kujala/AKPS; o paper não declara MCID",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "Post II | 79.04 ± 9.62 | 86.96 ± 6.54 | -7.92 | -12.60: -3.24 | 0.001 | 0.195"
+  },
+  {
+   "instrumento": "EVA dor (0-10 cm)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "6 semanas (pré vs pós II)",
+   "comparacao": "Intragrupo, Grupo I (fortalecimento)",
+   "resultado": "Redução de 3,79 cm (IC95% 3,43 a 4,16), p = 0,001",
+   "significativo_entre_grupos": null,
+   "mcid_referencia": 2,
+   "mcid_fonte": "config/criterios.yaml NPRS 0-10",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "VAS | 2.55 | 2.25: 2.85 | 0.001 | 3.79 | 3.43: 4.16 | 0.001 | 1.24 | 0.91: 1.58 | 0.001"
+  },
+  {
+   "instrumento": "Kujala (0-100)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "6 semanas (pré vs pós II)",
+   "comparacao": "Intragrupo, Grupo I (fortalecimento)",
+   "resultado": "Aumento de 41,52 pontos (IC95% 37,70 a 45,34), p = 0,001",
+   "significativo_entre_grupos": null,
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml Kujala/AKPS",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "KUJALA | -30.36 | -33.94: -26.78 | 0.001 | -41.52 | -45.34: -37.70 | 0.001 | -11.16 | -13.85: -8.47 | 0.001"
+  },
+  {
+   "instrumento": "EVA dor (0-10 cm)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "6 semanas (pré vs pós II)",
+   "comparacao": "Intragrupo, Grupo II (fortalecimento + BFRT)",
+   "resultado": "Redução de 4,85 cm (IC95% 4,49 a 5,21), p = 0,001",
+   "significativo_entre_grupos": null,
+   "mcid_referencia": 2,
+   "mcid_fonte": "config/criterios.yaml NPRS 0-10",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "VAS | 3.1 | 2.80: 3.40 | 0.001 | 4.85 | 4.49: 5.21 | 0.001 | 1.75 | 1.41: 2.08 | 0.001"
+  },
+  {
+   "instrumento": "Kujala (0-100)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "6 semanas (pré vs pós II)",
+   "comparacao": "Intragrupo, Grupo II (fortalecimento + BFRT)",
+   "resultado": "Aumento de 49,20 pontos (IC95% 45,38 a 53,02), p = 0,001",
+   "significativo_entre_grupos": null,
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml Kujala/AKPS",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "KUJALA | -33.56 | -37.14: -29.98 | 0.001 | -49.20 | -53.02: -45.38 | 0.001 | -15.64 | -18.33: -12.95 | 0.001"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Eventos leves mais frequentes no grupo BFRT (dor transitória, parestesia, hematoma no manguito, tontura); sem complicações graves.",
+  "trecho": "No serious complications, including deep vein thrombosis or nerve injury, were observed."
+ },
+ "financiamento_conflitos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "observacoes": "Desfecho primário declarado (força de quadríceps) não foi especificado prospectivamente no registro (NCT06565754). Não há braço de exercício isolado vs controle sem exercício; o estudo testa o BFRT como adjuvante, por isso nenhum exercício pode ser 'recomendado'. Diferença entre grupos em EVA (1,11 cm) e Kujala (7,92) abaixo do MCID. O 'nível' dos 4 exercícios individuais reflete o programa em bloco."
+}

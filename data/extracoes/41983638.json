@@ -1,0 +1,31 @@
+{
+  "pmid": "41983638",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": false,
+    "motivo": "A intervenção testada é um programa de incentivo comportamental (gamificação com metas de passos e apoio social) e injeção de glucocorticoide; não há braço com exercício terapêutico prescrito (sem exercício, dosagem ou progressão definidos). A caminhada é meta pessoal escolhida pelo participante, e o incentivo não melhorou dor/função (KOOS)."
+  },
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Veteranos com osteoartrite de joelho (40-85 anos, KL >= 1) com indicação de injeção articular",
+    "n_total": 221,
+    "idade_media": "62 anos (resumo) / 64 anos (resultados)",
+    "trecho": "Among 221 randomized participants (mean age 62 years; 84% male), 204 (92.3%) completed follow-up."
+  },
+  "grupos": [
+    {"nome": "Programa de incentivo comportamental", "tipo": "outro", "n": 110},
+    {"nome": "Controle (lembretes semanais da meta de passos)", "tipo": "controle", "n": 111}
+  ],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {
+    "descricao": "Eventos adversos graves semelhantes entre os braços; um relacionado ao estudo (episódio vasovagal durante injeção).",
+    "trecho": "Only one was considered related to participation in the study (vasovagal episode during an injection)"
+  },
+  "financiamento_conflitos": {
+    "descricao": "Não informado no texto disponível.",
+    "trecho": null
+  },
+  "observacoes": "Excluído na revisão: sem braço de exercício terapêutico com dosagem; intervenção comportamental de incentivo à caminhada, sem melhora de KOOS (incentivo: -0.12 vs 1.59, P = 0.25)."
+}

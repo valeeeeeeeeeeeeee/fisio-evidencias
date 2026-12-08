@@ -1,0 +1,52 @@
+{
+  "pmid": "42895359",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "Registro retrospectivo: NCT07679464 com primeiro envio em 2026-06-25, mas o estudo ocorreu de junho/2023 a maio/2024 (a extração chama o registro de prospectivo, o que está errado).",
+    "Alocação por alternância dentro de estratos ('alternating between the control and Aquatic-Plyo groups'): randomização duvidosa e sigilo de alocação não garantido (PEDro itens 2 e 3 sem ponto).",
+    "Desfecho primário de dor (NPRS) só em medianas, sem diferença entre grupos em pontos nem IC; diferença entre as mudanças das medianas de cerca de 1 ponto, abaixo do MCID de 2; melhora intragrupo do NPRS sem teste de significância relatado.",
+    "Séries, repetições e progressão dos 10 exercícios aquáticos só na Tabela SI (material suplementar indisponível): dosagem incompleta.",
+    "Amostra pequena (n = 56), centro único, sem seguimento após 12 semanas; n do cálculo amostral previa diferença de 2,9 pontos no NPRS, muito acima do observado."
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 6,
+    "classificacao": "boa",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade", "atende": "sim", "justificativa": "Critérios de inclusão e exclusão detalhados.", "trecho": "Eligible participants were aged 10 to 18 and reported anterior, peri- or retropatellar pain exceeding 3 on the visual analogue scale for a duration of over 3 months."},
+      {"item": "2. Alocação aleatória", "atende": "parcial", "justificativa": "Sequência gerada no GraphPad, mas a atribuição foi feita por alternância entre os grupos; alternância não é aleatória pelo critério PEDro. Sem ponto.", "trecho": "beginning with the first participant and alternating between the control and Aquatic-Plyo groups until all participants were assigned"},
+      {"item": "3. Alocação sigilosa", "atende": "nao", "justificativa": "Com alternância a próxima alocação é previsível; não há envelopes opacos nem alocação central.", "trecho": "with the sequence kept hidden from investigators to ensure blinding"},
+      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Tabela I sem diferenças em idade, sexo, IMC, duração da dor e outros prognósticos.", "trecho": "There was no significant difference in age, sex distribution, or anthropometric factors such as weight, height, and body mass index between the groups."},
+      {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Os autores declaram que não foi possível cegar os participantes.", "trecho": "it was not feasible to blind participants"},
+      {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "Não relatado e inviável em exercício supervisionado.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "sim", "justificativa": "Avaliador único cego à alocação.", "trecho": "The assessments were performed by the same evaluator, who was blind to the group assignments and not involved in administering the treatment or analysing data."},
+      {"item": "8. Desfecho em > 85% dos alocados", "atende": "sim", "justificativa": "53 de 56 completaram (94,6%).", "trecho": "Of these, 3 participants – 2 from the control group and 1 from the Aquatic-Plyo group – could not complete the assigned intervention or were lost during the follow-up"},
+      {"item": "9. Intenção de tratar", "atende": "sim", "justificativa": "Todos os randomizados analisados, com imputação múltipla.", "trecho": "To adhere to the intention-to-treat principle, all randomized participants were included in the final analysis."},
+      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "Interação grupo x tempo para todos os desfechos.", "trecho": "A significant large group-by-time interaction effect on pain (F1,54 = 9.08 ; p = 0.004; η2p = 0.14) was identified"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Médias (DP) e Hedges g com IC 95% para força, PFDI e SF-36; dor em mediana (IQR).", "trecho": "Hedges’ g (95% CI) | 1.08 (0.71–1.50) | 1.57 (0.97–2.24)"}
+    ]
+  },
+  "certeza": "baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [
+      "observacoes da extração diz 'Registro prospectivo: NCT07679464', mas o registro teve primeiro envio em 2026-06-25, depois do estudo (jun/2023 a mai/2024): é retrospectivo. Não afeta dosagem nem resultado.",
+      "eventos_adversos: o trecho 'no adverse effects were reported' refere-se apenas ao grupo Aquatic-Plyo; o paper não relata eventos adversos do grupo controle (a descrição generaliza)."
+    ]
+  },
+  "concorda_classificacao": false,
+  "classificacao_corrigida": [
+    {
+      "exercicio": 0,
+      "nivel": "nao_atende",
+      "motivo": "Não cumpre 'recomendado' (diferença entre grupos no NPRS de cerca de 1 ponto pelas medianas, < MCID 2; PFDI sem MCID de referência). Também não cumpre 'promissor' de forma literal: o critério exige melhora intragrupo significativa E >= MCID, e o paper não relata teste intragrupo para o NPRS (só medianas 6 para 4, diferença de medianas, não mediana das diferenças, exatamente no limite de 2). PFDI tem melhora intragrupo significativa, mas sem MCID no config. Dados insuficientes = nao_atende."
+    }
+  ],
+  "observacoes": "Conferidos no texto: NPRS medianas 7(6-9)/6(6-8) para 6(6-7)/4(3-5) e F1,54 = 9,08, p = 0,004; PFDI 24,89 para 20,11 e 23,82 para 16,25, p = 0,03; SF-36 p = 0,023; torque do quadríceps 120 graus/s p = 0,006; 45 min, 2x/semana, 12 semanas, imersão na cintura a 30-31 C: tudo correto. Exercício 1 (controle) nao_atende: concordo. Certeza: começa alta; -1 risco de viés (alocação por alternância sem sigilo, sem cegamento de participantes, registro retrospectivo, apesar de PEDro 6); -1 imprecisão (n = 56, sem IC para a diferença de dor) = baixa. Inconsistência menor no paper: abstract diz p = 0,008 para quadríceps 180 graus/s, resultados dizem p = 0,009. Número do projeto de financiamento (PSAU/2026/...) posterior à execução do estudo, compatível com registro feito só em 2026. Sem conflito com fabricante. Observação sobre o critério: o config não prevê o caso 'superioridade entre grupos significativa mas < MCID com melhora intragrupo >= MCID sem teste intragrupo'; a decisão de rebaixar para nao_atende segue a leitura literal de 'promissor'."
+}

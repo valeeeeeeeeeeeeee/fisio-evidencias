@@ -1,0 +1,55 @@
+{
+  "pmid": "43128404",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "AMSTAR 2 baixa: uma falha crítica (item 15, viés de publicação não investigado; só reconhecido como limitação por haver < 10 estudos por desfecho)",
+    "Revista fora do MEDLINE (PubMed-not-MEDLINE), apontado por checar_integridade.py",
+    "Desvio importante do protocolo PROSPERO (população e intervenção redefinidas após revisão por pares), declarado e justificado",
+    "Comparador majoritariamente exercício ativo (mesmo exercício sem jogo, fisioterapia convencional, NME): o que se testa é a gamificação como adjuvante; classificação rebaixada de recomendado para promissor",
+    "Certeza muito baixa para dor neste projeto (GRADE dos autores: baixa); WOMAC, TUG, QoL e BBS muito baixa e não significativos após HKSJ",
+    "Dosagem não informada no texto (séries, repetições, carga só no material suplementar)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "baixa",
+    "itens": [
+      {"item": "1. Pergunta e critérios incluem PICO", "atende": "sim", "justificativa": "População, intervenção, comparador e desfechos definidos.", "trecho": "The control group receives active exercise, usual care, or sham/inactive controls"},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "parcial", "justificativa": "PROSPERO registrado em 22/06/2025; houve desvio grande (população e intervenção), mas declarado e justificado. Parcial, não conta como falha crítica.", "trecho": "The protocol has been registered with PROSPERO (CRD420251078746) on June 22, 2025. Protocol deviations:"},
+      {"item": "3. Justificativa dos desenhos incluídos", "atende": "nao", "justificativa": "Só ECR, sem justificar a escolha.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "8 bases, sem restrição de idioma, estratégia no suplemento; não cita literatura cinzenta, registros de ensaios nem busca em referências.", "trecho": "No language restrictions were applied."},
+      {"item": "5. Seleção em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes.", "trecho": "Two researchers independently screened the literature, extracted data, and cross-checked the results."},
+      {"item": "6. Extração em duplicata", "atende": "sim", "justificativa": "Idem item 5.", "trecho": "Two researchers independently screened the literature, extracted data, and cross-checked the results."},
+      {"item": "7. Lista justificada de excluídos (crítico)", "atende": "sim", "justificativa": "Motivos de exclusão no texto completo na Tabela S4.", "trecho": "The specific reasons for full-text exclusion are provided in Supplementary Table S4."},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Tabela 1 traz população, dispositivo, comparador, duração e frequência; dosagem do exercício só no suplemento.", "trecho": null},
+      {"item": "9. Avaliação de risco de viés adequada (crítico)", "atende": "sim", "justificativa": "RoB 2.0 por dois avaliadores.", "trecho": "Two researchers independently assessed the risk of bias in the included studies using the Cochrane Risk of Bias 2.0 (RoB 2.0) tool"},
+      {"item": "10. Financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "Efeitos aleatórios pré-especificados, Hedges g, HKSJ, intervalos de predição e análises de sensibilidade; evitou erro de unidade de análise no ensaio de 3 braços.", "trecho": "we additionally performed a small-sample-robust inference using the Hartung-Knapp-Sidik-Jonkman (HKSJ) adjustment method"},
+      {"item": "12. Impacto do risco de viés nos resultados", "atende": "nao", "justificativa": "Sem análise de sensibilidade por risco de viés.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "Discussão e GRADE consideram o alto risco de viés.", "trecho": "due to the high risk of bias, high heterogeneity, and the fragility of the evidence, the certainty of evidence for pain was rated as ‘low’"},
+      {"item": "14. Heterogeneidade explicada/discutida", "atende": "sim", "justificativa": "Leave-one-out, subgrupos e discussão das fontes de heterogeneidade.", "trecho": null},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "nao", "justificativa": "Não investigado (< 10 estudos); só reconhecido como limitação. Pela regra estrita do AMSTAR 2, falha crítica.", "trecho": "Since all outcomes in our updated analysis included fewer than 10 studies, publication bias tests were not performed."},
+      {"item": "16. Conflitos de interesse da revisão", "atende": "sim", "justificativa": "Sem financiamento e sem conflitos declarados.", "trecho": "Funding: The author(s) declared that financial support was not received for this work and/or its publication."}
+    ]
+  },
+  "certeza": "muito_baixa",
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": ["Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": []
+  },
+  "concorda_classificacao": false,
+  "classificacao_corrigida": [
+    {
+      "exercicio": 0,
+      "nivel": "promissor",
+      "motivo": "Dos 8 ECRs da análise de dor, 7 comparam com exercício ativo (Lo 2024 e Jarungvittayakon 2025: o mesmo exercício sem jogo; Dal Erdogan 2025 e Subahi 2026: convencional + VR vs convencional). O que se testa é a gamificação (X), não o exercício: pela regra 'exercício + X vs exercício', no máximo promissor. O SMD -0,75 sustenta o ganho adicional da gamificação, com certeza baixa/muito baixa e dosagem não informada; os próprios autores a descrevem como adjuvante promissor."
+    }
+  ],
+  "observacoes": "Fidelidade conferida no texto: dor SMD -0,75 (IC95% -1,21 a -0,28; P<0,001; I² 81,5%; 8 ECRs, n=451), WOMAC SMD -1,13 (-2,11 a -0,15; HKSJ P=0,151), TUG MD -1,20 (HKSJ P=0,207), QoL SMD 0,44, BBS MD 2,33 (NS), frequência de 2x/dia a 5x/semana e duração de 3 a 12 semanas: tudo correto. Certeza (dor) parte de alta, menos 1 por risco de viés (AMSTAR 2 baixa e RoB alto na maioria dos ECRs), menos 1 por inconsistência (I² 81,5%) e menos 1 por imprecisão (limite do IC -0,28 abaixo do SMD 0,5 do projeto), chegando a muito baixa. A evidência indireta (intervenção é o modo de entrega, com plataformas heterogêneas) reforçaria o rebaixamento. Datas: busca até 19/10/2026, inclui ECRs de 2026; hoje é 08/12/2026, então o intervalo entre busca e publicação é curto (cerca de 7 semanas) mas possível, já que a busca foi atualizada durante a revisão por pares. Não é sinal de fraude. PROSPERO registrado em 22/06/2025, antes da busca final. Frontiers Media não está no MEDLINE, mas não é editora predatória. Eventos adversos só no suplemento."
+}

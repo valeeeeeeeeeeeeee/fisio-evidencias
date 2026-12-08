@@ -1,0 +1,44 @@
+{
+  "pmid": "42497292",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "Integridade ok pelo script (DOI e título conferem, MEDLINE, sem retratação; registro CTRI/2025/07/090253 declarado prospectivo).",
+    "Citações: 16/16 trechos encontrados de forma exata.",
+    "PEDro 8/10 (boa): faltou cegar participantes e terapeutas, o que é esperado em ECR de exercício.",
+    "Ressalva (mais rigorosa que o mínimo): datas incoerentes. O recrutamento vai de 30/07/2025 a 07/02/2026, mas o estudo diz ter sido conduzido entre agosto e dezembro de 2025, o que não comporta 12 semanas de intervenção para quem entrou até fevereiro de 2026.",
+    "Ressalva: dados muito limpos (zero perdas e zero eventos adversos em 60 participantes, distribuição de sexo e lado idêntica entre os braços, F de tempo de cerca de 1900 a 2000, LSI final > 100% no DPT). Não invalida o estudo, mas reduz a confiança.",
+    "Ressalva: o texto não traz declaração de conflito de interesses (o financiamento é institucional, sem fabricante).",
+    "Diferença entre grupos no NPRS significativa a favor do DPT (DM 1,01; IC95% 0,61-1,41), mas abaixo do MCID de 2; ninguém chega a recomendado."
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 8,
+    "classificacao": "boa",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade (não pontua)", "atende": "sim", "justificativa": "Critérios de inclusão e exclusão listados.", "trecho": "The following inclusion criteria were applied: (1) age between 18 and 30 years"},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Randomização em blocos gerada por computador.", "trecho": "using computer-generated block randomization with a fixed block size of four"},
+      {"item": "3. Alocação sigilosa", "atende": "sim", "justificativa": "Envelopes opacos, selados e numerados em sequência.", "trecho": "The allocation sequence was concealed using sequentially numbered, opaque, sealed envelopes."},
+      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Sem diferença basal em idade, NPRS, YBT, hop ou LSI (Tabela 2).", "trecho": "no statistically significant between-group differences existed at baseline for any clinical or functional outcome measure"},
+      {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Não foi viável cegar.", "trecho": "blinding of participants and treating physiotherapists was not feasible"},
+      {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "Não foi viável cegar.", "trecho": "blinding of participants and treating physiotherapists was not feasible"},
+      {"item": "7. Avaliadores cegos", "atende": "sim", "justificativa": "Avaliadores cegos em T0, T1 e T2.", "trecho": "outcome assessors who performed all measurements at T0, T1, and T2 were blinded to group allocation"},
+      {"item": "8. Seguimento > 85%", "atende": "sim", "justificativa": "100% concluíram o estudo.", "trecho": "All participants completed the 12-week intervention with no dropouts or adverse events recorded."},
+      {"item": "9. Intenção de tratar", "atende": "sim", "justificativa": "ITT pré-definida; todos receberam o tratamento alocado.", "trecho": "All randomized participants received the allocated intervention, completed the study protocol, and were included in the final analysis."},
+      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "ANOVA de medidas repetidas com interação grupo x tempo e DM entre grupos com IC95%.", "trecho": "between-group differences favored DPT for pain reduction (MD = 1.01 NPRS points, 95% CI: 0.61–1.41)"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Médias ± DP por momento e DM com IC95%.", "trecho": "NPRS scores decreased from 5.16 ± 0.65 at baseline to 3.62 ± 0.70 at 6 weeks and 2.18 ± 0.74 at 12 weeks"}
+    ]
+  },
+  "certeza": "baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferi no texto: NPRS do DPT (5,16 para 2,18) e do SP (5,28 para 3,19); DM entre grupos 1,01 (IC95% 0,61-1,41); DM do YBT 5,73 (IC95% 4,31-7,15); dosagem do SP (3 x 10-15, 60% a 80% de 1RM, 3x/semana por 12 semanas) e do DPT (2-3 x 10/30 s até 4 x 15-20). Tudo bate com a extração. Os trechos da Tabela 1 sem o prefixo 'Weeks X–Y |' são substrings literais e passaram no script. Nas semanas 7-10 do SP a tabela não informa séries e repetições; a regra geral de 3 x 10-15 cobre esse período. Achados menores: a descrição do DPT diz 'desaceleração com alongamentos', mas o alongamento é o desaquecimento; o YBT composto é normalizado, mas o paper o relata em cm. Nenhum desses pontos muda dosagem ou resultado. Classificação: concordo com promissor para os dois. DPT: queda intragrupo de 2,98 (>= 2) e superioridade sobre o SP significativa, mas < MCID, então não chega a recomendado. SP: queda intragrupo de 2,09, no limite do MCID. Pela taxa de 0,17 ± 0,04/semana, parte relevante dos pacientes do SP fica abaixo de 2 pontos, e o SP foi inferior ao DPT. A significância intragrupo vem do efeito de tempo da ANOVA e da afirmação do texto ('Both groups demonstrated significant reductions'), sem post hoc por grupo. Não há escala de função autorreferida (só NPRS, YBT, hop e LSI). Certeza: começa alta e cai dois níveis, para baixa. (1) Imprecisão: n = 60, abaixo de 100. (2) Preocupação de risco de viés e coerência do relato: datas de recrutamento e de condução incompatíveis, dados implausivelmente homogêneos e NPRS autorreferido com participantes não cegos. Também há evidência indireta (só velocistas recreacionais de 18 a 30 anos), não somada à parte. Sem rebaixamento por PEDro, que deu 8. Registro: CTRI de julho de 2025 e recrutamento a partir de 30/07/2025; o texto o declara prospectivo, e o script não trouxe a data de primeiro envio para confirmar."
+}

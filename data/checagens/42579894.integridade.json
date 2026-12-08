@@ -1,0 +1,27 @@
+{
+  "pmid": "42579894",
+  "doi": "10.1016/j.rehab.2026.102157",
+  "quando": "2026-12-08T03:15:33+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Is education effective for pain and function in patellofemoral pain or patellofemoral osteoarthritis? A systematic review with meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Annals of Physical and Rehabilitation Medicine",
+      "editora": "Elsevier BV"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD420250651206"
+      }
+    ],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

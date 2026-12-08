@@ -1,0 +1,21 @@
+{
+  "pmid": "43035607",
+  "quando": "2026-12-08T03:12:39+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "In the original trial, 139 patients had been randomized to postoperative rehabilitation without a brace (n = 71) or with a functional knee brace (n = 68).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "Postoperative bracing did not reduce rerupture rates, revision surgery, or long-term functional impairment.",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+ "pmid": "42579894",
+ "veredito": "aprovado_com_ressalvas",
+ "motivos": [
+  "Extração baseada só no abstract (sem texto completo aberto)",
+  "AMSTAR 2 não avaliável na maioria dos domínios críticos pelo abstract; classificada de forma conservadora como baixa (só o protocolo PROSPERO é verificável)",
+  "Certeza muito baixa: os próprios autores relatam certeza baixa a muito baixa em todas as comparações, e a base é só o abstract",
+  "O único 'exercício' é um comparador genérico, sem descrição nem dosagem; o efeito vs educação não se mantém quando a educação é feita por profissional (função SMD -0,52; IC95% -1,28 a 0,23). Reclassificado para nao_atende"
+ ],
+ "qualidade": {
+  "instrumento": "AMSTAR2",
+  "nota": null,
+  "classificacao": "baixa",
+  "itens": [
+   {"item": "1. PICO na pergunta e critérios de inclusão", "atende": "sim", "justificativa": "Abstract descreve participantes, intervenção, comparador e desfechos.", "trecho": "INTERVENTION: Any education intervention compared with any non-pharmacological or non-surgical comparator."},
+   {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "parcial", "justificativa": "Registro PROSPERO informado; não dá para confirmar pelo abstract se foi anterior à condução nem desvios do protocolo.", "trecho": "REGISTRATION: PROSPERO CRD420250651206."},
+   {"item": "3. Justificativa dos desenhos incluídos", "atende": "parcial", "justificativa": "Só ECRs incluídos; justificativa não informada no abstract.", "trecho": "DESIGN: Systematic review of randomized controlled trials."},
+   {"item": "4. Busca abrangente (crítico)", "atende": "nao_informado", "justificativa": "Bases e estratégia de busca não informadas no abstract.", "trecho": null},
+   {"item": "5. Seleção em duplicata", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+   {"item": "6. Extração em duplicata", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+   {"item": "7. Lista justificada de excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+   {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+   {"item": "9. Avaliação de risco de viés adequada (crítico)", "atende": "nao_informado", "justificativa": "Ferramenta de risco de viés não citada; uso de certeza da evidência sugere avaliação, mas não é verificável.", "trecho": null},
+   {"item": "10. Financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+   {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "nao_informado", "justificativa": "Modelo estatístico não informado; há estratificação por modo de entrega, mas o método não é descrito.", "trecho": "11 trials contributing to 6 meta-analyses"},
+   {"item": "12. Impacto do risco de viés na meta-análise", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+   {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "parcial", "justificativa": "Autores qualificam os resultados pela certeza baixa a muito baixa.", "trecho": "However, all comparisons were based on low- to very-low-certainty evidence."},
+   {"item": "14. Heterogeneidade explicada", "atende": "parcial", "justificativa": "Reconhecem variabilidade conforme comparador e modo de entrega e estratificam por modo de entrega.", "trecho": "findings were highly variable depending on the comparator and the delivery method"},
+   {"item": "15. Viés de publicação investigado (crítico)", "atende": "nao_informado", "justificativa": "Não informado no abstract (meta-análises com poucos estudos).", "trecho": null},
+   {"item": "16. Conflitos de interesse da revisão", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null}
+  ]
+ },
+ "certeza": "muito_baixa",
+ "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
+ "fidelidade": {"citacoes_aprovadas": true, "nao_encontrados": 0, "erros_de_extracao": []},
+ "concorda_classificacao": false,
+ "classificacao_corrigida": [
+  {"exercicio": 0, "nivel": "nao_atende", "motivo": "Sem dados suficientes: 'exercise' é um comparador genérico, sem identificação dos exercícios nem dosagem, impossível de reproduzir na planilha. O efeito em função (SMD -0,87; IC95% -1,57 a -0,17) mede sobretudo a inferioridade da educação, tem limite inferior do IC abaixo de 0,5, não se mantém contra educação feita por profissional (SMD -0,52; IC95% -1,28 a 0,23) e tem certeza baixa a muito baixa. Na dor, MD 1,46 em escala não informada; se for 0-10, fica abaixo do MCID de 2. Rigor adicional ao texto literal do critério."}
+ ],
+ "observacoes": "Só abstract. Integridade ok (MEDLINE, DOI confere, PROSPERO, sem retratação). Citações 5/5 exatas. Conferidos no texto: dor MD 1,46 (0,6 a 2,56), função SMD -0,87 (-1,57 a -0,17), direção (educação pior), subgrupo educação por profissional dor MD 0,80 (-0,19 a 1,78): todos corretos. Omissões (não erros): função no subgrupo por profissional SMD -0,52 (-1,28 a 0,23) e material educativo isolado vs exercício dor MD 2,53 (0,54 a 4,53). AMSTAR 2: a maioria dos domínios críticos não é avaliável pelo abstract; não reprovei só por isso (skill checar-integridade), mas classifiquei como baixa, de forma conservadora. Certeza: partindo de alta, rebaixei por risco de viés/AMSTAR baixa, imprecisão (IC amplo, poucos estudos), inconsistência (resultados variam com o modo de entrega) e base só no abstract, o que é coerente com a certeza baixa a muito baixa dos autores. Nível corrigido para nao_atende: o paper deve ir para sem_recomendacao."
+}

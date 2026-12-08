@@ -1,0 +1,61 @@
+{
+  "pmid": "43105214",
+  "quando": "2026-12-08T03:17:43+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Thirteen trials (877 participants in eligible arms) were included; 11 trials contributed to meta-analysis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Interventions varied in content, supervision, progression, home-exercise prescription, and therapist contact.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Knee-focused training (KT), in contrast, primarily emphasized quadriceps strengthening or other local knee-oriented exercise.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "For overall pain, the pooled MD was 0.02 (95% CI −0.65 to 0.68; I2 = 83.0%), with a 95% prediction interval of −1.73 to 1.76.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "The pooled MD was −0.05 (95% CI −0.75 to 0.66; P = 0.887), with τ2 = 0.671, I2 = 86.0%",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "The pooled Hedges' g was 0.04 (95% CI −0.05 to 0.13; P = 0.386), with τ2 = 0 and I2 = 0%",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "Hedges’ g was 0.03 (95% CI −0.07 to 0.13; P = 0.525), with τ2 = 0, I2 = 0%",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

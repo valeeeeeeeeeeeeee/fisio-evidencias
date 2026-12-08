@@ -1,0 +1,20 @@
+{
+  "pmid": "41383031",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "Revisão sistemática/meta-análise de fita (taping) em dor patelofemoral. A intervenção avaliada é passiva; o exercício aparece apenas como cointervenção ('especialmente quando combinado com terapia por exercício') e não há braço de exercício com resultado próprio. Texto completo indisponível (Europe PMC retornou erro 500); decisão baseada no abstract."},
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "Atletas com dor patelofemoral (5 ensaios randomizados incluídos)",
+    "n_total": null,
+    "n_estudos": 5,
+    "idade_media": null,
+    "trecho": "Randomized trials evaluating the effect of taping on pain with or without function in athletes with PFPS were included."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "Não informado no abstract.", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Não informado no abstract.", "trecho": null},
+  "observacoes": "Excluído: intervenção só passiva (taping) sem braço de exercício com resultado próprio."
+}

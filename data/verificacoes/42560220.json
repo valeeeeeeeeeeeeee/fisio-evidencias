@@ -1,0 +1,41 @@
+{
+  "pmid": "42560220",
+  "veredito": "reprovado",
+  "motivos": [
+    "ECR com PEDro 2/10 (< 4) avaliado só pelo abstract: regra obrigatória de reprovação de config/criterios.yaml",
+    "Extração baseada só no abstract (sem texto completo aberto)",
+    "Contraste testado é o BFR (80% vs sham 20 mmHg), não o exercício; exercício idêntico nos dois braços, sem dosagem descrita",
+    "Análise secundária sem valores numéricos, p ou IC para os desfechos de dor"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 2,
+    "classificacao": "ruim",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade (não pontua)", "atende": "nao_informado", "justificativa": "Abstract cita apenas militares com PFPS, sem critérios de inclusão/exclusão.", "trecho": null},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Alocação aleatória declarada.", "trecho": "This randomized controlled trial entailed the random assignment of 84 service members with PFPS to 1 of 2 groups"},
+      {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Não relatada no abstract.", "trecho": null},
+      {"item": "4. Grupos semelhantes na linha de base", "atende": "nao_informado", "justificativa": "Só menciona MCS acima de 50 nos dois grupos; sem comparação dos principais prognósticos.", "trecho": "At baseline, both groups scored above the average \"normal\" score of 50 (SD = 10) on the MCS"},
+      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Há braço sham (20 mmHg), mas o cegamento não é declarado.", "trecho": "sham with application of 20 mmHg pressure"},
+      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "8. Seguimento > 85%", "atende": "nao_informado", "justificativa": "Perdas e n analisado não informados.", "trecho": null},
+      {"item": "9. Intenção de tratar", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "10. Comparação estatística entre grupos", "atende": "sim", "justificativa": "Relata interação grupo x tempo com valor de p para MCS.", "trecho": "a notable group-by-time interaction (P = .01)"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "nao", "justificativa": "Nenhuma estimativa pontual com variabilidade por grupo; o único SD citado é da norma populacional do SF-12.", "trecho": null}
+    ]
+  },
+  "certeza": "muito_baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Reprovado por regra obrigatória: PEDro 2/10 (itens 2 e 10), pontuado só pelo abstract; itens não relatados não pontuam. Se o texto completo for obtido, a nota pode subir e o paper pode ser reavaliado. Integridade: script ok; NCT04086615 com primeiro envio em 2019-09-03 e início em 2020-08-04, registro prospectivo; MEDLINE; financiamento/conflitos não informados no abstract. Fidelidade conferida no texto: n = 84, intervenção de 9 semanas, exercício e NMES em casa em dias alternados, braços sham 20 mmHg vs 80% de oclusão, melhora semelhante de AKPS e VAS nos dois grupos, sem valores; sem erros de extração. Classificação nao_atende do exercício 0 mantida: o exercício é comum aos dois braços, sem valores, p ou IC de dor/função, e o único achado entre grupos (MCS, p = .01) é desfavorável ao BFR alto e não se refere ao exercício. Certeza muito_baixa: rebaixada por risco de viés (PEDro <= 5), imprecisão (n = 84 < 100), evidência indireta (contraste BFR, não exercício) e base só no abstract."
+}

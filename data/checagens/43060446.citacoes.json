@@ -1,0 +1,51 @@
+{
+  "pmid": "43060446",
+  "quando": "2026-12-08T03:16:53+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Nine randomized controlled trials involving 499 participants from study populations meeting the prespecified mean-age criterion were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Intervention duration ranged from 3 to 16 weeks, with two to five sessions per week and 40 to 60 min per session.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "aquatic exercise significantly reduced pain compared with control conditions in older adults with knee osteoarthritis (SMD = 0.91, 95% CI 0.21 to 1.60; P = 0.011)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "aquatic exercise significantly improved physical function compared with control conditions in older adults with knee osteoarthritis (SMD = 0.70, 95% CI 0.20 to 1.20; P = 0.006)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "not statistically significant compared with control conditions (SMD = 0.44, 95% CI −0.75 to 1.62; P = 0.470)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "suggested a potential benefit of aquatic exercise for balance (SMD = 0.93, 95% CI 0.54 to 1.32; P < 0.001; I² = 57.7%; Figure 6)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "reported adverse events were predominantly minor, with no serious intervention-related adverse events described",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The author(s) declared that financial support was not received for this work and/or its publication.",
+      "resultado": "exato"
+    }
+  ]
+}

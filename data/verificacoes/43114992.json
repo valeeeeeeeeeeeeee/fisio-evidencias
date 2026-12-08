@@ -1,0 +1,42 @@
+{
+  "pmid": "43114992",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "Possível troca de desfecho primário: os autores admitem que a força de quadríceps, declarada como primária no artigo, não foi especificada prospectivamente no registro NCT06565754.",
+    "Registro possivelmente não prospectivo: o texto diz que o estudo ocorreu 'from July 2024 to December 2025' e o primeiro envio ao ClinicalTrials.gov é de 26/07/2024 (o registro informa início em 01/09/2024); não é possível confirmar que o recrutamento começou depois do registro.",
+    "Financiamento e conflito de interesse não declarados no texto (há só 'Funding acquisition' na contribuição de um autor).",
+    "Terapeuta não cegado; cegamento dos participantes com manguito desinflado é pouco crível, já que o BFRT a 60% da LOP produz sensações (parestesia, hematoma) que o sham não reproduz.",
+    "Amostra pequena (n = 50), centro único, seguimento de 6 semanas; diferenças entre grupos em EVA (1,11 cm) e Kujala (7,92) abaixo do MCID."
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 8,
+    "classificacao": "boa",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade especificados (não pontua)", "atende": "sim", "justificativa": "Critérios de inclusão e exclusão descritos.", "trecho": "Males and females between the ages of 18 and 40 who had a body mass index (BMI) between 18.5 and 29.9 kg/m[2] and who reported non-traumatic onset anterior knee pain lasting longer than two weeks"},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Sequência gerada por computador, 1:1.", "trecho": "participants underwent random assignment utilizing computer-generated random sequences to one of two intervention groups at a 1:1 allocation ratio"},
+      {"item": "3. Alocação sigilosa", "atende": "sim", "justificativa": "Envelopes opacos, selados e numerados preparados por pesquisador independente.", "trecho": "constructed opaque, sealed envelopes with sequential numbers to ensure allocation concealment"},
+      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Tabela 1 e desfechos basais sem diferença entre grupos.", "trecho": "At baseline, there were no significant differences between groups in quadriceps and hip abductor strength, VAS, KUJALA, JPS, or SEBT scores (p > 0.05)."},
+      {"item": "5. Participantes cegos", "atende": "sim", "justificativa": "Relatado cegamento com BFRT sham (manguito desinflado). Pontuado conforme relato, mas a credibilidade do sham é duvidosa.", "trecho": "To maintain patient blinding, the control group received sham BFRT by applying an unconnected cuff during the strengthening exercises"},
+      {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "Terapeuta não cegado, admitido pelos autores.", "trecho": "the treating therapist was not blinded"},
+      {"item": "7. Avaliadores cegos", "atende": "sim", "justificativa": "Avaliador cego para todos os desfechos.", "trecho": "A blinded research assistant, who was unaware of group allocation, performed all outcome assessments at baseline, 3 weeks, and 6 weeks."},
+      {"item": "8. Desfecho medido em > 85% dos alocados", "atende": "sim", "justificativa": "Sem perdas; 50/50 analisados.", "trecho": "There were no losses to follow-up after baseline assessment, and no participants discontinued the intervention during the study period."},
+      {"item": "9. Intenção de tratar", "atende": "sim", "justificativa": "Todos receberam o tratamento alocado e foram analisados.", "trecho": "All randomized participants received the allocated intervention as per protocol, and no deviations from the assigned treatment were observed."},
+      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "Tabela 5 com comparação entre grupos.", "trecho": "Post II | 3.33 ± 0.59 | 2.22 ± 0.62 | 1.11 | 0.76: 1.45 | 0.001 | 0.466"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Médias, DP, DM e IC95% relatados.", "trecho": "Post II | 79.04 ± 9.62 | 86.96 ± 6.54 | -7.92 | -12.60: -3.24 | 0.001 | 0.195"}
+    ]
+  },
+  "certeza": "baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Script de integridade: ok (MEDLINE, DOI confere, sem retratação; NCT06565754 existe). Citações: 33/33 exatas. Conferi no texto: dosagem (3 x 20, 30 s de intervalo, 3x/semana por 6 semanas, só peso corporal, sem progressão de carga), isometria de 5 s, manguito a 60% da LOP, EVA 0-10 cm, DM entre grupos EVA 1,11 (IC 0,76 a 1,45) e Kujala -7,92 (IC -12,60 a -3,24), variações intragrupo (G I: EVA 3,79, Kujala 41,52; G II: EVA 4,85, Kujala 49,20; batem com a Tabela 5). Nenhum erro de extração. Omissão menor, sem impacto: o Grupo I fez os exercícios com manguito sham desinflado. Certeza: começa alta; -1 imprecisão (n = 50); -1 risco de viés/relato seletivo (desfecho primário não registrado prospectivamente, registro possivelmente simultâneo ao início, terapeuta não cegado, sham pouco crível). Melhoras intragrupo muito grandes para 6 semanas de exercícios só com peso corporal, sem grupo sem intervenção: parte do efeito pode ser história natural ou regressão à média, o que pesa contra os 4 exercícios do Grupo I (promissor baseado só em mudança intragrupo). Classificação: concordo com promissor para os 5. Os 4 exercícios do Grupo I atendem a melhora intragrupo >= MCID, sem superioridade demonstrada (o grupo foi inferior ao BFRT, mas abaixo do MCID); são avaliados em bloco, não isoladamente. BFRT: superior com p = 0,001, mas DM abaixo do MCID em EVA e Kujala, logo não é recomendado. A regra 'exercício + X no máximo promissor', citada pelo revisor, não está em config/criterios.yaml; o nível é o mesmo pelo critério do MCID."
+}

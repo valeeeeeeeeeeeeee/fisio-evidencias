@@ -1,0 +1,16 @@
+{
+  "pmid": "42301594",
+  "quando": "2026-12-08T03:04:07+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "From 16,750 records screened, 82 trials met the eligibility criteria (4023 participants).",
+      "resultado": "exato"
+    }
+  ]
+}

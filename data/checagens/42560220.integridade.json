@@ -1,0 +1,30 @@
+{
+  "pmid": "42560220",
+  "doi": "10.1093/milmed/usaf630",
+  "quando": "2026-12-08T03:14:43+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effects of Neurostimulation With Blood Flow Restriction on Physical and Mental Health–Related Quality of Life in Military Personnel With Patellofemoral Pain Syndrome: Secondary Data Analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Military Medicine",
+      "editora": "Oxford University Press (OUP)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT04086615",
+        "existe": true,
+        "data_inicio": "2020-08-04",
+        "primeiro_envio": "2019-09-03"
+      }
+    ],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

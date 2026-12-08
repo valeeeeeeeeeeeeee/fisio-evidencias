@@ -1,0 +1,22 @@
+{
+  "pmid": "43035607",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "Reabilitação idêntica nos dois braços; a única variável randomizada é o uso de órtese. Não há exercício com resultado atribuível nem dosagem de exercício informada."},
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "Pacientes após reconstrução isolada do LCA com enxerto de isquiotibiais, seguimento de 5 anos de ECR",
+    "n_total": 97,
+    "idade_media": null,
+    "trecho": "In the original trial, 139 patients had been randomized to postoperative rehabilitation without a brace (n = 71) or with a functional knee brace (n = 68)."
+  },
+  "grupos": [
+    {"nome": "Reabilitação sem órtese", "tipo": "outro", "n": 45},
+    {"nome": "Reabilitação com órtese funcional", "tipo": "outro", "n": 52}
+  ],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "Sem diferença significativa em reruptura e cirurgia de revisão entre os grupos.", "trecho": "Postoperative bracing did not reduce rerupture rates, revision surgery, or long-term functional impairment."},
+  "financiamento_conflitos": {"descricao": "Não informado no texto.", "trecho": null},
+  "observacoes": "Excluído na revisão: a reabilitação por exercício é idêntica nos dois braços (Progression of rehabilitation, strengthening exercises, neuromuscular training, and return-to-sport criteria were identical for both groups); o fator testado é a órtese, intervenção passiva. Dosagem dos exercícios não descrita."
+}

@@ -1,0 +1,19 @@
+{
+  "pmid": "42777489",
+  "tipo_estudo": "outro",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "Estudo de braço único (13 participantes) com desfechos apenas biomecânicos (pico vertical de força de reação do solo, acurácia e dose efetiva); não há desfecho clínico de dor, função, satisfação ou retorno ao esporte, exigido pela triagem."},
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "13 indivíduos pós-reconstrução do LCA com primeiro pico de vGRF reduzido na marcha",
+    "n_total": 13,
+    "idade_media": "22,4 anos",
+    "trecho": "Thirteen individuals (8 females and 5 males; age 22.4 ± 3.4 years; 32.6 ± 18.7 months post-ACLR) completed 18 gait biofeedback sessions over 6 weeks."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Apenas abstract disponível. Desfechos exclusivamente biomecânicos; sem dor/função/satisfação."
+}

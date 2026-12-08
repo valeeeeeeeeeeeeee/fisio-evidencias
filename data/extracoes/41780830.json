@@ -1,0 +1,13 @@
+{
+  "pmid": "41780830",
+  "tipo_estudo": "outro",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "Umbrella review de telerreabilitação após artroplastia total de joelho: condição 'artroplastia' está inativa em config/criterios.yaml (fora das condições ativas) e o abstract não descreve exercícios específicos com dosagem."},
+  "condicao": "artroplastia",
+  "populacao": {"descricao": "Pacientes submetidos a artroplastia total de joelho (revisões sistemáticas/meta-análises)", "n_total": null, "n_estudos": null, "idade_media": null, "trecho": "among patients who have undergone total knee arthroplasty (TKA)"},
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null}
+}

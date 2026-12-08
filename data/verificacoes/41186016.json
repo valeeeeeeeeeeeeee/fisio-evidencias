@@ -1,0 +1,54 @@
+{
+  "pmid": "41186016",
+  "veredito": "reprovado",
+  "motivos": [
+    "ECR com PEDro 2/10 (< 4): pelo texto disponível (só abstract, sem PMCID), apenas alocação aleatória e comparação entre grupos são verificáveis; os demais itens não são informados e não pontuam",
+    "Desfecho primário incoerente: o abstract diz 'IKDC scores improved by 11.3 points (92.4 vs. 77.1)', mas 92,4 - 77,1 = 15,3; não dá para saber se a diferença entre grupos é 11,3 (< MCID 11,5) ou 15,3",
+    "Sem p, IC95% nem medida de variabilidade para o IKDC; a significância vem só da frase 'significantly better'",
+    "Grupo controle descrito de forma contraditória ('non-preoperative rehabilitation group' vs 'home-based exercise programme for 8 weeks')",
+    "Extração baseada só no abstract; ECR sem registro identificado"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 2,
+    "classificacao": "ruim",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade (não pontua)", "atende": "parcial", "justificativa": "Só 'male patients undergoing primary unilateral ACLR'; critérios completos não relatados.", "trecho": "90 male patients undergoing primary unilateral ACLR"},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Declarada alocação aleatória.", "trecho": "randomly assigned to either a prehabilitation group (45 patients) or a non-preoperative rehabilitation group (45 patients)"},
+      {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "4. Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Sem dados de linha de base no abstract.", "trecho": null},
+      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Não relatado (e improvável em estudo de exercício).", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "8. Desfecho-chave em > 85% dos alocados", "atende": "nao_informado", "justificativa": "n analisado aos 12 meses não relatado.", "trecho": null},
+      {"item": "9. Intenção de tratar", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "10. Comparação estatística entre grupos", "atende": "sim", "justificativa": "Relata comparação entre grupos com diferença significativa (sem p explícito).", "trecho": "the prehabilitation group demonstrated significantly better outcomes compared to the non-preoperative group"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "nao", "justificativa": "Há médias pontuais, mas nenhuma medida de variabilidade (DP, IC).", "trecho": "IKDC scores improved by 11.3 points (92.4 vs. 77.1)"}
+    ]
+  },
+  "certeza": "muito_baixa",
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": [
+      "ECR sem número de registro encontrado no texto disponível"
+    ]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [
+      "Justificativa da classificação usa diferença de 15,3 pontos no IKDC (calculada de 92,4 vs 77,1), mas o texto declara 'improved by 11.3 points'; a magnitude informada pelos autores (11,3) fica abaixo do MCID de 11,5 e a incoerência não foi tratada na classificação",
+      "Grupo controle rotulado como 'Sem reabilitação pré-operatória', mas o abstract diz que ele 'received a home-based exercise programme for 8 weeks'; o rótulo omite que o controle também fez exercício (a ambiguidade foi anotada só em observacoes)"
+    ]
+  },
+  "concorda_classificacao": false,
+  "classificacao_corrigida": [
+    {
+      "exercicio": 0,
+      "nivel": "nao_atende",
+      "motivo": "Sem p nem IC95% para a diferença entre grupos e magnitude incoerente no próprio abstract (11,3 declarado, abaixo do MCID 11,5, vs 15,3 calculado). Não dá para afirmar significância com p < 0,05/IC e magnitude >= MCID: dados insuficientes. Dor 0,0 vs 1,0 sem escala definida também não demonstra MCID."
+    }
+  ],
+  "observacoes": "Só o abstract disponível (pmcid null; obter_texto só baixa texto completo de OA no Europe PMC). Checagens por código: integridade = ressalvas (sem registro de ensaio; MEDLINE; DOI ok; sem retratação); citações 4/4 exatas. PEDro 2/10 pelo texto disponível: itens não relatados não pontuam (skill avaliar-qualidade), o que leva à reprovação obrigatória (PEDro < 4). Certeza: começa alta e rebaixa por risco de viés (PEDro <= 5), imprecisão (n = 90, sem IC) e base só no abstract, além de incoerência no desfecho primário (11,3 vs 15,3) -> muito baixa. Dados conferidos no texto: n = 90 (45/45) correto; duração de 8 semanas correta; IKDC 92,4 vs 77,1 transcrito corretamente; dor 0,0 vs 1,0 correto; dosagem (séries, carga, frequência) corretamente registrada como não informada. Amostra só de homens (evidência indireta para mulheres). Se o texto completo for obtido, a avaliação PEDro deve ser refeita: a reprovação aqui decorre em parte de falta de relato no abstract."
+}

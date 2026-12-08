@@ -1,0 +1,138 @@
+{
+  "pmid": "43129057",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Meta-análise de ECRs de exercício em bicicleta em osteoartrite de joelho, com desfechos KOOS."
+  },
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Adultos com osteoartrite de joelho; 6 ECRs independentes (8 relatos), 463-538 participantes por desfecho",
+    "n_total": 538,
+    "n_estudos": 6,
+    "idade_media": null,
+    "trecho": "Eight reports representing six independent trials were included; 463–538 participants contributed across outcomes."
+  },
+  "grupos": [
+    {
+      "nome": "Ciclismo",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Controles sem ciclismo prescrito",
+      "tipo": "controle",
+      "n": null
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Ciclismo (cycling-based exercise: bicicleta estacionária, domiciliar ou aquática)",
+      "descricao": "Programa de ciclismo estruturado (ergômetro estacionário em solo, domiciliar/comunitário ou ciclismo aquático) em 6 ECRs agrupados; dosagem heterogênea entre estudos (intensidade por %FCmax, monitor de FC ou PSE). Exemplos na Tabela 1: 30 min a 70-80% FCmax, 2-3x/sem por 12 semanas (Øiestad); 60 min a 70-75% FCmax, 5x/sem por 12 semanas (Liu); diário, >=30 min por 6 meses (Su).",
+      "grupo": "Ciclismo",
+      "fase": null,
+      "series": null,
+      "repeticoes": "sessões geralmente de 30-60 min",
+      "carga": "70-85% da FCmax, monitor de FC ou PSE (varia por estudo)",
+      "frequencia_semanal": "de 2x/semana a diária",
+      "duracao_semanas": "4 semanas a 6 meses (varia por estudo)",
+      "progressao": "não informado de forma agregada (Deere: PSE-alvo de 12 a 15 em 4 semanas)",
+      "supervisionado": null,
+      "trechos": [
+        "Interventions comprised land-based stationary, community- or home-based, and aquatic cycling. Frequency ranged from twice weekly to daily, sessions generally lasted 30–60 min, and programs extended from 4 weeks to 6 months.",
+        "Intensity was regulated by using maximum heart rate percentages, heart-rate monitoring, or perceived exertion ratings."
+      ],
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Efeito agrupado significativo, mas abaixo do MCID de 8 pontos do KOOS em dor (6,15), AVD (5,73) e sintomas (3,05); QOL e esporte não significativos. Sem dados intragrupo agrupados.",
+        "desfechos_base": [
+          0,
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "KOOS pain",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "fim do tratamento",
+      "comparacao": "ciclismo vs controles sem ciclismo prescrito (meta-análise)",
+      "resultado": "MD 6,15 (IC95% 1,34 a 10,96), p = 0,022; I2 = 75,8%; certeza baixa",
+      "significativo_entre_grupos": true,
+      "mcid_referencia": 8,
+      "mcid_fonte": "config/criterios.yaml (KOOS, cada subescala: 8); o paper cita 8-10 pontos como referência histórica",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "KOOS pain (primary) | 6 | 538 | 6.15 | 1.34 to 10.96 | 0.022 | 12.31 | 75.8"
+    },
+    {
+      "instrumento": "KOOS ADL",
+      "dominio": "funcao",
+      "primario": false,
+      "momento": "fim do tratamento",
+      "comparacao": "ciclismo vs controles sem ciclismo prescrito (meta-análise)",
+      "resultado": "MD 5,73 (IC95% 2,66 a 8,80), p = 0,005; certeza moderada",
+      "significativo_entre_grupos": true,
+      "mcid_referencia": 8,
+      "mcid_fonte": "config/criterios.yaml (KOOS, cada subescala: 8); o paper cita 8-10 pontos como referência histórica",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "KOOS ADL | 6 | 535 | 5.73 | 2.66 to 8.80 | 0.005 | 1.56 | 18.0"
+    },
+    {
+      "instrumento": "KOOS symptoms",
+      "dominio": "outro",
+      "primario": false,
+      "momento": "fim do tratamento",
+      "comparacao": "ciclismo vs controles sem ciclismo prescrito (meta-análise)",
+      "resultado": "MD 3,05 (IC95% 0,29 a 5,82), p = 0,036; certeza moderada",
+      "significativo_entre_grupos": true,
+      "mcid_referencia": 8,
+      "mcid_fonte": "config/criterios.yaml (KOOS, cada subescala: 8); o paper cita 8-10 pontos como referência histórica",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "KOOS symptoms | 6 | 527 | 3.05 | 0.29 to 5.82 | 0.036 | 0.00 | 0.0"
+    },
+    {
+      "instrumento": "KOOS QOL",
+      "dominio": "outro",
+      "primario": false,
+      "momento": "fim do tratamento",
+      "comparacao": "ciclismo vs controles (meta-análise)",
+      "resultado": "MD 6,20 (IC95% -2,10 a 14,49), p = 0,098; certeza baixa",
+      "significativo_entre_grupos": false,
+      "mcid_referencia": 8,
+      "mcid_fonte": "config/criterios.yaml (KOOS: 8)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "KOOS QOL | 4 | 463 | 6.20 | −2.10 to 14.49 | 0.098 | 15.03 | 59.5"
+    },
+    {
+      "instrumento": "KOOS sport/recreation",
+      "dominio": "outro",
+      "primario": false,
+      "momento": "fim do tratamento",
+      "comparacao": "ciclismo vs controles (meta-análise)",
+      "resultado": "MD 3,73 (IC95% -0,30 a 7,75), p = 0,062; certeza baixa",
+      "significativo_entre_grupos": false,
+      "mcid_referencia": 8,
+      "mcid_fonte": "config/criterios.yaml (KOOS: 8)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "KOOS sport/recreation | 5 | 504 | 3.73 | −0.30 to 7.75 | 0.062 | 3.49 | 35.5"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Relato heterogêneo: hiperventilação grave (1) e aumento da dor no joelho (10) no ciclismo aquático; inchaço no joelho com retirada (1) em Øiestad; sem eventos em Su, Liu e Salacinski.",
+    "trecho": "Harms reporting varied across trials (Table 1). Rewald reported increased knee pain after training in 10 participants and one serious hyperventilation event in the aquatic-cycling group (9)."
+  },
+  "financiamento_conflitos": {
+    "descricao": "Financiado por projetos da Shanghai University of Sport e órgãos de saúde de Xangai; sem conflitos declarados. Registro PROSPERO CRD420251267069.",
+    "trecho": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+  },
+  "observacoes": "Meta-análise sem dosagem única; dosagem agregada da Tabela 1. Dose individual por estudo não extraída item a item. Material suplementar indisponível. Todos os ECRs com risco de viés alto/algumas preocupações."
+}
