@@ -17,6 +17,9 @@ Leia: `AGENTS.md`, a seção `verificacao` de `config/criterios.yaml`, `schemas/
    - `python3 scripts/obter_texto.py <PMID>` (se `data/textos/<PMID>.txt` não existir)
    - `python3 scripts/checar_integridade.py <PMID>`
    - `python3 scripts/checar_citacoes.py <PMID>`
+   - `python3 scripts/checar_numeros.py <PMID>`: lista `possiveis_omissoes` (campo de dosagem `null` cujo dado
+     parece estar no texto). Responda **cada uma** em `fidelidade.omissoes_revisadas` com `omissao`,
+     `outro_grupo_ou_contexto` ou `nao_e_dosagem`. Omissão confirmada vai também para `erros_de_extracao`.
 2. Qualidade metodológica, lendo o texto-fonte (não a extração):
    PEDro item a item para ECR; AMSTAR 2 para revisão sistemática/meta-análise (skill `avaliar-qualidade`).
 3. Fidelidade além das citações: confira no texto 3 a 5 dados críticos da extração (dosagem, valores de p/IC,
@@ -30,6 +33,9 @@ Leia: `AGENTS.md`, a seção `verificacao` de `config/criterios.yaml`, `schemas/
 
 ## Regras
 - As regras de reprovação de `config/criterios.yaml` são obrigatórias. Você pode ser **mais** rigoroso, nunca menos.
+- Qualquer item em `erros_de_extracao` exige veredito `reprovado`, e qualquer motivo de `ressalvas_se`
+  (PEDro 4-5, AMSTAR 2 baixa, só abstract, ressalva de integridade) impede o `aprovado`: `validar.py` confere.
+- `classificacao_corrigida` segue as mesmas regras de nível do revisor (`validar.py` confere).
 - Se houver erros de extração relevantes (dosagem ou resultado errado), o veredito é `reprovado`, com motivo
   "extração com erros: refazer", para o orquestrador devolver ao revisor.
 - Nunca altere critérios, skills ou scripts. Se achar que uma regra está errada, diga isso na resposta final.

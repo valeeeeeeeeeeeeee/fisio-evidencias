@@ -12,8 +12,10 @@ O critério oficial está em `config/criterios.yaml` (seções `satisfacao` e `m
 2. **Ache o MCID:** use o que o paper declarar (registre em `mcid_fonte`); senão, o valor de `config/criterios.yaml`.
    Escala diferente (ex.: dor 0-100 em vez de 0-10)? Converta e explique em `mcid_fonte`. Instrumento sem MCID na
    lista e sem MCID no paper: `mcid_referencia = null` e `atinge_mcid = null`.
-3. **Compare entre grupos:** `significativo_entre_grupos` = p < 0,05 ou IC95% sem o valor nulo, **a favor do exercício**.
-   `atinge_mcid` = |diferença entre grupos| >= MCID.
+3. **Compare entre grupos:** extraia `p_valor`/`p_operador` e `ic95_inferior`/`ic95_superior` como números.
+   `significativo_entre_grupos` = p < 0,05 ou IC95% sem o 0 (calculado por `checar_numeros.py`; só diferenças, não razões).
+   `atinge_mcid` = |`diferenca_entre_grupos`| >= MCID (também calculado). O script não sabe a direção:
+   se a diferença significativa favorece o **controle**, o exercício é `nao_atende`, nunca recomendado/promissor.
 4. **Veja a melhora intragrupo:** `melhora_intragrupo_atinge_mcid` = a melhora do grupo do exercício, do início ao fim, é >= MCID.
 5. **Decida o nível:**
 

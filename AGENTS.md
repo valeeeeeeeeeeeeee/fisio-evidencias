@@ -19,7 +19,7 @@ para paciente sem avaliação. Toda saída final deve carregar esse aviso.
 - **Resumos curtos** (meia página, para ler no celular): conclusão em até 2 linhas, tabela de exercícios
   com dosagem, qualidade/certeza e ressalvas. Sem seção de método nem discussão longa.
 - **Sem prioridade clínica:** trate todos os perfis de paciente e tipos de exercício igualmente; a ordem
-  da planilha segue o nível de evidência, não o tipo de paciente.
+  da planilha segue o nível do exercício (recomendado → promissor → não atende), não o tipo de paciente.
 
 ## Fluxo e status de cada paper (`data/papers.jsonl`)
 
@@ -27,13 +27,19 @@ para paciente sem avaliação. Toda saída final deve carregar esse aviso.
 encontrado ─(buscador: triagem)→ triado | excluido_triagem
 triado ─(revisor)→ extraido | excluido_revisao
 extraido ─(verificador)→ verificado_ok | verificado_ressalvas | reprovado
-verificado_* ─(orquestrador)→ sem_recomendacao   (nenhum exercício atende o critério)
+reprovado ─(gerar_planilha --elegivel)→ segue como verificado_* se a reprovação foi só por qualidade;
+                                       fica reprovado se integridade, citações ou extração falharam
+verificado_* ─(orquestrador)→ sem_recomendacao   (a extração não tem nenhum exercício)
 verificado_* ─(resumidor)→ resumido
 resumido ─(você, via /aprovar)→ aprovado_humano | rejeitado_humano
 aprovado_humano ─(gerar_planilha)→ na_planilha
 ```
 
 Nunca edite `data/papers.jsonl` à mão: use `python3 scripts/estado.py`.
+As transições acima são impostas por código (`TRANSICOES` em `scripts/comum.py`): uma mudança fora do fluxo
+é recusada. `aprovado_humano` e `rejeitado_humano` só saem de `estado.py aprovar` / `rejeitar`, e
+`.claude/settings.json` faz o Claude Code pedir sua confirmação nesses dois comandos e bloqueia a edição
+direta de `data/papers.jsonl`.
 
 ## Comandos
 
@@ -93,8 +99,11 @@ As sessões na nuvem são temporárias. Ao fim de `/pipeline` e `/aprovar`, faç
 
 ## Scripts (Python 3, `pip install -r requirements.txt`)
 
-`pubmed_search.py` · `obter_texto.py` · `checar_integridade.py` · `checar_citacoes.py` ·
-`validar.py` · `estado.py` · `gerar_planilha.py` · `comparar_caso.py` · `painel.py`. Testes: `python3 -m pytest tests`.
+`pubmed_search.py` · `obter_texto.py` · `checar_integridade.py` · `checar_citacoes.py` · `checar_numeros.py` ·
+`validar.py` · `estado.py` · `gerar_planilha.py` · `comparar_caso.py` · `painel.py` · `hook_validar.py`. Testes: `python3 -m pytest tests`.
+
+`hook_validar.py` roda sozinho (hook em `.claude/settings.json`) sempre que um agente grava uma extração,
+verificação ou resumo. Para o `obter_texto.py` buscar PDFs no Unpaywall, defina `UNPAYWALL_EMAIL`.
 
 **Painel ao vivo:** `python3 scripts/painel.py` num terminal ao lado mostra o que cada agente está fazendo.
 Todo agente, ao começar um PMID, roda `python3 scripts/estado.py inicio <PMID> <agente>` (marcar o status já encerra).

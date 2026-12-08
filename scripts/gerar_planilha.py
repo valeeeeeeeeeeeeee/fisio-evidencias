@@ -2,10 +2,13 @@
 """Gera data/planilha_treinamento.xlsx a partir dos papers aprovados por você.
 
 Determinístico: só copia o que está nas extrações e verificações; nada é escrito pela IA aqui.
-Entram: papers com status 'aprovado_humano' ou 'na_planilha', veredito diferente de 'reprovado',
-e exercícios com nível final 'recomendado' ou 'promissor' (a correção do verificador prevalece).
+Entram: papers com status 'aprovado_humano' ou 'na_planilha' e todos os exercícios, em ordem de nível
+final: 'recomendado', 'promissor', 'nao_atende' (a correção do verificador prevalece). Papers reprovados por qualidade
+(PEDro < 4, AMSTAR 2 criticamente baixa) entram marcados 'reprovado', com o motivo. Ficam de fora só
+os que não passam nas checagens que tornam o dado não confiável (ver `motivo_exclusao`).
 
 Uso: python3 scripts/gerar_planilha.py [--marcar]   (--marcar muda aprovado_humano → na_planilha)
+     python3 scripts/gerar_planilha.py --elegivel PMID  (diz se um paper verificado pode ir à planilha)
 """
 from __future__ import annotations
 
@@ -21,14 +24,17 @@ from openpyxl.utils import get_column_letter
 from comum import DADOS, EXTRACOES, VERIFICACOES, atualizar_paper, carregar_criterios, ler_papers
 
 SAIDA = DADOS / "planilha_treinamento.xlsx"
-ORDEM_NIVEL = {"recomendado": 0, "promissor": 1}
+ORDEM_NIVEL = {"recomendado": 0, "promissor": 1, "nao_atende": 2}
+COR_NIVEL = {"recomendado": "E3F2E1", "promissor": "FFF6D6", "nao_atende": "EEEEEE"}
 ORDEM_CERTEZA = {"alta": 0, "moderada": 1, "baixa": 2, "muito_baixa": 3}
+ORDEM_VERIF = {"aprovado": 0, "com ressalvas": 1, "reprovado": 2}
+ROTULO_VERIF = {"aprovado": "aprovado", "aprovado_com_ressalvas": "com ressalvas", "reprovado": "reprovado"}
 
 COLUNAS_EX = [
     ("Condição", 22), ("Nível", 13), ("Exercício", 30), ("Descrição", 45), ("Fase/objetivo", 18),
     ("Séries", 10), ("Repetições", 14), ("Carga/intensidade", 22), ("Frequência/semana", 13),
     ("Duração (semanas)", 12), ("Progressão", 35), ("Supervisionado", 12), ("Efeito observado", 50),
-    ("Qualidade", 16), ("Certeza", 12), ("Verificação", 18), ("Base do dado", 14),
+    ("Qualidade", 16), ("Certeza", 12), ("Verificação", 18), ("Motivos/ressalvas", 60), ("Base do dado", 14),
     ("Referência", 40), ("DOI", 28), ("PMID", 11),
 ]
 COLUNAS_REF = [("PMID", 11), ("Referência", 45), ("Título", 60), ("Tipo de estudo", 18), ("Qualidade", 16),
@@ -53,6 +59,22 @@ def _cabecalho(ws, colunas):
     ws.freeze_panes = "A2"
 
 
+def motivo_exclusao(ver: dict) -> str | None:
+    """Motivo para deixar o paper fora da planilha mesmo aprovado por você, ou None.
+
+    Só exclui quando o próprio dado não é confiável: paper retratado/DOI inválido, trecho citado que não
+    existe no texto, ou erro de extração apontado pelo verificador. Nota baixa de qualidade não exclui.
+    """
+    if ver["integridade"]["resultado_script"] == "bloqueado":
+        return "integridade bloqueada: " + "; ".join(ver["integridade"].get("bloqueios") or [])
+    fid = ver["fidelidade"]
+    if not fid["citacoes_aprovadas"]:
+        return "trechos citados não encontrados no texto-fonte"
+    if fid.get("erros_de_extracao"):
+        return "erros de extração apontados pelo verificador"
+    return None
+
+
 def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list], list[str]]:
     linhas_ex, linhas_ref, incluidos = [], [], []
     for pmid, p in papers.items():
@@ -64,7 +86,9 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list
             continue
         ext = json.loads(arq_e.read_text(encoding="utf-8"))
         ver = json.loads(arq_v.read_text(encoding="utf-8"))
-        if ver["veredito"] == "reprovado":
+        excluir = motivo_exclusao(ver)
+        if excluir:
+            print(f"aviso: {pmid} fora da planilha ({excluir})", file=sys.stderr)
             continue
         correcoes = {c["exercicio"]: c["nivel"] for c in ver.get("classificacao_corrigida") or []}
         q = ver["qualidade"]
@@ -72,7 +96,8 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list
                      else f"{q['instrumento']}: {q['classificacao']}")
         ref = f"{p.get('autores') or ''} ({p.get('ano')}). {p.get('revista') or ''}".strip()
         doi = f"https://doi.org/{p['doi']}" if p.get("doi") else ""
-        verif = {"aprovado": "aprovado", "aprovado_com_ressalvas": "com ressalvas"}[ver["veredito"]]
+        verif = ROTULO_VERIF[ver["veredito"]]
+        motivos = "; ".join(ver["motivos"] + ver["integridade"]["ressalvas"]) or "nenhuma"
         base = "texto completo" if ext["fonte_texto"] == "texto_completo" else "só abstract"
         condicao = nomes_cond.get(ext["condicao"], ext["condicao"])
 
@@ -80,6 +105,7 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list
         for i, ex in enumerate(ext["exercicios"]):
             nivel = correcoes.get(i, ex["classificacao_satisfacao"]["nivel"])
             if nivel not in ORDEM_NIVEL:
+                print(f"aviso: {pmid} exercício {i} com nível desconhecido '{nivel}', ignorado", file=sys.stderr)
                 continue
             efeitos = [f"{ext['desfechos'][k]['instrumento']} ({ext['desfechos'][k]['momento']}): "
                        f"{ext['desfechos'][k]['resultado']}"
@@ -89,15 +115,14 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list
                 condicao, nivel, ex["nome"], ex["descricao"], _nd(ex.get("fase")),
                 _nd(ex["series"]), _nd(ex["repeticoes"]), _nd(ex["carga"]), _nd(ex["frequencia_semanal"]),
                 _nd(ex["duracao_semanas"]), _nd(ex["progressao"]), sup, "\n".join(efeitos),
-                qualidade, ver["certeza"], verif, base, ref, doi, pmid,
+                qualidade, ver["certeza"], verif, motivos, base, ref, doi, pmid,
             ])
             n_ex += 1
         if n_ex:
             incluidos.append(pmid)
-            motivos = "; ".join(ver["motivos"] + ver["integridade"]["ressalvas"])
             linhas_ref.append([pmid, ref, p["titulo"], ext["tipo_estudo"], qualidade, ver["certeza"],
                                verif, motivos, base, doi])
-    linhas_ex.sort(key=lambda r: (r[0], ORDEM_NIVEL[r[1]], ORDEM_CERTEZA.get(r[14], 9), r[2]))
+    linhas_ex.sort(key=lambda r: (ORDEM_NIVEL[r[1]], ORDEM_VERIF[r[15]], ORDEM_CERTEZA.get(r[14], 9), r[0], r[2]))
     return linhas_ex, linhas_ref, incluidos
 
 
@@ -117,8 +142,9 @@ def gerar(marcar: bool = False) -> dict:
     for row in ws.iter_rows(min_row=2):
         for c in row:
             c.alignment = Alignment(wrap_text=True, vertical="top")
-        cor = "E3F2E1" if row[1].value == "recomendado" else "FFF6D6"
-        row[1].fill = PatternFill("solid", fgColor=cor)
+        row[1].fill = PatternFill("solid", fgColor=COR_NIVEL[row[1].value])
+        cor_v = {"aprovado": "E3F2E1", "com ressalvas": "FFF6D6", "reprovado": "F8D7DA"}[row[15].value]
+        row[15].fill = PatternFill("solid", fgColor=cor_v)
 
     wr = wb.create_sheet("Referências")
     _cabecalho(wr, COLUNAS_REF)
@@ -134,9 +160,17 @@ def gerar(marcar: bool = False) -> dict:
         f"Planilha de treinamento: {crit['escopo']['regiao']} (gerada em {date.today():%d/%m/%Y})",
         "", "AVISO: " + AVISO, "",
         "Nível 'recomendado': " + crit["satisfacao"]["recomendado"],
-        "Nível 'promissor': " + crit["satisfacao"]["promissor"], "",
+        "Nível 'promissor': " + crit["satisfacao"]["promissor"],
+        "Nível 'nao_atende': " + crit["satisfacao"]["nao_atende"],
+        "Ordem: recomendado → promissor → nao_atende; dentro de cada nível, verificação (aprovado → reprovado) "
+        "e certeza (alta → muito baixa).", "",
         "Qualidade: escala PEDro (0-10) para ensaios clínicos; AMSTAR 2 para revisões sistemáticas.",
         "Certeza: estimativa no estilo GRADE para o estudo isolado (alta, moderada, baixa, muito baixa).",
+        "Verificação: 'aprovado', 'com ressalvas' ou 'reprovado' pelo agente verificador. Estudos reprovados "
+        "por qualidade (PEDro < 4 ou AMSTAR 2 criticamente baixa) aparecem por último dentro de cada nível; "
+        "a coluna Motivos/ressalvas diz por quê. Use-os com cautela.",
+        "Ficam fora: papers retratados ou com DOI inválido, com trecho citado que não existe no texto, "
+        "ou com erro de extração apontado pelo verificador.",
         "Base do dado: 'só abstract' quando o texto completo não era de acesso aberto (confiança menor).",
         "'não informado' = o paper não relata o dado; nada foi deduzido.", "",
         f"{len(linhas_ex)} exercícios de {len(incluidos)} papers.",
@@ -158,7 +192,13 @@ def gerar(marcar: bool = False) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--marcar", action="store_true")
+    ap.add_argument("--elegivel", metavar="PMID")
     args = ap.parse_args()
+    if args.elegivel:
+        ver = json.loads((VERIFICACOES / f"{args.elegivel}.json").read_text(encoding="utf-8"))
+        motivo = motivo_exclusao(ver)
+        print(json.dumps({"pmid": args.elegivel, "elegivel": motivo is None, "motivo": motivo}, ensure_ascii=False))
+        return 0
     print(json.dumps(gerar(args.marcar), ensure_ascii=False, indent=2))
     return 0
 

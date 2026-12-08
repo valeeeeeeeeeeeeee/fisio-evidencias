@@ -42,6 +42,27 @@ STATUS = [
     "aprovado_humano", "rejeitado_humano", "na_planilha",
 ]
 
+# De cada status, para quais o paper pode ir (fluxo do AGENTS.md). Qualquer outra mudança é recusada.
+TRANSICOES = {
+    "encontrado": {"triado", "excluido_triagem"},
+    "triado": {"extraido", "excluido_revisao"},
+    "excluido_triagem": set(),
+    "excluido_revisao": set(),
+    "extraido": {"verificado_ok", "verificado_ressalvas", "reprovado"},
+    "verificado_ok": {"sem_recomendacao", "resumido", "triado"},
+    "verificado_ressalvas": {"sem_recomendacao", "resumido", "triado"},
+    # reprovado: volta a 'triado' para refazer a extração; se elegível (só qualidade), segue para resumo
+    "reprovado": {"triado", "sem_recomendacao", "resumido"},
+    # sem_recomendacao: reaberto se o critério mudar (volta ao veredito do verificador)
+    "sem_recomendacao": {"verificado_ok", "verificado_ressalvas", "reprovado"},
+    "resumido": {"aprovado_humano", "rejeitado_humano"},
+    "aprovado_humano": {"na_planilha", "rejeitado_humano"},
+    "na_planilha": {"rejeitado_humano"},
+    "rejeitado_humano": set(),
+}
+# Status que só a decisão humana grava, pelo subcomando indicado de scripts/estado.py.
+SO_POR_COMANDO = {"aprovado_humano": "aprovar", "rejeitado_humano": "rejeitar"}
+
 USER_AGENT = "fisio-evidencias/0.1 (pipeline de pesquisa em fisioterapia)"
 
 
@@ -115,14 +136,22 @@ def adicionar_papers(novos: list[dict]) -> list[str]:
     return adicionados
 
 
-def atualizar_paper(pmid: str, status: str | None = None, motivo: str | None = None, **campos) -> dict:
+def atualizar_paper(pmid: str, status: str | None = None, motivo: str | None = None,
+                    comando: str | None = None, **campos) -> dict:
+    """Atualiza um paper. Mudança de status só segue TRANSICOES; aprovar/rejeitar só pelo próprio comando."""
     if status is not None and status not in STATUS:
         raise ValueError(f"status inválido: {status}. Válidos: {', '.join(STATUS)}")
+    if status in SO_POR_COMANDO and comando != SO_POR_COMANDO[status]:
+        raise PermissionError(f"'{status}' é decisão do usuário: só `estado.py {SO_POR_COMANDO[status]}` grava esse status")
     with _trava():
         papers = ler_papers()
         if pmid not in papers:
             raise KeyError(f"PMID {pmid} não está em {PAPERS.name}")
         p = papers[pmid]
+        if status is not None and status not in TRANSICOES[p["status"]]:
+            permitidos = ", ".join(sorted(TRANSICOES[p["status"]])) or "nenhum (status final)"
+            raise ValueError(f"{pmid}: transição '{p['status']}' → '{status}' não permitida. "
+                             f"De '{p['status']}' só pode ir para: {permitidos}")
         p.update(campos)
         if status is not None:
             p["status"] = status

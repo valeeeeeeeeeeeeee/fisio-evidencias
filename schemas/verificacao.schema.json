@@ -50,7 +50,21 @@
         "citacoes_aprovadas": {"type": "boolean"},
         "nao_encontrados": {"type": "integer"},
         "erros_de_extracao": {"type": "array", "items": {"type": "string"},
-                              "description": "dados que existem no texto mas foram extraídos errado"}
+                              "description": "dados que existem no texto mas foram extraídos errado"},
+        "omissoes_revisadas": {
+          "type": "array",
+          "description": "resposta a cada item de possiveis_omissoes em data/checagens/<PMID>.numeros.json",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["exercicio", "campo", "conclusao", "justificativa"],
+            "properties": {
+              "exercicio": {"type": "integer", "minimum": 0},
+              "campo": {"type": "string"},
+              "conclusao": {"enum": ["omissao", "outro_grupo_ou_contexto", "nao_e_dosagem"]},
+              "justificativa": {"type": "string"}
+            }
+          }
+        }
       }
     },
     "concorda_classificacao": {"type": "boolean",

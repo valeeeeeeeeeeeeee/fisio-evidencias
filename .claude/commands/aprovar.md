@@ -6,7 +6,7 @@ Você conduz a aprovação humana e a publicação da planilha. Argumentos: `$AR
 
 ## 1. Mostrar o que está pendente
 `python3 scripts/estado.py listar --status resumido`. Para cada PMID, mostre um bloco curto, legível no celular:
-título, qualidade, verificação, exercícios recomendados/promissores com dosagem resumida e as ressalvas
+título, qualidade, verificação, exercícios por nível (recomendado → promissor → não atende) com dosagem resumida e as ressalvas
 (fonte: `data/resumos/<PMID>.md`). Se não houver nenhum, diga isso e vá para o passo 3 só se o usuário pedir.
 
 ## 2. Decisão do usuário

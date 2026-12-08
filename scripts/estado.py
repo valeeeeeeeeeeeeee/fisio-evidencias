@@ -4,7 +4,7 @@
 Uso:
   python3 scripts/estado.py resumo
   python3 scripts/estado.py listar [--status S ...] [--condicao C] [--json]
-  python3 scripts/estado.py marcar PMID STATUS [--motivo "texto"]
+  python3 scripts/estado.py marcar PMID STATUS [--motivo "texto"]   # segue TRANSICOES (scripts/comum.py)
   python3 scripts/estado.py aprovar PMID [PMID ...]      # só papers 'resumido'
   python3 scripts/estado.py rejeitar PMID [--motivo "texto"]
   python3 scripts/estado.py inicio PMID AGENTE [--etapa "texto"]   # avisa o painel (PMID "-" = sem paper)
@@ -17,7 +17,7 @@ import json
 import sys
 from collections import Counter
 
-from comum import STATUS, atualizar_paper, ler_papers, registrar_atividade
+from comum import SO_POR_COMANDO, STATUS, atualizar_paper, ler_papers, registrar_atividade
 
 
 def main() -> int:
@@ -30,7 +30,7 @@ def main() -> int:
     l.add_argument("--json", action="store_true")
     m = sub.add_parser("marcar")
     m.add_argument("pmid")
-    m.add_argument("status", choices=STATUS)
+    m.add_argument("status", choices=[s for s in STATUS if s not in SO_POR_COMANDO])
     m.add_argument("--motivo")
     a = sub.add_parser("aprovar")
     a.add_argument("pmids", nargs="+")
@@ -66,7 +66,11 @@ def main() -> int:
             for p in sel:
                 print(f"{p['pmid']}\t{p['status']}\t{p.get('condicao')}\t{p.get('ano')}\t{p['titulo'][:90]}")
     elif args.cmd == "marcar":
-        atualizar_paper(args.pmid, args.status, args.motivo)
+        try:
+            atualizar_paper(args.pmid, args.status, args.motivo)
+        except (ValueError, PermissionError) as e:
+            print(f"erro: {e}", file=sys.stderr)
+            return 1
         print(f"{args.pmid} → {args.status}")
     elif args.cmd == "aprovar":
         for pmid in args.pmids:
@@ -74,10 +78,14 @@ def main() -> int:
             if atual != "resumido":
                 print(f"{pmid}: não aprovado (status atual: {atual}; precisa ser 'resumido')", file=sys.stderr)
                 continue
-            atualizar_paper(pmid, "aprovado_humano", "aprovado pelo usuário")
+            atualizar_paper(pmid, "aprovado_humano", "aprovado pelo usuário", comando="aprovar")
             print(f"{pmid} → aprovado_humano")
     elif args.cmd == "rejeitar":
-        atualizar_paper(args.pmid, "rejeitado_humano", args.motivo)
+        try:
+            atualizar_paper(args.pmid, "rejeitado_humano", args.motivo, comando="rejeitar")
+        except ValueError as e:
+            print(f"erro: {e}", file=sys.stderr)
+            return 1
         print(f"{args.pmid} → rejeitado_humano")
     return 0
 
