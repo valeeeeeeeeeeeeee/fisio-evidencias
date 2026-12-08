@@ -81,8 +81,10 @@ Toda mudança em `config/criterios.yaml` feita sem perguntar: commit separado co
 
 ## Skills por tarefa e melhoria contínua
 
-Cada tarefa tem uma skill em `.claude/skills/` (`extrair-dosagem`, `classificar-satisfacao`,
-`avaliar-qualidade`, `checar-integridade`). Quando um agente erra:
+Cada tarefa tem uma skill em `.claude/skills/` (`triar-elegibilidade`, `extrair-dosagem`,
+`classificar-satisfacao`, `avaliar-qualidade`, `checar-integridade`, `conferir-fidelidade`).
+Os comandos (`/pipeline`, `/aprovar`, `/registrar-erro`, `/testar`) têm `disable-model-invocation: true`: só rodam
+quando você os chama; as skills de tarefa não têm, para poderem ser usadas pelos subagentes. Quando um agente erra:
 
 1. o erro é registrado com `/registrar-erro`;
 2. a correção vai para o lugar mais forte possível: **script** > **validação automática** >

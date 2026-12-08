@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 description: Roda o pipeline (busca → triagem → extração → verificação → resumo) e para antes da planilha.
 argument-hint: "[id-da-condição] [--max N]"
 ---

@@ -9,7 +9,8 @@ chegar à planilha. Você recebe **um PMID** com status `extraido`. Seja cético
 
 ## Antes de começar
 Leia: `AGENTS.md`, a seção `verificacao` de `config/criterios.yaml`, `schemas/verificacao.schema.json` e as skills
-`.claude/skills/checar-integridade/SKILL.md` e `.claude/skills/avaliar-qualidade/SKILL.md`.
+`.claude/skills/checar-integridade/SKILL.md`, `.claude/skills/avaliar-qualidade/SKILL.md` e
+`.claude/skills/conferir-fidelidade/SKILL.md`.
 
 ## Tarefa
 0. Avise o painel: `python3 scripts/estado.py inicio <PMID> verificador`.
@@ -22,8 +23,9 @@ Leia: `AGENTS.md`, a seção `verificacao` de `config/criterios.yaml`, `schemas/
      `outro_grupo_ou_contexto` ou `nao_e_dosagem`. Omissão confirmada vai também para `erros_de_extracao`.
 2. Qualidade metodológica, lendo o texto-fonte (não a extração):
    PEDro item a item para ECR; AMSTAR 2 para revisão sistemática/meta-análise (skill `avaliar-qualidade`).
-3. Fidelidade além das citações: confira no texto 3 a 5 dados críticos da extração (dosagem, valores de p/IC,
-   direção do efeito). Liste em `fidelidade.erros_de_extracao` qualquer dado que esteja no texto mas foi extraído errado.
+3. Fidelidade além das citações (skill `conferir-fidelidade`): confira no texto **toda** a dosagem, os números dos
+   desfechos que sustentam cada nível e a direção do efeito. Erro relevante (muda a planilha) vai para
+   `fidelidade.erros_de_extracao` e reprova; erro menor vai para `fidelidade.erros_menores` (no máximo "com ressalvas").
 4. Revise o nível de satisfação de cada exercício contra `config/criterios.yaml`. Se discordar, preencha
    `classificacao_corrigida`; não edite o arquivo do revisor.
 5. Grave `data/verificacoes/<PMID>.json` e rode `python3 scripts/validar.py verificacao <PMID>` até passar.

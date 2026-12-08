@@ -50,7 +50,9 @@
         "citacoes_aprovadas": {"type": "boolean"},
         "nao_encontrados": {"type": "integer"},
         "erros_de_extracao": {"type": "array", "items": {"type": "string"},
-                              "description": "dados que existem no texto mas foram extraídos errado"},
+                              "description": "erros relevantes (mudam dosagem, resultado ou nível): reprovam. Skill conferir-fidelidade"},
+        "erros_menores": {"type": "array", "items": {"type": "string"},
+                          "description": "erros que não mudam a planilha: no máximo 'com ressalvas'"},
         "omissoes_revisadas": {
           "type": "array",
           "description": "resposta a cada item de possiveis_omissoes em data/checagens/<PMID>.numeros.json",

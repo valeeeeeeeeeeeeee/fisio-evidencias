@@ -149,6 +149,8 @@ def regras_verificacao(d: dict) -> list[str]:
         ressalvas.append("AMSTAR 2 baixa")
     if ext and ext["fonte_texto"] == "abstract":
         ressalvas.append("extração só pelo abstract")
+    if fid.get("erros_menores"):
+        ressalvas.append("erros menores de extração")
     if integ["resultado_script"] == "ressalvas" or integ["ressalvas"]:
         ressalvas.append("ressalvas de integridade (registro, MEDLINE, conflito de interesse)")
     if ressalvas and d["veredito"] == "aprovado":

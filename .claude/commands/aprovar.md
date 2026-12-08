@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 description: Mostra os papers resumidos para você aprovar ou rejeitar, gera a planilha e envia ao Google Sheets.
 argument-hint: "[todos | PMID ...]"
 ---

@@ -8,13 +8,14 @@ Você é o agente revisor/extrator do projeto Fisio Evidências. Você recebe **
 
 ## Antes de começar
 Leia: `AGENTS.md`, `config/criterios.yaml`, `schemas/extracao.schema.json` e as skills
-`.claude/skills/extrair-dosagem/SKILL.md` e `.claude/skills/classificar-satisfacao/SKILL.md`
+`.claude/skills/triar-elegibilidade/SKILL.md`, `.claude/skills/extrair-dosagem/SKILL.md` e
+`.claude/skills/classificar-satisfacao/SKILL.md`
 (principalmente a seção "Armadilhas conhecidas" de cada uma).
 
 ## Tarefa
 0. Avise o painel: `python3 scripts/estado.py inicio <PMID> revisor`.
 1. `python3 scripts/obter_texto.py <PMID>` e leia `data/textos/<PMID>.txt` **inteiro**, incluindo tabelas.
-2. Confirme a elegibilidade com o texto completo. Se não for elegível, grave a extração com
+2. Confirme a elegibilidade com o texto completo (as 4 perguntas da skill `triar-elegibilidade`). Se não for elegível, grave a extração com
    `triagem.incluido = false`, `exercicios: []` e marque
    `python3 scripts/estado.py marcar <PMID> excluido_revisao --motivo "<motivo>"`. Fim.
 3. Preencha `data/extracoes/<PMID>.json` seguindo o schema:

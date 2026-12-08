@@ -490,3 +490,16 @@ def test_unpaywall_pula_quem_nao_e_pdf(monkeypatch):
 
     monkeypatch.setattr(obter_texto, "pdf_para_texto", lambda dados: "texto do pdf")
     assert obter_texto.texto_unpaywall("10.1/x", Http(), "contato@exemplo.org") == ("texto do pdf", "https://x/b.pdf")
+
+
+def test_erro_menor_exige_ressalvas_e_nao_reprova(dados_tmp):
+    _gravar_checagens()
+    _gravar_extracao(dados_tmp, EXTRACAO)
+    ver = _verificacao()
+    ver["fidelidade"]["erros_menores"] = ["observacoes chama o registro de prospectivo"]
+    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    erros = validar.validar("verificacao", "99999999")
+    assert any("aprovado_com_ressalvas" in e for e in erros) and not any("'reprovado'" in e for e in erros)
+    ver["veredito"] = "aprovado_com_ressalvas"
+    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    assert validar.validar("verificacao", "99999999") == []

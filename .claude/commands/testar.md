@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 description: Roda os testes dos scripts e todos os casos de regressão dos agentes (testes/casos/).
 argument-hint: "[NNN-caso específico]"
 ---
