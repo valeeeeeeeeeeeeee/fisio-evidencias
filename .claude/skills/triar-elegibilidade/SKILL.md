@@ -11,8 +11,10 @@ completo. Os critérios oficiais estão em `config/criterios.yaml` (`escopo` e `
 1. **Condição do joelho ativa?** A população tem uma condição de `escopo.condicoes` com `ativo: true`.
    Condição do joelho listada mas inativa (ex.: artroplastia) = excluir, citando "condição inativa".
 2. **Exercício é a intervenção avaliada?** Pelo menos um braço tem exercício terapêutico **e o efeito do
-   exercício pode ser atribuído**: o exercício difere entre os braços, ou há um braço só de exercício com
-   resultado próprio, ou a revisão analisa programas de exercício.
+   exercício pode ser atribuído**: o exercício difere entre os braços (inclusive exercício vs controle sem
+   exercício), ou a revisão analisa programas de exercício. Ensaio que testa um **acréscimo** (NMES, BFR, órtese,
+   medicamento) com o **mesmo** exercício em todos os braços é "não", mesmo que o braço só de exercício tenha
+   resultado próprio: ali ele é o controle, não a intervenção avaliada.
 3. **Desfecho clínico?** Dor, função, satisfação ou retorno ao esporte (escala de paciente ou teste funcional).
 4. **Desenho comparativo com resultado?** ECR, revisão sistemática ou meta-análise que **compara intervenções**
    e traz resultados (não protocolo, não estudo de associação).

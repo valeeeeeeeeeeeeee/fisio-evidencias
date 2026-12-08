@@ -117,7 +117,8 @@ def numeros_sem_suporte(ext: dict) -> list[str]:
     for i, de in enumerate(ext["desfechos"]):
         base = numeros(de["trecho"], palavras=True)
         faltam = sorted(_faltam(numeros(de["resultado"]), base), key=float)
-        for campo in ("diferenca_entre_grupos", "melhora_intragrupo", "ic95_inferior", "ic95_superior", "p_valor"):
+        for campo in ("diferenca_entre_grupos", "melhora_intragrupo", "ic95_inferior", "ic95_superior", "p_valor",
+                      "basal_grupo", "final_grupo"):
             v = de.get(campo)
             if v is not None and _canon(f"{abs(v):g}") not in base:
                 faltam.append(f"{campo}={v:g}")
@@ -200,6 +201,14 @@ def possiveis_omissoes(ext: dict, texto: str) -> list[dict]:
 
 # ------------------------------------------------------------------ 4. MCID calculado
 
+def melhora_intragrupo(de: dict) -> float | None:
+    """A melhora relatada pelo paper; se não houver, |final − basal| calculado pelo script (nunca pelo agente)."""
+    if de.get("melhora_intragrupo") is not None:
+        return de["melhora_intragrupo"]
+    b, f = de.get("basal_grupo"), de.get("final_grupo")
+    return round(abs(f - b), 4) if b is not None and f is not None else None
+
+
 def erros_mcid(ext: dict, tabela_mcid: dict) -> list[str]:
     erros = []
     valores_tabela = {float(v) for v in tabela_mcid.values()}
@@ -210,12 +219,14 @@ def erros_mcid(ext: dict, tabela_mcid: dict) -> list[str]:
             erros.append(f"{rot}: mcid_referencia {mcid:g} não está em config/criterios.yaml e não tem mcid_fonte")
         for campo_bool, campo_num in (("atinge_mcid", "diferenca_entre_grupos"),
                                       ("melhora_intragrupo_atinge_mcid", "melhora_intragrupo")):
-            declarado, valor = de[campo_bool], de.get(campo_num)
+            declarado = de[campo_bool]
+            valor = melhora_intragrupo(de) if campo_num == "melhora_intragrupo" else de.get(campo_num)
             if declarado is None:
                 continue
             if mcid is None or valor is None:
-                erros.append(f"{rot}: {campo_bool} preenchido exige mcid_referencia e {campo_num} (número do paper); "
-                             "sem o número, deixe null")
+                extra = " (ou basal_grupo e final_grupo)" if campo_num == "melhora_intragrupo" else ""
+                erros.append(f"{rot}: {campo_bool} preenchido exige mcid_referencia e {campo_num}{extra} (números do "
+                             "paper); sem o número, deixe null")
                 continue
             calculado = abs(valor) >= mcid
             if declarado != calculado:

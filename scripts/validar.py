@@ -70,6 +70,8 @@ def regras_extracao(d: dict, paper: dict | None) -> list[str]:
         cls = ex["classificacao_satisfacao"]
         erros += erros_nivel(rot, cls["nivel"], cls["desfechos_base"], d["desfechos"])
     for i, de in enumerate(d["desfechos"]):
+        if de.get("grupo") is not None and nomes_grupos and de["grupo"] not in nomes_grupos:
+            erros.append(f"desfechos[{i}] ({de['instrumento']}): grupo '{de['grupo']}' não existe em 'grupos'")
         if de["atinge_mcid"] is not None and de["mcid_referencia"] is None:
             erros.append(f"desfechos[{i}] ({de['instrumento']}): atinge_mcid preenchido sem mcid_referencia")
     # Contra alucinação (scripts/checar_numeros.py): o trecho tem de sustentar cada número, e o MCID é calculado.

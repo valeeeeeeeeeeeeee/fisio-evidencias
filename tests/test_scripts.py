@@ -503,3 +503,21 @@ def test_erro_menor_exige_ressalvas_e_nao_reprova(dados_tmp):
     ver["veredito"] = "aprovado_com_ressalvas"
     (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
     assert validar.validar("verificacao", "99999999") == []
+
+
+def test_reabrir_devolve_a_triado_so_pelo_comando(dados_tmp):
+    comum.adicionar_papers([_paper(status="na_planilha")])
+    with pytest.raises(ValueError):
+        comum.atualizar_paper("99999999", "triado")
+    comum.atualizar_paper("99999999", "triado", "regra nova", comando="reabrir")
+    assert comum.ler_papers()["99999999"]["status"] == "triado"
+
+
+def test_melhora_intragrupo_calculada_de_basal_e_final():
+    ext = copy.deepcopy(EXTRACAO)
+    de = ext["desfechos"][0]
+    de.update(basal_grupo=6.5, final_grupo=3.0, melhora_intragrupo=None, melhora_intragrupo_atinge_mcid=True)
+    assert checar_numeros.melhora_intragrupo(de) == 3.5
+    assert checar_numeros.erros_mcid(ext, {"NPRS": 2}) == []
+    de.update(final_grupo=5.5)
+    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, {"NPRS": 2}))

@@ -7,6 +7,7 @@ Uso:
   python3 scripts/estado.py marcar PMID STATUS [--motivo "texto"]   # segue TRANSICOES (scripts/comum.py)
   python3 scripts/estado.py aprovar PMID [PMID ...]      # só papers 'resumido'
   python3 scripts/estado.py rejeitar PMID [--motivo "texto"]
+  python3 scripts/estado.py reabrir PMID --motivo "texto"   # volta a 'triado' para refazer (sai da planilha)
   python3 scripts/estado.py inicio PMID AGENTE [--etapa "texto"]   # avisa o painel (PMID "-" = sem paper)
   python3 scripts/estado.py fim PMID AGENTE                         # idem; marcar status já encerra
 """
@@ -17,7 +18,7 @@ import json
 import sys
 from collections import Counter
 
-from comum import SO_POR_COMANDO, STATUS, atualizar_paper, ler_papers, registrar_atividade
+from comum import REABRIVEIS, SO_POR_COMANDO, STATUS, atualizar_paper, ler_papers, registrar_atividade
 
 
 def main() -> int:
@@ -37,6 +38,9 @@ def main() -> int:
     r = sub.add_parser("rejeitar")
     r.add_argument("pmid")
     r.add_argument("--motivo", required=True)
+    ra = sub.add_parser("reabrir")
+    ra.add_argument("pmid")
+    ra.add_argument("--motivo", required=True)
     for nome in ("inicio", "fim"):
         x = sub.add_parser(nome)
         x.add_argument("pmid")
@@ -80,6 +84,14 @@ def main() -> int:
                 continue
             atualizar_paper(pmid, "aprovado_humano", "aprovado pelo usuário", comando="aprovar")
             print(f"{pmid} → aprovado_humano")
+    elif args.cmd == "reabrir":
+        atual = papers.get(args.pmid, {}).get("status")
+        if atual not in REABRIVEIS:
+            print(f"{args.pmid}: não reaberto (status atual: {atual}; reabríveis: {', '.join(sorted(REABRIVEIS))})",
+                  file=sys.stderr)
+            return 1
+        atualizar_paper(args.pmid, "triado", f"reaberto ({atual}): {args.motivo}", comando="reabrir")
+        print(f"{args.pmid}: {atual} → triado")
     elif args.cmd == "rejeitar":
         try:
             atualizar_paper(args.pmid, "rejeitado_humano", args.motivo, comando="rejeitar")

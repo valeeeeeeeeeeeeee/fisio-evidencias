@@ -17,6 +17,10 @@ O critério oficial está em `config/criterios.yaml` (seções `satisfacao` e `m
    `atinge_mcid` = |`diferenca_entre_grupos`| >= MCID (também calculado). O script não sabe a direção:
    se a diferença significativa favorece o **controle**, o exercício é `nao_atende`, nunca recomendado/promissor.
 4. **Veja a melhora intragrupo:** `melhora_intragrupo_atinge_mcid` = a melhora do grupo do exercício, do início ao fim, é >= MCID.
+   Se o paper relata a mudança, use `melhora_intragrupo`. Se só relata basal e final, preencha `basal_grupo` e
+   `final_grupo` (com o trecho) e deixe `melhora_intragrupo` null: o script calcula |final − basal|. Nunca faça a conta você.
+   Os campos intragrupo valem para o `grupo` indicado no desfecho. Comparando dois exercícios, registre **um desfecho
+   por braço** (mesmo instrumento e momento, `grupo` diferente) e aponte em `desfechos_base` o desfecho do braço do exercício.
 5. **Decida o nível:**
 
 | Situação | Nível |

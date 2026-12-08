@@ -62,6 +62,10 @@ TRANSICOES = {
 }
 # Status que só a decisão humana grava, pelo subcomando indicado de scripts/estado.py.
 SO_POR_COMANDO = {"aprovado_humano": "aprovar", "rejeitado_humano": "rejeitar"}
+# `estado.py reabrir` devolve um paper já processado a 'triado' para refazer a extração (ex.: regra nova).
+# Sai da planilha até ser reaprovado no /aprovar.
+REABRIVEIS = {"verificado_ok", "verificado_ressalvas", "reprovado", "sem_recomendacao", "resumido",
+              "aprovado_humano", "na_planilha"}
 
 USER_AGENT = "fisio-evidencias/0.1 (pipeline de pesquisa em fisioterapia)"
 
@@ -148,7 +152,8 @@ def atualizar_paper(pmid: str, status: str | None = None, motivo: str | None = N
         if pmid not in papers:
             raise KeyError(f"PMID {pmid} não está em {PAPERS.name}")
         p = papers[pmid]
-        if status is not None and status not in TRANSICOES[p["status"]]:
+        reabrindo = comando == "reabrir" and status == "triado" and p["status"] in REABRIVEIS
+        if status is not None and not reabrindo and status not in TRANSICOES[p["status"]]:
             permitidos = ", ".join(sorted(TRANSICOES[p["status"]])) or "nenhum (status final)"
             raise ValueError(f"{pmid}: transição '{p['status']}' → '{status}' não permitida. "
                              f"De '{p['status']}' só pode ir para: {permitidos}")
