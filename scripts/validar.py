@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -21,6 +22,8 @@ from jsonschema import Draft202012Validator
 from comum import CHECAGENS, EXTRACOES, SCHEMAS, VERIFICACOES, ler_papers
 
 DOMINIOS_SATISFACAO = {"dor", "funcao", "satisfacao"}
+AMSTAR2_CRITICOS = {2, 4, 7, 9, 11, 13, 15}
+FALHA = {"nao", "nao_informado"}  # item não relatado conta como não atendido (PEDro e AMSTAR 2)
 
 
 def erros_schema(dados: dict, schema_nome: str) -> list[str]:
@@ -64,9 +67,37 @@ def regras_extracao(d: dict, paper: dict | None) -> list[str]:
     return erros
 
 
+def _numero_item(texto: str) -> int | None:
+    m = re.match(r"\s*(\d+)", texto)
+    return int(m.group(1)) if m else None
+
+
+def regras_qualidade(q: dict) -> list[str]:
+    """A nota e a classificação têm de sair dos itens, com a mesma regra para PEDro e AMSTAR 2."""
+    if not q["itens"] or q["instrumento"] not in ("PEDro", "AMSTAR2"):
+        return []
+    nums = [_numero_item(i["item"]) for i in q["itens"]]
+    if None in nums:
+        return ["qualidade.itens: cada item deve começar pelo número (ex.: '7. Lista de excluídos')"]
+    itens = list(zip(nums, q["itens"]))
+    if q["instrumento"] == "PEDro":
+        soma = sum(1 for n, i in itens if 2 <= n <= 11 and i["atende"] == "sim")
+        if q["nota"] != soma:
+            return [f"nota PEDro {q['nota']} difere dos itens 2-11 com 'sim' ({soma}); 'parcial' e "
+                    "'nao_informado' não pontuam"]
+        return []
+    falhas = sorted(n for n, i in itens if n in AMSTAR2_CRITICOS and i["atende"] in FALHA)
+    cls = q["classificacao"].lower().replace(" ", "_")
+    esperado = "criticamente_baixa" if len(falhas) > 1 else "baixa" if falhas else None
+    if esperado and cls != esperado:
+        return [f"AMSTAR 2 com {len(falhas)} falha(s) crítica(s) (itens {falhas}; 'nao' e 'nao_informado' "
+                f"contam como falha, 'parcial' não) exige '{esperado}', não '{cls}'"]
+    return []
+
+
 def regras_verificacao(d: dict) -> list[str]:
-    erros = []
     integ, fid, q = d["integridade"], d["fidelidade"], d["qualidade"]
+    erros = regras_qualidade(q)
     # O verificador não pode contradizer os scripts:
     arq_i = CHECAGENS / f"{d['pmid']}.integridade.json"
     if arq_i.exists():

@@ -51,4 +51,14 @@ Termine em alta, moderada, baixa ou muito_baixa e diga quais rebaixamentos aplic
 
 ## Armadilhas conhecidas
 <!-- Formato: ### lição geral / Erro / Certo / Caso de teste / Desde -->
-(nenhuma ainda)
+### Item não relatado conta como não atendido, nos dois instrumentos
+**Erro:** numa revisão avaliada só pelo abstract, tratar os domínios críticos do AMSTAR 2 marcados `nao_informado`
+como "não avaliáveis" e classificar como "baixa", enquanto no PEDro o mesmo `nao_informado` zera o item.
+Também: escrever uma nota PEDro diferente da contagem dos itens.
+**Certo:** `nao_informado` = não atendido no PEDro e no AMSTAR 2. A nota PEDro é o número de itens 2-11 com `sim`
+(`parcial` não pontua). No AMSTAR 2, domínio crítico com `nao` ou `nao_informado` é falha crítica (`parcial` não é);
+mais de uma falha → `criticamente_baixa` → reprova. Comece cada item pelo número ("7. ..."). Se a dúvida for sobre um
+item (ex.: cegamento pouco crível), marque o item como `parcial` ou `nao`; não ajuste a nota à mão.
+`scripts/validar.py` recusa nota ou classificação que não batam com os itens.
+**Caso de teste:** `testes/casos/001-qualidade-so-abstract`
+**Desde:** 2026-12-08

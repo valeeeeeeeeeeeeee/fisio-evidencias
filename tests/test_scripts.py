@@ -140,6 +140,36 @@ def test_verificador_nao_pode_aprovar_pedro_baixo_nem_contrariar_script(dados_tm
     assert any("o script deu 'bloqueado'" in e for e in erros)
 
 
+def _itens(atendem: dict[int, str], ate: int) -> list[dict]:
+    return [{"item": f"{n}. item", "atende": atendem.get(n, "sim"), "justificativa": ""} for n in range(1, ate + 1)]
+
+
+def test_nota_pedro_tem_de_bater_com_os_itens():
+    q = {"instrumento": "PEDro", "nota": 8, "classificacao": "boa",
+         "itens": _itens({6: "nao", 3: "nao_informado"}, 11)}   # itens 2-11 com 'sim': 8
+    assert validar.regras_qualidade(q) == []
+    q["nota"] = 9
+    assert any("difere dos itens" in e for e in validar.regras_qualidade(q))
+
+
+def test_amstar_nao_informado_em_dominio_critico_conta_como_falha():
+    # caso 001: revisão só com abstract, domínios críticos não relatados
+    q = {"instrumento": "AMSTAR2", "nota": None, "classificacao": "baixa",
+         "itens": _itens({2: "nao_informado", 7: "nao_informado", 13: "parcial"}, 16)}
+    assert any("exige 'criticamente_baixa'" in e for e in validar.regras_qualidade(q))
+    q["classificacao"] = "criticamente_baixa"
+    assert validar.regras_qualidade(q) == []
+    q["itens"] = _itens({7: "nao", 4: "parcial"}, 16)   # uma falha crítica; 'parcial' não conta
+    q["classificacao"] = "baixa"
+    assert validar.regras_qualidade(q) == []
+
+
+def test_item_de_qualidade_sem_numero_e_recusado():
+    q = {"instrumento": "PEDro", "nota": 0, "classificacao": "ruim",
+         "itens": [{"item": "Alocação aleatória", "atende": "nao", "justificativa": ""}]}
+    assert any("começar pelo número" in e for e in validar.regras_qualidade(q))
+
+
 def test_verificacao_sem_scripts_rodados_e_recusada(dados_tmp):
     (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
     erros = validar.validar("verificacao", "99999999")
