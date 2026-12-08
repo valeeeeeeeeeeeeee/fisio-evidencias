@@ -19,20 +19,20 @@ escopo:
       ativo: true
       termos_mesh: ["Patellofemoral Pain Syndrome"]
       termos_livres: ["patellofemoral pain"]
-    # Condições para ativar depois que as três acima estiverem calibradas:
+    # Ativadas em 2026-12-08 a pedido do usuário:
     - id: tendinopatia_patelar
       nome: Tendinopatia patelar
-      ativo: false
+      ativo: true
       termos_mesh: []
       termos_livres: ["patellar tendinopathy", "jumper's knee"]
     - id: menisco
       nome: Lesão meniscal
-      ativo: false
+      ativo: true
       termos_mesh: ["Tibial Meniscus Injuries"]
       termos_livres: ["meniscal tear", "meniscus injury"]
     - id: artroplastia
       nome: Reabilitação pós-artroplastia total de joelho
-      ativo: false
+      ativo: true
       termos_mesh: ["Arthroplasty, Replacement, Knee"]
       termos_livres: ["total knee arthroplasty rehabilitation"]
 
