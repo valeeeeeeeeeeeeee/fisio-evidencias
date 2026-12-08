@@ -1,15 +1,26 @@
 """Caminhos, estado dos papers e acesso HTTP compartilhados pelos scripts."""
 from __future__ import annotations
 
-import fcntl
 import json
 import os
+import sys
 import time
 from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 
 import yaml
+
+try:                      # Mac/Linux
+    import fcntl
+except ImportError:       # Windows
+    fcntl = None
+    import msvcrt
+
+# Saída em UTF-8 também no terminal do Windows (acentos nos relatórios).
+for _fluxo in (sys.stdout, sys.stderr):
+    if hasattr(_fluxo, "reconfigure"):
+        _fluxo.reconfigure(encoding="utf-8", errors="replace")
 
 RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "data"
@@ -47,12 +58,25 @@ def carregar_criterios(caminho: Path = CRITERIOS) -> dict:
 def _trava():
     """Trava de arquivo: subagentes em paralelo podem gravar o estado ao mesmo tempo."""
     PAPERS.parent.mkdir(parents=True, exist_ok=True)
-    with open(PAPERS.with_suffix(".lock"), "w") as f:
-        fcntl.flock(f, fcntl.LOCK_EX)
+    with open(PAPERS.with_suffix(".lock"), "a+") as f:
+        if fcntl:
+            fcntl.flock(f, fcntl.LOCK_EX)
+        else:
+            f.seek(0)
+            while True:
+                try:
+                    msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+                    break
+                except OSError:
+                    time.sleep(0.05)
         try:
             yield
         finally:
-            fcntl.flock(f, fcntl.LOCK_UN)
+            if fcntl:
+                fcntl.flock(f, fcntl.LOCK_UN)
+            else:
+                f.seek(0)
+                msvcrt.locking(f.fileno(), msvcrt.LK_UNLCK, 1)
 
 
 def ler_papers() -> dict[str, dict]:

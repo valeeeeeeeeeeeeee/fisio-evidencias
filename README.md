@@ -22,6 +22,16 @@ planilha de treinamento no Google Sheets.
 
 Comandos: `/pipeline`, `/aprovar`, `/registrar-erro <descrição>`, `/testar`.
 
+### No seu computador (Windows, Mac ou Linux)
+```bash
+git clone https://github.com/valeeeeeeeeeeeeee/fisio-evidencias.git
+cd fisio-evidencias
+python -m pip install -r requirements.txt
+python -m pytest -q tests
+claude
+```
+Antes de cada uso: `git pull` (traz o que foi feito pela nuvem/celular).
+
 ## Rede necessária (ambiente na nuvem)
 `eutils.ncbi.nlm.nih.gov`, `www.ebi.ac.uk`, `api.crossref.org`, `clinicaltrials.gov`.
 Opcional: variável `NCBI_API_KEY` (sobe o limite do PubMed de 3 para 10 req/s).

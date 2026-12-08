@@ -95,3 +95,5 @@ As sessões na nuvem são temporárias. Ao fim de `/pipeline` e `/aprovar`, faç
 
 `pubmed_search.py` · `obter_texto.py` · `checar_integridade.py` · `checar_citacoes.py` ·
 `validar.py` · `estado.py` · `gerar_planilha.py` · `comparar_caso.py`. Testes: `python3 -m pytest tests`.
+
+No Windows, se `python3` não existir no terminal, use `python` no lugar (mesmos scripts e argumentos).
