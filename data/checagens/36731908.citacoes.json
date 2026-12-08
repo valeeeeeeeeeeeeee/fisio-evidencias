@@ -1,0 +1,21 @@
+{
+  "pmid": "36731908",
+  "quando": "2026-12-08T13:19:54+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "In short, 140 RCTs were included that evaluated the effectiveness of rehabilitation interventions after ACL surgery. There were 5231 participants studied",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.",
+      "resultado": "exato"
+    }
+  ]
+}

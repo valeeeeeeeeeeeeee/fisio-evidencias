@@ -1,0 +1,50 @@
+{
+  "pmid": "36070427",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: avaliado só pelo abstract, 4 domínios críticos não relatados (2 protocolo registrado, 7 lista de excluídos, 11 métodos de meta-análise, 15 viés de publicação); item não relatado conta como não atendido",
+    "Reprovação só por qualidade metodológica (integridade ok, citações 7/7 exatas, sem erros de extração)",
+    "Extração baseada só no abstract (sem texto completo aberto)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. PICO na pergunta e critérios de inclusão", "atende": "sim", "justificativa": "População (DPF), intervenções não cirúrgicas, comparadores (sham/placebo/espera e intervenção com eficácia primária) e desfechos (dor, função) definidos.", "trecho": "To determine the effects of nonsurgical treatments on pain and function in people with patellofemoral pain (PFP)."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Abstract não menciona PROSPERO nem protocolo prévio.", "trecho": null},
+      {"item": "3. Justificativa do desenho dos estudos incluídos", "atende": "sim", "justificativa": "Inclui só ECRs com PEDro >= 7.", "trecho": "We included RCTs that were scored ≥7 on the PEDro scale."},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Três bases (MEDLINE, Web of Science, Scopus) desde o início até maio/2022; não relata literatura cinzenta, listas de referências ou restrições de idioma.", "trecho": "We searched MEDLINE, Web of Science, and Scopus databases from their inception until May 2022"},
+      {"item": "5. Seleção em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "6. Extração em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Abstract informa apenas o número de ECRs.", "trecho": null},
+      {"item": "9. Avaliação de risco de viés adequada (crítico)", "atende": "parcial", "justificativa": "PEDro usado como critério de inclusão (>= 7), mas não há detalhe da avaliação por domínio.", "trecho": "We included RCTs that were scored ≥7 on the PEDro scale."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "nao_informado", "justificativa": "Abstract relata SMD e IC95%, mas não o modelo (efeitos fixos/aleatórios) nem o método de agrupamento.", "trecho": null},
+      {"item": "12. Impacto do risco de viés na meta-análise", "atende": "parcial", "justificativa": "Restrição a PEDro >= 7 limita o viés, mas não há análise de sensibilidade relatada.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "parcial", "justificativa": "Só estudos de maior qualidade incluídos; discussão do risco de viés na interpretação não visível no abstract.", "trecho": null},
+      {"item": "14. Explicação da heterogeneidade", "atende": "parcial", "justificativa": "Diz que extraiu dados 'homogêneos', sem relatar I² nem exploração da heterogeneidade.", "trecho": "We extracted homogenous pain and function data"},
+      {"item": "15. Investigação de viés de publicação (crítico)", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "16. Conflitos de interesse dos autores da revisão", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null}
+    ]
+  },
+  "certeza": "baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Os trechos (≤3 meses, >3 a ≤12 meses, >12 meses) são janelas de seguimento da meta-análise, não duração do programa de exercício; o abstract não informa a duração."},
+      {"exercicio": 1, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Mesmos trechos: janelas de seguimento, não duração do programa de exercício."}
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferência de fidelidade completa contra o abstract: os 4 SMD/IC95% batem com o texto, no momento certo (curto prazo, ≤3 meses) e na comparação certa (exercício dirigido ao joelho vs sham/placebo/espera = eficácia primária; quadril+joelho vs exercício dirigido ao joelho = eficácia secundária). Direção a favor do exercício (texto: 'positive effects', 'superior to'). Dosagem toda null, corretamente 'não informado'. Exclusão de 'combined interventions' e de 'knee-targeted exercise therapy and perineural dextrose injection' é coerente: não são programas de exercício isolados identificáveis no abstract. Níveis 'recomendado' conferem com criterios.yaml (IC95% sem o nulo, SMD >= 0,5). Qualidade: AMSTAR 2 pelo abstract, com 4 domínios críticos não relatados (2, 7, 11, 15) = criticamente baixa pela regra do projeto (não relatado = não atendido) → reprova. A reprovação é só por qualidade: integridade ok (MEDLINE, DOI confere, sem retratação), citações 7/7 exatas e nenhum erro de extração; NÃO é caso de 'extração com erros: refazer'. Se o texto completo for obtido, reavaliar o AMSTAR 2 (é provável que vários domínios estejam relatados no artigo da JOSPT). Certeza (GRADE): começa alta (revisão de ECRs); -1 só abstract; -1 risco de viés (AMSTAR 2 criticamente baixa pelo abstract) → baixa. Não rebaixei por imprecisão (65 ECRs; IC inferior >= 0,5 em todos os 4 desfechos) nem por inconsistência (heterogeneidade não relatada). Observação: o SMD 1,02 de quadril+joelho vs joelho é grande para uma comparação ativa vs ativa; vale conferir no texto completo."
+}

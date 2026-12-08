@@ -1,0 +1,82 @@
+{
+  "pmid": "35988215",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": true, "motivo": "Revisão sistemática com meta-análise de fortalecimento de abdutores/rotadores laterais do quadril vs quadríceps na dor patelofemoral; dor e função."},
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "Adultos com dor patelofemoral (14 estudos incluídos; n não informado no abstract)",
+    "n_total": null,
+    "n_estudos": 14,
+    "idade_media": null,
+    "trecho": "All fourteen studies demonstrated that hip muscle strengthening improved pain and knee function."
+  },
+  "grupos": [
+    {"nome": "Fortalecimento de quadril", "tipo": "exercicio", "n": null},
+    {"nome": "Fortalecimento de quadríceps", "tipo": "exercicio", "n": null}
+  ],
+  "exercicios": [
+    {
+      "nome": "Fortalecimento de abdutores e rotadores laterais do quadril (hip abductors and lateral rotators strengthening)",
+      "descricao": "Programa de fortalecimento dos abdutores e rotadores laterais do quadril, isolado ou combinado ao quadríceps (hip-quad). Exercícios específicos e dosagem não descritos no abstract.",
+      "grupo": "Fortalecimento de quadril",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": ["strengthening hip abductors and lateral rotators' have beneficial therapeutic effects than the conventional quadriceps exercises in improving knee pain and function both in the short- and long term"],
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "O abstract só relata superioridade de forma qualitativa; não há tamanho de efeito agrupado, IC95%, p nem comparação com MCID/SMD.",
+        "desfechos_base": [0, 1]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor (instrumento não especificado)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "curto e longo prazo",
+      "comparacao": "fortalecimento de quadril vs fortalecimento de quadríceps",
+      "resultado": "Superioridade relatada qualitativamente; sem valores numéricos no abstract.",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "All RCTs, except one, demonstrated that hip muscle strengthening is superior to quadriceps strengthening."
+    },
+    {
+      "instrumento": "Função do joelho (instrumento não especificado)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "curto e longo prazo",
+      "comparacao": "fortalecimento de quadril vs fortalecimento de quadríceps",
+      "resultado": "Melhora de função relatada qualitativamente; sem valores numéricos no abstract.",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "All fourteen studies demonstrated that hip muscle strengthening improved pain and knee function."
+    }
+  ],
+  "eventos_adversos": {"descricao": "Não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Não informado", "trecho": null},
+  "observacoes": "Apenas abstract disponível (texto completo não obtido). Dosagem, instrumentos e dados numéricos da meta-análise não informados no abstract."
+}

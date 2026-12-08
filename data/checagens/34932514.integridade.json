@@ -1,0 +1,22 @@
+{
+  "pmid": "34932514",
+  "doi": "10.2106/JBJS.21.00688",
+  "quando": "2026-12-08T13:20:45+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Anterior Cruciate Ligament Reconstruction Recovery and Rehabilitation",
+      "similaridade_titulo": 0.87,
+      "revista": "Journal of Bone and Joint Surgery",
+      "editora": "Ovid Technologies (Wolters Kluwer Health)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

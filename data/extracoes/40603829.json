@@ -1,0 +1,22 @@
+{
+  "pmid": "40603829",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 2: o fator comparado é a cirurgia (ACLR) vs reabilitação, sem programa de exercício descrito ou dosável no texto (detalhes só no material suplementar); desfecho é taxa de retorno ao esporte/nível de atividade"},
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "Pessoas com ruptura do LCA tratadas com reconstrução ou reabilitação baseada em exercício isolada (15 estudos, 2 ECRs)",
+    "n_total": 1637,
+    "n_estudos": 15,
+    "trecho": "Eighteen articles, from 15 studies (including a total of 1637 participants, proportion of female participants ranging from 0% [30, 31] to 56% [32]), were eligible and included in this review."
+  },
+  "grupos": [
+    {"nome": "Reconstrução do LCA", "tipo": "outro", "n": null},
+    {"nome": "Reabilitação isolada", "tipo": "exercicio", "n": null}
+  ],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Excluída na revisão: revisão compara cirurgia vs reabilitação; protocolos de exercício não descritos no corpo do texto (Apêndice 2 do ESM, indisponível)."
+}

@@ -1,0 +1,86 @@
+{
+  "pmid": "41093618",
+  "quando": "2026-12-08T13:22:52+00:00",
+  "total": 15,
+  "exatos": 15,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "217 randomised controlled trials involving 15 684 participants were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[0]",
+      "trecho": "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[0]",
+      "trecho": "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Aerobic exercise probably results in a large reduction in pain at mid-term follow up (−1.19, −1.59 to −0.79, moderate certainty).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "Mixed exercise and neuromotor exercise probably reduce pain at mid-term follow-up (mixed exercise −0.75, −0.95 to −0.54; moderate certainty; neuromotor exercise −0.50, −0.88 to −0.11; moderate certainty).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "Mixed exercise and neuromotor exercise probably reduce pain at mid-term follow-up (mixed exercise −0.75, −0.95 to −0.54; moderate certainty; neuromotor exercise −0.50, −0.88 to −0.11; moderate certainty).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "Mind-body exercise and flexibility exercise may reduce pain at mid-term follow-up (mind-body exercise −0.74, −1.04 to −0.44; low certainty; flexibility exercise −0.62, −1.05 to −0.20; low certainty).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "Mind-body exercise and flexibility exercise may reduce pain at mid-term follow-up (mind-body exercise −0.74, −1.04 to −0.44; low certainty; flexibility exercise −0.62, −1.05 to −0.20; low certainty).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[5].trecho",
+      "trecho": "Aerobic exercise, mixed exercise, and strengthening probably result in a large increase in function at mid-term follow-up (aerobic exercise 1.78, 1.05 to 2.51; moderate certainty; mixed exercise 1.07, 0.68 to 1.46; moderate certainty; strengthening exercise 0.86, 0.53 to 1.18; moderate certainty).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "All confidence intervals were wide and crossed the null value (risk ratio 1), indicating substantial imprecision and no clear evidence of difference in safety between exercise types and control (appendix 16).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The funders had no role in considering the study design or in the collection, analyses, interpretation of data, writing of the report, or decision to submit the article for publication.",
+      "resultado": "exato"
+    }
+  ]
+}

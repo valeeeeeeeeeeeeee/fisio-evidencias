@@ -1,0 +1,41 @@
+{
+  "pmid": "34932514",
+  "quando": "2026-12-08T13:20:49+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 824 articles from 2012 to 2020 were identified using multiple search engines. Fifty Level-I or II studies met inclusion criteria",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The early introduction of open kinetic chain exercises may improve ACL reconstruction outcomes",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "high-intensity plyometric exercise is not effective",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "Supervised rehabilitation is more effective than unsupervised rehabilitation.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "Accelerated rehabilitation can be effective for patients with semitendinosus-gracilis grafts.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[0]",
+      "trecho": "Blood flow restriction (BFR) training with high-intensity exercise is not effective for ACL reconstruction recovery.",
+      "resultado": "exato"
+    }
+  ]
+}

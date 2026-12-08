@@ -1,0 +1,19 @@
+{
+  "pmid": "36731908",
+  "tipo_estudo": "outro",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 4: diretriz clínica baseada em consenso de especialistas (GRADE, certeza muito baixa), sem estimativas de efeito, sem dosagem de exercício e sem dados numéricos por exercício; não é ECR nem revisão/meta-análise com resultados extraíveis"},
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "Pacientes em reabilitação após reconstrução do LCA (140 ECRs incluídos na síntese da diretriz)",
+    "n_total": 5231,
+    "n_estudos": 140,
+    "trecho": "In short, 140 RCTs were included that evaluated the effectiveness of rehabilitation interventions after ACL surgery. There were 5231 participants studied"
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "Não informado de forma agregada.", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Sem financiamento específico declarado.", "trecho": "The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors."},
+  "observacoes": "Diretriz Aspetar: resumos qualitativos por intervenção com certeza GRADE C/D; dosagem e estimativas ficam no material suplementar, não disponível."
+}

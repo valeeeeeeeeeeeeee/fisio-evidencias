@@ -1,0 +1,13 @@
+{
+  "pmid": "34975542",
+  "tipo_estudo": "outro",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 4: revisão narrativa (não sistemática, sem meta-análise) com mecanismos e estudos em animais; sem resultados comparativos próprios nem dosagem de exercício"},
+  "condicao": "osteoartrite",
+  "populacao": {"descricao": "Revisão narrativa sobre exercício na osteoartrite de joelho (humanos e animais)", "n_total": null, "trecho": "Having examined 723 full articles, we finally selected 185 articles for this review."},
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "Não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Não informado", "trecho": null}
+}

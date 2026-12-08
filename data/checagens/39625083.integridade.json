@@ -1,0 +1,22 @@
+{
+  "pmid": "39625083",
+  "doi": "10.1002/14651858.CD004376.pub4",
+  "quando": "2026-12-08T13:40:29+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Exercise for osteoarthritis of the knee",
+      "similaridade_titulo": 1.0,
+      "revista": "Cochrane Database of Systematic Reviews",
+      "editora": "Wiley"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

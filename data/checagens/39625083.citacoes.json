@@ -1,0 +1,81 @@
+{
+  "pmid": "39625083",
+  "quando": "2026-12-08T13:40:32+00:00",
+  "total": 14,
+  "exatos": 14,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "We included 139 trials (12,468 participants)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "30 (3065 participants) compared exercise to attention control or placebo",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Interventions varied substantially in duration, ranging from 2 to 104 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "60 (4834 participants) compared exercise with usual care, no intervention or limited education",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Interventions varied substantially in duration, ranging from 2 to 104 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "49 (4569 participants) evaluated exercise added to another intervention (e.g. weight loss diet, physical therapy, detailed education) versus that intervention alone",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "Interventions varied substantially in duration, ranging from 2 to 104 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "mean 8.70 points better (on a scale of 0 to 100), 95% confidence interval (CI) 5.70 to 11.70; 28 studies, 2873 participants",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "mean 11.27 points better (on a scale of 0 to 100), 95% CI 7.64 to 15.09; 24 studies, 2536 participants",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "mean 13.14 points better (on a scale of 0 to 100), 95% CI 10.36 to 15.91; 56 studies, 4184 participants",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "mean 12.53 points better (on a scale of 0 to 100), 95% CI 9.74 to 15.31; 54 studies, 4352 participants",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "mean 10.43 points better (on a scale of 0 to 100), 95% CI 8.06 to 12.79; 47 studies, 4441 participants",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[5].trecho",
+      "trecho": "mean 9.66 points better, 95% CI 7.48 to 11.97 (on a 0 to 100 scale); 44 studies, 4381 participants",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "There was low-certainty evidence that exercise may increase adverse events (RR 3.17, 95% CI 1.17 to 8.57; 18 studies, 1557 participants).",
+      "resultado": "exato"
+    }
+  ]
+}

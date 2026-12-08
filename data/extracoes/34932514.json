@@ -1,0 +1,130 @@
+{
+ "pmid": "34932514",
+ "tipo_estudo": "revisao_sistematica",
+ "fonte_texto": "abstract",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Revisão sistemática de reabilitação pós-LCA que analisa programas de exercício (cadeia cinética aberta, pliometria, reabilitação supervisionada); só abstract disponível, sem dados numéricos."
+ },
+ "condicao": "lca",
+ "populacao": {
+  "descricao": "Pacientes após reconstrução do LCA; 50 estudos de nível I ou II (2012-2020) de 824 artigos identificados",
+  "n_total": null,
+  "n_estudos": 50,
+  "idade_media": null,
+  "trecho": "A total of 824 articles from 2012 to 2020 were identified using multiple search engines. Fifty Level-I or II studies met inclusion criteria"
+ },
+ "grupos": [],
+ "exercicios": [
+  {
+   "nome": "Exercícios em cadeia cinética aberta de introdução precoce (early open kinetic chain exercises)",
+   "descricao": "Introdução precoce de exercícios em cadeia cinética aberta na reabilitação pós-reconstrução do LCA. Dosagem não informada no abstract.",
+   "grupo": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "The early introduction of open kinetic chain exercises may improve ACL reconstruction outcomes"
+   ],
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Abstract de revisão sem dados numéricos (diferença, IC95%, MCID); apenas afirma que pode melhorar os desfechos.",
+    "desfechos_base": []
+   }
+  },
+  {
+   "nome": "Exercício pliométrico de alta intensidade (high-intensity plyometric exercise)",
+   "descricao": "Pliometria de alta intensidade na reabilitação pós-LCA; a revisão conclui que não é efetiva. Dosagem não informada no abstract.",
+   "grupo": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "high-intensity plyometric exercise is not effective"
+   ],
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "A revisão conclui que a pliometria de alta intensidade não é efetiva; sem dados numéricos.",
+    "desfechos_base": []
+   }
+  },
+  {
+   "nome": "Reabilitação supervisionada (supervised rehabilitation)",
+   "descricao": "Reabilitação supervisionada pós-reconstrução do LCA; a revisão afirma ser mais efetiva que a não supervisionada. Dosagem não informada no abstract.",
+   "grupo": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Supervised rehabilitation is more effective than unsupervised rehabilitation."
+   ],
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Abstract de revisão sem dados numéricos (diferença, IC95%, MCID); apenas afirmação qualitativa.",
+    "desfechos_base": []
+   }
+  },
+  {
+   "nome": "Reabilitação acelerada (accelerated rehabilitation)",
+   "descricao": "Reabilitação acelerada em pacientes com enxerto de semitendíneo-grácil; a revisão diz que pode ser efetiva. Dosagem não informada no abstract.",
+   "grupo": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Accelerated rehabilitation can be effective for patients with semitendinosus-gracilis grafts."
+   ],
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Abstract de revisão sem dados numéricos (diferença, IC95%, MCID); apenas afirmação qualitativa. A própria revisão pede mais evidências para validar a modalidade.",
+    "desfechos_base": []
+   }
+  },
+  {
+   "nome": "Treino com restrição de fluxo sanguíneo (BFR) com exercício de alta intensidade (blood flow restriction training with high-intensity exercise)",
+   "descricao": "BFR associado a exercício de alta intensidade; a revisão conclui que não é efetivo na recuperação pós-LCA. Dosagem não informada no abstract.",
+   "grupo": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Blood flow restriction (BFR) training with high-intensity exercise is not effective for ACL reconstruction recovery."
+   ],
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "A revisão conclui que não é efetivo; sem dados numéricos.",
+    "desfechos_base": []
+   }
+  }
+ ],
+ "desfechos": [],
+ "eventos_adversos": {
+  "descricao": "Não informado no abstract (menciona apenas risco mínimo de complicações com bloqueios nervosos).",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "observacoes": "Apenas abstract disponível; dosagens e resultados numéricos não informados (todos nao_atende). Não extraídos: modalidades passivas (crioterapia, órtese, estimulação elétrica neuromuscular/NMES, bloqueios nervosos); eletromiografia com biofeedback e vibração de corpo inteiro, por serem modalidades/recursos de feedback e estimulação, não exercício dosável, sem descrição de programa de exercício no abstract; e desfechos preditivos (EPIC/LSI, força de rotação externa de quadril, prontidão psicológica), que não são intervenções."
+}

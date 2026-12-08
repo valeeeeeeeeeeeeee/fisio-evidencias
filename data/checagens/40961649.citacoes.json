@@ -1,0 +1,51 @@
+{
+  "pmid": "40961649",
+  "quando": "2026-12-08T13:20:54+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "We included 18 trials (n = 1433); four compared exercises with no treatment, eight compared various exercises, and six trials compared exercise to surgery.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "the pooled evidence showed no differences on function (MD = -2.2; 95 %CI -6.5 to 2.1)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Single studies showed (very uncertain) benefit of Tai Chi and Pilates on pain or recovery compared to no treatment",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "Single studies showed (very uncertain) benefit of Tai Chi and Pilates on pain or recovery compared to no treatment",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "Only one single study showed benefit of additional perturbation training on recovery (very uncertain)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "the pooled evidence showed no differences on function (MD = -2.2; 95 %CI -6.5 to 2.1)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "Pooled evidence shows no differences (moderate certainty) between various exercises in function (SMD = -0.07; 95 %CI -0.4 to 0.3)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "We found moderate certainty for no differences between exercise and surgery on pain (MD = -3.5; 95 %CI -7.9 to 1.0)",
+      "resultado": "exato"
+    }
+  ]
+}

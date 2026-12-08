@@ -1,0 +1,22 @@
+{
+  "pmid": "35988215",
+  "doi": "10.3233/BMR-220017",
+  "quando": "2026-12-08T13:18:49+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effect of hip abductors and lateral rotators’ muscle strengthening on pain and functional outcome in adult patients with patellofemoral pain: A systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Back and Musculoskeletal Rehabilitation",
+      "editora": "SAGE Publications"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

@@ -1,0 +1,49 @@
+{
+  "pmid": "40961649",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: domínios críticos 2 (protocolo), 7 (lista de excluídos), 13 (risco de viés na interpretação) e 15 (viés de publicação) não relatados no abstract, o que conta como falha crítica",
+    "Extração baseada só no abstract (sem texto completo aberto)",
+    "Abstract sem dosagem e sem números para Tai Chi, Pilates e perturbação: todos os exercícios ficam nao_atende"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. PICO na pergunta e critérios de inclusão", "atende": "parcial", "justificativa": "Objetivo e inclusão de ECRs de exercício para lesão do LCA, sem PICO detalhado.", "trecho": "We searched 5 databases for randomized trials investigating exercise interventions for the management of ACL injuries."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Nenhum registro (PROSPERO etc.) citado no abstract. Não relatado = falha crítica.", "trecho": null},
+      {"item": "3. Justificativa dos desenhos incluídos", "atende": "nao_informado", "justificativa": "Só ECRs, sem justificativa no abstract.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "5 bases, sem nomeá-las nem descrever estratégia ou período.", "trecho": "We searched 5 databases"},
+      {"item": "5. Seleção em duplicata", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+      {"item": "6. Extração em duplicata", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+      {"item": "7. Lista justificada de excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não informado no abstract. Não relatado = falha crítica.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "parcial", "justificativa": "Apenas número de ECRs, n total e tipo de comparação.", "trecho": "We included 18 trials (n = 1433)"},
+      {"item": "9. Avaliação de risco de viés adequada (crítico)", "atende": "parcial", "justificativa": "Avaliou qualidade metodológica, mas a ferramenta não é nomeada; adequação não verificável.", "trecho": "We assessed the methodological quality and completeness of exercise reporting"},
+      {"item": "10. Financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "parcial", "justificativa": "Modelo de efeitos aleatórios relatado; demais detalhes não verificáveis.", "trecho": "performed a meta-analysis using a random-effects model"},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "nao_informado", "justificativa": "Usou GRADE para certeza, mas o abstract não discute o risco de viés dos estudos na interpretação; não verificável. Conta como falha crítica.", "trecho": "The certainty of evidence was assessed using GRADE."},
+      {"item": "14. Heterogeneidade discutida", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "nao_informado", "justificativa": "Há meta-análise e o abstract não menciona viés de publicação. Falha crítica.", "trecho": null},
+      {"item": "16. Conflitos de interesse da revisão", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null}
+    ]
+  },
+  "certeza": "muito_baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Desfecho omitido: o abstract relata pequeno benefício da cirurgia sobre o exercício na função (MD = -4.3; 95 %CI -6.7 to -1.8), não extraído, enquanto a comparação exercício vs cirurgia na dor foi. Não está ligado a nenhum exercício e não muda nenhum nível (todos já nao_atende), mas é resultado desfavorável ao exercício que deveria constar."
+    ],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferência no abstract: os 8 trechos são literais e estão no contexto certo. Desfecho 0 (MD -2,2) é de fato exercício vs nenhum tratamento; desfecho 1 (SMD -0,07) é entre exercícios; desfecho 2 (MD -3,5) exercício vs cirurgia na dor; todos com IC cruzando zero, significativo_entre_grupos=false correto. Sem dosagem no texto, nulls corretos; checar_numeros sem possíveis omissões. MCID null onde a escala não é especificada é adequado. Níveis nao_atende corretos para os 4 exercícios: pooled sem diferença; Tai Chi, Pilates e perturbação com benefício 'very uncertain' de estudo único, sem números. AMSTAR 2: 4 falhas críticas (2, 7, 13, 15, não relatados) → criticamente_baixa → reprova por qualidade (não por extração; não é caso de refazer). Certeza muito_baixa: de alta, rebaixada por risco de viés (AMSTAR 2 criticamente baixa), evidência de estudos únicos/imprecisão para os exercícios específicos e base só no abstract. Integridade: script ok (MEDLINE, DOI confere, sem retratação); financiamento e conflitos não avaliáveis pelo abstract."
+}

@@ -1,0 +1,27 @@
+{
+  "pmid": "41093618",
+  "doi": "10.1136/bmj-2025-085242",
+  "quando": "2026-12-08T13:22:49+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Comparative efficacy and safety of exercise modalities in knee osteoarthritis: systematic review and network meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "BMJ",
+      "editora": "BMJ"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42023469762"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

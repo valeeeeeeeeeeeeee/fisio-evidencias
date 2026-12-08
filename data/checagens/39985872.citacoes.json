@@ -1,0 +1,31 @@
+{
+  "pmid": "39985872",
+  "quando": "2026-12-08T13:19:54+00:00",
+  "total": 4,
+  "exatos": 4,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "To determine the effect of OKC exercises during the first weeks of rehabilitation after ACL-R.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "However, OKC was found to have beneficial effects on patient reported outcomes (PROMs), strength, function, and return to play, especially when performed at least four weeks after surgery in rehabilitation programs that began with CKC exercises.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "However, OKC was found to have beneficial effects on patient reported outcomes (PROMs), strength, function, and return to play",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "The evidence suggests that OKC exercises may provide benefits and no adverse effects in the early stages of rehabilitation after ACL-R",
+      "resultado": "exato"
+    }
+  ]
+}

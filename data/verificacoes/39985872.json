@@ -1,0 +1,50 @@
+{
+  "pmid": "39985872",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: domínios críticos 2 (protocolo), 7 (lista de excluídos), 11 (métodos de meta-análise), 13 (risco de viés na interpretação) e 15 (viés de publicação) não relatados no texto disponível; 'nao_informado' conta como falha crítica",
+    "Extração baseada só no abstract (sem texto completo aberto)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "parcial", "justificativa": "População (ACL-R) e intervenção (OKC precoce) explícitas; comparador e desfechos não definidos a priori no abstract.", "trecho": "To determine the effect of OKC exercises during the first weeks of rehabilitation after ACL-R."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Abstract não menciona PROSPERO nem protocolo prévio.", "trecho": null},
+      {"item": "3. Justificativa para os desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Inclui estudos randomizados e não randomizados (RoB-2 e ROBINS-I), sem justificativa no texto disponível.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Busca descrita como abrangente segundo PRISMA até abril de 2024, mas bases, listas de referências e literatura cinzenta não informadas.", "trecho": "A comprehensive literature search was conducted according to PRISMA guidelines from inception to April 2024."},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "6. Extração de dados em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Nem o número de estudos nem de participantes é informado.", "trecho": null},
+      {"item": "9. Técnica adequada de avaliação de risco de viés (crítico)", "atende": "sim", "justificativa": "Usou RoB-2 para ECR e ROBINS-I para não randomizados.", "trecho": "The methodological quality of the included studies was assessed using the ROBINS I and RoB-2 tools."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "11. Métodos adequados de meta-análise (crítico)", "atende": "nao_informado", "justificativa": "Só informa SMD de mudança pré-pós; modelo (fixo/aleatório), ponderação e combinação de ECR com não randomizados não descritos. SMD pré-pós intragrupo não é comparação entre grupos.", "trecho": "The changes in outcomes from pre-to post-intervention were quantified using standardized mean differences."},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao_informado", "justificativa": "Sem análise de sensibilidade por risco de viés relatada.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "nao_informado", "justificativa": "Reconhece qualidade baixa, mas a conclusão afirma benefícios sem ponderar o risco de viés; não há evidência de que tenha sido incorporado à interpretação.", "trecho": "Overall, the methodological quality was low and the population, intervention, comparison, outcome, time (PICOT) criteria were heterogeneous."},
+      {"item": "14. Explicação da heterogeneidade", "atende": "nao_informado", "justificativa": "Heterogeneidade PICOT citada, sem investigação relatada.", "trecho": null},
+      {"item": "15. Investigação de viés de publicação (crítico)", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "nao_informado", "justificativa": "Não relatado no texto disponível.", "trecho": null}
+    ]
+  },
+  "certeza": "muito_baixa",
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Desfecho 0: 'comparacao' registrada como 'OKC vs sem OKC precoce', mas o abstract só informa SMD de mudança pré-pós (intragrupo); o comparador não é descrito. Não muda a planilha (nível nao_atende de qualquer forma)."
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "'at least four weeks after surgery' é o momento de início do OKC no pós-operatório, não a duração do programa; duracao_semanas null está correto."}
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "checar_integridade: ok (DOI 10.1016/j.ptsp.2025.02.005 confere, Physical Therapy in Sport, MEDLINE, sem retratação). checar_citacoes: 4/4 exatos. checar_numeros: aprovado; 1 possível omissão revisada (momento de início, não dosagem). Fidelidade: população, direção do efeito (favorável ao OKC, qualitativo) e eventos adversos conferem com o abstract; não há dosagem no texto disponível, null correto. AMSTAR 2: domínios críticos 2, 7, 11, 13 e 15 nao_informado = 5 falhas críticas -> criticamente_baixa -> reprova (regra obrigatória); itens 4 parcial e 9 sim. Reprovação só por qualidade, não por extração. Certeza: parte de alta, rebaixada por risco de viés (AMSTAR 2 criticamente baixa; inclui estudos não randomizados, qualidade dos incluídos baixa segundo os autores), inconsistência (PICOT heterogêneos) e base só no abstract -> muito_baixa. Concordo com 'nao_atende': sem SMD, IC95% nem p no abstract, e as SMDs são pré-pós, não entre grupos; sem dosagem."
+}
