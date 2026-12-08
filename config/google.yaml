@@ -9,3 +9,7 @@ versoes:            # cada envio da planilha: {data, id, link, exercicios}
     id: 17iBhf51k02RgShc0opsx-4NnYsCNwLav4k9od_yTBpo
     link: https://docs.google.com/spreadsheets/d/17iBhf51k02RgShc0opsx-4NnYsCNwLav4k9od_yTBpo/edit
     exercicios: 28
+  - data: 2026-12-08
+    id: 1kr9ZzFj-uKHNbxlQvUsLIWORywjElWONEddRVxoa7dk
+    link: https://docs.google.com/spreadsheets/d/1kr9ZzFj-uKHNbxlQvUsLIWORywjElWONEddRVxoa7dk/edit
+    exercicios: 30
