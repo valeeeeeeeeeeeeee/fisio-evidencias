@@ -8,7 +8,8 @@
 3. possiveis_omissoes(extracao, texto): campo de dosagem marcado null cujo dado parece estar no
    texto-fonte (ex.: "3 sets"). Não é erro automático: o verificador confere cada um.
 4. erros_mcid(extracao, tabela): 'atinge_mcid' e 'melhora_intragrupo_atinge_mcid' são calculados
-   pelo número extraído (|diferença| >= MCID), não pelo julgamento do agente.
+   pelo número extraído com sinal e pela polaridade do instrumento (config: mcid → melhor): a diferença
+   precisa ser a favor E >= MCID. A mcid_chave tem de corresponder ao instrumento e o valor, à chave.
 5. erros_significancia(extracao): 'significativo_entre_grupos' é calculado pelo p (< 0,05) ou pelo
    IC95% (não contém 0) extraídos como números.
 
@@ -27,7 +28,7 @@ import json
 import re
 import sys
 
-from comum import CHECAGENS, EXTRACOES, RESUMOS, TEXTOS, VERIFICACOES, agora, carregar_criterios, ler_papers
+from comum import CHECAGENS, CRITERIOS, EXTRACOES, RESUMOS, TEXTOS, VERIFICACOES, agora, carregar_criterios, ler_papers
 
 CAMPOS_DOSAGEM = ["series", "repeticoes", "carga", "frequencia_semanal", "duracao_semanas", "progressao"]
 
@@ -205,36 +206,109 @@ def possiveis_omissoes(ext: dict, texto: str) -> list[dict]:
 
 # ------------------------------------------------------------------ 4. MCID calculado
 
+# Convenção de sinal (config/criterios.yaml, seção mcid): diferenca_entre_grupos = 1º grupo de `comparacao` − 2º;
+# melhora_intragrupo = final − basal; ambos na escala do instrumento. A polaridade ("melhor": menor/maior) vem da
+# chave do MCID, e a chave tem de corresponder ao instrumento (padroes). Assim "a favor do exercício" e atinge_mcid
+# saem do sinal do número, nunca do julgamento do agente.
+# Extrações gravadas antes dessa regra (config/mcid_legado.txt) e sem mcid_chave ficam como estão.
+LEGADO_MCID = CRITERIOS.parent / "mcid_legado.txt"
+
+
+def pmids_legado_mcid() -> set[str]:
+    if not LEGADO_MCID.exists():
+        return set()
+    return {l.strip() for l in LEGADO_MCID.read_text(encoding="utf-8").splitlines()
+            if l.strip() and not l.lstrip().startswith("#")}
+
+
+def chaves_do_instrumento(instrumento: str, tabela_mcid: dict) -> list[str]:
+    """Chaves do MCID cujos padrões casam com o nome do instrumento."""
+    return [k for k, v in tabela_mcid.items()
+            if any(re.search(p, instrumento, re.I) for p in (v or {}).get("padroes", []))]
+
+
 def melhora_intragrupo(de: dict) -> float | None:
-    """A melhora relatada pelo paper; se não houver, |final − basal| calculado pelo script (nunca pelo agente)."""
+    """Mudança com sinal (final − basal) relatada pelo paper; se não houver, calculada pelo script (nunca pelo agente)."""
     if de.get("melhora_intragrupo") is not None:
         return de["melhora_intragrupo"]
     b, f = de.get("basal_grupo"), de.get("final_grupo")
-    return round(abs(f - b), 4) if b is not None and f is not None else None
+    return round(f - b, 4) if b is not None and f is not None else None
 
 
-def erros_mcid(ext: dict, tabela_mcid: dict) -> list[str]:
+def efeito_favoravel(valor: float, melhor: str) -> float:
+    """Converte uma diferença com sinal em 'quanto melhora': positivo = a favor (do 1º grupo, ou do basal ao final)."""
+    return valor if melhor == "maior" else -valor
+
+
+def a_favor_do_exercicio(de: dict, tabela_mcid: dict) -> bool | None:
+    """A diferença entre grupos favorece o 1º grupo da comparação? None sem chave válida ou sem número."""
+    ent = tabela_mcid.get(de.get("mcid_chave") or "")
+    v = de.get("diferenca_entre_grupos")
+    if not ent or v is None or v == 0:
+        return None
+    return efeito_favoravel(v, ent["melhor"]) > 0
+
+
+def _conversao_de_escala(mcid: float, valor: float) -> bool:
+    """mcid = valor × 10^k (k = ±1, ±2): ex. 20 mm → 2 cm."""
+    return any(abs(mcid - valor * 10 ** k) < 1e-9 for k in (-2, -1, 1, 2))
+
+
+def erros_mcid(ext: dict, tabela_mcid: dict, legado: bool = False) -> list[str]:
     erros = []
-    valores_tabela = {float(v) for v in tabela_mcid.values()}
     for i, de in enumerate(ext["desfechos"]):
         rot = f"desfechos[{i}] ({de['instrumento']})"
-        mcid = de["mcid_referencia"]
-        if mcid is not None and float(mcid) not in valores_tabela and not (de.get("mcid_fonte") or "").strip():
-            erros.append(f"{rot}: mcid_referencia {mcid:g} não está em config/criterios.yaml e não tem mcid_fonte")
-        for campo_bool, campo_num in (("atinge_mcid", "diferenca_entre_grupos"),
-                                      ("melhora_intragrupo_atinge_mcid", "melhora_intragrupo")):
+        preenchidos = [c for c in ("atinge_mcid", "melhora_intragrupo_atinge_mcid") if de[c] is not None]
+        if "mcid_chave" not in de:
+            if not legado:
+                erros.append(f"{rot}: falta mcid_chave (chave de config/criterios.yaml → mcid, ou null)")
+            continue
+        chave, mcid = de["mcid_chave"], de["mcid_referencia"]
+        if chave is None:
+            if mcid is not None or preenchidos:
+                erros.append(f"{rot}: mcid_referencia/atinge_mcid exigem mcid_chave (a polaridade do instrumento vem "
+                             "dela); instrumento fora de config/criterios.yaml → deixe tudo null")
+            continue
+        ent = tabela_mcid.get(chave)
+        if not ent:
+            erros.append(f"{rot}: mcid_chave '{chave}' não existe em config/criterios.yaml → mcid")
+            continue
+        casam = chaves_do_instrumento(de["instrumento"], tabela_mcid)
+        if chave not in casam:
+            erros.append(f"{rot}: o instrumento não corresponde à mcid_chave '{chave}' "
+                         f"(casa com: {', '.join(casam) or 'nenhuma chave'})")
+        if mcid is None:
+            if preenchidos:
+                erros.append(f"{rot}: {', '.join(preenchidos)} preenchido sem mcid_referencia")
+            continue
+        if mcid <= 0:
+            erros.append(f"{rot}: mcid_referencia tem de ser positivo (a direção vem do sinal da diferença)")
+            continue
+        fonte = (de.get("mcid_fonte") or "").strip()
+        if float(mcid) != float(ent["valor"]):
+            if not fonte:
+                erros.append(f"{rot}: mcid_referencia {mcid:g} difere do valor de '{chave}' ({ent['valor']:g}) e "
+                             "não tem mcid_fonte")
+            elif "criterios.yaml" in fonte and not _conversao_de_escala(mcid, ent["valor"]):
+                erros.append(f"{rot}: mcid_referencia {mcid:g} é atribuído a config/criterios.yaml, mas '{chave}' "
+                             f"vale {ent['valor']:g} (e não é conversão de escala ×10)")
+        for campo_bool, campo_num, alvo in (("atinge_mcid", "diferenca_entre_grupos", "do 1º grupo da comparação"),
+                                            ("melhora_intragrupo_atinge_mcid", "melhora_intragrupo", "do grupo")):
             declarado = de[campo_bool]
             valor = melhora_intragrupo(de) if campo_num == "melhora_intragrupo" else de.get(campo_num)
             if declarado is None:
                 continue
-            if mcid is None or valor is None:
+            if valor is None:
                 extra = " (ou basal_grupo e final_grupo)" if campo_num == "melhora_intragrupo" else ""
-                erros.append(f"{rot}: {campo_bool} preenchido exige mcid_referencia e {campo_num}{extra} (números do "
-                             "paper); sem o número, deixe null")
+                erros.append(f"{rot}: {campo_bool} preenchido exige {campo_num}{extra} (números do paper); sem o "
+                             "número, deixe null")
                 continue
-            calculado = abs(valor) >= mcid
+            efeito = efeito_favoravel(valor, ent["melhor"])
+            calculado = efeito >= mcid
             if declarado != calculado:
-                erros.append(f"{rot}: {campo_bool} = {str(declarado).lower()}, mas |{valor:g}| "
+                sentido = "a favor" if efeito > 0 else "contra" if efeito < 0 else "sem diferença"
+                erros.append(f"{rot}: {campo_bool} = {str(declarado).lower()}, mas {campo_num} = {valor:+g} em "
+                             f"'{chave}' ({ent['melhor']} é melhor) é {efeito:+g} {sentido} {alvo}, "
                              f"{'>=' if calculado else '<'} MCID {mcid:g} → deve ser {str(calculado).lower()}")
     return erros
 

@@ -26,7 +26,7 @@
   "desfechos": [
     {"instrumento": "NPRS (0-10)", "dominio": "dor", "primario": true, "momento": "6 semanas",
      "comparacao": "quadril e joelho vs só joelho", "resultado": "2,4 pontos (IC95% 1,1 a 3,7; p < 0,001)",
-     "significativo_entre_grupos": true, "diferenca_entre_grupos": 2.4, "ic95_inferior": 1.1, "ic95_superior": 3.7, "p_valor": 0.001, "p_operador": "<", "mcid_referencia": 2, "mcid_fonte": "config/criterios.yaml",
+     "significativo_entre_grupos": true, "diferenca_entre_grupos": -2.4, "ic95_inferior": -3.7, "ic95_superior": -1.1, "p_valor": 0.001, "p_operador": "<", "mcid_chave": "NPRS (0-10)", "mcid_referencia": 2, "mcid_fonte": "config/criterios.yaml",
      "atinge_mcid": true, "melhora_intragrupo_atinge_mcid": null,
      "trecho": "the between-group difference in pain (NPRS 0-10) was 2.4 points (95% CI 1.1 to 3.7; p < 0.001)"}
   ],

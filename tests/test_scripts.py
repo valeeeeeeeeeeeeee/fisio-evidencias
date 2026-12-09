@@ -493,12 +493,82 @@ def test_milhar_com_espaco_e_um_numero_so():
     assert not any("n_total" in e for e in checar_numeros.numeros_sem_suporte(ext))
 
 
+MCID = comum.carregar_criterios()["mcid"]
+
+
 def test_mcid_e_calculado_pelo_numero():
     ext = copy.deepcopy(EXTRACAO)
-    ext["desfechos"][0]["diferenca_entre_grupos"] = 1.5
-    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, {"NPRS": 2}))
+    assert checar_numeros.erros_mcid(ext, MCID) == []
+    ext["desfechos"][0]["diferenca_entre_grupos"] = -1.5
+    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, MCID))
     ext["desfechos"][0]["diferenca_entre_grupos"] = None
-    assert any("exige" in e for e in checar_numeros.erros_mcid(ext, {"NPRS": 2}))
+    assert any("exige" in e for e in checar_numeros.erros_mcid(ext, MCID))
+
+
+def test_mcid_diferenca_contra_o_exercicio_nao_atinge():
+    """Dor (menor é melhor): +2,4 = o 1º grupo ficou com mais dor; |2,4| >= 2 não basta."""
+    ext = copy.deepcopy(EXTRACAO)
+    de = ext["desfechos"][0]
+    de["diferenca_entre_grupos"] = 2.4
+    assert checar_numeros.a_favor_do_exercicio(de, MCID) is False
+    assert any("contra" in e and "deve ser false" in e for e in checar_numeros.erros_mcid(ext, MCID))
+
+
+def test_mcid_polaridade_maior_e_melhor():
+    ext = copy.deepcopy(EXTRACAO)
+    de = ext["desfechos"][0]
+    de.update(instrumento="KOOS dor (0-100)", mcid_chave="KOOS (cada subescala, 0-100)", mcid_referencia=8,
+              diferenca_entre_grupos=9.0)
+    assert checar_numeros.a_favor_do_exercicio(de, MCID) is True
+    assert checar_numeros.erros_mcid(ext, MCID) == []
+    de["diferenca_entre_grupos"] = -9.0
+    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, MCID))
+
+
+def test_mcid_chave_tem_de_corresponder_ao_instrumento():
+    ext = copy.deepcopy(EXTRACAO)
+    ext["desfechos"][0]["mcid_chave"] = "KOOS (cada subescala, 0-100)"
+    assert any("não corresponde" in e for e in checar_numeros.erros_mcid(ext, MCID))
+    ext["desfechos"][0]["mcid_chave"] = "inexistente"
+    assert any("não existe" in e for e in checar_numeros.erros_mcid(ext, MCID))
+
+
+def test_mcid_valor_tem_de_corresponder_a_chave():
+    ext = copy.deepcopy(EXTRACAO)
+    de = ext["desfechos"][0]
+    de["mcid_referencia"] = 1.5                       # atribuído ao config, mas NPRS vale 2
+    assert any("vale 2" in e for e in checar_numeros.erros_mcid(ext, MCID))
+    de["mcid_fonte"] = None
+    assert any("não tem mcid_fonte" in e for e in checar_numeros.erros_mcid(ext, MCID))
+    de["mcid_fonte"] = "MCID de 1,5 declarado pelo paper"
+    assert not any("mcid_referencia" in e for e in checar_numeros.erros_mcid(ext, MCID))
+
+
+def test_mcid_conversao_de_escala_do_config_e_aceita():
+    ext = copy.deepcopy(EXTRACAO)
+    de = ext["desfechos"][0]
+    de.update(instrumento="VAS dor (0-10 cm)", mcid_chave="EVA/VAS dor (0-100 mm)", mcid_referencia=2,
+              mcid_fonte="config/criterios.yaml: 20 mm convertido para 2 cm")
+    assert checar_numeros.erros_mcid(ext, MCID) == []
+
+
+def test_mcid_smd_positivo_e_a_favor():
+    ext = copy.deepcopy(EXTRACAO)
+    de = ext["desfechos"][0]
+    de.update(instrumento="Dor (SMD)", mcid_chave="SMD (meta-analise, sem unidade)", mcid_referencia=0.5,
+              diferenca_entre_grupos=0.6)
+    assert checar_numeros.erros_mcid(ext, MCID) == []
+    de["diferenca_entre_grupos"] = -0.6
+    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, MCID))
+
+
+def test_mcid_chave_obrigatoria_fora_do_legado():
+    ext = copy.deepcopy(EXTRACAO)
+    del ext["desfechos"][0]["mcid_chave"]
+    assert any("falta mcid_chave" in e for e in checar_numeros.erros_mcid(ext, MCID))
+    assert checar_numeros.erros_mcid(ext, MCID, legado=True) == []
+    ext["desfechos"][0]["mcid_chave"] = None
+    assert any("exigem mcid_chave" in e for e in checar_numeros.erros_mcid(ext, MCID, legado=True))
 
 
 def test_omissao_de_dosagem_e_sinalizada():
@@ -560,7 +630,7 @@ def test_correcao_do_verificador_segue_regras_de_nivel(dados_tmp):
     ext = copy.deepcopy(EXTRACAO)
     ext["exercicios"][0]["classificacao_satisfacao"]["nivel"] = "nao_atende"
     ext["desfechos"][0]["atinge_mcid"] = False
-    ext["desfechos"][0]["diferenca_entre_grupos"] = 1.0
+    ext["desfechos"][0]["diferenca_entre_grupos"] = -1.0
     _gravar_extracao(dados_tmp, ext)
     ver = _verificacao()
     ver["concorda_classificacao"] = False
@@ -659,10 +729,12 @@ def test_melhora_intragrupo_calculada_de_basal_e_final():
     ext = copy.deepcopy(EXTRACAO)
     de = ext["desfechos"][0]
     de.update(basal_grupo=6.5, final_grupo=3.0, melhora_intragrupo=None, melhora_intragrupo_atinge_mcid=True)
-    assert checar_numeros.melhora_intragrupo(de) == 3.5
-    assert checar_numeros.erros_mcid(ext, {"NPRS": 2}) == []
+    assert checar_numeros.melhora_intragrupo(de) == -3.5
+    assert checar_numeros.erros_mcid(ext, MCID) == []
     de.update(final_grupo=5.5)
-    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, {"NPRS": 2}))
+    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, MCID))
+    de.update(basal_grupo=3.0, final_grupo=6.5)        # dor piorou 3,5: não é melhora
+    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, MCID))
 
 
 # ------------------------------------------------------------ qualidade (PEDro / AMSTAR 2)

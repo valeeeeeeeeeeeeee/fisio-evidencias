@@ -127,11 +127,10 @@ def regras_extracao(d: dict, paper: dict | None) -> list[str]:
     for i, de in enumerate(d["desfechos"]):
         if de.get("grupo") is not None and nomes_grupos and de["grupo"] not in nomes_grupos:
             erros.append(f"desfechos[{i}] ({de['instrumento']}): grupo '{de['grupo']}' não existe em 'grupos'")
-        if de["atinge_mcid"] is not None and de["mcid_referencia"] is None:
-            erros.append(f"desfechos[{i}] ({de['instrumento']}): atinge_mcid preenchido sem mcid_referencia")
     # Contra alucinação (scripts/checar_numeros.py): o trecho tem de sustentar cada número, e o MCID é calculado.
     erros += checar_numeros.numeros_sem_suporte(d)
-    erros += checar_numeros.erros_mcid(d, carregar_criterios().get("mcid", {}))
+    erros += checar_numeros.erros_mcid(d, carregar_criterios().get("mcid", {}),
+                                       legado=d["pmid"] in checar_numeros.pmids_legado_mcid())
     erros += checar_numeros.erros_significancia(d)
     return erros
 

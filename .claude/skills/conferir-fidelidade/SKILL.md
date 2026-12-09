@@ -14,7 +14,10 @@ Leia no texto-fonte, não na extração:
    certo**? É "por perna"/"por lado" quando o paper diz? A unidade está certa (semanas × meses, s × min)?
 2. **Desfechos em `desfechos_base`** de cada exercício: diferença entre grupos, IC95%, p, melhora intragrupo.
    É o **momento** certo (ex.: 12 semanas, não 6)? A **comparação** certa (exercício vs controle, não vs basal)?
-3. **Direção do efeito:** a diferença favorece o exercício? (o script calcula significância e MCID, mas não a direção)
+3. **Sinal e direção do efeito:** o script deriva "a favor" e `atinge_mcid` do sinal de `diferenca_entre_grupos`
+   (1º grupo de `comparacao` − 2º), de `melhora_intragrupo` (final − basal) e da polaridade da `mcid_chave`. Confira no
+   texto que o sinal segue essa ordem (o trecho pode trazer o número na ordem inversa) e, em SMD, que positivo é o lado
+   "favours" do 1º grupo. Sinal invertido = direção do efeito invertida (erro relevante).
 4. **Possíveis omissões** de `data/checagens/<PMID>.numeros.json`: responda cada uma em `omissoes_revisadas`.
 5. **Grupo e população:** exercício no braço certo; condição e n coerentes com o texto.
 6. **Especificidade** (regra na skill `extrair-dosagem`): o trecho descreve mesmo a execução ou lista os exercícios

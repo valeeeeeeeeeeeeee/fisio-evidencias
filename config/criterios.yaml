@@ -95,20 +95,62 @@ fase_reabilitacao:
   subaguda_ate_semanas: 12    # 6 a 12 semanas = subaguda; > 12 = crônica
   # Faixa de tempo que cruza duas fases: não classifica (null).
 
+# Cada chave tem:
+#   valor:   o MCID, na unidade do instrumento;
+#   melhor:  polaridade do instrumento ("menor" = valor menor é melhor, ex.: dor; "maior" = valor maior é melhor);
+#   padroes: expressões regulares (sem diferenciar maiúsculas) que o campo `instrumento` do desfecho tem de casar
+#            para usar esta chave (scripts/checar_numeros.py recusa chave que não corresponde ao instrumento).
+# Convenção de sinal (aprovada em 2026-12-09): diferenca_entre_grupos = 1º grupo de `comparacao` − 2º grupo, e
+# melhora_intragrupo = final − basal, ambos na escala do instrumento, com sinal. "A favor do exercício" e
+# atinge_mcid são derivados por código a partir do sinal e da polaridade.
+# SMD: convenção fixa, positivo = a favor do 1º grupo da comparação (o lado "favours" do forest plot).
 mcid:
-  NPRS (0-10): 2
-  EVA/VAS dor (0-100 mm): 20
-  WOMAC função (0-100): 9
-  WOMAC dor (0-100): 10
-  KOOS (cada subescala, 0-100): 8
-  IKDC subjetivo (0-100): 11.5
-  Kujala / AKPS (0-100): 10
-  Lysholm (0-100): 10
-  VISA-P (0-100): 13
-  LEFS (0-80): 9
+  NPRS (0-10):
+    valor: 2
+    melhor: menor
+    padroes: ['\bN?PRS\b', '\bNRS\b', 'numeric (pain )?rating']
+  EVA/VAS dor (0-100 mm):
+    valor: 20
+    melhor: menor
+    padroes: ['\bEVA\b', '\bVAS\b', 'visual analog']
+  WOMAC função (0-100):
+    valor: 9
+    melhor: menor
+    padroes: ['WOMAC.*(fun[cç][aã]o|function)']
+  WOMAC dor (0-100):
+    valor: 10
+    melhor: menor
+    padroes: ['WOMAC.*(dor|pain)']
+  KOOS (cada subescala, 0-100):
+    valor: 8
+    melhor: maior
+    padroes: ['\bKOOS']
+  IKDC subjetivo (0-100):
+    valor: 11.5
+    melhor: maior
+    padroes: ['\bIKDC\b']
+  Kujala / AKPS (0-100):
+    valor: 10
+    melhor: maior
+    padroes: ['Kujala', '\bAKPS\b', '\bKPS\b', 'anterior knee pain scale']
+  Lysholm (0-100):
+    valor: 10
+    melhor: maior
+    padroes: ['Lysholm']
+  VISA-P (0-100):
+    valor: 13
+    melhor: maior
+    padroes: ['VISA-?P']
+  LEFS (0-80):
+    valor: 9
+    melhor: maior
+    padroes: ['\bLEFS\b', 'lower extremity functional scale']
   # Regra provisória do projeto para meta-análises que só relatam diferença média padronizada (SMD):
   # SMD >= 0,5 (efeito moderado) conta como clinicamente relevante. Confirme ou ajuste.
-  SMD (meta-analise, sem unidade): 0.5
+  SMD (meta-analise, sem unidade):
+    valor: 0.5
+    melhor: maior
+    padroes: ['\bSMD\b', 'standardi[sz]ed mean difference', 'hedges''? ?g\b']
 
 verificacao:
   reprovar_se:
