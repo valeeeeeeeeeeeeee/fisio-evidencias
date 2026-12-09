@@ -63,8 +63,47 @@ def erros_nivel(rot: str, nivel: str, desfechos_base: list[int], desfechos: list
     return erros
 
 
+SEMANAS_POR = {"dias": 1 / 7, "semanas": 1, "meses": 52 / 12, "anos": 52}
+TERMO_FASE = {"aguda": r"(?<!sub-)\bacute", "subaguda": r"\bsub-?acute", "cronica": r"\bchronic"}
+
+
+def fase_por_tempo(semanas: float, crit: dict) -> str:
+    if semanas < crit.get("aguda_ate_semanas", 6):
+        return "aguda"
+    return "subaguda" if semanas <= crit.get("subaguda_ate_semanas", 12) else "cronica"
+
+
+def erros_fase(rot: str, f: dict | None, crit: dict) -> list[str]:
+    """Fase da reabilitação: termo presente no trecho, ou tempo do trecho classificado pelos cortes do critério."""
+    if not f:
+        return []
+    rot = f"{rot}: fase_reabilitacao"
+    if f["base"] == "termo":
+        if not re.search(TERMO_FASE[f["nivel"]], f["trecho"], re.I):
+            return [f"{rot} '{f['nivel']}' por termo, mas o trecho não usa o termo correspondente (acute/subacute/chronic)"]
+        return []
+    t = f.get("tempo")
+    if not t:
+        return [f"{rot}: base 'tempo' exige o campo tempo (min, max, unidade)"]
+    erros = []
+    nums = checar_numeros.numeros(f["trecho"], palavras=True)
+    for v in (t["min"], t["max"]):
+        if v is not None and checar_numeros._canon(f"{v:g}") not in nums:
+            erros.append(f"{rot}: tempo {v:g} não aparece no trecho")
+    extremos = [t["min"] * SEMANAS_POR[t["unidade"]] + (1e-6 if t.get("min_exclusivo") else 0)]
+    # max null = sem teto ("at least X"): a faixa vai até o infinito, então só é uma fase se já for crônica
+    extremos.append(float("inf") if t["max"] is None else t["max"] * SEMANAS_POR[t["unidade"]])
+    fases = {fase_por_tempo(s, crit) for s in extremos}
+    if len(fases) > 1:
+        erros.append(f"{rot}: a faixa de tempo cruza fases ({', '.join(sorted(fases))}); deixe null")
+    elif fases != {f["nivel"]}:
+        erros.append(f"{rot}: pelo tempo informado a fase é '{fases.pop()}', não '{f['nivel']}'")
+    return erros
+
+
 def regras_extracao(d: dict, paper: dict | None) -> list[str]:
     erros = []
+    crit_fase = carregar_criterios().get("fase_reabilitacao", {})
     nomes_grupos = {g["nome"] for g in d["grupos"]}
     if d["triagem"]["incluido"] and not d["exercicios"]:
         erros.append("triagem.incluido = true mas nenhum exercício foi extraído")
@@ -78,6 +117,7 @@ def regras_extracao(d: dict, paper: dict | None) -> list[str]:
         if esp["nivel"] != "generico" and not esp["trecho"]:
             erros.append(f"{rot}: especificidade '{esp['nivel']}' exige o trecho que descreve a execução ou lista os "
                          "exercícios; sem ele, é 'generico'")
+        erros += erros_fase(rot, ex.get("fase_reabilitacao"), crit_fase)
         cls = ex["classificacao_satisfacao"]
         erros += erros_nivel(rot, cls["nivel"], cls["desfechos_base"], d["desfechos"])
     for i, de in enumerate(d["desfechos"]):

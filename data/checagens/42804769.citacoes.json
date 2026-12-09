@@ -1,8 +1,8 @@
 {
   "pmid": "42804769",
-  "quando": "2026-12-08T14:44:48+00:00",
-  "total": 4,
-  "exatos": 4,
+  "quando": "2026-12-09T04:50:00+00:00",
+  "total": 5,
+  "exatos": 5,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -15,6 +15,11 @@
     {
       "caminho": "exercicios[0].trechos[0]",
       "trecho": "A 4-month twice-weekly physiotherapist-supervised exercise therapy program with education (SUPER [SUpervised exercise-therapy and Patient Education Rehabilitation]; n = 92)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].fase_reabilitacao.trecho",
+      "trecho": "PARTICIPANTS: 184 young adults (aged 18 to 40 years) with persistent knee problems 9 to 36 months after ACLR.",
       "resultado": "exato"
     },
     {

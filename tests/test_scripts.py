@@ -343,7 +343,8 @@ def test_gerar_planilha(dados_tmp):
     assert wb.sheetnames == ["Leia-me", "Específicos", "Programas", "Modalidades", "Referências"]
     assert wb["Programas"].max_row == 1 and wb["Modalidades"].max_row == 1
     linha = [c.value for c in wb["Específicos"][2]]
-    assert linha[1] == "recomendado" and linha[7] == "10 por perna" and linha[12] == "não informado"
+    assert linha[1] == "recomendado" and linha[8] == "10 por perna" and linha[13] == "não informado"
+    assert linha[6] == "não informado"   # fase da reabilitação
     assert comum.ler_papers()["99999999"]["status"] == "na_planilha"
 
 
@@ -876,3 +877,45 @@ def test_planilha_traz_citacoes_e_so_mostra_jif_cadastrado(dados_tmp):
     assert [c.value for c in wb["Específicos"][1]][-2:] == ["Citações", "Impact factor (JIF)"]
     assert linha[-2:] == [12, 4.5]
     assert [c.value for c in wb["Referências"][2]][-2:] == [12, 4.5]
+
+
+def _fase(nivel, base, trecho, tempo=None):
+    f = {"nivel": nivel, "base": base, "trecho": trecho}
+    if tempo:
+        f["tempo"] = tempo
+    return f
+
+
+def test_fase_reabilitacao_por_termo_e_por_tempo():
+    crit = {"aguda_ate_semanas": 6, "subaguda_ate_semanas": 12}
+    ok = [
+        _fase("cronica", "termo", "participants with chronic patellar tendinopathy"),
+        _fase("subaguda", "termo", "patients with subacute knee pain"),
+        _fase("aguda", "termo", "patients with an acute knee injury"),
+        _fase("cronica", "tempo", "knee pain for at least three months", {"min": 3, "max": None, "unidade": "meses"}),
+        _fase("cronica", "tempo", "symptoms for more than 12 weeks",
+              {"min": 12, "max": None, "unidade": "semanas", "min_exclusivo": True}),
+        _fase("aguda", "tempo", "exercise started 2 weeks after surgery", {"min": 2, "max": 2, "unidade": "semanas"}),
+    ]
+    for f in ok:
+        assert validar.erros_fase("ex", f, crit) == [], f
+    ruins = [
+        _fase("aguda", "termo", "patients with subacute knee pain"),              # subacute não é acute
+        _fase("cronica", "termo", "patients with knee osteoarthritis"),           # sem o termo
+        _fase("subaguda", "tempo", "knee pain for at least 3 months", {"min": 3, "max": None, "unidade": "meses"}),
+        _fase("cronica", "tempo", "knee pain for at least 4 months", {"min": 3, "max": None, "unidade": "meses"}),
+        _fase("aguda", "tempo", "started 2 to 10 weeks after surgery", {"min": 2, "max": 10, "unidade": "semanas"}),
+        _fase("cronica", "tempo", "knee pain for at least 3 months"),             # tempo faltando
+        _fase("aguda", "tempo", "at least four weeks after surgery", {"min": 4, "max": None, "unidade": "semanas"}),
+    ]
+    for f in ruins:
+        assert validar.erros_fase("ex", f, crit), f
+
+
+def test_planilha_mostra_fase_da_reabilitacao(dados_tmp):
+    ext = json.loads(json.dumps(EXTRACAO))
+    ext["exercicios"][0]["fase_reabilitacao"] = _fase("cronica", "termo", "chronic")
+    comum.adicionar_papers([_paper(status="aprovado_humano")])
+    _gravar_extracao(dados_tmp, ext)
+    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
+    assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[0][0][6] == "crônica"

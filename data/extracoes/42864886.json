@@ -62,6 +62,16 @@
           0,
           1
         ]
+      },
+      "fase_reabilitacao": {
+        "nivel": "cronica",
+        "base": "tempo",
+        "tempo": {
+          "min": 3,
+          "max": null,
+          "unidade": "meses"
+        },
+        "trecho": "age 20 to 45 years, symptoms for at least 3 months, and a pain level of 30 mm or greater on a 100-mm VAS."
       }
     },
     {
@@ -93,6 +103,16 @@
         "desfechos_base": [
           2
         ]
+      },
+      "fase_reabilitacao": {
+        "nivel": "cronica",
+        "base": "tempo",
+        "tempo": {
+          "min": 3,
+          "max": null,
+          "unidade": "meses"
+        },
+        "trecho": "age 20 to 45 years, symptoms for at least 3 months, and a pain level of 30 mm or greater on a 100-mm VAS."
       }
     },
     {
@@ -119,6 +139,16 @@
         "nivel": "nao_atende",
         "justificativa": "Alongamento idêntico nos dois braços; o efeito isolado não pode ser atribuído a ele.",
         "desfechos_base": []
+      },
+      "fase_reabilitacao": {
+        "nivel": "cronica",
+        "base": "tempo",
+        "tempo": {
+          "min": 3,
+          "max": null,
+          "unidade": "meses"
+        },
+        "trecho": "age 20 to 45 years, symptoms for at least 3 months, and a pain level of 30 mm or greater on a 100-mm VAS."
       }
     }
   ],

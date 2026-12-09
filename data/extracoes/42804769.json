@@ -52,6 +52,16 @@
         "desfechos_base": [
           0
         ]
+      },
+      "fase_reabilitacao": {
+        "nivel": "cronica",
+        "base": "tempo",
+        "tempo": {
+          "min": 9,
+          "max": 36,
+          "unidade": "meses"
+        },
+        "trecho": "PARTICIPANTS: 184 young adults (aged 18 to 40 years) with persistent knee problems 9 to 36 months after ACLR."
       }
     }
   ],

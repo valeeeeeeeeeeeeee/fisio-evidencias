@@ -1,8 +1,8 @@
 {
   "pmid": "42895359",
-  "quando": "2026-12-08T14:44:57+00:00",
-  "total": 15,
-  "exatos": 15,
+  "quando": "2026-12-09T04:50:04+00:00",
+  "total": 17,
+  "exatos": 17,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -20,6 +20,11 @@
     {
       "caminho": "exercicios[0].trechos[1]",
       "trecho": "The programme commenced with low-volume sessions in the first 4 weeks, progressively increasing the number of sets and repetitions once from week 5 to 8 with a second increase from week 9 to 12.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].fase_reabilitacao.trecho",
+      "trecho": "Eligible participants were aged 10 to 18 and reported anterior, peri- or retropatellar pain exceeding 3 on the visual analogue scale for a duration of over 3 months.",
       "resultado": "exato"
     },
     {
@@ -50,6 +55,11 @@
     {
       "caminho": "exercicios[1].especificidade.trecho",
       "trecho": "The exercises targeted quadriceps strength with isometric wall sits, short-arch knee extensions, and elastic bands-resisted knee raises.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].fase_reabilitacao.trecho",
+      "trecho": "Eligible participants were aged 10 to 18 and reported anterior, peri- or retropatellar pain exceeding 3 on the visual analogue scale for a duration of over 3 months.",
       "resultado": "exato"
     },
     {

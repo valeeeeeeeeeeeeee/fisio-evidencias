@@ -78,6 +78,14 @@ satisfacao:
 # Valores de referência da diferença mínima clinicamente importante (MCID).
 # ATENÇÃO: valores típicos da literatura para orientar a IA; revise com seu julgamento clínico.
 # Se o próprio paper declarar um MCID, use o do paper e registre a fonte.
+# Fase da reabilitação de cada exercício (coluna da planilha). Aprovado pelo usuário em 2026-12-09.
+# Vale o termo explícito sobre a população estudada (acute / subacute / chronic) ou o tempo que o paper informa
+# desde a lesão, a cirurgia ou o início dos sintomas, classificado por código (scripts/validar.py). Sem isso: null.
+fase_reabilitacao:
+  aguda_ate_semanas: 6        # < 6 semanas = aguda
+  subaguda_ate_semanas: 12    # 6 a 12 semanas = subaguda; > 12 = crônica
+  # Faixa de tempo que cruza duas fases: não classifica (null).
+
 mcid:
   NPRS (0-10): 2
   EVA/VAS dor (0-100 mm): 20

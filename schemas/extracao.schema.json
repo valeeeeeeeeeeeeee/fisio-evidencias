@@ -57,6 +57,24 @@
           "descricao": {"type": "string"},
           "grupo": {"$ref": "#/$defs/texto_ou_nulo"},
           "fase": {"$ref": "#/$defs/texto_ou_nulo"},
+          "fase_reabilitacao": {
+            "description": "fase em que o exercício foi aplicado; null se o paper não informa. Skill extrair-dosagem",
+            "oneOf": [
+              {"type": "null"},
+              {"type": "object", "additionalProperties": false, "required": ["nivel", "base", "trecho"],
+               "properties": {
+                 "nivel": {"enum": ["aguda", "subaguda", "cronica"]},
+                 "base": {"enum": ["termo", "tempo"],
+                          "description": "termo: o paper usa acute/subacute/chronic para a população; tempo: informa o tempo desde a lesão, cirurgia ou início dos sintomas"},
+                 "tempo": {"type": "object", "additionalProperties": false, "required": ["min", "max", "unidade"],
+                           "description": "tempo desde o evento no início do exercício (faixa dos participantes)",
+                           "properties": {"min": {"type": "number"}, "max": {"type": ["number", "null"]},
+                                          "min_exclusivo": {"type": "boolean", "description": "true para 'more than X' / '> X'"},
+                                          "unidade": {"enum": ["dias", "semanas", "meses", "anos"]}}},
+                 "trecho": {"$ref": "#/$defs/trecho"}
+               }}
+            ]
+          },
           "series": {"$ref": "#/$defs/texto_ou_nulo"},
           "repeticoes": {"$ref": "#/$defs/texto_ou_nulo"},
           "carga": {"$ref": "#/$defs/texto_ou_nulo"},

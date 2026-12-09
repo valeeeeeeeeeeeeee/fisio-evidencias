@@ -34,6 +34,26 @@ Pergunta que decide: **dá para reproduzir só com o que o paper descreve?**
 - Ter dosagem não torna o item específico, e um item específico pode não ter dosagem.
 - Categoria agrupada em meta-análise é `generico`.
 
+## Fase da reabilitação (`fase_reabilitacao` de cada item)
+Em que fase o exercício foi aplicado: `aguda`, `subaguda` ou `cronica`. Só preencha com o que o paper diz;
+senão, `null` ("não informado" na planilha). Cortes em `config/criterios.yaml` (`fase_reabilitacao`).
+
+| `base` | Quando | Trecho |
+|---|---|---|
+| `termo` | o paper chama **a população estudada** de acute, subacute ou chronic | "participants with chronic patellar tendinopathy" |
+| `tempo` | o paper informa o tempo desde a lesão, a cirurgia ou o início dos sintomas **no início do exercício** | "symptoms for at least 3 months"; "started 2 weeks after surgery" |
+
+- Com `tempo`, preencha `tempo.min`, `tempo.max` e `tempo.unidade`. Tempo exato ("2 weeks after surgery"): `max = min`.
+  Sem teto ("at least 3 months"): `max: null`, que só classifica se o mínimo já for crônico. Média ("mean duration
+  22 weeks") não serve: não diz a faixa dos participantes. Use `min_exclusivo: true`
+  para "more than X" / "> X". Os números têm de estar no trecho. O `nivel` é conferido pelo código
+  (aguda < 6 semanas, subaguda 6-12, crônica > 12). Faixa que cruza duas fases → `null`.
+- **Não vale:** frase sobre a doença em geral ("OA is a chronic disease"), sobre outros estudos ou outras condições,
+  "acute effects" de uma sessão, nem critério de exclusão ("excluded acute lesions"). Não deduza fase pelo diagnóstico.
+- Revisão sistemática: só preencha se a revisão disser a fase dos participantes dos estudos incluídos.
+- Protocolo com itens por período ("semanas 1-4" de pós-operatório): cada item tem a sua fase, se o tempo desde a
+  cirurgia estiver dito.
+
 ## Convenções de preenchimento
 | Campo | Exemplos de valor | Observação |
 |---|---|---|

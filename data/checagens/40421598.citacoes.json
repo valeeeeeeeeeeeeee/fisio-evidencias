@@ -1,8 +1,8 @@
 {
   "pmid": "40421598",
-  "quando": "2026-12-08T18:16:30+00:00",
-  "total": 5,
-  "exatos": 5,
+  "quando": "2026-12-09T04:49:58+00:00",
+  "total": 6,
+  "exatos": 6,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -15,6 +15,11 @@
     {
       "caminho": "exercicios[0].trechos[0]",
       "trecho": "Strengthening exercises include concentric, eccentric, eccentric-concentric, and isometric exercises designed to enhance the strength and power of muscles.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].fase_reabilitacao.trecho",
+      "trecho": "We included seven trials (211 participants with chronic patellar tendinopathy)",
       "resultado": "exato"
     },
     {

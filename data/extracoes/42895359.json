@@ -54,6 +54,17 @@
           0,
           1
         ]
+      },
+      "fase_reabilitacao": {
+        "nivel": "cronica",
+        "base": "tempo",
+        "tempo": {
+          "min": 3,
+          "max": null,
+          "unidade": "meses",
+          "min_exclusivo": true
+        },
+        "trecho": "Eligible participants were aged 10 to 18 and reported anterior, peri- or retropatellar pain exceeding 3 on the visual analogue scale for a duration of over 3 months."
       }
     },
     {
@@ -85,6 +96,17 @@
         "desfechos_base": [
           3
         ]
+      },
+      "fase_reabilitacao": {
+        "nivel": "cronica",
+        "base": "tempo",
+        "tempo": {
+          "min": 3,
+          "max": null,
+          "unidade": "meses",
+          "min_exclusivo": true
+        },
+        "trecho": "Eligible participants were aged 10 to 18 and reported anterior, peri- or retropatellar pain exceeding 3 on the visual analogue scale for a duration of over 3 months."
       }
     }
   ],

@@ -31,10 +31,12 @@ ORDEM_VERIF = {"aprovado": 0, "com ressalvas": 1, "reprovado": 2}
 ROTULO_ESPEC = {"especifico": "específico", "programa": "programa descrito", "generico": "modalidade"}
 # Uma aba por especificidade; o que não for específico nem programa cai em Modalidades.
 ABAS_ESPEC = [("Específicos", "específico"), ("Programas", "programa descrito"), ("Modalidades", "modalidade")]
+ROTULO_FASE = {"aguda": "aguda", "subaguda": "subaguda", "cronica": "crônica"}
 ROTULO_VERIF = {"aprovado": "aprovado", "aprovado_com_ressalvas": "com ressalvas", "reprovado": "reprovado"}
 
 COLUNAS_EX = [
     ("Condição", 22), ("Nível", 13), ("Especificidade", 18), ("Exercício", 30), ("Descrição", 45), ("Fase/objetivo", 18),
+    ("Fase da reabilitação", 14),
     ("Séries", 10), ("Repetições", 14), ("Carga/intensidade", 22), ("Frequência/semana", 13),
     ("Duração (semanas)", 12), ("Progressão", 35), ("Supervisionado", 12), ("Efeito observado", 50),
     ("Qualidade", 16), ("Verificação", 18), ("Motivos/ressalvas", 60), ("Base do dado", 14),
@@ -43,6 +45,7 @@ COLUNAS_EX = [
 COLUNAS_REF = [("PMID", 11), ("Referência", 45), ("Título", 60), ("Tipo de estudo", 18), ("Qualidade", 16),
                ("Veredito", 22), ("Motivos/ressalvas", 60), ("Base do dado", 14), ("DOI", 30),
                ("Citações", 11)]
+COL_VERIF = [c for c, _ in COLUNAS_EX].index("Verificação")
 COLUNA_JIF = ("Impact factor (JIF)", 13)   # só entra se config/impact_factor.yaml tiver valores
 
 AVISO = ("Material de apoio para fisioterapeuta habilitado. Não substitui avaliação clínica individual "
@@ -127,6 +130,7 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list
             espec = corr_espec.get(i, (ex.get("especificidade") or {}).get("nivel"))
             linhas_ex.append([
                 condicao, nivel, ROTULO_ESPEC.get(espec, "não classificado"), ex["nome"], ex["descricao"], _nd(ex.get("fase")),
+                ROTULO_FASE.get((ex.get("fase_reabilitacao") or {}).get("nivel"), "não informado"),
                 _nd(ex["series"]), _nd(ex["repeticoes"]), _nd(ex["carga"]), _nd(ex["frequencia_semanal"]),
                 _nd(ex["duracao_semanas"]), _nd(ex["progressao"]), sup, "\n".join(efeitos),
                 qualidade, verif, motivos, base, ref, doi, pmid, *extras,
@@ -136,7 +140,7 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list
             incluidos.append(pmid)
             linhas_ref.append([pmid, ref, p["titulo"], ext["tipo_estudo"], qualidade,
                                verif, motivos, base, doi, *extras])
-    linhas_ex.sort(key=lambda r: (ORDEM_NIVEL[r[1]], ORDEM_VERIF[r[15]], r[0], r[3]))
+    linhas_ex.sort(key=lambda r: (ORDEM_NIVEL[r[1]], ORDEM_VERIF[r[COL_VERIF]], r[0], r[3]))
     return linhas_ex, linhas_ref, incluidos
 
 
@@ -153,8 +157,8 @@ def _aba_exercicios(ws, linhas: list[list], com_jif: bool) -> None:
         for c in row:
             c.alignment = Alignment(wrap_text=True, vertical="top")
         row[1].fill = PatternFill("solid", fgColor=COR_NIVEL[row[1].value])
-        cor_v = {"aprovado": "E3F2E1", "com ressalvas": "FFF6D6", "reprovado": "F8D7DA"}[row[15].value]
-        row[15].fill = PatternFill("solid", fgColor=cor_v)
+        cor_v = {"aprovado": "E3F2E1", "com ressalvas": "FFF6D6", "reprovado": "F8D7DA"}[row[COL_VERIF].value]
+        row[COL_VERIF].fill = PatternFill("solid", fgColor=cor_v)
 
 
 def gerar(marcar: bool = False) -> dict:
@@ -199,6 +203,9 @@ def gerar(marcar: bool = False) -> dict:
         "a coluna Motivos/ressalvas diz por quê. Use-os com cautela.",
         "Ficam fora: papers retratados ou com DOI inválido, com trecho citado que não existe no texto, "
         "ou com erro de extração apontado pelo verificador.",
+        "Fase da reabilitação: aguda (< 6 semanas), subaguda (6 a 12 semanas) ou crônica (> 12 semanas), pelo termo "
+        "que o paper usa para a população ou pelo tempo desde a lesão, a cirurgia ou o início dos sintomas; "
+        "'não informado' = o paper não diz.",
         "Base do dado: 'só abstract' quando o texto completo não era de acesso aberto (confiança menor).",
         "'não informado' = o paper não relata o dado; nada foi deduzido.", "",
         "Citações: número de citações do estudo no OpenAlex"

@@ -1,8 +1,8 @@
 {
   "pmid": "42864886",
-  "quando": "2026-12-08T14:44:53+00:00",
-  "total": 21,
-  "exatos": 20,
+  "quando": "2026-12-09T04:50:03+00:00",
+  "total": 24,
+  "exatos": 23,
   "aproximados": 1,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -44,6 +44,11 @@
       "resultado": "exato"
     },
     {
+      "caminho": "exercicios[0].fase_reabilitacao.trecho",
+      "trecho": "age 20 to 45 years, symptoms for at least 3 months, and a pain level of 30 mm or greater on a 100-mm VAS.",
+      "resultado": "exato"
+    },
+    {
       "caminho": "exercicios[1].trechos[0]",
       "trecho": "Participants in the SQU group performed standard squats, standing with feet shoulder-width apart and angled outward at 20° to 30°, executing squats with knee flexion at 45°",
       "resultado": "exato"
@@ -74,6 +79,11 @@
       "resultado": "exato"
     },
     {
+      "caminho": "exercicios[1].fase_reabilitacao.trecho",
+      "trecho": "age 20 to 45 years, symptoms for at least 3 months, and a pain level of 30 mm or greater on a 100-mm VAS.",
+      "resultado": "exato"
+    },
+    {
       "caminho": "exercicios[2].trechos[0]",
       "trecho": "The iliotibial band stretch progressed from 3 sets of 30 seconds per leg to a maximum of 3 sets of 60 seconds per leg, allowing for a 2-minute rest between sets.",
       "resultado": "exato"
@@ -86,6 +96,11 @@
     {
       "caminho": "exercicios[2].especificidade.trecho",
       "trecho": "participants were instructed to cross the painful leg behind the opposite leg and lean toward the opposite side",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].fase_reabilitacao.trecho",
+      "trecho": "age 20 to 45 years, symptoms for at least 3 months, and a pain level of 30 mm or greater on a 100-mm VAS.",
       "resultado": "exato"
     },
     {
