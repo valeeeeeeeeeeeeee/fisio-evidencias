@@ -1,5 +1,6 @@
 {
   "pmid": "35802374",
+  "versao_regras": 1,
   "veredito": "reprovado",
   "motivos": [
     "integridade bloqueada por checar_integridade.py: título no Crossref difere do PubMed (similaridade 0.79 < 0.8), possível DOI errado. Na leitura, o título do Crossref é o mesmo do PubMed sem o subtítulo ('Five-Year Follow-up of the ESCAPE Randomized Clinical Trial'), e revista e editora batem (JAMA Network Open, AMA). Parece falso positivo, mas o resultado do script não pode ser contrariado",

@@ -1,5 +1,6 @@
 {
   "pmid": "34384941",
+  "versao_regras": 1,
   "veredito": "reprovado",
   "motivos": [
     "ECR com escala PEDro < 4: nota 2/10 (ruim), avaliada só pelo abstract; itens não relatados contam como não atendidos",
