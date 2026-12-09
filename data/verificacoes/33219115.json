@@ -1,5 +1,6 @@
 {
   "pmid": "33219115",
+  "versao_regras": 1,
   "veredito": "aprovado_com_ressalvas",
   "motivos": [
     "Correções da 1ª verificação conferidas: duracao_semanas = 24 (programa total, estágios individualizados) nos três exercícios do PTLE e progressao da isometria (estágio 1) preenchida com o critério do paper; especificidade da pliometria corrigida para 'programa'",

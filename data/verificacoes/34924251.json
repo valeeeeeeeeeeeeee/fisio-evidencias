@@ -1,5 +1,6 @@
 {
   "pmid": "34924251",
+  "versao_regras": 1,
   "veredito": "reprovado",
   "motivos": [
     "ECR com PEDro < 4 (2/10, avaliação possível só pelo abstract: sigilo de alocação, comparabilidade basal, cegamento, perdas, ITT e medidas de variabilidade não informados)",

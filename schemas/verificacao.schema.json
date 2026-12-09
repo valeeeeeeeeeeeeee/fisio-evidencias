@@ -7,6 +7,8 @@
                "concorda_classificacao", "observacoes"],
   "properties": {
     "pmid": {"type": "string", "pattern": "^[0-9]+$"},
+    "versao_regras": {"type": "integer", "minimum": 1,
+                      "description": "VERSAO_REGRAS de scripts/validar.py com que a verificação foi feita"},
     "veredito": {"enum": ["aprovado", "aprovado_com_ressalvas", "reprovado"]},
     "motivos": {"type": "array", "items": {"type": "string"}},
     "qualidade": {
@@ -65,6 +67,19 @@
               "campo": {"type": "string"},
               "conclusao": {"enum": ["omissao", "outro_grupo_ou_contexto", "nao_e_dosagem"]},
               "justificativa": {"type": "string"}
+            }
+          }
+        },
+        "divergencias_p_ic_revisadas": {
+          "type": "array",
+          "description": "resposta obrigatória a cada desfecho em que p e IC95% extraídos dão significâncias opostas",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["desfecho", "conclusao", "justificativa"],
+            "properties": {
+              "desfecho": {"type": "integer", "minimum": 0},
+              "conclusao": {"enum": ["vale_p", "vale_ic", "erro_extracao"]},
+              "justificativa": {"type": "string", "description": "o que o texto mostra (ex.: p de outra análise, IC arredondado)"}
             }
           }
         }

@@ -144,7 +144,7 @@ def _classe_pedro(nota: int) -> str:
 def _verificacao(veredito="aprovado", nota=7):
     """Avaliação PEDro completa e coerente: itens 1-11, nota = itens 2-11 com 'sim', classificação calculada."""
     return {
-        "pmid": "99999999", "veredito": veredito, "motivos": [],
+        "pmid": "99999999", "versao_regras": validar.VERSAO_REGRAS, "veredito": veredito, "motivos": [],
         "qualidade": {"instrumento": "PEDro", "nota": nota, "classificacao": _classe_pedro(nota),
                       "itens": _itens_pedro(nota)},
         "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
@@ -332,11 +332,21 @@ def test_estado_adiciona_sem_duplicar_e_valida_status(dados_tmp):
         comum.atualizar_paper("99999999", "status_inventado")
 
 
+def _gravar_ver_planilha(ver):
+    """Grava a verificação com as checagens coerentes, mantendo o paper (status, issn) já cadastrado:
+    o portão de gerar_planilha revalida tudo com validar.py."""
+    p = comum.ler_papers()["99999999"]
+    _gravar_checagens(ver=ver)
+    p["tipos_publicacao"] = ["Randomized Controlled Trial"]
+    comum.PAPERS.write_text(json.dumps(p) + "\n", encoding="utf-8")
+    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+
+
 def test_gerar_planilha(dados_tmp):
     from openpyxl import load_workbook
     comum.adicionar_papers([_paper(status="aprovado_humano")])
     _gravar_extracao(dados_tmp, EXTRACAO)
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
+    _gravar_ver_planilha(_verificacao())
     res = gerar_planilha.gerar(marcar=True)
     assert res["exercicios"] == 1
     wb = load_workbook(res["arquivo"])
@@ -354,7 +364,7 @@ def test_planilha_aplica_correcao_do_verificador(dados_tmp):
     ver = _verificacao()
     ver["concorda_classificacao"] = False
     ver["classificacao_corrigida"] = [{"exercicio": 0, "nivel": "nao_atende", "motivo": "teste"}]
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    _gravar_ver_planilha(ver)
     linhas_ex, *_ = gerar_planilha.montar_linhas(comum.ler_papers(), {})
     assert [l[1] for l in linhas_ex] == ["nao_atende"]
 
@@ -367,7 +377,7 @@ def test_planilha_ordena_por_nivel(dados_tmp):
     for ex, nivel in zip(ext["exercicios"], ["nao_atende", "promissor", "recomendado"]):
         ex["classificacao_satisfacao"]["nivel"] = nivel
     _gravar_extracao(dados_tmp, ext)
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
+    _gravar_ver_planilha(_verificacao())
     linhas_ex, *_ = gerar_planilha.montar_linhas(comum.ler_papers(), {})
     assert [l[1] for l in linhas_ex] == ["recomendado", "promissor", "nao_atende"]
 
@@ -378,7 +388,7 @@ def test_planilha_inclui_reprovado_por_qualidade_com_motivo(dados_tmp):
     _gravar_extracao(dados_tmp, EXTRACAO)
     ver = _verificacao(veredito="reprovado", nota=2)
     ver["motivos"] = ["ECR com PEDro 2/10 (< 4)"]
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    _gravar_ver_planilha(ver)
     res = gerar_planilha.gerar()
     assert res["exercicios"] == 1
     ws = load_workbook(res["arquivo"])["Específicos"]
@@ -428,10 +438,10 @@ def test_planilha_separa_abas_por_especificidade_e_correcao_do_verificador(dados
     comum.adicionar_papers([_paper(status="aprovado_humano")])
     _gravar_extracao(dados_tmp, EXTRACAO)
     ver = _verificacao()
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    _gravar_ver_planilha(ver)
     assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[1][0] == "específico"
     ver["especificidade_corrigida"] = [{"exercicio": 0, "nivel": "generico", "motivo": "teste"}]
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    _gravar_ver_planilha(ver)
     assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[1][0] == "modalidade"
 
 
@@ -493,12 +503,82 @@ def test_milhar_com_espaco_e_um_numero_so():
     assert not any("n_total" in e for e in checar_numeros.numeros_sem_suporte(ext))
 
 
+MCID = comum.carregar_criterios()["mcid"]
+
+
 def test_mcid_e_calculado_pelo_numero():
     ext = copy.deepcopy(EXTRACAO)
-    ext["desfechos"][0]["diferenca_entre_grupos"] = 1.5
-    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, {"NPRS": 2}))
+    assert checar_numeros.erros_mcid(ext, MCID) == []
+    ext["desfechos"][0]["diferenca_entre_grupos"] = -1.5
+    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, MCID))
     ext["desfechos"][0]["diferenca_entre_grupos"] = None
-    assert any("exige" in e for e in checar_numeros.erros_mcid(ext, {"NPRS": 2}))
+    assert any("exige" in e for e in checar_numeros.erros_mcid(ext, MCID))
+
+
+def test_mcid_diferenca_contra_o_exercicio_nao_atinge():
+    """Dor (menor é melhor): +2,4 = o 1º grupo ficou com mais dor; |2,4| >= 2 não basta."""
+    ext = copy.deepcopy(EXTRACAO)
+    de = ext["desfechos"][0]
+    de["diferenca_entre_grupos"] = 2.4
+    assert checar_numeros.a_favor_do_exercicio(de, MCID) is False
+    assert any("contra" in e and "deve ser false" in e for e in checar_numeros.erros_mcid(ext, MCID))
+
+
+def test_mcid_polaridade_maior_e_melhor():
+    ext = copy.deepcopy(EXTRACAO)
+    de = ext["desfechos"][0]
+    de.update(instrumento="KOOS dor (0-100)", mcid_chave="KOOS (cada subescala, 0-100)", mcid_referencia=8,
+              diferenca_entre_grupos=9.0)
+    assert checar_numeros.a_favor_do_exercicio(de, MCID) is True
+    assert checar_numeros.erros_mcid(ext, MCID) == []
+    de["diferenca_entre_grupos"] = -9.0
+    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, MCID))
+
+
+def test_mcid_chave_tem_de_corresponder_ao_instrumento():
+    ext = copy.deepcopy(EXTRACAO)
+    ext["desfechos"][0]["mcid_chave"] = "KOOS (cada subescala, 0-100)"
+    assert any("não corresponde" in e for e in checar_numeros.erros_mcid(ext, MCID))
+    ext["desfechos"][0]["mcid_chave"] = "inexistente"
+    assert any("não existe" in e for e in checar_numeros.erros_mcid(ext, MCID))
+
+
+def test_mcid_valor_tem_de_corresponder_a_chave():
+    ext = copy.deepcopy(EXTRACAO)
+    de = ext["desfechos"][0]
+    de["mcid_referencia"] = 1.5                       # atribuído ao config, mas NPRS vale 2
+    assert any("vale 2" in e for e in checar_numeros.erros_mcid(ext, MCID))
+    de["mcid_fonte"] = None
+    assert any("não tem mcid_fonte" in e for e in checar_numeros.erros_mcid(ext, MCID))
+    de["mcid_fonte"] = "MCID de 1,5 declarado pelo paper"
+    assert not any("mcid_referencia" in e for e in checar_numeros.erros_mcid(ext, MCID))
+
+
+def test_mcid_conversao_de_escala_do_config_e_aceita():
+    ext = copy.deepcopy(EXTRACAO)
+    de = ext["desfechos"][0]
+    de.update(instrumento="VAS dor (0-10 cm)", mcid_chave="EVA/VAS dor (0-100 mm)", mcid_referencia=2,
+              mcid_fonte="config/criterios.yaml: 20 mm convertido para 2 cm")
+    assert checar_numeros.erros_mcid(ext, MCID) == []
+
+
+def test_mcid_smd_positivo_e_a_favor():
+    ext = copy.deepcopy(EXTRACAO)
+    de = ext["desfechos"][0]
+    de.update(instrumento="Dor (SMD)", mcid_chave="SMD (meta-analise, sem unidade)", mcid_referencia=0.5,
+              diferenca_entre_grupos=0.6)
+    assert checar_numeros.erros_mcid(ext, MCID) == []
+    de["diferenca_entre_grupos"] = -0.6
+    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, MCID))
+
+
+def test_mcid_chave_obrigatoria_fora_do_legado():
+    ext = copy.deepcopy(EXTRACAO)
+    del ext["desfechos"][0]["mcid_chave"]
+    assert any("falta mcid_chave" in e for e in checar_numeros.erros_mcid(ext, MCID))
+    assert checar_numeros.erros_mcid(ext, MCID, legado=True) == []
+    ext["desfechos"][0]["mcid_chave"] = None
+    assert any("exigem mcid_chave" in e for e in checar_numeros.erros_mcid(ext, MCID, legado=True))
 
 
 def test_omissao_de_dosagem_e_sinalizada():
@@ -546,6 +626,65 @@ def test_significancia_e_calculada_pelo_p_e_ic():
     assert any("sem p_valor" in e for e in checar_numeros.erros_significancia(ext))
 
 
+def test_razao_usa_valor_nulo_1():
+    ext = copy.deepcopy(EXTRACAO)
+    de = ext["desfechos"][0]
+    de.update(medida="razao", diferenca_entre_grupos=2.1, ic95_inferior=1.2, ic95_superior=3.6, p_valor=0.01,
+              p_operador="=", mcid_chave=None, mcid_referencia=None, atinge_mcid=None)
+    assert checar_numeros.significancia(de) is True
+    assert checar_numeros.erros_significancia(ext) == []
+    de.update(ic95_inferior=0.8, p_valor=0.3, significativo_entre_grupos=False)   # IC contém 1 (mas não 0)
+    assert checar_numeros.significancia(de) is False
+    assert checar_numeros.erros_significancia(ext) == []
+    de.update(mcid_referencia=2)
+    assert any("não tem MCID" in e for e in checar_numeros.erros_significancia(ext))
+    de.update(mcid_referencia=None, ic95_inferior=-0.2)
+    assert any("razão é sempre positiva" in e for e in checar_numeros.erros_significancia(ext))
+
+
+def test_medida_obrigatoria_fora_do_legado():
+    ext = copy.deepcopy(EXTRACAO)
+    del ext["desfechos"][0]["medida"]
+    assert any("falta medida" in e for e in checar_numeros.erros_significancia(ext))
+    assert checar_numeros.erros_significancia(ext, legado=True) == []
+
+
+def _divergente(ext):
+    """p < 0,001 mas IC95% contém o 0: p e IC divergem."""
+    ext["desfechos"][0].update(ic95_inferior=-3.7, ic95_superior=0.4)
+    return ext
+
+
+def test_divergencia_p_ic_nao_e_decidida_na_extracao():
+    ext = _divergente(copy.deepcopy(EXTRACAO))
+    de = ext["desfechos"][0]
+    assert checar_numeros.divergencia_p_ic(de) and checar_numeros.significancia(de) is None
+    assert checar_numeros.erros_significancia(ext) == []
+    assert [d["desfecho"] for d in checar_numeros.divergencias_p_ic(ext)] == [0]
+
+
+def test_divergencia_p_ic_exige_revisao_do_verificador(dados_tmp):
+    ext = _divergente(copy.deepcopy(EXTRACAO))
+    _gravar_extracao(dados_tmp, ext)
+    ver = _verificacao()
+    assert any("divergem" in e for e in _validar_ver(ver))
+    ver["fidelidade"]["divergencias_p_ic_revisadas"] = [
+        {"desfecho": 0, "conclusao": "vale_p", "justificativa": "teste"}]
+    assert not any("p × IC" in e or "divergem" in e for e in _validar_ver(ver))
+    ver["fidelidade"]["divergencias_p_ic_revisadas"][0]["conclusao"] = "vale_ic"   # extração diz true; IC dá false
+    assert any("é erro_extracao" in e for e in _validar_ver(ver))
+    ver["fidelidade"]["divergencias_p_ic_revisadas"][0]["conclusao"] = "erro_extracao"
+    assert any("erros_de_extracao" in e and "p × IC" in e for e in _validar_ver(ver))
+
+
+def test_divergencia_p_ic_revisada_sem_divergencia_e_recusada(dados_tmp):
+    _gravar_extracao(dados_tmp, EXTRACAO)
+    ver = _verificacao()
+    ver["fidelidade"]["divergencias_p_ic_revisadas"] = [
+        {"desfecho": 0, "conclusao": "vale_p", "justificativa": "teste"}]
+    assert any("não tem divergência" in e for e in _validar_ver(ver))
+
+
 def test_verificacao_exige_ressalvas_e_reprova_erro_de_extracao(dados_tmp):
     _gravar_extracao(dados_tmp, EXTRACAO)
     erros = _validar_ver(_verificacao(nota=5))
@@ -560,7 +699,7 @@ def test_correcao_do_verificador_segue_regras_de_nivel(dados_tmp):
     ext = copy.deepcopy(EXTRACAO)
     ext["exercicios"][0]["classificacao_satisfacao"]["nivel"] = "nao_atende"
     ext["desfechos"][0]["atinge_mcid"] = False
-    ext["desfechos"][0]["diferenca_entre_grupos"] = 1.0
+    ext["desfechos"][0]["diferenca_entre_grupos"] = -1.0
     _gravar_extracao(dados_tmp, ext)
     ver = _verificacao()
     ver["concorda_classificacao"] = False
@@ -659,10 +798,12 @@ def test_melhora_intragrupo_calculada_de_basal_e_final():
     ext = copy.deepcopy(EXTRACAO)
     de = ext["desfechos"][0]
     de.update(basal_grupo=6.5, final_grupo=3.0, melhora_intragrupo=None, melhora_intragrupo_atinge_mcid=True)
-    assert checar_numeros.melhora_intragrupo(de) == 3.5
-    assert checar_numeros.erros_mcid(ext, {"NPRS": 2}) == []
+    assert checar_numeros.melhora_intragrupo(de) == -3.5
+    assert checar_numeros.erros_mcid(ext, MCID) == []
     de.update(final_grupo=5.5)
-    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, {"NPRS": 2}))
+    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, MCID))
+    de.update(basal_grupo=3.0, final_grupo=6.5)        # dor piorou 3,5: não é melhora
+    assert any("deve ser false" in e for e in checar_numeros.erros_mcid(ext, MCID))
 
 
 # ------------------------------------------------------------ qualidade (PEDro / AMSTAR 2)
@@ -874,7 +1015,7 @@ def test_planilha_traz_citacoes_e_so_mostra_jif_cadastrado(dados_tmp):
     from openpyxl import load_workbook
     comum.adicionar_papers([{**_paper(status="aprovado_humano"), "issn": "1234-5678"}])
     _gravar_extracao(dados_tmp, EXTRACAO)
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
+    _gravar_ver_planilha(_verificacao())
     wb = load_workbook(gerar_planilha.gerar()["arquivo"])
     cab =[c.value for c in wb["Específicos"][1]]
     assert cab[-1] == "Citações" and "Impact factor (JIF)" not in cab   # sem JIF conferido, sem coluna
@@ -929,7 +1070,7 @@ def test_planilha_mostra_fase_da_reabilitacao(dados_tmp):
     ext["exercicios"][0]["fase_reabilitacao"] = _fase("cronica", "termo", "chronic")
     comum.adicionar_papers([_paper(status="aprovado_humano")])
     _gravar_extracao(dados_tmp, ext)
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
+    _gravar_ver_planilha(_verificacao())
     assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[0][0][5] == "crônica"
 
 
@@ -976,3 +1117,54 @@ def test_validar_recusa_extracao_incluida_so_pelo_abstract(dados_tmp):
     ext = copy.deepcopy(EXTRACAO)
     ext["fonte_texto"] = "abstract"
     assert any("texto_completo.obrigatorio" in e for e in validar.regras_extracao(ext, None))
+
+
+# --- portão de revalidação (versao_regras) ---
+
+def test_planilha_barra_verificacao_de_regras_antigas(dados_tmp):
+    comum.adicionar_papers([_paper(status="na_planilha")])
+    _gravar_extracao(dados_tmp, EXTRACAO)
+    ver = _verificacao()
+    del ver["versao_regras"]                          # verificação legada
+    _gravar_ver_planilha(ver)
+    assert any("versao_regras" in e for e in gerar_planilha.portao("99999999"))
+    assert gerar_planilha.gerar()["exercicios"] == 0
+    ver["versao_regras"] = validar.VERSAO_REGRAS
+    _gravar_ver_planilha(ver)
+    assert gerar_planilha.portao("99999999") == []
+    assert gerar_planilha.gerar()["exercicios"] == 1
+
+
+def test_planilha_recalcula_nota_e_classificacao():
+    q = {"instrumento": "PEDro", "nota": 9, "classificacao": "excelente", "itens": _itens_pedro(5)}
+    assert gerar_planilha.qualidade_recalculada(q) == "PEDro 5/10"
+    q = {"instrumento": "AMSTAR2", "nota": None, "classificacao": "alta",
+         "itens": _itens({2: "nao", 7: "nao"}, 16)}
+    assert gerar_planilha.qualidade_recalculada(q) == "AMSTAR2: criticamente_baixa"
+
+
+def test_reverificar_devolve_a_extraido_so_pelo_comando(dados_tmp):
+    comum.adicionar_papers([{**_paper(status="na_planilha"), "fonte_texto": "texto_completo"}])
+    with pytest.raises(ValueError):
+        comum.atualizar_paper("99999999", "extraido")
+    comum.atualizar_paper("99999999", "extraido", "regras novas", comando="reverificar")
+    assert comum.ler_papers()["99999999"]["status"] == "extraido"
+
+
+def test_revalidar_escolhe_destino_de_cada_paper(dados_tmp):
+    import estado
+    comum.adicionar_papers([{**_paper(status="na_planilha"), "fonte_texto": "texto_completo"}])
+    _gravar_extracao(dados_tmp, EXTRACAO)
+    ver = _verificacao()
+    del ver["versao_regras"]
+    _gravar_ver_planilha(ver)
+    assert [(i["pmid"], i["acao"]) for i in estado.plano_revalidacao()] == [("99999999", "reverificar")]
+    p = comum.ler_papers()["99999999"]
+    p["fonte_texto"] = "abstract"
+    comum.PAPERS.write_text(json.dumps(p) + "\n", encoding="utf-8")
+    assert estado.plano_revalidacao()[0]["acao"] == "sem-texto"
+    ver["versao_regras"] = validar.VERSAO_REGRAS
+    p["fonte_texto"] = "texto_completo"
+    comum.PAPERS.write_text(json.dumps(p) + "\n", encoding="utf-8")
+    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    assert estado.plano_revalidacao() == []

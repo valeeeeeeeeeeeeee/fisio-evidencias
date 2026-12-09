@@ -34,6 +34,10 @@ FALHA = {"nao", "nao_informado"}  # item não relatado conta como não atendido 
 TIPOS_REVISAO = {"Systematic Review", "Meta-Analysis", "Network Meta-Analysis"}
 TIPOS_META = {"Meta-Analysis", "Network Meta-Analysis"}
 MOTIVO_TRECHO_QUALIDADE = "avaliação de qualidade com trecho inexistente: refazer"
+# Versão das regras da verificação (este arquivo, a skill e as seções verificacao/satisfacao/mcid do critério).
+# Some 1 sempre que uma regra mudar: toda verificação gravada com versão anterior deixa de valer e volta à fila
+# (python3 scripts/estado.py revalidar).
+VERSAO_REGRAS = 1
 
 
 def erros_schema(dados: dict, schema_nome: str) -> list[str]:
@@ -127,12 +131,11 @@ def regras_extracao(d: dict, paper: dict | None) -> list[str]:
     for i, de in enumerate(d["desfechos"]):
         if de.get("grupo") is not None and nomes_grupos and de["grupo"] not in nomes_grupos:
             erros.append(f"desfechos[{i}] ({de['instrumento']}): grupo '{de['grupo']}' não existe em 'grupos'")
-        if de["atinge_mcid"] is not None and de["mcid_referencia"] is None:
-            erros.append(f"desfechos[{i}] ({de['instrumento']}): atinge_mcid preenchido sem mcid_referencia")
     # Contra alucinação (scripts/checar_numeros.py): o trecho tem de sustentar cada número, e o MCID é calculado.
     erros += checar_numeros.numeros_sem_suporte(d)
-    erros += checar_numeros.erros_mcid(d, carregar_criterios().get("mcid", {}))
-    erros += checar_numeros.erros_significancia(d)
+    erros += checar_numeros.erros_mcid(d, carregar_criterios().get("mcid", {}),
+                                       legado=d["pmid"] in checar_numeros.pmids_legado_mcid())
+    erros += checar_numeros.erros_significancia(d, legado=d["pmid"] in checar_numeros.pmids_legado_mcid())
     return erros
 
 
@@ -283,6 +286,9 @@ def regras_verificacao(d: dict) -> list[str]:
     arq_e = EXTRACOES / f"{pmid}.json"
     ext = json.loads(arq_e.read_text(encoding="utf-8")) if arq_e.exists() else None
     erros = []
+    if d.get("versao_regras") != VERSAO_REGRAS:
+        erros.append(f"versao_regras = {d.get('versao_regras')!r}, mas as regras atuais são a versão {VERSAO_REGRAS}: "
+                     f"refaça a verificação com as regras atuais e grave versao_regras = {VERSAO_REGRAS}")
     if paper is None:
         erros.append(f"PMID {pmid} não está em data/papers.jsonl: não dá para conferir o instrumento")
     tipos = (paper or {}).get("tipos_publicacao")
@@ -397,8 +403,41 @@ def regras_verificacao(d: dict) -> list[str]:
             erros.append("omissão confirmada em omissoes_revisadas, mas fidelidade.erros_de_extracao está vazio")
     else:
         erros.append("checar_numeros.py não foi executado para este PMID")
+    if ext:
+        erros += erros_divergencias_p_ic(ext, fid)
     if not d["concorda_classificacao"] and not d.get("classificacao_corrigida"):
         erros.append("concorda_classificacao = false sem classificacao_corrigida")
+    return erros
+
+
+def erros_divergencias_p_ic(ext: dict, fid: dict) -> list[str]:
+    """Revisão obrigatória: cada desfecho com p e IC95% divergentes precisa de resposta do verificador.
+    Calculado da extração (não do arquivo de checagem), para não passar com checagem antiga."""
+    erros = []
+    revisadas = {r["desfecho"]: r for r in fid.get("divergencias_p_ic_revisadas") or []}
+    for div in checar_numeros.divergencias_p_ic(ext):
+        i = div["desfecho"]
+        de = ext["desfechos"][i]
+        rot = f"desfechos[{i}] ({de['instrumento']})"
+        r = revisadas.get(i)
+        if r is None:
+            erros.append(f"{rot}: p ({'significativo' if div['significativo_pelo_p'] else 'não significativo'}) e "
+                         f"IC95% ({'significativo' if div['significativo_pelo_ic'] else 'não significativo'}) divergem; "
+                         "responda em fidelidade.divergencias_p_ic_revisadas (vale_p, vale_ic ou erro_extracao)")
+            continue
+        if r["conclusao"] == "erro_extracao":
+            if not fid["erros_de_extracao"]:
+                erros.append(f"{rot}: divergência p × IC concluída como erro_extracao, mas fidelidade.erros_de_extracao "
+                             "está vazio")
+            continue
+        certo = div["significativo_pelo_p"] if r["conclusao"] == "vale_p" else div["significativo_pelo_ic"]
+        if de["significativo_entre_grupos"] is not certo:
+            erros.append(f"{rot}: divergência p × IC resolvida como {r['conclusao']} (significativo = "
+                         f"{str(certo).lower()}), mas a extração tem significativo_entre_grupos = "
+                         f"{str(de['significativo_entre_grupos']).lower()}: é erro_extracao")
+    for i in revisadas:
+        if i >= len(ext["desfechos"]) or not checar_numeros.divergencia_p_ic(ext["desfechos"][i]):
+            erros.append(f"divergencias_p_ic_revisadas: desfechos[{i}] não tem divergência p × IC")
     return erros
 
 

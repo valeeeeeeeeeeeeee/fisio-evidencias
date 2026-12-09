@@ -2,6 +2,9 @@
 """Gera data/planilha_treinamento.xlsx a partir dos papers aprovados por você.
 
 Determinístico: só copia o que está nas extrações e verificações; nada é escrito pela IA aqui.
+Portão de revalidação: antes de incluir, a extração e a verificação passam de novo por validar.py com as regras
+atuais (regras_verificacao, versao_regras incluída); a nota e a classificação de qualidade saem recalculadas dos itens.
+Quem não passa fica fora e é listado em `python3 scripts/estado.py revalidar`.
 Entram: papers com status 'aprovado_humano' ou 'na_planilha' e todos os exercícios, em ordem de nível
 final: 'recomendado', 'promissor', 'nao_atende' (a correção do verificador prevalece). Papers reprovados por qualidade
 (PEDro < 4, AMSTAR 2 criticamente baixa) entram marcados 'reprovado', com o motivo. Ficam de fora só
@@ -23,6 +26,7 @@ from openpyxl.utils import get_column_letter
 
 from comum import DADOS, EXTRACOES, VERIFICACOES, atualizar_paper, carregar_criterios, ler_papers
 import metricas
+import validar
 
 SAIDA = DADOS / "planilha_treinamento.xlsx"
 ORDEM_NIVEL = {"recomendado": 0, "promissor": 1, "nao_atende": 2}
@@ -44,11 +48,11 @@ COLUNAS_EX = [
     ("Fase da reabilitação", 14),
     ("Séries", 10), ("Repetições", 14), ("Carga/intensidade", 22), ("Frequência/semana", 13),
     ("Duração (semanas)", 12), ("Progressão", 35), ("Supervisionado", 12), ("Efeito observado", 50),
-    ("Qualidade", 16), ("Motivos/ressalvas", 60), ("Base do dado", 14),
+    ("Qualidade", 16), ("Motivos/ressalvas", 60),
     ("Referência", 40), ("DOI", 28), ("PMID", 11), ("Citações", 11),
 ]
 COLUNAS_REF = [("PMID", 11), ("Referência", 45), ("Título", 60), ("Tipo de estudo", 18), ("Qualidade", 16),
-               ("Veredito", 22), ("Motivos/ressalvas", 60), ("Base do dado", 14), ("DOI", 30),
+               ("Veredito", 22), ("Motivos/ressalvas", 60), ("DOI", 30),
                ("Citações", 11)]
 COL_QUAL = [c for c, _ in COLUNAS_EX].index("Qualidade")
 COLUNA_JIF = ("Impact factor (JIF)", 13)   # só entra se config/impact_factor.yaml tiver valores
@@ -87,6 +91,20 @@ def _cabecalho(ws, colunas):
     ws.freeze_panes = "A2"
 
 
+def portao(pmid: str) -> list[str]:
+    """Revalida extração e verificação com as regras atuais. Lista vazia = pode ir à planilha."""
+    return ([f"extração: {e}" for e in validar.validar("extracao", pmid)]
+            + [f"verificação: {e}" for e in validar.validar("verificacao", pmid)])
+
+
+def qualidade_recalculada(q: dict) -> str:
+    """Texto da célula Qualidade com nota e classificação recalculadas dos itens (não as gravadas pelo agente)."""
+    cls = validar.classificar_qualidade(q) or q["classificacao"]
+    if q["instrumento"] == "PEDro":
+        return f"PEDro {validar.nota_pedro(q):g}/10"
+    return f"{q['instrumento']}: {cls}"
+
+
 def motivo_exclusao(ver: dict) -> str | None:
     """Motivo para deixar o paper fora da planilha mesmo aprovado por você, ou None.
 
@@ -117,6 +135,11 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[str]
         if not (arq_e.exists() and arq_v.exists()):
             print(f"aviso: {pmid} sem extração ou verificação, ignorado", file=sys.stderr)
             continue
+        erros = portao(pmid)
+        if erros:
+            print(f"aviso: {pmid} fora da planilha (não passa nas regras atuais, {len(erros)} erro(s): {erros[0]}); "
+                  "rode python3 scripts/estado.py revalidar", file=sys.stderr)
+            continue
         ext = json.loads(arq_e.read_text(encoding="utf-8"))
         ver = json.loads(arq_v.read_text(encoding="utf-8"))
         excluir = motivo_exclusao(ver)
@@ -126,13 +149,11 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[str]
         correcoes = {c["exercicio"]: c["nivel"] for c in ver.get("classificacao_corrigida") or []}
         corr_espec = {c["exercicio"]: c["nivel"] for c in ver.get("especificidade_corrigida") or []}
         q = ver["qualidade"]
-        qualidade = (f"PEDro {q['nota']:g}/10" if q["instrumento"] == "PEDro" and q["nota"] is not None
-                     else f"{q['instrumento']}: {q['classificacao']}")
+        qualidade = qualidade_recalculada(q)
         ref = f"{p.get('autores') or ''} ({p.get('ano')}). {p.get('revista') or ''}".strip()
         doi = f"https://doi.org/{p['doi']}" if p.get("doi") else ""
         verif = ROTULO_VERIF[ver["veredito"]]
         motivos = "; ".join(ver["motivos"] + ver["integridade"]["ressalvas"]) or "nenhuma"
-        base = "texto completo" if ext["fonte_texto"] == "texto_completo" else "só abstract"
         condicao = nomes_cond.get(ext["condicao"], ext["condicao"])
         cit = (citacoes.get(pmid) or {}).get("citacoes")
         extras = [cit if isinstance(cit, int) else None]
@@ -155,13 +176,13 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[str]
                 ROTULO_FASE.get((ex.get("fase_reabilitacao") or {}).get("nivel"), "não informado"),
                 _nd(ex["series"]), _nd(ex["repeticoes"]), _nd(ex["carga"]), _nd(ex["frequencia_semanal"]),
                 _nd(ex["duracao_semanas"]), _nd(ex["progressao"]), sup, "\n".join(efeitos),
-                qualidade, motivos, base, ref, doi, pmid, *extras,
+                qualidade, motivos, ref, doi, pmid, *extras,
             ]))
             n_ex += 1
         if n_ex:
             incluidos.append(pmid)
             linhas_ref.append([pmid, ref, p["titulo"], ext["tipo_estudo"], qualidade,
-                               verif, motivos, base, doi, *extras])
+                               verif, motivos, doi, *extras])
     pares.sort(key=lambda p: (ORDEM_NIVEL[p[1][1]], FAIXA_QUALIDADE[faixa_qualidade(p[1][COL_QUAL])][0], p[1][0], p[1][2]))
     return [r for _, r in pares], [a for a, _ in pares], linhas_ref, incluidos
 
@@ -260,8 +281,9 @@ def main() -> int:
     ap.add_argument("--elegivel", metavar="PMID")
     args = ap.parse_args()
     if args.elegivel:
-        ver = json.loads((VERIFICACOES / f"{args.elegivel}.json").read_text(encoding="utf-8"))
-        motivo = motivo_exclusao(ver)
+        erros = portao(args.elegivel)
+        motivo = ("não passa nas regras atuais: " + "; ".join(erros)) if erros else motivo_exclusao(
+            json.loads((VERIFICACOES / f"{args.elegivel}.json").read_text(encoding="utf-8")))
         print(json.dumps({"pmid": args.elegivel, "elegivel": motivo is None, "motivo": motivo}, ensure_ascii=False))
         return 0
     print(json.dumps(gerar(args.marcar), ensure_ascii=False, indent=2))
