@@ -60,3 +60,7 @@ versoes:            # cada envio da planilha: {data, id, link, exercicios[, na_l
     id: 12jbD3h8zn5CBiQNPf_H4wCW8Kuydlwd5Lp4CTd9oNEI
     link: https://docs.google.com/spreadsheets/d/12jbD3h8zn5CBiQNPf_H4wCW8Kuydlwd5Lp4CTd9oNEI/edit
     exercicios: 166
+  - data: 2026-12-09
+    id: 1WbUmsX9f9RQp4wtKQ_e0TGF1e4WQr9YCCxxK431KfiM
+    link: https://docs.google.com/spreadsheets/d/1WbUmsX9f9RQp4wtKQ_e0TGF1e4WQr9YCCxxK431KfiM/edit
+    exercicios: 166
