@@ -1,0 +1,46 @@
+{
+  "pmid": "37553459",
+  "quando": "2026-12-08T18:13:55+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "31 in patellar tendinopathy (n = 1109 patients, mean age 28 years)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Isometric exercise types involving muscle contractions which result in no movement of a limb.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Isotonic—eccentric exercise types involving muscle contractions which result in movement of a limb and lengthening of the muscle unit.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "in another RCT slow resistance exercise of moderate load (55% of one repetition maximum) was no less effective than that of heavy load (90% of one repetition maximum)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "We found low strength evidence for no differences in pain VAS immediately post-intervention with isometric versus isotonic exercise in patients with patellar tendinopathy [MD 1.03, 95% CI (− 2.57, 0.5), I2 = 70%, P = 0.19, 3 studies]",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "For pain VAS, slow resistance exercise of moderate load had the highest probability (22%) of being the most effective treatment, closely followed by eccentric exercise plus topical GTN",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "This work was funded by Medical Research Council Grant MR/R020515/1 (NLM).",
+      "resultado": "exato"
+    }
+  ]
+}

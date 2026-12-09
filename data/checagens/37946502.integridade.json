@@ -1,0 +1,22 @@
+{
+  "pmid": "37946502",
+  "doi": "10.1177/19417381231208636",
+  "quando": "2026-12-08T18:59:20+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Acute and Chronic Effects of Blood Flow Restriction Training in Physically Active Patients With Anterior Cruciate Ligament Reconstruction: A Systematic Review",
+      "similaridade_titulo": 1.0,
+      "revista": "Sports Health: A Multidisciplinary Approach",
+      "editora": "SAGE Publications"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

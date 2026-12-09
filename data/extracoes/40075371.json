@@ -1,0 +1,19 @@
+{
+  "pmid": "40075371",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 2: restrição de fluxo sanguíneo (BFR) é o fator testado; o exercício é o mesmo nos dois braços (controle = reabilitação convencional sem BFR)"},
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "Pacientes após reconstrução do LCA (11 estudos)",
+    "n_total": 276,
+    "n_estudos": 11,
+    "trecho": "A total of 276 patients were included across the 11 studies, with 139 patients receiving BFRT treatment and 137 patients undergoing conventional rehabilitation."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Sem financiamento; sem conflitos declarados", "trecho": "The authors declare no competing interests."},
+  "observacoes": "Excluído na revisão: o fator testado é a restrição de fluxo sanguíneo adicionada ao exercício; experimental recebe BFRT e controle reabilitação convencional sem BFR."
+}

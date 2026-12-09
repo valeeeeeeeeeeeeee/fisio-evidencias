@@ -1,0 +1,31 @@
+{
+  "pmid": "35310174",
+  "quando": "2026-12-08T23:54:12+00:00",
+  "total": 4,
+  "exatos": 4,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Of the seven studies included, the data of 614 patients were studied.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Type of exercise | Functional exercise | Resistance exercise | Resistance exercise | Preoperative home exercise | Resistance exercise | Stretching warm-up training | Resistance exercise",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "0.00 was the standardized mean difference and (−0.18–0.19) was the 95% CI in knee surgery. No significant changes were observed",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare that they have no conflicts of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

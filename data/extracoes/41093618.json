@@ -1,0 +1,313 @@
+{
+  "pmid": "41093618",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Meta-análise em rede de ECRs de modalidades de exercício vs controle em OA de joelho, com dor e função."
+  },
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Adultos com osteoartrite sintomática de joelho (15 684 participantes em 217 ECRs; sem cirurgia prévia de joelho)",
+    "n_total": null,
+    "n_estudos": 217,
+    "idade_media": null,
+    "trecho": "217 randomised controlled trials involving 15 684 participants were included."
+  },
+  "grupos": [
+    {
+      "nome": "Controle",
+      "tipo": "controle",
+      "n": null
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Exercício aeróbico (aerobic exercise)",
+      "descricao": "Modalidade agregada na meta-análise em rede; o paper cita caminhada, ciclismo ou natação como exemplos.",
+      "grupo": null,
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "No médio prazo (12 sem), aeróbico vs controle: dor SMD -1,19, IC95% sem o nulo e |SMD| >= 0,5 (limiar do paper). Dosagem não informada (agrupada por modalidade).",
+        "desfechos_base": [
+          0
+        ]
+      }
+    },
+    {
+      "nome": "Exercício misto (mixed exercise)",
+      "descricao": "Combinação de componentes; 83% combinam dois componentes, mais comumente fortalecimento+neuromotor, fortalecimento+flexibilidade, fortalecimento+aeróbico.",
+      "grupo": null,
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "No médio prazo (12 sem), misto vs controle: dor SMD -0,75, IC95% sem o nulo e |SMD| >= 0,5 (limiar do paper). Dosagem não informada (agrupada por modalidade).",
+        "desfechos_base": [
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Exercício neuromotor (neuromotor exercise)",
+      "descricao": "Modalidade agregada na meta-análise em rede.",
+      "grupo": null,
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "No médio prazo (12 sem), neuromotor vs controle: dor SMD -0,50 (limítrofe: IC até -0,11), IC95% sem o nulo e |SMD| >= 0,5 (limiar do paper). Dosagem não informada (agrupada por modalidade).",
+        "desfechos_base": [
+          2
+        ]
+      }
+    },
+    {
+      "nome": "Exercício mente-corpo (mind-body exercise)",
+      "descricao": "Modalidade agregada (o paper cita tai chi, yoga e pilates em outras revisões).",
+      "grupo": null,
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "No médio prazo (12 sem), mente-corpo vs controle: dor SMD -0,74; certeza baixa, IC95% sem o nulo e |SMD| >= 0,5 (limiar do paper). Dosagem não informada (agrupada por modalidade).",
+        "desfechos_base": [
+          3
+        ]
+      }
+    },
+    {
+      "nome": "Exercício de flexibilidade (flexibility exercise)",
+      "descricao": "Modalidade agregada na meta-análise em rede.",
+      "grupo": null,
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "No médio prazo (12 sem), flexibilidade vs controle: dor SMD -0,62; certeza baixa, IC95% sem o nulo e |SMD| >= 0,5 (limiar do paper). Dosagem não informada (agrupada por modalidade).",
+        "desfechos_base": [
+          4
+        ]
+      }
+    },
+    {
+      "nome": "Fortalecimento (strengthening exercise)",
+      "descricao": "Modalidade agregada na meta-análise em rede.",
+      "grupo": null,
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "No médio prazo (12 sem), função SMD 0,86 (IC95% 0,53 a 1,18) vs controle, >= 0,5. Dosagem não informada.",
+        "desfechos_base": [
+          5
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor (SMD)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "12 semanas (médio prazo)",
+      "comparacao": "aeróbico vs controle",
+      "resultado": "SMD -1,19 (IC95% -1,59 a -0,79); certeza moderada",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -1.19,
+      "ic95_inferior": -1.59,
+      "ic95_superior": -0.79,
+      "p_valor": null,
+      "p_operador": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "SMD 0,5 como limiar de diferença mínima importante, declarado pelo paper",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Aerobic exercise probably results in a large reduction in pain at mid-term follow up (−1.19, −1.59 to −0.79, moderate certainty)."
+    },
+    {
+      "instrumento": "Dor (SMD)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "12 semanas (médio prazo)",
+      "comparacao": "exercício misto vs controle",
+      "resultado": "SMD -0,75 (IC95% -0,95 a -0,54); certeza moderada",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.75,
+      "ic95_inferior": -0.95,
+      "ic95_superior": -0.54,
+      "p_valor": null,
+      "p_operador": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "SMD 0,5 como limiar de diferença mínima importante, declarado pelo paper",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Mixed exercise and neuromotor exercise probably reduce pain at mid-term follow-up (mixed exercise −0.75, −0.95 to −0.54; moderate certainty; neuromotor exercise −0.50, −0.88 to −0.11; moderate certainty)."
+    },
+    {
+      "instrumento": "Dor (SMD)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "12 semanas (médio prazo)",
+      "comparacao": "neuromotor vs controle",
+      "resultado": "SMD -0,50 (IC95% -0,88 a -0,11); certeza moderada",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.5,
+      "ic95_inferior": -0.88,
+      "ic95_superior": -0.11,
+      "p_valor": null,
+      "p_operador": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "SMD 0,5 como limiar de diferença mínima importante, declarado pelo paper",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Mixed exercise and neuromotor exercise probably reduce pain at mid-term follow-up (mixed exercise −0.75, −0.95 to −0.54; moderate certainty; neuromotor exercise −0.50, −0.88 to −0.11; moderate certainty)."
+    },
+    {
+      "instrumento": "Dor (SMD)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "12 semanas (médio prazo)",
+      "comparacao": "mente-corpo vs controle",
+      "resultado": "SMD -0,74 (IC95% -1,04 a -0,44); certeza baixa",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.74,
+      "ic95_inferior": -1.04,
+      "ic95_superior": -0.44,
+      "p_valor": null,
+      "p_operador": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "SMD 0,5 como limiar de diferença mínima importante, declarado pelo paper",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Mind-body exercise and flexibility exercise may reduce pain at mid-term follow-up (mind-body exercise −0.74, −1.04 to −0.44; low certainty; flexibility exercise −0.62, −1.05 to −0.20; low certainty)."
+    },
+    {
+      "instrumento": "Dor (SMD)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "12 semanas (médio prazo)",
+      "comparacao": "flexibilidade vs controle",
+      "resultado": "SMD -0,62 (IC95% -1,05 a -0,20); certeza baixa",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.62,
+      "ic95_inferior": -1.05,
+      "ic95_superior": -0.2,
+      "p_valor": null,
+      "p_operador": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "SMD 0,5 como limiar de diferença mínima importante, declarado pelo paper",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Mind-body exercise and flexibility exercise may reduce pain at mid-term follow-up (mind-body exercise −0.74, −1.04 to −0.44; low certainty; flexibility exercise −0.62, −1.05 to −0.20; low certainty)."
+    },
+    {
+      "instrumento": "Função (SMD)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "12 semanas (médio prazo)",
+      "comparacao": "fortalecimento vs controle",
+      "resultado": "SMD 0,86 (IC95% 0,53 a 1,18); certeza moderada",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 0.86,
+      "ic95_inferior": 0.53,
+      "ic95_superior": 1.18,
+      "p_valor": null,
+      "p_operador": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "SMD 0,5 como limiar de diferença mínima importante, declarado pelo paper",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Aerobic exercise, mixed exercise, and strengthening probably result in a large increase in function at mid-term follow-up (aerobic exercise 1.78, 1.05 to 2.51; moderate certainty; mixed exercise 1.07, 0.68 to 1.46; moderate certainty; strengthening exercise 0.86, 0.53 to 1.18; moderate certainty)."
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "40 estudos relataram eventos adversos; IC95% largos cruzando o nulo, sem diferença clara entre exercício e controle.",
+    "trecho": "All confidence intervals were wide and crossed the null value (risk ratio 1), indicating substantial imprecision and no clear evidence of difference in safety between exercise types and control (appendix 16)."
+  },
+  "financiamento_conflitos": {
+    "descricao": "Financiamento público (fundações chinesas); sem conflitos declarados.",
+    "trecho": "The funders had no role in considering the study design or in the collection, analyses, interpretation of data, writing of the report, or decision to submit the article for publication."
+  },
+  "observacoes": "Meta-análise em rede por modalidade: dosagem (séries, carga, frequência) não informada no texto; detalhes nos apêndices. Momento principal considerado: médio prazo (12 sem). Controle é comparador único; SMD 0,5 é o limiar do paper."
+}

@@ -1,0 +1,47 @@
+{
+  "pmid": "33616456",
+  "veredito": "reprovado",
+  "motivos": [
+    "ECR com PEDro 3/10 (< 4): qualidade metodológica ruim, avaliada só pelo abstract (sigilo de alocação, cegamento, perdas e ITT não relatados)",
+    "Extração baseada só no abstract (sem texto completo aberto): séries, repetições, frequência e exercícios não informados",
+    "Reprovação só por qualidade: integridade ok, citações 9/9 e extração fiel ao abstract"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 3,
+    "classificacao": "ruim",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade especificados", "atende": "nao_informado", "justificativa": "O abstract só diz 'adultos com tendinopatia patelar crônica'; critérios de inclusão/exclusão não descritos.", "trecho": null},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Participantes randomizados entre MSR e HSR.", "trecho": "A total of 44 adult participants with chronic patellar tendinopathy were included and randomized"},
+      {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Sigilo de alocação não relatado no abstract.", "trecho": null},
+      {"item": "4. Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Só o VISA-P basal é relatado por grupo; não há declaração de semelhança nem outro indicador prognóstico.", "trecho": null},
+      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Cegamento dos avaliadores não relatado no abstract.", "trecho": null},
+      {"item": "8. Desfecho-chave em > 85% dos alocados", "atende": "nao_informado", "justificativa": "Perdas de seguimento e n analisado não relatados.", "trecho": null},
+      {"item": "9. Intenção de tratar", "atende": "nao_informado", "justificativa": "Tipo de análise não relatado.", "trecho": null},
+      {"item": "10. Comparação estatística entre grupos", "atende": "sim", "justificativa": "Relata comparação HSR vs MSR nos desfechos clínicos.", "trecho": "HSR loading was not superior to MSR loading for any of the measured clinical outcomes"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Médias ± EPM do VISA-P por grupo e momento.", "trecho": "(HSR: 0 weeks, 58.8 ± 4.3; 12 weeks, 70.5 ± 4.4; 52 weeks, 79.7 ± 4.6)"}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "desfechos: significativo_entre_grupos = null, mas o abstract afirma que HSR não foi superior a MSR (poderia ser false); não muda o nível (promissor nos dois braços)",
+      "desfechos: melhora_intragrupo = null, embora calculável pelas médias (MSR 22.7 e HSR 20.9 pontos em 52 semanas); não muda o nível"
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "repeticoes", "conclusao": "nao_e_dosagem", "justificativa": "'1 repetition maximum (RM)' é a unidade da carga (1RM), não número de repetições prescritas."},
+      {"exercicio": 1, "campo": "repeticoes", "conclusao": "nao_e_dosagem", "justificativa": "'1 repetition maximum (RM)' é a unidade da carga (1RM), não número de repetições prescritas."}
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferido contra o abstract (único texto disponível). Dosagem extraída correta: MSR 55% de 1RM e HSR 90% de 1RM, 12 semanas, volume total igualado; séries, repetições, frequência e exercícios não informados no abstract. VISA-P (média ± EPM) conferido nos dois grupos e momentos; direção do efeito correta (melhora nos dois braços, sem superioridade do HSR). Nível promissor nos dois exercícios é coerente: melhora intragrupo significativa ('maintained after 52 weeks') e >= MCID 13 em 52 semanas (MSR +22.7; HSR +20.9); em 12 semanas < MCID. Especificidade 'generico' correta (o abstract não descreve os exercícios). Registro NCT03096067 enviado em 2017-03-17, antes do início declarado (2017-03-29): prospectivo pelo registro; o abstract não traz datas de recrutamento nem financiamento. Reprovado só por qualidade (PEDro 3 com abstract); o texto completo provavelmente pontuaria mais e permitiria reavaliar."
+}

@@ -1,0 +1,55 @@
+{
+  "pmid": "38684137",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "AMSTAR 2 baixa: uma falha crítica (item 7, sem lista justificada de estudos excluídos)",
+    "Números do subgrupo 'trunk core training' idênticos ao efeito global de core training em dor (SMD -0,60 [-0,95; -0,25]) e em AKPS (WMD 3,61 [1,44; 5,78]), com I2 diferente (0% vs 84,4% e 62,8%): provável erro de cópia do paper; nível do exercício 1 rebaixado para nao_atende",
+    "Viés de publicação em dor (Egger P = 0,017) e dose de exercício maior nos grupos quadril-joelho/core que no controle em parte dos estudos (confusão por volume)",
+    "n incoerente no próprio paper: 1138 (abstract) vs 1140 (resultados) vs 832 + 291 = 1123 por sexo",
+    "Dosagem detalhada só no Supplementary File 4 (não disponível); duração 4-12 semanas é a faixa de todos os 19 estudos"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "baixa",
+    "itens": [
+      {"item": "1. Pergunta e critérios no formato PICO", "atende": "sim", "justificativa": "População (PFP), intervenção (core/quadril), comparador (treino de joelho) e desfechos (VAS/NPRS, AKPS) definidos.", "trecho": "The treatment protocol for the control group had to focus on the knee muscles"},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "parcial", "justificativa": "Registro PROSPERO informado; data do registro e desvios do protocolo não relatados no texto.", "trecho": "was registered with PROSPERO CRD42023450453"},
+      {"item": "3. Justificativa dos desenhos incluídos", "atende": "nao", "justificativa": "Só ECRs, sem justificativa explícita.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Seis bases e estratégia em suplemento; restrição a inglês sem justificativa, sem literatura cinzenta, registros de ensaios ou busca em referências.", "trecho": "The search was performed using PubMed, Web of Science, Cochrane, CINAHL Complete, Embase, and the Physiotherapy Evidence Database (PEDro) as of August 11, 2023."},
+      {"item": "5. Seleção em duplicata", "atende": "sim", "justificativa": "Dois autores independentes, terceiro para desacordos.", "trecho": "two authors independently read the full text and performed a second screening"},
+      {"item": "6. Extração em duplicata", "atende": "parcial", "justificativa": "Dois autores extraíram, sem dizer se de forma independente ou por consenso.", "trecho": "Two authors extracted the authors, time of publication, sample size"},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao", "justificativa": "23 estudos excluídos na leitura do texto completo sem lista nem motivos individuais no texto.", "trecho": "after initial screening, 42 studies met the inclusion and exclusion criteria. After reading the full text, 19 studies4,5,20–36 were included (Fig. 1)."},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Características e protocolos remetidos a suplementos; no texto só agrupamento por subgrupo.", "trecho": null},
+      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "RoB 2.0 e PEDro, com tabela item a item.", "trecho": "The revised Cochrane Risk of Bias (RoB 2.0)15 was used to assess the risk of bias."},
+      {"item": "10. Financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "parcial", "justificativa": "SMD para VAS/NPRS e modelos aleatórios para dor e AKPS, mas escolha do modelo guiada por I2 e relato de subgrupos incoerente (subgrupo trunk core com os mesmos números do efeito global).", "trecho": "If I2 was ≤50%, interstudy heterogeneity was considered to be low, and meta-analysis was performed using a fixed-effects model"},
+      {"item": "12. Impacto do risco de viés nos resultados", "atende": "sim", "justificativa": "Meta-regressão pela nota PEDro.", "trecho": "We found a significant increase in the efficacy of core training for pain as the PEDro scores increased (P < 0.05, Table 3)."},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "GRADE aplicado e discussão da qualidade dos estudos.", "trecho": "Very low-grade evidence supports the short-term pain-relieving effect of core training"},
+      {"item": "14. Heterogeneidade explicada e discutida", "atende": "sim", "justificativa": "Subgrupos, sensibilidade e meta-regressão; discussão do volume de exercício.", "trecho": "Sensitivity, meta-regression, and subgroup analyses were performed to investigate the sources of heterogeneity."},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "sim", "justificativa": "Funil, Egger e trim and fill.", "trecho": "Publication bias was evaluated using funnel plots and Egger’s tests."},
+      {"item": "16. Conflitos de interesse da revisão", "atende": "sim", "justificativa": "Financiamento e ausência de conflitos declarados.", "trecho": "Funding: This work was supported by the Sichuan Provincial Administration of Traditional Chinese Medicine (grant numbers 2022CP0992)."}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": false,
+  "classificacao_corrigida": [
+    {
+      "exercicio": 1,
+      "nivel": "nao_atende",
+      "motivo": "O SMD do subgrupo trunk core (-0,60 [-0,95; -0,25], I2 0%) é idêntico ao efeito global de core training dos 17 estudos (I2 84,4%), e o WMD de AKPS do subgrupo também repete o global (3,61 [1,44; 5,78]). A coincidência exata em duas medidas é implausível e indica erro de cópia no paper; sem a Fig. 3 não há dado confiável do subgrupo (sem dados suficientes)."
+    }
+  ],
+  "observacoes": "Checagens por código: integridade ok (MEDLINE, DOI confere, PROSPERO), citações 14/14 exatas, números sem omissões. Extração fiel ao texto: SMD de dor de quadril-joelho (-0,97 [-1,26; -0,67], I2 23,7%) e de quadril isolado (-0,27 [-0,81; 0,26], P = 0,316) corretos, momento curto prazo, comparação vs treino de joelho, direção a favor do treino com quadril (SMD negativo = mais redução de dor). AKPS fora do nível (abaixo do MCID 10), correto. Quadril-joelho mantido como recomendado pela regra provisória do SMD >= 0,5, mas: a discussão diz que os grupos de quadril-joelho/core receberam mais volume de exercício que o controle em parte dos estudos (efeito pode ser de dose), há viés de publicação em dor (Egger P = 0,017) e o paper inclui só programas de baixa carga voltados a resistência muscular. Duração '4-12' semanas é a faixa de todos os 19 estudos, não específica de cada subgrupo (não é erro, mas a planilha deve deixar isso claro). n_total 1138 (abstract) diverge de 1140 (resultados) e de 1123 (832 F + 291 M): incoerência do paper, sem impacto no efeito. Certeza: alta → rebaixada por risco de viés (AMSTAR 2 baixa e viés de publicação), por evidência indireta (confusão por volume de exercício, dosagem indisponível) e por inconsistência/imprecisão no relato dos subgrupos (heterogeneidade alta no global, 84,4%) = muito baixa, coerente com o GRADE do próprio paper para dor."
+}

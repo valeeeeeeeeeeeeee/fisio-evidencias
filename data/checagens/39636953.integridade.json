@@ -1,0 +1,27 @@
+{
+  "pmid": "39636953",
+  "doi": "10.1371/journal.pone.0309950",
+  "quando": "2026-12-08T18:16:07+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effects of three types of resistance training on knee osteoarthritis: A systematic review and network meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "PLOS ONE",
+      "editora": "Public Library of Science (PLoS)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42023448579"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

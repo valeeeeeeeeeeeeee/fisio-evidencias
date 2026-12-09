@@ -1,0 +1,29 @@
+{
+  "pmid": "37553459",
+  "doi": "10.1186/s40798-023-00616-1",
+  "quando": "2026-12-08T18:13:53+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effectiveness of Exercise Treatments with or without Adjuncts for Common Lower Limb Tendinopathies: A Living Systematic Review and Network Meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Sports Medicine - Open",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "PubMed-not-MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42021289534"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ressalvas"
+}

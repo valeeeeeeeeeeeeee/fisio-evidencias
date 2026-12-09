@@ -1,0 +1,38 @@
+{
+ "pmid":"38385220","tipo_estudo":"ECR","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"ECR (DREAM, análise exploratória) de exercício supervisionado com educação vs cirurgia meniscal precoce; KOOS4; as 4 perguntas atendidas"},
+ "condicao":"menisco",
+ "populacao":{"descricao":"Adultos de 18 a 40 anos com lesão meniscal confirmada por RM, estratificados em traumática e não traumática","n_total":121,"n_estudos":null,"idade_media":null,
+  "trecho":"121 patients aged 18-40 years with a magnetic resonance imaging-verified meniscal tear were randomized to surgery or 12 weeks of supervised exercise and patient education"},
+ "grupos":[
+  {"nome":"Exercício e educação","tipo":"exercicio","n":null},
+  {"nome":"Cirurgia precoce","tipo":"controle","n":null}],
+ "exercicios":[{
+  "nome":"Programa supervisionado de exercício com educação do paciente (supervised exercise and patient education)",
+  "descricao":"Exercício supervisionado e educação do paciente por 12 semanas, com opção de cirurgia posterior; componentes do exercício não descritos no abstract.",
+  "grupo":"Exercício e educação","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,
+  "duracao_semanas":"12","progressao":null,"supervisionado":true,
+  "trechos":["randomized to surgery or 12 weeks of supervised exercise and patient education"],
+  "especificidade":{"nivel":"generico","trecho":"randomized to surgery or 12 weeks of supervised exercise and patient education"},
+  "classificacao_satisfacao":{"nivel":"promissor","justificativa":"KOOS4 sem diferença significativa entre exercício e cirurgia aos 12 meses (traumática: dif. 4,8, IC95% -1,7 a 11,2; não traumática: 7,0, IC95% -3,7 a 17,7), mas melhora intragrupo de 16,0 e 17,3 pontos, acima do MCID de 8 do KOOS.","desfechos_base":[0,1]}
+ }],
+ "desfechos":[
+  {"instrumento":"KOOS4 (média de 4 subescalas, 0-100)","dominio":"funcao","primario":true,"momento":"12 meses","grupo":"Exercício e educação",
+   "comparacao":"cirurgia vs exercício, lesões traumáticas",
+   "resultado":"Mudança 18,8 (cirurgia) vs 16,0 (exercício); diferença média ajustada 4,8 (IC95% -1,7 a 11,2)",
+   "significativo_entre_grupos":false,"diferenca_entre_grupos":4.8,"ic95_inferior":-1.7,"ic95_superior":11.2,"p_valor":null,"p_operador":null,
+   "basal_grupo":null,"final_grupo":null,"melhora_intragrupo":16.0,"mcid_referencia":8,"mcid_fonte":"config/criterios.yaml (KOOS, cada subescala)",
+   "atinge_mcid":false,"melhora_intragrupo_atinge_mcid":true,
+   "trecho":"traumatic tears (18.8 versus 16.0 in the surgery versus exercise therapy groups; adjusted mean difference, 4.8 [95% confidence interval, -1.7 to 11.2])"},
+  {"instrumento":"KOOS4 (média de 4 subescalas, 0-100)","dominio":"funcao","primario":true,"momento":"12 meses","grupo":"Exercício e educação",
+   "comparacao":"cirurgia vs exercício, lesões não traumáticas",
+   "resultado":"Mudança 20,6 (cirurgia) vs 17,3 (exercício); diferença média ajustada 7,0 (IC95% -3,7 a 17,7)",
+   "significativo_entre_grupos":false,"diferenca_entre_grupos":7.0,"ic95_inferior":-3.7,"ic95_superior":17.7,"p_valor":null,"p_operador":null,
+   "basal_grupo":null,"final_grupo":null,"melhora_intragrupo":17.3,"mcid_referencia":8,"mcid_fonte":"config/criterios.yaml (KOOS, cada subescala)",
+   "atinge_mcid":false,"melhora_intragrupo_atinge_mcid":true,
+   "trecho":"nontraumatic tears (20.6 versus 17.3 in the surgery versus exercise therapy groups; adjusted mean difference, 7.0 [95% confidence interval, -3.7 to 17.7])"}
+ ],
+ "eventos_adversos":{"descricao":"não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Só abstract disponível; componentes e dosagem do exercício não descritos."
+}

@@ -1,0 +1,25 @@
+{
+"pmid":"35279020","tipo_estudo":"meta_analise","fonte_texto":"abstract",
+"triagem":{"incluido":true,"motivo":"Meta-análise de ECRs sobre treino unilateral do membro não lesado após reconstrução do LCA; exercício é a intervenção; desfechos de força e função (confirmado só com abstract)."},
+"condicao":"lca",
+"populacao":{"descricao":"Pacientes após reconstrução do LCA; 7 ECRs, 5 na síntese quantitativa","n_total":null,"n_estudos":7,"idade_media":null,
+"trecho":"Seven clinical trials met the eligibility criteria, and for the quantitative synthesis, 5 studies were included."},
+"grupos":[{"nome":"Treino unilateral do membro não lesado + reabilitação padrão","tipo":"exercicio","n":null},{"nome":"Reabilitação padrão","tipo":"controle","n":null}],
+"exercicios":[{
+"nome":"Treino unilateral do membro não lesado (unilateral training of the uninjured limb)",
+"descricao":"Treinamento de força unilateral do membro não operado (cross-education) somado à reabilitação padrão após reconstrução do LCA. Tipo de exercício, séries, repetições e carga não descritos no abstract.",
+"grupo":"Treino unilateral do membro não lesado + reabilitação padrão","fase":null,"series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":null,"progressao":null,"supervisionado":null,
+"trechos":["the addition of unilateral training to standard rehabilitation improved the cross-education of quadriceps strength after ACL reconstruction"],
+"especificidade":{"nivel":"generico","trecho":null},
+"classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"O efeito significativo (SMD 0,60) é em força isométrica de quadríceps, que sozinha não basta; em função, só um estudo mostrou diferença significativa, sem dados numéricos agrupados.","desfechos_base":[1]}
+}],
+"desfechos":[
+{"instrumento":"Força isométrica do quadríceps","dominio":"forca","primario":null,"momento":"8 a 12 semanas","grupo":null,"comparacao":"treino unilateral + reabilitação padrão vs reabilitação padrão","resultado":"SMD 0.60 (95% CI 0.29 to 0.92; P = .01; I2 = 6%)","significativo_entre_grupos":true,"diferenca_entre_grupos":0.6,"ic95_inferior":0.29,"ic95_superior":0.92,"p_valor":0.01,"p_operador":"=","mcid_referencia":null,"atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+"trecho":"The standardized mean difference for isometric quadriceps strength was 0.60 at 8 to 12 weeks (95% confidence interval, 0.29 to 0.92; P = .01; I2 = 6%)."},
+{"instrumento":"Questionários de função do joelho (variados)","dominio":"funcao","primario":null,"momento":"8, 24 e 26 semanas","grupo":null,"comparacao":"treino unilateral vs controle","resultado":"Só um estudo relatou diferença significativa na função em 8 semanas; sem valores agrupados no abstract","significativo_entre_grupos":null,"diferenca_entre_grupos":null,"ic95_inferior":null,"ic95_superior":null,"p_valor":null,"p_operador":null,"mcid_referencia":null,"atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+"trecho":"Only one study reported significant differences in knee function at 8 weeks, favoring the unilateral training group."}
+],
+"eventos_adversos":{"descricao":"não informado","trecho":null},
+"financiamento_conflitos":{"descricao":"não informado","trecho":null},
+"observacoes":"Extração só com abstract; dosagem não informada."
+}

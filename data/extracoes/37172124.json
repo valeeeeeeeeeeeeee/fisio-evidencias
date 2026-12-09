@@ -1,0 +1,10 @@
+{
+ "pmid":"37172124","tipo_estudo":"meta_analise","fonte_texto":"abstract",
+ "triagem":{"incluido":false,"motivo":"pergunta 1: revisão de exercício pré-operatório em cirurgias diversas (substituição articular em geral), sem resultado separado do joelho no texto disponível (só abstract)"},
+ "condicao":"artroplastia",
+ "populacao":{"descricao":"Pacientes submetidos a cirurgias diversas, principalmente substituição articular total, sem separação por joelho","n_total":null,"n_estudos":28,"trecho":"A total of 28 articles were included, of which 23 were from individuals with total joint replacement surgery."},
+ "grupos":[],"exercicios":[],"desfechos":[],
+ "eventos_adversos":{"descricao":"não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Apenas abstract disponível; sem dosagem nem dados específicos de joelho."
+}

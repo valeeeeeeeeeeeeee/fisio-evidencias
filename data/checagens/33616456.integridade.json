@@ -1,0 +1,30 @@
+{
+  "pmid": "33616456",
+  "doi": "10.1177/0363546520988741",
+  "quando": "2026-12-08T23:51:27+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Clinical Outcomes, Structure, and Function Improve With Both Heavy and Moderate Loads in the Treatment of Patellar Tendinopathy: A Randomized Clinical Trial",
+      "similaridade_titulo": 1.0,
+      "revista": "The American Journal of Sports Medicine",
+      "editora": "SAGE Publications"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT03096067",
+        "existe": true,
+        "data_inicio": "2017-03-29",
+        "primeiro_envio": "2017-03-17"
+      }
+    ],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

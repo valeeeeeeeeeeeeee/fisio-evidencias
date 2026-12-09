@@ -1,0 +1,83 @@
+{
+  "pmid": "36150753",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "abstract",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Revisão sistemática com meta-análise de ECRs; subgrupo de dor patelofemoral (condição ativa) com terapia por exercício multicomponente e desfecho de dor. Só abstract disponível."
+  },
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "Corredores novatos e recreacionais; subgrupo com dor patelofemoral (30 ECRs: 18 prevenção, 12 tratamento)",
+    "n_total": null,
+    "n_estudos": 30,
+    "idade_media": null,
+    "trecho": "Thirty RCTs (18 prevention, 12 management) analysed multiple interventions in novice and recreational running populations."
+  },
+  "grupos": [
+    {
+      "nome": "Terapia por exercício multicomponente",
+      "tipo": "exercicio",
+      "n": null
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Terapia por exercício multicomponente em corredores com dor patelofemoral (multicomponent exercise therapy)",
+      "descricao": "Programa de exercício multicomponente; componentes e dosagem não descritos no abstract.",
+      "grupo": "Terapia por exercício multicomponente",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "In runners with patellofemoral pain, very low-certainty to low-certainty evidence indicated that running technique retraining strategies, medial-wedged foot orthoses, multicomponent exercise therapy and osteopathic manipulation can reduce knee pain in the short-term (standardised mean difference range: -4.96 to -0.90)."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "O abstract traz apenas faixa de SMD (-4,96 a -0,90) agrupando várias intervenções, sem efeito específico do exercício multicomponente, IC95% ou p; dados insuficientes.",
+        "desfechos_base": [
+          0
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor no joelho (SMD agrupado)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "curto prazo",
+      "grupo": "Terapia por exercício multicomponente",
+      "comparacao": "intervenções ativas e passivas vs controle em corredores com dor patelofemoral",
+      "resultado": "standardised mean difference range: -4.96 to -0.90 (faixa para todas as intervenções, não específica do exercício)",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "can reduce knee pain in the short-term (standardised mean difference range: -4.96 to -0.90)"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Não informado no abstract.",
+    "trecho": null
+  },
+  "financiamento_conflitos": {
+    "descricao": "Não informado no abstract.",
+    "trecho": null
+  },
+  "observacoes": "Apenas abstract disponível. SMD é faixa de várias intervenções; prevenção: exercício multicomponente não alterou risco de lesão (RR 0,55-1,06, faixa conjunta)."
+}

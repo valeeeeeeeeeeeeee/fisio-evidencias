@@ -1,0 +1,63 @@
+{
+  "pmid": "37946502",
+  "tipo_estudo": "revisao_sistematica",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": true, "motivo": "RS de treino resistido com BFR de baixa carga vs alta carga/imobilização após reconstrução do LCA; só abstract, sem dosagem nem números (dúvida p/ verificador na pergunta 2)"},
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "Adultos fisicamente ativos submetidos à reconstrução do LCA; 6 ensaios clínicos randomizados",
+    "n_total": 152,
+    "n_estudos": 6,
+    "idade_media": null,
+    "trecho": "Six studies out of a total of 389 were included (152 participants; 90 men and 62 women)."
+  },
+  "grupos": [
+    {"nome": "BFR com baixa carga", "tipo": "exercicio", "n": null},
+    {"nome": "Alta carga / imobilização / tratamento convencional", "tipo": "controle", "n": null}
+  ],
+  "exercicios": [
+    {
+      "nome": "Treino resistido de baixa carga com restrição de fluxo sanguíneo (low-load resistance training with BFR)",
+      "descricao": "Treino de resistência com cargas baixas combinado a restrição de fluxo sanguíneo, comparado a treino de alta carga ou imobilização. Exercícios específicos, séries, repetições e pressão do manguito não descritos no abstract.",
+      "grupo": "BFR com baixa carga",
+      "series": null,
+      "repeticoes": null,
+      "carga": "baixa carga (valor não informado)",
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": ["The use of low loads combined with BFR improves pain, strength, functionality, and CSA."],
+      "especificidade": {"nivel": "generico", "trecho": null},
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Abstract sem dados numéricos (diferença, IC95%, p, MCID); só afirma melhora qualitativa de dor e função vs alta carga/imobilização.",
+        "desfechos_base": [0]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor (instrumentos não especificados)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "não informado",
+      "comparacao": "BFR de baixa carga vs alta carga ou imobilização",
+      "resultado": "Redução de dor maior com BFR; sem valores numéricos no abstract",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "In addition, knee pain reduction and functionality are greater with BFR compared with the use of high loads or immobilization."
+    }
+  ],
+  "eventos_adversos": {"descricao": "Não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Não informado", "trecho": null},
+  "observacoes": "Apenas abstract disponível. Dosagem, pressão do manguito e dados numéricos não disponíveis. Pergunta 2 da triagem duvidosa: o fator testado é o BFR (acréscimo), embora as cargas difiram entre braços."
+}

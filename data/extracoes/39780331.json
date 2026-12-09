@@ -1,0 +1,60 @@
+{
+  "pmid": "39780331",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": true, "motivo": "Meta-análise em rede de ECRs de reabilitação pós-artroplastia total de joelho (condição ativa); treinamento neuromuscular comparado a outras intervenções; desfechos VAS, ROM, WOMAC."},
+  "condicao": "artroplastia",
+  "populacao": {
+    "descricao": "Pacientes após artroplastia total de joelho; 32 ECRs",
+    "n_total": 2292,
+    "n_estudos": 32,
+    "idade_media": "~69,10 anos",
+    "trecho": "Finally, 32 trials involving 2292 patients were included, the mean age of the enrolled patients was ~69.10 years"
+  },
+  "grupos": [
+    {"nome": "Treinamento neuromuscular (NT)", "tipo": "exercicio", "n": null},
+    {"nome": "Terapia combinada convencional (CPT) ou controle em branco (BC)", "tipo": "controle", "n": null}
+  ],
+  "exercicios": [
+    {
+      "nome": "Treinamento neuromuscular pós-ATJ (neuromuscular training, NT)",
+      "descricao": "Categoria agrupada que reúne fortalecimento resistido, treino de equilíbrio e treino neuromuscular; dosagem não informada na meta-análise.",
+      "grupo": "Treinamento neuromuscular (NT)",
+      "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": null,
+      "duracao_semanas": null, "progressao": null, "supervisionado": null,
+      "trechos": ["NT refers to a variety of treatments including resistance training, balance training, and neuromuscular training."],
+      "especificidade": {"nivel": "generico", "trecho": null},
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Na VAS, NT teve WMD = -2.17 (IC95% -3.94 a -0.23), significativo, mas a escala da VAS (0-10 ou 0-100) não é declarada no paper, então o MCID não pôde ser aplicado; WOMAC e ROM sem números para NT.",
+        "desfechos_base": [0]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "VAS",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "após o tratamento",
+      "grupo": "Treinamento neuromuscular (NT)",
+      "comparacao": "NT vs comparadores da rede",
+      "resultado": "NT WMD = -2.17, IC95% -3.94 a -0.23 (credible interval)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -2.17,
+      "ic95_inferior": -3.94,
+      "ic95_superior": -0.23,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "mcid_fonte": "Escala da VAS não declarada no paper; MCID não aplicado",
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Specifically, NT (WMD = −2.17, 95% CI: −3.94, −0.23) had a more significant effect, while CAM had less effect (Figure 4B)."
+    }
+  ],
+  "eventos_adversos": {"descricao": "Não informado.", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Autores declaram não haver conflitos de interesse; financiamento não informado.", "trecho": "The authors declare no conflicts of interest."},
+  "observacoes": "Comparador de referência do NMA não especificado no texto. Dosagem dos exercícios não relatada (categorias agrupadas). CPM e CAM (movimento passivo/ativo contínuo) sem efeito significativo; hidroterapia sem dosagem nem números, não extraídas. Verificador: VAS sem escala declarada (WMD -2.17 sugere 0-10, MCID 2, mas não confirmado)."
+}

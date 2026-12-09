@@ -1,0 +1,22 @@
+{
+  "pmid": "34763461",
+  "doi": "10.21037/apm-21-2670",
+  "quando": "2026-12-08T23:52:28+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "A systematic review and meta-analysis of the effect of preoperative exercise intervention on rehabilitation after total knee arthroplasty",
+      "similaridade_titulo": 1.0,
+      "revista": "Annals of Palliative Medicine",
+      "editora": "AME Publishing Company"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

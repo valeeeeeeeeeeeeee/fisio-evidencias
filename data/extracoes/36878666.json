@@ -1,0 +1,27 @@
+{
+ "pmid":"36878666","tipo_estudo":"ECR","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"ECR (análise secundária DREAM): exercício supervisionado vs cirurgia precoce em lesão meniscal; desfecho KOOS/WOMET"},
+ "condicao":"menisco",
+ "populacao":{"descricao":"Adultos de 18-40 anos com lesão meniscal verificada por RM e sintomas mecânicos no joelho basais","n_total":63,"n_estudos":null,"idade_media":null,
+  "trecho":"For this study, 63 patients (33 and 30 patients in the surgery and in the exercise group, respectively) reporting baseline mechanical symptoms were included."},
+ "grupos":[{"nome":"Cirurgia","tipo":"controle","n":33},{"nome":"Exercício e educação","tipo":"exercicio","n":30}],
+ "exercicios":[{
+  "nome":"Exercício supervisionado e educação (supervised exercise and education)",
+  "descricao":"Programa de exercício supervisionado com educação por 12 semanas; os exercícios individuais não são descritos no abstract.",
+  "grupo":"Exercício e educação","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":"12","progressao":null,"supervisionado":true,
+  "trechos":["randomised to surgery or 12-week supervised exercise and education"],
+  "especificidade":{"nivel":"generico","trecho":null},
+  "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"No desfecho primário (sintomas mecânicos) a diferença significativa favorece a cirurgia; nos secundários (KOOS, WOMET) não houve diferença entre grupos e não há dados numéricos de melhora intragrupo.","desfechos_base":[0]}
+ }],
+ "desfechos":[{
+  "instrumento":"Sintomas mecânicos autorrelatados (item do KOOS, sim/não)","dominio":"outro","primario":true,"momento":"3, 6 e 12 meses","grupo":"Exercício e educação",
+  "comparacao":"exercício vs cirurgia",
+  "resultado":"The risk difference and relative risk at any time point was 28.7% (95% CI 8.6% to 48.8%) and 1.83 (95% CI 0.98 to 2.70) of reporting mechanical symptoms in the exercise group compared with the surgery group.",
+  "significativo_entre_grupos":true,"diferenca_entre_grupos":28.7,"ic95_inferior":8.6,"ic95_superior":48.8,"p_valor":null,"p_operador":null,
+  "mcid_referencia":null,"atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+  "trecho":"The risk difference and relative risk at any time point was 28.7% (95% CI 8.6% to 48.8%) and 1.83 (95% CI 0.98 to 2.70) of reporting mechanical symptoms in the exercise group compared with the surgery group."
+ }],
+ "eventos_adversos":{"descricao":"não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Baseado só no abstract. Diferença significativa favorece a cirurgia. Desfechos secundários sem números no abstract."
+}

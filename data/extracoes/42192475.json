@@ -1,0 +1,265 @@
+{
+  "pmid": "42192475",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Revisão sistemática com meta-análise em rede de ECRs de exercícios para tendinopatia patelar (condição ativa), desfecho VISA-P, com resultados."
+  },
+  "condicao": "tendinopatia_patelar",
+  "populacao": {
+    "descricao": "Atletas e pessoas ativas com tendinopatia patelar; rede primária com 10 ECRs e 313 participantes (17 ECRs na síntese qualitativa)",
+    "n_total": 313,
+    "n_estudos": 10,
+    "idade_media": null,
+    "trecho": "The revised primary connected network included 10 studies with 313 participants and 11 treatment nodes."
+  },
+  "grupos": [
+    {
+      "nome": "Treino de resistência lenta e pesada (HSR)",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Sobrecarga excêntrica",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Treino com restrição de fluxo sanguíneo (BFR)",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Treino com flywheel",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Exercício concentrico",
+      "tipo": "exercicio",
+      "n": null
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Treino de resistência lenta e pesada (heavy slow resistance, HSR)",
+      "descricao": "Categoria de carga progressiva usada como tratamento de referência na rede; dosagem não descrita no texto (protocolos nos estudos primários).",
+      "grupo": "Treino de resistência lenta e pesada (HSR)",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Heavy slow resistance (HSR) was used as the reference treatment because it is widely regarded as a contemporary loading-based standard in patellar tendinopathy rehabilitation"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Referência da rede: nenhuma intervenção superou o HSR e não há comparação do HSR contra controle sem exercício nem dados intragrupo; sem dados suficientes.",
+        "desfechos_base": []
+      }
+    },
+    {
+      "nome": "Sobrecarga excêntrica (eccentric overload)",
+      "descricao": "Categoria agrupada na meta-análise; melhor estimativa pontual vs HSR, porém não significativa; dosagem não informada.",
+      "grupo": "Sobrecarga excêntrica",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Relative to HSR, eccentric overload showed the most favorable point estimate (SMD 0.33, 95% CI −0.87 to 1.52)"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Diferença vs HSR não significativa (IC95% inclui 0), sem superioridade demonstrada.",
+        "desfechos_base": [
+          0
+        ]
+      }
+    },
+    {
+      "nome": "Treino com restrição de fluxo sanguíneo (blood flow restriction training)",
+      "descricao": "Categoria agrupada (carga baixa com BFR); estimativa vs HSR não significativa; dosagem não informada.",
+      "grupo": "Treino com restrição de fluxo sanguíneo (BFR)",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "followed by blood flow restriction training (0.26, −0.40 to 0.92)"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Diferença vs HSR não significativa (IC95% inclui 0), sem superioridade demonstrada.",
+        "desfechos_base": [
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Treino com flywheel (flywheel training)",
+      "descricao": "Categoria agrupada; desempenho pior que HSR; dosagem não informada.",
+      "grupo": "Treino com flywheel",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "flywheel training (SMD −1.00, 95% CI −1.65 to −0.35)"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Diferença significativa a favor do HSR (SMD -1,00), portanto não sustenta o exercício.",
+        "desfechos_base": [
+          2
+        ]
+      }
+    },
+    {
+      "nome": "Exercício concentrico (concentric exercise)",
+      "descricao": "Categoria agrupada; desempenho pior que HSR; dosagem não informada.",
+      "grupo": "Exercício concentrico",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "concentric exercise (SMD −2.59, 95% CI −4.16 to −1.01)"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Diferença significativa a favor do HSR (SMD -2,59), portanto não sustenta o exercício.",
+        "desfechos_base": [
+          3
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "VISA-P (SMD)",
+      "dominio": "funcao",
+      "primario": true,
+      "momento": "12 semanas (ponto mais próximo)",
+      "grupo": "Sobrecarga excêntrica",
+      "comparacao": "Sobrecarga excêntrica vs HSR",
+      "resultado": "SMD 0.33, 95% CI −0.87 to 1.52 (não significativo)",
+      "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": 0.33,
+      "ic95_inferior": -0.87,
+      "ic95_superior": 1.52,
+      "p_valor": null,
+      "p_operador": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 (regra provisória para meta-análises)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Relative to HSR, eccentric overload showed the most favorable point estimate (SMD 0.33, 95% CI −0.87 to 1.52)"
+    },
+    {
+      "instrumento": "VISA-P (SMD)",
+      "dominio": "funcao",
+      "primario": true,
+      "momento": "12 semanas (ponto mais próximo)",
+      "grupo": "Treino com restrição de fluxo sanguíneo (BFR)",
+      "comparacao": "BFR vs HSR",
+      "resultado": "SMD 0.26, 95% CI −0.40 to 0.92 (não significativo)",
+      "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": 0.26,
+      "ic95_inferior": -0.4,
+      "ic95_superior": 0.92,
+      "p_valor": null,
+      "p_operador": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 (regra provisória para meta-análises)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "followed by blood flow restriction training (0.26, −0.40 to 0.92)"
+    },
+    {
+      "instrumento": "VISA-P (SMD)",
+      "dominio": "funcao",
+      "primario": true,
+      "momento": "12 semanas (ponto mais próximo)",
+      "grupo": "Treino com flywheel",
+      "comparacao": "Flywheel vs HSR (favorece HSR)",
+      "resultado": "SMD −1.00, 95% CI −1.65 to −0.35",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -1.0,
+      "ic95_inferior": -1.65,
+      "ic95_superior": -0.35,
+      "p_valor": null,
+      "p_operador": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 (regra provisória para meta-análises)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "flywheel training (SMD −1.00, 95% CI −1.65 to −0.35)"
+    },
+    {
+      "instrumento": "VISA-P (SMD)",
+      "dominio": "funcao",
+      "primario": true,
+      "momento": "12 semanas (ponto mais próximo)",
+      "grupo": "Exercício concentrico",
+      "comparacao": "Concentrico vs HSR (favorece HSR)",
+      "resultado": "SMD −2.59, 95% CI −4.16 to −1.01",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -2.59,
+      "ic95_inferior": -4.16,
+      "ic95_superior": -1.01,
+      "p_valor": null,
+      "p_operador": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 (regra provisória para meta-análises)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "concentric exercise (SMD −2.59, 95% CI −4.16 to −1.01)"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Não informado",
+    "trecho": null
+  },
+  "financiamento_conflitos": {
+    "descricao": "Sem financiamento específico; sem conflitos de interesse declarados.",
+    "trecho": "This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors."
+  },
+  "observacoes": "Meta-análise em rede; nós agrupam protocolos sem dosagem (material suplementar não disponível). Todos os exercícios comparados ao HSR (referência), sem exercício recomendado. Registro PROSPERO CRD420261296478; RoB 2.0 com algumas preocupações. AMSTAR 2 não informado."
+}

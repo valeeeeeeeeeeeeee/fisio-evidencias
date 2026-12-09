@@ -1,0 +1,16 @@
+{
+  "pmid": "40111909",
+  "quando": "2026-12-08T23:47:40+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Sixteen studies were included, comprising two randomised-controlled trials (n = 76)",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "pmid": "34924251",
+  "quando": "2026-12-08T23:52:48+00:00",
+  "total": 4,
+  "exatos": 4,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "This randomized controlled study included 30 middle-aged (35-50), physically active patients who were randomized into LBE (n = 15) and AE (n = 15) groups after APM for a degenerative meniscal tear.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The exercise sessions were conducted in 1-h sessions per day, three days a week for a total of four weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "The exercise sessions were conducted in 1-h sessions per day, three days a week for a total of four weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Significant improvement was observed in the VAS, single-leg hop test, Lysholm questionnaire, and most of SF-36 subscale scores in both groups at both fourth and eighth follow-ups. ... There was no significant difference between groups for any of these parameters at any of the follow-ups.",
+      "resultado": "exato"
+    }
+  ]
+}

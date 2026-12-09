@@ -1,0 +1,26 @@
+{
+  "pmid": "36150753",
+  "quando": "2026-12-08T14:44:18+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Thirty RCTs (18 prevention, 12 management) analysed multiple interventions in novice and recreational running populations.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "In runners with patellofemoral pain, very low-certainty to low-certainty evidence indicated that running technique retraining strategies, medial-wedged foot orthoses, multicomponent exercise therapy and osteopathic manipulation can reduce knee pain in the short-term (standardised mean difference range: -4.96 to -0.90).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "can reduce knee pain in the short-term (standardised mean difference range: -4.96 to -0.90)",
+      "resultado": "exato"
+    }
+  ]
+}

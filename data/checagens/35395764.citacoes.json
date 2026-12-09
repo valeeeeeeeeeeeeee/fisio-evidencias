@@ -1,0 +1,41 @@
+{
+  "pmid": "35395764",
+  "quando": "2026-12-08T18:12:48+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 123 participants were randomised into control and intervention groups. Across both studies, there was a total of 60 participants allocated to the control group and 63 participants allocated to the intervention group. Both studies were of RCT design. A total of 108 participants (35 male, 73 female) remained at follow-up after dropouts. Mean participant age in the intervention group was 25.6 ± 8.3 years compared to 25.3 ± 6.9 years in the control group.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Tai Chi was found to significantly reduce pain scores at follow up compared to controls (large effect, SMD -2.17, 95%CI -2.83 to -1.52)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "3 × 60 min sessions for 24 weeks of Tai Chi -Yang style (10 forms) by experienced instructor (> 5 years’ experience)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "3 × 60-min Pilates classes per week for 6 weeks run by a trained physical therapist.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Tai Chi was found to significantly reduce pain scores at follow up compared to controls (large effect, SMD -2.17, 95%CI -2.83 to -1.52)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "Both interventions did not demonstrate a significant improvement in patient-reported quality of life or functional outcomes when compared to the control groups.",
+      "resultado": "exato"
+    }
+  ]
+}

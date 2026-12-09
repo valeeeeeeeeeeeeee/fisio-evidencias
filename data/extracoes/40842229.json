@@ -1,0 +1,14 @@
+{
+  "pmid": "40842229",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 2: o fator testado é o modo de entrega (telerreabilitação vs presencial); o programa de exercícios é o mesmo nos dois braços e a dosagem está no Appendix S1, indisponível"},
+  "condicao": "menisco",
+  "populacao": {"descricao": "Pacientes de meia-idade (40-65 anos) com lesão meniscal degenerativa confirmada por RM, em Xangai", "n_total": 144, "n_estudos": null, "idade_media": null, "trecho": "We evaluated 209 middle-aged patients with degenerative meniscus injury and 144 were randomized."},
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Ambos os braços fazem o mesmo programa de reabilitação; o que difere é a entrega (app com consulta online vs sessões presenciais). Dosagem no Appendix S1, não disponível."
+}

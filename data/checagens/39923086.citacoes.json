@@ -1,0 +1,51 @@
+{
+  "pmid": "39923086",
+  "quando": "2026-12-08T23:47:00+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "The selected studies comprised nine randomized controlled trials (RCTs), one comparative controlled trial (CCTs) and two cohort studies (CSs), with a total of 1,066 patients.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "In experimental studies involving different intervention durations, the data were pooled at the conclusion of the intervention period.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "In experimental studies involving different intervention durations, the data were pooled at the conclusion of the intervention period.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "hip strengthening training (I2 = 86.3%; SMD = −1.740, 95%; CI −2.212 to −1.267, P < 0.001) had a greater reduction effect",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "knee strengthening training did (I2 = 82.2%; SMD = −1.302, 95%; CI −1.75 to −0.86, P < 0.001)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "Hip strengthening training (I2 = 39.9%; SMD = 1.205, 95%; CI 0.968–1.443, P < 0.001) demonstrated a greater improvement in knee function",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "knee strengthening training (I2 = 47.7%; SMD = 1.023, 95%; CI 0.722–1.325, P < 0.001)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

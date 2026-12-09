@@ -1,0 +1,26 @@
+{
+  "pmid": "38531745",
+  "quando": "2026-12-08T18:15:25+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "We identified 6 potentially eligible trials, including 1078 participants, from the literature search.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "ET and APM had comparable effects on subjective outcomes including pain management and knee function.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "There were no statistically significant differences in the KOOS-pain, KOOS-symptoms, KOOS-ADL, KOOS-Sport/recreation, and KOOS-QOL between the two treatment methods.",
+      "resultado": "exato"
+    }
+  ]
+}

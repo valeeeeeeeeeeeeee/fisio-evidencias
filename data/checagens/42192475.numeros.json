@@ -1,0 +1,54 @@
+{
+  "pmid": "42192475",
+  "quando": "2026-12-08T18:17:48+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "mbined exercise-plus-adjunct interventions and one isolated 4-week comparison that did not connect to the main network. A rand",
+        "[23, 24]. In addition, one isolated comparison with a short 4-week follow-up that did not connect to the main network was excl",
+        "n analysis was based on the follow-up time point closest to 12 weeks after intervention initiation. This time point was selected"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "mbined exercise-plus-adjunct interventions and one isolated 4-week comparison that did not connect to the main network. A rand",
+        "[23, 24]. In addition, one isolated comparison with a short 4-week follow-up that did not connect to the main network was excl",
+        "n analysis was based on the follow-up time point closest to 12 weeks after intervention initiation. This time point was selected"
+      ]
+    },
+    {
+      "exercicio": 2,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "mbined exercise-plus-adjunct interventions and one isolated 4-week comparison that did not connect to the main network. A rand",
+        "[23, 24]. In addition, one isolated comparison with a short 4-week follow-up that did not connect to the main network was excl",
+        "n analysis was based on the follow-up time point closest to 12 weeks after intervention initiation. This time point was selected"
+      ]
+    },
+    {
+      "exercicio": 3,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "mbined exercise-plus-adjunct interventions and one isolated 4-week comparison that did not connect to the main network. A rand",
+        "[23, 24]. In addition, one isolated comparison with a short 4-week follow-up that did not connect to the main network was excl",
+        "n analysis was based on the follow-up time point closest to 12 weeks after intervention initiation. This time point was selected"
+      ]
+    },
+    {
+      "exercicio": 4,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "mbined exercise-plus-adjunct interventions and one isolated 4-week comparison that did not connect to the main network. A rand",
+        "[23, 24]. In addition, one isolated comparison with a short 4-week follow-up that did not connect to the main network was excl",
+        "n analysis was based on the follow-up time point closest to 12 weeks after intervention initiation. This time point was selected"
+      ]
+    }
+  ]
+}

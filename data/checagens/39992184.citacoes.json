@@ -1,0 +1,16 @@
+{
+  "pmid": "39992184",
+  "quando": "2026-12-08T23:47:36+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Data from all participants (60 in the surgery group and 61 in the exercise group) were analyzed.",
+      "resultado": "exato"
+    }
+  ]
+}

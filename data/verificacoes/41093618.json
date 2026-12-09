@@ -1,0 +1,57 @@
+{
+  "pmid": "41093618",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "Meta-análise em rede (BMJ, MEDLINE, PROSPERO) com AMSTAR 2 moderada: nenhuma falha crítica; fraquezas não críticas nos itens 3 e 10.",
+    "Assimetria de funil significativa justamente para dor em 12 semanas (Egger P<0,001), desfecho que sustenta 5 dos 6 exercícios 'recomendado': possível efeito de estudos pequenos superestimando o SMD.",
+    "Dosagem não informada no texto (modalidades agregadas; detalhes só nos apêndices): a planilha não terá prescrição concreta.",
+    "Neuromotor, flexibilidade e mente-corpo: IC95% cruza o limiar de 0,5 (estimativa pontual >= 0,5, mas imprecisa); neuromotor exatamente no limiar (-0,50).",
+    "Erro menor: n_total null embora o texto informe 15 684 participantes."
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "moderada",
+    "itens": [
+      {"item": "1. Pergunta e critérios incluem componentes PICO", "atende": "sim", "justificativa": "População (OA sintomática de joelho), intervenções (6 modalidades), controle e desfechos/momentos definidos.", "trecho": "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "sim", "justificativa": "Registrado no PROSPERO; mudanças de protocolo relatadas no apêndice 2.", "trecho": "was registered at PROSPERO (CRD42023469762). Changes made to the protocol during the project are presented in appendix 2."},
+      {"item": "3. Justificativa da escolha dos desenhos de estudo incluídos", "atende": "nao", "justificativa": "Inclui só ECRs sem justificar a escolha.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "sim", "justificativa": "12 bases incluindo registros de ensaios, estratégia no apêndice 6, revisões relevantes examinadas, busca até agosto/2024.", "trecho": "PubMed, Embase, Cochrane Library, Web of Science, CINAHL, PsycINFO, AMED, PEDro, Scopus, ClinicalTrials.gov, ICTRP, and ClinicalTrialsRegister.eu were searched from database inception to August 2024"},
+      {"item": "5. Seleção em duplicidade", "atende": "sim", "justificativa": "Dois investigadores independentes, terceiro para discordâncias.", "trecho": "two investigators (DL and XLi) independently screened the titles and abstracts"},
+      {"item": "6. Extração em duplicidade", "atende": "sim", "justificativa": "Dois avaliadores independentes.", "trecho": "Two independent assessors (DL and XLi) extracted baseline characteristics and outcome data into a standardised form."},
+      {"item": "7. Lista de excluídos com justificativa (crítico)", "atende": "sim", "justificativa": "Motivos de exclusão dos 379 artigos no apêndice 9.", "trecho": "Appendix 9 shows the reasons for exclusion of 379 articles."},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Características e parâmetros de exercício extraídos e descritos no apêndice 10, não verificável no texto principal.", "trecho": "These studies, published between 1990 and 2024, are detailed in appendix 10."},
+      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "RoB 2 por dois revisores independentes.", "trecho": "We used RoB 2 to assess the methodological quality of the included studies."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relata o financiamento dos ECRs incluídos.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "NMA frequentista (netmeta), efeitos aleatórios, transitividade avaliada, node splitting para inconsistência.", "trecho": "For all comparison loops, we used node splitting to evaluate the local inconsistency of direct and indirect results."},
+      {"item": "12. Impacto do risco de viés nos resultados", "atende": "sim", "justificativa": "Análise de sensibilidade excluindo estudos de alto risco de viés.", "trecho": "we did three sensitivity analyses excluding studies with small sample size (<50 per study), studies with high risk of bias, or studies not reporting standard deviation of the outcome measures."},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "GRADE por estimativa de rede, incluindo risco de viés.", "trecho": "Certainty was assessed according to the following categories: risk of bias, imprecision, inconsistency, and indirectness."},
+      {"item": "14. Heterogeneidade explicada/discutida", "atende": "sim", "justificativa": "Transitividade, inconsistência e meta-regressão por covariáveis.", "trecho": "To investigate the association between the relevant covariates and each outcome, we conducted a network meta-regression under the assumption of a shared coefficient."},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "sim", "justificativa": "Funil e testes de Egger, Begg e Thompson-Sharp; assimetria relatada para dor em 4 e 12 semanas.", "trecho": "Significant asymmetry was detected only for pain at four weeks (P=0.002) and 12 weeks (P<0.001)"},
+      {"item": "16. Conflitos de interesse da revisão", "atende": "sim", "justificativa": "Financiamento público declarado, financiadores sem papel, sem conflitos.", "trecho": "The funders had no role in considering the study design or in the collection, analyses, interpretation of data, writing of the report, or decision to submit the article for publication."}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "populacao.n_total = null, mas o texto informa 15 684 participantes (o número está na descrição). Não muda dosagem, resultado nem nível."
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "4, 12 e 24 semanas são janelas de seguimento da análise, não duração do programa de exercício."},
+      {"exercicio": 1, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "4, 12 e 24 semanas são janelas de seguimento da análise, não duração do programa de exercício."},
+      {"exercicio": 2, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "4, 12 e 24 semanas são janelas de seguimento da análise, não duração do programa de exercício."},
+      {"exercicio": 3, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "4, 12 e 24 semanas são janelas de seguimento da análise, não duração do programa de exercício."},
+      {"exercicio": 4, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "4, 12 e 24 semanas são janelas de seguimento da análise, não duração do programa de exercício."},
+      {"exercicio": 5, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "4, 12 e 24 semanas são janelas de seguimento da análise, não duração do programa de exercício."}
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferidos no texto todos os 6 desfechos: SMD, IC95%, momento (médio prazo, 12 sem), comparação (vs controle) e direção (dor negativa e função positiva favorecem o exercício) batem. Dosagem: o texto principal não traz séries, carga, frequência nem duração por modalidade (só nos apêndices); null correto. Níveis: todos têm IC sem o nulo e |SMD| >= 0,5 (limiar do projeto e do paper); neuromotor -0,50 atinge exatamente o limiar, mantido como recomendado, mas com IC (-0,88 a -0,11) que vai de efeito grande a trivial. Certeza (estudo isolado): parte de alta; rebaixada 1 nível por risco de viés dos ECRs (76% 'some concerns', 21% alto) somado a possível efeito de estudos pequenos em dor a 12 semanas (Egger P<0,001). Não rebaixei de novo por imprecisão (15 684 participantes), mas para mente-corpo e flexibilidade o próprio paper classifica certeza baixa e o IC cruza 0,5. Evidência indireta para prescrição: modalidades agregadas sem dose."
+}

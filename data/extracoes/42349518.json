@@ -1,22 +1,40 @@
 {
- "pmid":"42349518","tipo_estudo":"ECR","fonte_texto":"abstract",
- "triagem":{"incluido":true,"motivo":"ECR em pós-reconstrução do LCA com braço de exercício (fortalecimento de quadríceps) e desfechos clínicos (Lysholm, IKDC)."},
- "condicao":"lca",
- "populacao":{"descricao":"Homens submetidos à reconstrução do LCA","n_total":24,"idade_media":null,"trecho":"Twenty-four male participants were randomly allocated to rehabilitation exercise alone or combined with neuromuscular electrical stimulation."},
- "grupos":[{"nome":"Exercício de resistência (RE)","tipo":"exercicio","n":null},{"nome":"Exercício de resistência + NMES (RE+NMES)","tipo":"exercicio","n":null}],
- "exercicios":[{
-  "nome":"Programa de reabilitação: amplitude de movimento e fortalecimento progressivo de quadríceps (range of motion and progressive quadriceps strengthening)",
-  "descricao":"Exercícios de amplitude de movimento nas semanas 1 a 3, seguidos de fortalecimento progressivo de quadríceps; mesmo programa nos dois grupos, o grupo RE+NMES recebeu adicionalmente estimulação elétrica neuromuscular. Exercícios individuais não detalhados no abstract.",
-  "grupo":"Exercício de resistência (RE)","fase":null,"series":null,"repeticoes":null,"carga":null,
-  "frequencia_semanal":"3x/semana (fortalecimento)","duracao_semanas":"12 (3 de ADM + 9 de fortalecimento)","progressao":"progressivo (critério não informado)","supervisionado":null,
-  "trechos":["Both groups performed range of motion exercises during weeks 1 to 3, followed by progressive quadriceps strengthening three times weekly for 9 weeks."],
-  "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"Abstract traz só tamanhos de efeito (d) sem p, IC95% ou valores brutos; não é possível verificar significância entre grupos nem MCID. Lysholm no grupo RE d=0,653 e IKDC d=0,034.","desfechos_base":[0,1]}
- }],
- "desfechos":[
-  {"instrumento":"Lysholm","dominio":"funcao","primario":false,"momento":"fim do programa (12 semanas, não explícito)","comparacao":"RE vs RE+NMES","resultado":"d=1.527 (RE+NMES) vs. 0.653 (RE); sem p ou IC","significativo_entre_grupos":null,"mcid_referencia":10,"mcid_fonte":"config/criterios.yaml (Lysholm 0-100)","atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,"trecho":"Patient-reported outcomes improved in both groups for the Lysholm score (d=1.527 vs. 0.653)"},
-  {"instrumento":"IKDC","dominio":"funcao","primario":false,"momento":"fim do programa (não explícito)","comparacao":"RE vs RE+NMES","resultado":"d=1.006 (RE+NMES) vs. 0.034 (RE); sem p ou IC","significativo_entre_grupos":null,"mcid_referencia":11.5,"mcid_fonte":"config/criterios.yaml (IKDC subjetivo)","atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,"trecho":"changes in the International Knee Documentation Committee score were greater in resistance exercise+neuromuscular electrical stimulation (d=1.006 vs. 0.034)"}
- ],
- "eventos_adversos":{"descricao":"Não informado no abstract.","trecho":null},
- "financiamento_conflitos":{"descricao":"Não informado no abstract.","trecho":null},
- "observacoes":"Só abstract disponível (sem PMCID). O fator testado é o NMES; o exercício é comum aos dois grupos. Desfecho primário (força de quadríceps) não entra no critério de satisfação."
+  "pmid": "42349518",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "abstract",
+  "triagem": {
+    "incluido": false,
+    "motivo": "pergunta 2: NMES é o fator testado; exercício igual nos dois braços (RE vs RE+NMES)"
+  },
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "Homens após reconstrução do LCA",
+    "n_total": 24,
+    "n_estudos": null,
+    "idade_media": null,
+    "trecho": "Twenty-four male participants were randomly allocated to rehabilitation exercise alone or combined with neuromuscular electrical stimulation."
+  },
+  "grupos": [
+    {
+      "nome": "Exercício de resistência (RE)",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Exercício de resistência + NMES (RE+NMES)",
+      "tipo": "exercicio",
+      "n": null
+    }
+  ],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {
+    "descricao": "Não informado no abstract.",
+    "trecho": null
+  },
+  "financiamento_conflitos": {
+    "descricao": "Não informado no abstract.",
+    "trecho": null
+  },
+  "observacoes": "Excluído na confirmação do revisor: acréscimo (NMES) com o mesmo exercício nos dois braços. Só abstract disponível."
 }

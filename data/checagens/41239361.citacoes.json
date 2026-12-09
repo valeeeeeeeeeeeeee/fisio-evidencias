@@ -1,0 +1,76 @@
+{
+  "pmid": "41239361",
+  "quando": "2026-12-08T23:50:09+00:00",
+  "total": 13,
+  "exatos": 13,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Fifteen studies involving 1,160 TKA patients were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Both durations primarily focused on strengthening exercises, with 100% of the interventions lasting ≤ 12 weeks and 83% of those lasting > 12 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "interventions lasting ≤ 12 weeks more often included functional training as a secondary component (78%)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Both durations primarily focused on strengthening exercises, with 100% of the interventions lasting ≤ 12 weeks and 83% of those lasting > 12 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "those with durations > 12 weeks more likely incorporated stretching exercises (67%)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "For interventions ≤ 12 weeks, four studies [42, 44, 47, 48] revealed marked duration reductions of 2.78 s (p < 0.01; I2: 67%). ... The observed decrease in duration exceeded the MDC of 1.1 s [57].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "For interventions > 12 weeks, one study [54] reported a reduction of 1.58 s (p < 0.01). ... The observed decrease in duration exceeded the MDC of 1.1 s [57].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "The interventions ≤ 12 weeks showed a remarkable reduction in the duration of 2.78 s [42, 53] (p < 0.01; I2: 37%) ... Notably, the observed improvement exceeded the MDC value of 1.7 s [55].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "For interventions ≤ 12 weeks, three studies [43, 47, 48] showed marked duration reductions of 3.35 s (p < 0.01; I2: 0%). ... The reduction exceeded the MDC of 0.2 s [58].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "For interventions ≤ 12 weeks, four studies [43, 44, 52, 53] reported a marked reduction of 1.18 points (p < 0.01; I2: 87%).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[5].trecho",
+      "trecho": "For interventions > 12 weeks, two studies [45, 50] showed a reduction of 0.72 points (p < 0.01).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[6].trecho",
+      "trecho": "The reduction for interventions ≤ 12 weeks was 17.18% [28, 42–44, 47–49, 52, 53] (p < 0.01; I2: 100%), whereas that for interventions > 12 weeks was 10.40% [30, 50, 54] (p = 0.03).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[7].trecho",
+      "trecho": "The reduction for interventions ≤ 12 weeks was 17.18% [28, 42–44, 47–49, 52, 53] (p < 0.01; I2: 100%), whereas that for interventions > 12 weeks was 10.40% [30, 50, 54] (p = 0.03).",
+      "resultado": "exato"
+    }
+  ]
+}

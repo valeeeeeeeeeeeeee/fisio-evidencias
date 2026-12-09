@@ -1,0 +1,28 @@
+{
+ "pmid":"38319181","tipo_estudo":"ECR","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"ECR de exercício supervisionado vs cirurgia precoce em lesão meniscal, com desfecho KOOS4"},
+ "condicao":"menisco",
+ "populacao":{"descricao":"Adultos jovens (18-40 anos) com lesão meniscal confirmada por RM, elegíveis para cirurgia; idade média 29,7 anos","n_total":121,"idade_media":"29,7 anos",
+  "trecho":"We enrolled 121 young adults (mean age, 29.7 years; 28% were female)."},
+ "grupos":[{"nome":"Exercício e educação","tipo":"exercicio","n":null},{"nome":"Cirurgia precoce","tipo":"outro","n":null}],
+ "exercicios":[{
+  "nome":"Programa de exercício terapêutico supervisionado e educação (supervised exercise therapy and education)",
+  "descricao":"Exercício terapêutico supervisionado por 12 semanas com educação, com opção de cirurgia posterior se necessário. Componentes não descritos no abstract.",
+  "grupo":"Exercício e educação","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":"12","progressao":null,"supervisionado":true,
+  "trechos":["Patients were randomly assigned (1:1) to surgery (partial meniscectomy or meniscal repair) or 12-week supervised exercise therapy and education with the option of surgery later if needed."],
+  "especificidade":{"nivel":"generico","trecho":null},
+  "classificacao_satisfacao":{"nivel":"promissor","justificativa":"Sem diferença significativa entre grupos no KOOS4 aos 12 meses (diferença 5,4; IC95% -0,7 a 11,4), mas melhora intragrupo de 16,4 pontos, acima do MCID de 8 do KOOS.","desfechos_base":[0]}
+ }],
+ "desfechos":[{
+  "instrumento":"KOOS4 (0-100)","dominio":"funcao","primario":true,"momento":"12 meses","grupo":"Exercício e educação",
+  "comparacao":"Cirurgia vs exercício e educação",
+  "resultado":"Mudança 19.2 (cirurgia) vs. 16.4 (exercício); diferença média ajustada 5.4 (IC95% -0.7 a 11.4); sem diferença significativa",
+  "significativo_entre_grupos":false,"diferenca_entre_grupos":5.4,"ic95_inferior":-0.7,"ic95_superior":11.4,"p_valor":null,"p_operador":null,
+  "melhora_intragrupo":16.4,"mcid_referencia":8,"mcid_fonte":"config/criterios.yaml (KOOS subescala)",
+  "atinge_mcid":false,"melhora_intragrupo_atinge_mcid":true,
+  "trecho":"Intention-to-treat analysis showed no statistically significant difference in change between groups from baseline to 12 months in KOOS4 scores (19.2 vs. 16.4 in the surgery vs. exercise groups; adjusted mean difference, 5.4 [95% confidence interval, −0.7 to 11.4])."
+ }],
+ "eventos_adversos":{"descricao":"Sem diferença em eventos adversos graves (4 cirurgia vs 7 exercício; P=0,40)","trecho":"No difference in serious adverse events was observed (four vs. seven in the surgery and exercise groups, respectively; P=0.40)."},
+ "financiamento_conflitos":{"descricao":"Financiamento público e de fundações; sem fabricante de produto","trecho":"Funded by the Danish Council for Independent Research, IMK Almene Fond, Lundbeck Foundation, Spar Nord Foundation, Danish Rheumatism Association"},
+ "observacoes":"Só abstract disponível; dosagem e componentes do exercício não informados. n por grupo não informado no abstract."
+}

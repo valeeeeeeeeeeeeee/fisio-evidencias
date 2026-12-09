@@ -1,0 +1,36 @@
+{
+  "pmid": "39440865",
+  "quando": "2026-12-08T23:45:54+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "We recruited 14 individuals with patellar tendinopathy for this randomized crossover study.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "participants performed one set of single-legged leg presses during one session with three relative loads (6 repetition maximum (RM), 10RM, and 14RM)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "participants performed one set of single-legged leg presses during one session with three relative loads (6 repetition maximum (RM), 10RM, and 14RM)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "participants performed one set of single-legged leg presses during one session with three relative loads (6 repetition maximum (RM), 10RM, and 14RM)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "No differences in pain during either of the three relative loads were observed (F(2, 26) = 0.06, p = 0.942). The participants' experienced pain was 4.5 NRS (SD1.7), 4.5 NRS (SD1.7), and 4.6 NRS (SD2.0) during the 6RM, 10RM, and 14RM loads, respectively.",
+      "resultado": "exato"
+    }
+  ]
+}

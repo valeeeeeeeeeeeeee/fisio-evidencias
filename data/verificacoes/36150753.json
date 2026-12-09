@@ -1,0 +1,45 @@
+{
+  "pmid": "36150753",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: 4 domínios críticos não relatados no texto disponível (7. lista de excluídos, 9. risco de viés, 11. métodos de meta-análise, 15. viés de publicação); 'nao_informado' conta como falha",
+    "Extração baseada só no abstract (sem texto completo aberto)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "parcial", "justificativa": "População (corredores), desenho (ECR) e objetivo (prevenir/tratar lesão do joelho) citados; comparadores e desfechos não explicitados nos critérios.", "trecho": "Randomised controlled trials (RCTs) with a primary aim of evaluating the effectiveness of intervention(s) to prevent or manage running-related knee injury."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "sim", "justificativa": "Registro PROSPERO de 2020 informado; busca até maio de 2022. Desvios do protocolo não verificáveis no abstract.", "trecho": "PROSPERO REGISTRATION NUMBER: CRD42020150630."},
+      {"item": "3. Justificativa para os desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Inclui só ECR, sem justificativa no texto disponível.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Cinco bases até maio de 2022; sem informação sobre listas de referências, registros de ensaios ou literatura cinzenta.", "trecho": "MEDLINE, EMBASE, CINAHL, Web of Science and SPORTDiscus up to May 2022."},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "6. Extração de dados em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Só número de ensaios e faixa de participantes.", "trecho": "Thirty RCTs (18 prevention, 12 management)"},
+      {"item": "9. Técnica adequada de avaliação de risco de viés (crítico)", "atende": "nao_informado", "justificativa": "Não cita ferramenta de risco de viés; a certeza (GRADE) não substitui a avaliação de risco de viés por estudo.", "trecho": null},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "11. Métodos adequados de meta-análise (crítico)", "atende": "nao_informado", "justificativa": "Modelo de agrupamento (efeitos fixos/aleatórios) não descrito; só faixas de RR e SMD.", "trecho": null},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "parcial", "justificativa": "Resultados e conclusão acompanhados da certeza (baixa/muito baixa), mas sem ponderação explícita do risco de viés.", "trecho": "Very low-certainty to low-certainty evidence suggests that running-related patellofemoral pain may be effectively managed"},
+      {"item": "14. Explicação da heterogeneidade", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "15. Investigação de viés de publicação (crítico)", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "nao_informado", "justificativa": "Não relatado no texto disponível.", "trecho": null}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "checar_integridade: ok (DOI 10.1136/bjsports-2022-105553 confere, BJSM/BMJ, MEDLINE, PROSPERO CRD42020150630, sem retratação). checar_citacoes: 3/3 exatos. checar_numeros: aprovado, sem possíveis omissões. Fidelidade conferida no abstract: 30 ECRs (18 prevenção, 12 tratamento); faixa de SMD -4,96 a -0,90 para dor de curto prazo em DPF agrupa técnica de corrida, palmilha, exercício multicomponente e manipulação osteopática; prevenção RR 0,55-1,06 sem efeito (observação correta); dosagem toda null porque o abstract não descreve o programa (correto, não é omissão). Direção do efeito (redução da dor) correta. Sem erros de extração. AMSTAR 2: domínios críticos 7, 9, 11 e 15 nao_informado = 4 falhas críticas -> criticamente_baixa -> reprova (regra obrigatória; reprovação só por qualidade). Itens 4 e 13 parciais; item 2 atendido (PROSPERO). Certeza: parte de alta (revisão de ECRs), rebaixada por risco de viés (AMSTAR 2 criticamente baixa), evidência indireta (subgrupo de corredores e SMD não específico do exercício) e base só no abstract; os próprios autores classificam a certeza como baixa a muito baixa -> muito_baixa. Concordo com 'nao_atende': o SMD específico do exercício multicomponente, IC95% e p não estão no abstract, e não há dosagem."
+}

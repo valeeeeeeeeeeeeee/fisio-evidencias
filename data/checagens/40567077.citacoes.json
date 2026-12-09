@@ -1,0 +1,41 @@
+{
+  "pmid": "40567077",
+  "quando": "2026-12-08T23:48:06+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Fifty patients (ages 20-65) with degenerative meniscal tears were randomly divided into two groups.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Group 1 participated in a physiotherapist-guided neuromuscular exercise program, while Group 2 performed a home exercise program.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Both groups underwent treatment three times a week for six weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Group 1 participated in a physiotherapist-guided neuromuscular exercise program, while Group 2 performed a home exercise program.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Both groups underwent treatment three times a week for six weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Group 1 improved WOMET General Calculation, Night Pain, and KOOS-PS Symptoms (p < 0.001).",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "pmid": "42497292",
+  "quando": "2026-12-08T05:59:39+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "iceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps | Pain maintained <3/10 NPRS, correct mov",
+        "walks, unilateral mini squats, seated knee extension at 65–70% 1-RM; 3 sets × 12 reps | Ability to complete all exercises with",
+        "rs/external rotators; unilateral strengthening exercises at 70% 1-RM; 3 sets × 12 reps | Successful completion of previous level"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "iceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps | Pain maintained <3/10 NPRS, correct mov",
+        "walks, unilateral mini squats, seated knee extension at 65–70% 1-RM; 3 sets × 12 reps | Ability to complete all exercises with",
+        "rs/external rotators; unilateral strengthening exercises at 70% 1-RM; 3 sets × 12 reps | Successful completion of previous level"
+      ]
+    },
+    {
+      "exercicio": 2,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "iceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps | Pain maintained <3/10 NPRS, correct mov",
+        "walks, unilateral mini squats, seated knee extension at 65–70% 1-RM; 3 sets × 12 reps | Ability to complete all exercises with",
+        "rs/external rotators; unilateral strengthening exercises at 70% 1-RM; 3 sets × 12 reps | Successful completion of previous level"
+      ]
+    },
+    {
+      "exercicio": 3,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "iceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps | Pain maintained <3/10 NPRS, correct mov",
+        "walks, unilateral mini squats, seated knee extension at 65–70% 1-RM; 3 sets × 12 reps | Ability to complete all exercises with",
+        "rs/external rotators; unilateral strengthening exercises at 70% 1-RM; 3 sets × 12 reps | Successful completion of previous level"
+      ]
+    },
+    {
+      "exercicio": 4,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "iceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps | Pain maintained <3/10 NPRS, correct mov",
+        "walks, unilateral mini squats, seated knee extension at 65–70% 1-RM; 3 sets × 12 reps | Ability to complete all exercises with",
+        "rs/external rotators; unilateral strengthening exercises at 70% 1-RM; 3 sets × 12 reps | Successful completion of previous level"
+      ]
+    },
+    {
+      "exercicio": 5,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "iceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps | Pain maintained <3/10 NPRS, correct mov",
+        "walks, unilateral mini squats, seated knee extension at 65–70% 1-RM; 3 sets × 12 reps | Ability to complete all exercises with",
+        "rs/external rotators; unilateral strengthening exercises at 70% 1-RM; 3 sets × 12 reps | Successful completion of previous level"
+      ]
+    }
+  ]
+}

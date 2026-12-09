@@ -1,0 +1,27 @@
+{
+  "pmid": "38684137",
+  "doi": "10.1097/PHM.0000000000002513",
+  "quando": "2026-12-08T13:21:26+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Core Training for Pain Management and Functional Improvement in Patients With Patellofemoral Pain Syndrome",
+      "similaridade_titulo": 0.85,
+      "revista": "American Journal of Physical Medicine &amp; Rehabilitation",
+      "editora": "Ovid Technologies (Wolters Kluwer Health)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42023450453"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

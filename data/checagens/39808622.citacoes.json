@@ -1,0 +1,36 @@
+{
+  "pmid": "39808622",
+  "quando": "2026-12-08T23:46:56+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 6 RCTs from 2020–2023 [24–29] involving 464 patients after unilateral ACLR were included (232 patients in the treatment group and 232 patients in the control group).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The minimum intervention duration was 8 weeks and the maximum was 12 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "MD = 3.88, 95%CI: 0.95~6.81, P = 0.01, I2 = 90%",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "VR balance training significantly reduced VAS pain scores in postoperative patients with ACLR, compared with the control group (MD = -0.52, 95%CI: -0.65~-0.39, P<0.00001, I2 = 0%, Fig 8)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Funding: The funding support from the National Natural Science Foundation of China (Grant no. 81873316) and the Tianjin Health Commission Jinmen medical talent project (Grant no. TJSJMYXYC-D2-028) for this work is gratefully acknowledged.",
+      "resultado": "exato"
+    }
+  ]
+}

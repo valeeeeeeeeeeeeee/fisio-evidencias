@@ -23,8 +23,8 @@ description: Como interpretar e complementar as checagens de integridade de um p
   não fecham. Ressalva, ou reprovação se afetar o desfecho principal.
 
 ## 3. Sem texto completo
-Se `fonte_texto = abstract`, várias checagens ficam impossíveis. Registre a ressalva "extração baseada só no
-abstract" e não reprove só por isso.
+Desde 2026-12-09 só chega ao verificador paper com texto completo (`config/criterios.yaml` → `texto_completo`).
+Se aparecer um com `fonte_texto = abstract`, é erro do fluxo: veredito `reprovado`, motivo "sem texto completo".
 
 ## Armadilhas conhecidas
 <!-- Formato: ### lição geral / Erro / Certo / Caso de teste / Desde -->

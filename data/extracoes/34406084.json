@@ -1,0 +1,19 @@
+{
+  "pmid": "34406084",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 2: restrição de fluxo sanguíneo (BFR) é o fator testado; o exercício é o mesmo nos grupos BFR e controle (e Takarada usou oclusão isolada, sem exercício)"},
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "Pacientes submetidos a cirurgia de joelho (principalmente reconstrução do LCA); 11 estudos",
+    "n_total": 271,
+    "n_estudos": 11,
+    "trecho": "Data from a total of 271 patients were analyzed across 11 included studies."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "Sem complicações maiores relacionadas ao BFR.", "trecho": "It should be noted that there were no major adverse complications related to BFR encountered in any of the included studies."},
+  "financiamento_conflitos": {"descricao": "Autores declaram ausência de conflitos de interesse.", "trecho": "The authors declared that they have no conflicts of interest in the authorship and publication of this contribution."},
+  "observacoes": "Excluído na revisão: a comparação é BFR vs mesmo exercício sem BFR."
+}

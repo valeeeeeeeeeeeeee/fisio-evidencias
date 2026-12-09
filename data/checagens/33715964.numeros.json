@@ -1,0 +1,18 @@
+{
+  "pmid": "33715964",
+  "quando": "2026-12-08T15:37:03+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "two groups after TKA in the 6-min walk test (6-WMT) within 1 month (95% CI = -0.41, 1.53), within 3 months (95% CI = -0.27, 0.",
+        "test (6-WMT) within 1 month (95% CI = -0.41, 1.53), within 3 months (95% CI = -0.27, 0.76), within 12 months (95% CI = -0.29, 0",
+        "0.41, 1.53), within 3 months (95% CI = -0.27, 0.76), within 12 months (95% CI = -0.29, 0.66); climb performance in seconds (s) (S"
+      ]
+    }
+  ]
+}

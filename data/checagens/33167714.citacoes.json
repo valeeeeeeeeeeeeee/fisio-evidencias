@@ -1,0 +1,31 @@
+{
+  "pmid": "33167714",
+  "quando": "2026-12-08T15:35:22+00:00",
+  "total": 4,
+  "exatos": 4,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Eleven studies with 724 participants were found, of which the final meta-analysis was performed with eight.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Compared to a control (no exercise), stationary cycling exercise resulted in reduced pain (WMD 12.86, 95% CI 6.90-18.81) and improved sport performance (WMD 8.06, 95% CI 0.92-15.20)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "stationary cycling exercise resulted in reduced pain (WMD 12.86, 95% CI 6.90-18.81)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "function (WMD 8.28, 95% CI 2.44-14.11)",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "pmid": "39474850",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "pergunta 2: o fator testado é a restrição de fluxo sanguíneo (BFR) acrescentada ao exercício; BFRT vs reabilitação geral por exercício, sem dosagem de exercício disponível (só abstract)"},
+  "condicao": "lca",
+  "populacao": {"descricao": "Pacientes após reconstrução do LCA (13 ECRs)", "n_total": 376, "n_estudos": 13, "trecho": "Thirteen randomized controlled trials involving 376 participants were included."},
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Excluído na revisão: BFR é o fator testado; sem exercício dosável (texto só abstract)."
+}

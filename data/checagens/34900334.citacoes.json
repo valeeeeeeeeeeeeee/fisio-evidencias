@@ -1,0 +1,36 @@
+{
+  "pmid": "34900334",
+  "quando": "2026-12-08T15:38:04+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 37 randomised controlled trials (RCTs) were found to be eligible, including 1332 patients (1407 tendons) with patellar tendinopathy (mean age 29.2 years).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Four studies compared isometric with isotonic exercise for patellar tendinopathy.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Four studies compared isometric with isotonic exercise for patellar tendinopathy.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The pooled result of the three studies for immediate postintervention pain VAS showed no statistically or clinically significant differences (MD −1.03 VAS points favouring isometric group, 95% CI (−2.6 to 0.5), p=0.19, I2=70%).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Funding: This work was funded by a grant from the Medical Research Council UK (MR/R020515/1).",
+      "resultado": "exato"
+    }
+  ]
+}

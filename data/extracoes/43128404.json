@@ -3,134 +3,27 @@
  "tipo_estudo": "meta_analise",
  "fonte_texto": "texto_completo",
  "triagem": {
-  "incluido": true,
-  "motivo": "Meta-análise de ECRs em OA de joelho não cirúrgica; braço de intervenção é exercício com mecânicas de jogo (gamificação), desfechos de dor e função."
+  "incluido": false,
+  "motivo": "Pergunta 2: o fator testado é a gamificação (jogos/VR como plataforma de entrega); o exercício é cointervenção ou controle (ex.: mesmo exercício sem VR, conventional + VR vs conventional), sem programas de exercício dosados no texto (detalhes só em material suplementar). Efeito do exercício não atribuível."
  },
  "condicao": "oa_joelho",
  "populacao": {
-  "descricao": "Pacientes com osteoartrite de joelho não cirúrgica (critérios ACR/EULAR), 11 ECRs",
+  "descricao": "Pacientes com osteoartrite de joelho não cirúrgica (11 ECRs, 709 pacientes)",
   "n_total": 709,
   "n_estudos": 11,
   "idade_media": null,
   "trecho": "Eleven RCTs involving 709 patients with non-surgical KOA were included."
  },
- "grupos": [
-  {
-   "nome": "Exercício gamificado",
-   "tipo": "exercicio",
-   "n": null
-  },
-  {
-   "nome": "Controle (exercício convencional, cuidado usual ou sham)",
-   "tipo": "controle",
-   "n": null
-  }
- ],
- "exercicios": [
-  {
-   "nome": "Programa de exercício gamificado (gamified exercise intervention)",
-   "descricao": "Exercícios entregues com mecânicas de jogo explícitas (pontos, níveis, recompensas, feedback em tempo real), geralmente em plataformas de realidade virtual/Kinect/Xbox/sensores IMU, comparado a exercício convencional, cuidado usual ou sham. Os jogos variam entre os estudos (ex.: Whack-a-mole, Kinect Adventures, Fruit Ninja, simulador de voo).",
-   "grupo": "Exercício gamificado",
-   "fase": null,
-   "series": null,
-   "repeticoes": null,
-   "carga": null,
-   "frequencia_semanal": "2 a 5x/semana (varia entre os estudos; um estudo com 2x/dia)",
-   "duracao_semanas": "3 a 12 (varia entre os estudos)",
-   "progressao": "Dificuldade em níveis/dinâmica em alguns estudos (ex.: 3 níveis); sem detalhamento agrupado",
-   "supervisionado": null,
-   "trechos": [
-    "(Lo et al., 2024) | Not reported | Device: VR Shinecon 5.0.Game: Virtual garden.Elements: Virtual flowers blooming, timer, 3 levels, scoreboard. | Active control (Same exercise without VR) | 12 weeks, 5x/week",
-    "(Patel and Patel, 2026) | II-III | Device: Procus ONE VR headset.Game: Skydive360 (stepping tasks).Elements: Goal-oriented, real-time visual feedback. | Active control (NME + conventional) | 6 weeks, 3x/week"
-   ],
-   "classificacao_satisfacao": {
-    "nivel": "recomendado",
-    "justificativa": "Dor: SMD agrupado -0,75 (IC95% -1,21 a -0,28; P < 0,001), significativo e >= SMD 0,5 do projeto; mantido significativo após ajuste HKSJ. Certeza GRADE baixa; efeito é da gamificação frente a exercício convencional/cuidado usual, sem carga e séries definidas.",
-    "desfechos_base": [
-     0
-    ]
-   }
-  }
- ],
- "desfechos": [
-  {
-   "instrumento": "Dor (VAS/NRS)",
-   "dominio": "dor",
-   "primario": true,
-   "momento": "fim da intervenção (3-12 semanas)",
-   "comparacao": "gamificação vs controle (8 estudos, n=451)",
-   "resultado": "SMD = -0.75, 95% CI: -1.21 to -0.28, P < 0.001; I² = 81.5%",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD (meta-analise) >= 0.5",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "A random-effects model showed a significant reduction in pain (SMD = -0.75, 95% CI: -1.21 to -0.28, P < 0.001)"
-  },
-  {
-   "instrumento": "WOMAC",
-   "dominio": "funcao",
-   "primario": true,
-   "momento": "fim da intervenção",
-   "comparacao": "gamificação vs controle (7 estudos, n=395)",
-   "resultado": "SMD = -1.13, 95% CI: -2.11 to -0.15, P = 0.024; HKSJ P = 0.151; I² = 94.6%",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD (meta-analise) >= 0.5",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "The random-effects model demonstrated a statistically significant improvement (SMD = -1.13, 95% CI: -2.11 to -0.15, P = 0.024)"
-  },
-  {
-   "instrumento": "Timed Up and Go (TUG)",
-   "dominio": "funcao",
-   "primario": true,
-   "momento": "fim da intervenção",
-   "comparacao": "gamificação vs controle (4 estudos, n=282)",
-   "resultado": "MD = -1.20, 95% CI: -2.16 to -0.23, P = 0.015; HKSJ 95% CI: -3.57 to 1.18, P = 0.207",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": null,
-   "mcid_fonte": null,
-   "atinge_mcid": null,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "The random-effects model showed a reduction in TUG time (MD = -1.20, 95% CI: -2.16 to -0.23, P = 0.015)"
-  },
-  {
-   "instrumento": "Qualidade de vida",
-   "dominio": "outro",
-   "primario": true,
-   "momento": "fim da intervenção",
-   "comparacao": "gamificação vs controle (3 estudos, n=166)",
-   "resultado": "SMD = 0.44, 95% CI: 0.13 to 0.75; HKSJ 95% CI: -0.24 to 1.12, P = 0.109",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD (meta-analise) >= 0.5",
-   "atinge_mcid": false,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "The random-effects model showed a positive effect (SMD = 0.44, 95% CI: 0.13 to 0.75)"
-  },
-  {
-   "instrumento": "Berg Balance Scale (BBS)",
-   "dominio": "outro",
-   "primario": true,
-   "momento": "fim da intervenção",
-   "comparacao": "gamificação vs controle (4 estudos, n=319)",
-   "resultado": "MD = 2.33, 95% CI: -0.14 to 4.81, P = 0.065",
-   "significativo_entre_grupos": false,
-   "mcid_referencia": null,
-   "mcid_fonte": null,
-   "atinge_mcid": null,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "The primary random-effects model showed a mean difference of MD = 2.33 (95% CI: -0.14 to 4.81, P = 0.065)"
-  }
- ],
+ "grupos": [],
+ "exercicios": [],
+ "desfechos": [],
  "eventos_adversos": {
-  "descricao": "Eventos adversos foram extraídos pelos autores, mas não são relatados no corpo do texto.",
-  "trecho": "Data extracted included the first author, publication date, country, patient age, sample size, height, weight, BMI, intervention measures, treatment duration, favored scale directions, adherence rates, and adverse events (Supplementary Table S2)."
+  "descricao": "Não informado como resultado agrupado (eventos adversos só citados como dado extraído).",
+  "trecho": null
  },
  "financiamento_conflitos": {
-  "descricao": "Sem financiamento e sem conflitos de interesse declarados.",
-  "trecho": "Funding: The author(s) declared that financial support was not received for this work and/or its publication."
+  "descricao": "Sem apoio financeiro e sem conflito de interesse declarado.",
+  "trecho": "The author(s) declared that financial support was not received for this work and/or its publication."
  },
- "observacoes": "Dosagem detalhada por estudo no material suplementar (Tabela S2), não disponível; por isso séries, repetições e carga são null. Desfecho de dor/função agrupado em SMD; classificação recomendado deriva da regra provisória SMD >= 0,5, mas o comparador é majoritariamente exercício convencional (efeito da gamificação), e a certeza GRADE é baixa/muito baixa. Verificador deve avaliar. Texto menciona busca até 'October 19, 2026' e protocolo PROSPERO CRD420251078746."
+ "observacoes": "Excluído na confirmação com texto completo: intervenção avaliada é gamificação/VR, não programa de exercício."
 }

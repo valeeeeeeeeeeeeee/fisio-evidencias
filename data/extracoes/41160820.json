@@ -1,0 +1,30 @@
+{
+  "pmid": "41160820",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 2: o exercício domiciliar é igual nos 4 braços; os fatores testados são mensagens de texto e fisioterapia em clínica (terapia manual + exercícios supervisionados, com dose total de exercício igualada em 100 min/semana), e os autores dizem não poder atribuir a melhora ao exercício"},
+  "condicao": "menisco",
+  "populacao": {
+    "descricao": "Adultos de 45 a 85 anos com dor no joelho, osteoartrite e lesão meniscal degenerativa",
+    "n_total": 879,
+    "idade_media": "59.2",
+    "trecho": "We randomized 879 participants with mean age 59.2 (SD 7.8) years."
+  },
+  "grupos": [
+    {"nome": "Exercício domiciliar", "tipo": "exercicio", "n": 218},
+    {"nome": "Exercício domiciliar + mensagens de texto", "tipo": "exercicio", "n": 222},
+    {"nome": "Fisioterapia padrão + exercício domiciliar + mensagens", "tipo": "exercicio", "n": 219},
+    {"nome": "Fisioterapia simulada + exercício domiciliar + mensagens", "tipo": "outro", "n": 220}
+  ],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {
+    "descricao": "Eventos adversos raros, em geral leves e distribuídos de forma semelhante entre os braços",
+    "trecho": "Adverse events were rare, generally minor, and evenly distributed overall across arms."
+  },
+  "financiamento_conflitos": {
+    "descricao": "Financiamento público (NIH/NIAMS e outros)",
+    "trecho": "Supported by NIH/NIAMS U01AR071658; R21AR076156; P30AR072577; K01AR075879 (Dr. Collins)."
+  },
+  "observacoes": "Excluído na confirmação com texto completo: exercício domiciliar comum a todos os braços; o ensaio testa add-ons (mensagens, fisioterapia em clínica com terapia manual), sem diferença significativa entre braços."
+}

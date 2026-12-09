@@ -1,0 +1,27 @@
+{
+  "pmid": "34985237",
+  "quando": "2026-12-08T23:52:50+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "femoral pain patients, but typically use high loads (70% of 1 repetition maximum). This may lead to increased patellofemoral joint s",
+        "d patellofemoral joint stress. Low load training (20-30% of 1 repetition maximum) with blood flow restriction could allow for exerci",
+        "o (1 reference group) hip and knee strengthening at (70% of 1 repetition maximum) or (2 experimental group) Strengthening with blood"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "femoral pain patients, but typically use high loads (70% of 1 repetition maximum). This may lead to increased patellofemoral joint s",
+        "d patellofemoral joint stress. Low load training (20-30% of 1 repetition maximum) with blood flow restriction could allow for exerci",
+        "o (1 reference group) hip and knee strengthening at (70% of 1 repetition maximum) or (2 experimental group) Strengthening with blood"
+      ]
+    }
+  ]
+}

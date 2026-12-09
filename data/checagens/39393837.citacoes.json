@@ -1,0 +1,16 @@
+{
+  "pmid": "39393837",
+  "quando": "2026-12-08T23:45:16+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 186 studies comprising 12 735 participants with symptomatic or radiographic knee, hip or hand OA were included.",
+      "resultado": "exato"
+    }
+  ]
+}

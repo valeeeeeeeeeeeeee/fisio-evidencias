@@ -1,0 +1,41 @@
+{
+  "pmid": "40421598",
+  "quando": "2026-12-09T04:49:58+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "We included seven trials (211 participants with chronic patellar tendinopathy)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Strengthening exercises include concentric, eccentric, eccentric-concentric, and isometric exercises designed to enhance the strength and power of muscles.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].fase_reabilitacao.trecho",
+      "trecho": "We included seven trials (211 participants with chronic patellar tendinopathy)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Mean pain with no treatment was 62.00 points on a 0 to 100 scale (0 = no pain) compared to 27.06 points with exercise (mean difference (MD) 34.94 points better, 95% confidence interval (CI) 20.94 better to 48.94 better; 1 study, 39 participants; very low-certainty evidence",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "Mean function with no treatment was 65.00 points on a 0 to 100 scale (100 = best function) compared to 72.04 points with exercise (MD 7.04 points better, 95% CI 6.94 points worse to 21.02 points better; 2 studies, 95 participants; low-certainty evidence",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "No trials measured adverse events.",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+ "pmid": "38198492",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "ECR em corredores com dor patelofemoral; reeducação da marcha (impacto ou cadência) vs controle sem intervenção, com desfechos de dor e função. Dúvida: reeducação de corrida é treino neuromuscular/motor, não fortalecimento clássico; verificador deve olhar."
+ },
+ "condicao": "patelofemoral",
+ "populacao": {
+  "descricao": "Corredores de 18 a 45 anos com dor patelofemoral (EVA >= 3/10 na corrida)",
+  "n_total": 30,
+  "idade_media": "29,0 a 32,1 anos conforme o grupo",
+  "trecho": "Thirty runners were allocated to gait retraining groups focusing on impact (n = 10) or cadence (n = 10), or to a control group (n = 10)."
+ },
+ "grupos": [
+  {
+   "nome": "Reeducação da marcha com foco no impacto",
+   "tipo": "exercicio",
+   "n": 10
+  },
+  {
+   "nome": "Reeducação da marcha com foco na cadência",
+   "tipo": "exercicio",
+   "n": 10
+  },
+  {
+   "nome": "Controle sem intervenção",
+   "tipo": "controle",
+   "n": 10
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Reeducação da corrida com foco no impacto (impact-focused gait retraining)",
+   "descricao": "Corrida na esteira com feedback visual e verbal da aceleração tibial para manter os picos abaixo de ~50% do basal ('correr mais suave'); sessões não supervisionadas com bipe de feedback sonoro, em corrida no solo.",
+   "grupo": "Reeducação da marcha com foco no impacto",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "4x/semana (2 sessões supervisionadas e 6 não supervisionadas no total)",
+   "duracao_semanas": "2",
+   "progressao": "Feedback retirado gradualmente nas 4 últimas sessões; duração das sessões de 15 a 30 minutos",
+   "supervisionado": null,
+   "trechos": [
+    "In the experimental groups, the protocol was performed four times a week, with a gradual duration from 15 to 30 minutes, over two weeks. There were two supervised (first and fifth session) and six unsupervised sessions.",
+    "A screen positioned in front of the treadmill showed a graph of real-time tibial acceleration captured by the accelerometer. On the screen, the participant saw a line representing approximately 50% of the average peak tibial acceleration obtained during the baseline assessment"
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "A screen positioned in front of the treadmill showed a graph of real-time tibial acceleration captured by the accelerometer. On the screen, the participant saw a line representing approximately 50% of the average peak tibial acceleration obtained during the baseline assessment"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Dor na corrida (desfecho primário) em 24 semanas: diferença -3,2 (IC95% -5,1 a -1,3; p = 0,001) vs controle, acima do MCID de 2 pontos (NPRS 0-10). Função (Kujala) também superior a 2 semanas (10,8), mas sem diferença aos 6 meses.",
+    "desfechos_base": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "nome": "Reeducação da corrida com foco na cadência (cadence-focused gait retraining)",
+   "descricao": "Corrida com metrônomo ajustado para aumentar a cadência em 7,5 a 10% em relação ao basal, em sessões supervisionadas e não supervisionadas.",
+   "grupo": "Reeducação da marcha com foco na cadência",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "4x/semana (2 sessões supervisionadas e 6 não supervisionadas no total)",
+   "duracao_semanas": "2",
+   "progressao": "Feedback retirado gradualmente nas 4 últimas sessões; duração das sessões de 15 a 30 minutos",
+   "supervisionado": null,
+   "trechos": [
+    "In the experimental groups, the protocol was performed four times a week, with a gradual duration from 15 to 30 minutes, over two weeks. There were two supervised (first and fifth session) and six unsupervised sessions.",
+    "Cadence group participants received guidance regarding their cadence and ran with the help of a metronome with an adjusted cadence increased by 7.5 to 10%"
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "Cadence group participants received guidance regarding their cadence and ran with the help of a metronome with an adjusted cadence increased by 7.5 to 10%"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Dor na corrida (desfecho primário) em 24 semanas: diferença -2,9 (IC95% -4,8 a -1,0; p = 0,002) vs controle, acima do MCID de 2 pontos (NPRS 0-10).",
+    "desfechos_base": [
+     1
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "EVA dor na corrida (0-10)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "24 semanas (6 meses)",
+   "grupo": null,
+   "comparacao": "Impacto vs controle",
+   "resultado": "MD -3.2, IC95% -5.1 a -1.3, p = 0.001",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -3.2,
+   "ic95_inferior": -5.1,
+   "ic95_superior": -1.3,
+   "p_valor": 0.001,
+   "p_operador": "=",
+   "mcid_referencia": 2,
+   "mcid_fonte": "config/criterios.yaml (NPRS 0-10)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Impact x Control—mean difference (MD) −3.2, 95% CI −5.1 to −1.3, p = 0.001"
+  },
+  {
+   "instrumento": "EVA dor na corrida (0-10)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "24 semanas (6 meses)",
+   "grupo": null,
+   "comparacao": "Cadência vs controle",
+   "resultado": "MD -2.9, IC95% -4.8 a -1.0, p = 0.002",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -2.9,
+   "ic95_inferior": -4.8,
+   "ic95_superior": -1.0,
+   "p_valor": 0.002,
+   "p_operador": "=",
+   "mcid_referencia": 2,
+   "mcid_fonte": "config/criterios.yaml (NPRS 0-10)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Cadence x Control—MD −2.9, 95% CI −4.8 to −1.0, p = 0.002"
+  },
+  {
+   "instrumento": "Kujala (0-100)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "2 semanas (imediatamente após)",
+   "grupo": null,
+   "comparacao": "Impacto vs controle",
+   "resultado": "MD 10.8, IC95% 1.0 a 20.6, p = 0.027",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 10.8,
+   "ic95_inferior": 1.0,
+   "ic95_superior": 20.6,
+   "p_valor": 0.027,
+   "p_operador": "=",
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml (Kujala/AKPS)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Impact x Control–MD 10.8, 95% CI 1.0 to 20.6, p = 0.027"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Dois participantes do grupo impacto relataram problemas leves (dor na panturrilha; desconforto no trapézio superior), sem afetar os programas.",
+  "trecho": "two participants of the impact group reported minor problems; one reported calf soreness, while the other reported bilateral upper trapezius discomfort."
+ },
+ "financiamento_conflitos": {
+  "descricao": "Bolsa CAPES para uma autora; financiadores sem papel no estudo. Conflitos de interesse não localizados no texto.",
+  "trecho": "The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
+ },
+ "observacoes": "Elegibilidade duvidosa: reeducação de marcha (corrida com feedback) tratada como exercício neuromuscular. Dosagem de séries/repetições/carga não se aplica; sessões de 15 a 30 min. Registro prospectivo RBR-8yb47v. Amostra pequena (n=30), perdas de até 30% em 6 meses."
+}

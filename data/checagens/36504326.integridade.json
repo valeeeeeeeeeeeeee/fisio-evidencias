@@ -1,0 +1,29 @@
+{
+  "pmid": "36504326",
+  "doi": "10.1186/s40798-022-00538-4",
+  "quando": "2026-12-08T18:13:26+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Is Postural Control Affected in People with Patellofemoral Pain and Should it be Part of Rehabilitation? A Systematic Review with Meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Sports Medicine - Open",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "PubMed-not-MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42018091717"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ressalvas"
+}

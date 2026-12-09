@@ -1,0 +1,13 @@
+{
+  "pmid": "39401870",
+  "tipo_estudo": "outro",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "pergunta 4: guia de boas práticas (síntese mista com entrevistas qualitativas e consenso de especialistas); só o abstract está disponível, sem resultados quantitativos nem dosagem de exercício extraíveis"},
+  "condicao": "dor patelofemoral",
+  "populacao": {"descricao": "Pessoas com dor patelofemoral (65 ECRs de alta qualidade, entrevistas e grupos focais)", "n_total": 3796, "trecho": "Data from 65 high-quality RCTs involving 3796 participants informed 11 meta-analyses of interventions."},
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "Não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Não informado", "trecho": null}
+}

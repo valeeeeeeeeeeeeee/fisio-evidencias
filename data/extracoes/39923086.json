@@ -1,0 +1,183 @@
+{
+ "pmid": "39923086",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Meta-análise de programas de fortalecimento de quadril e de joelho em dor patelofemoral, com desfechos de dor (VAS) e função (AKPS)."
+ },
+ "condicao": "patelofemoral",
+ "populacao": {
+  "descricao": "Pacientes com dor patelofemoral; 12 estudos (9 ECR, 1 ensaio controlado comparativo, 2 coortes)",
+  "n_total": 1066,
+  "n_estudos": 12,
+  "idade_media": null,
+  "trecho": "The selected studies comprised nine randomized controlled trials (RCTs), one comparative controlled trial (CCTs) and two cohort studies (CSs), with a total of 1,066 patients."
+ },
+ "grupos": [
+  {
+   "nome": "Fortalecimento de quadril",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Fortalecimento de joelho",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Sem intervenção/cuidado padrão",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Programa de fortalecimento de quadril (hip strengthening training)",
+   "descricao": "Categoria agrupada de fortalecimento de quadril (abdutores e rotadores externos) em estudos de dor patelofemoral; protocolos individuais não descritos no texto.",
+   "grupo": "Fortalecimento de quadril",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "In experimental studies involving different intervention durations, the data were pooled at the conclusion of the intervention period."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "SMD agrupado vs sem intervenção significativo e >= 0,5 em VAS (-1,740) e AKPS (1,205).",
+    "desfechos_base": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "nome": "Programa de fortalecimento de joelho (knee strengthening training)",
+   "descricao": "Categoria agrupada de fortalecimento de joelho (quadríceps) em estudos de dor patelofemoral; protocolos individuais não descritos no texto.",
+   "grupo": "Fortalecimento de joelho",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "In experimental studies involving different intervention durations, the data were pooled at the conclusion of the intervention period."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "SMD agrupado vs sem intervenção significativo e >= 0,5 em VAS (-1,302) e AKPS (1,023).",
+    "desfechos_base": [
+     1,
+     3
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VAS dor",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "fim da intervenção (3 a 12 semanas)",
+   "grupo": "Fortalecimento de quadril",
+   "comparacao": "Fortalecimento de quadril vs sem intervenção (SMD agrupado)",
+   "resultado": "SMD -1,740 (IC95% -2,212 a -1,267), p < 0,001, I2 86,3%",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -1.74,
+   "ic95_inferior": -2.212,
+   "ic95_superior": -1.267,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "config/criterios.yaml (SMD >= 0,5, regra provisória do projeto)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "hip strengthening training (I2 = 86.3%; SMD = −1.740, 95%; CI −2.212 to −1.267, P < 0.001) had a greater reduction effect"
+  },
+  {
+   "instrumento": "VAS dor",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "fim da intervenção (3 a 12 semanas)",
+   "grupo": "Fortalecimento de joelho",
+   "comparacao": "Fortalecimento de joelho vs sem intervenção (SMD agrupado)",
+   "resultado": "SMD -1,302 (IC95% -1,75 a -0,86), p < 0,001, I2 82,2%",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -1.302,
+   "ic95_inferior": -1.75,
+   "ic95_superior": -0.86,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "config/criterios.yaml (SMD >= 0,5, regra provisória do projeto)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "knee strengthening training did (I2 = 82.2%; SMD = −1.302, 95%; CI −1.75 to −0.86, P < 0.001)"
+  },
+  {
+   "instrumento": "AKPS",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "fim da intervenção (3 a 12 semanas)",
+   "grupo": "Fortalecimento de quadril",
+   "comparacao": "Fortalecimento de quadril vs sem intervenção (SMD agrupado)",
+   "resultado": "SMD 1,205 (IC95% 0,968 a 1,443), p < 0,001, I2 39,9%",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 1.205,
+   "ic95_inferior": 0.968,
+   "ic95_superior": 1.443,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "config/criterios.yaml (SMD >= 0,5, regra provisória do projeto)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Hip strengthening training (I2 = 39.9%; SMD = 1.205, 95%; CI 0.968–1.443, P < 0.001) demonstrated a greater improvement in knee function"
+  },
+  {
+   "instrumento": "AKPS",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "fim da intervenção (3 a 12 semanas)",
+   "grupo": "Fortalecimento de joelho",
+   "comparacao": "Fortalecimento de joelho vs sem intervenção (SMD agrupado)",
+   "resultado": "SMD 1,023 (IC95% 0,722 a 1,325), p < 0,001, I2 47,7%",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 1.023,
+   "ic95_inferior": 0.722,
+   "ic95_superior": 1.325,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "config/criterios.yaml (SMD >= 0,5, regra provisória do projeto)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "knee strengthening training (I2 = 47.7%; SMD = 1.023, 95%; CI 0.722–1.325, P < 0.001)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Sem financiamento específico; sem conflitos de interesse declarados.",
+  "trecho": "The authors declare no competing interests."
+ },
+ "observacoes": "Meta-análise sem dosagem (séries, carga, frequência) no texto; protocolos no material suplementar, não disponível. Comparador é sem intervenção; hip vs knee não testado formalmente entre si. Heterogeneidade alta no VAS (I2 > 80%) e viés de publicação (Egger P = 0,008 no quadril/VAS)."
+}

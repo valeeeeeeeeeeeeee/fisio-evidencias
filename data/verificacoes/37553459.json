@@ -1,0 +1,57 @@
+{
+  "pmid": "37553459",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: domínios críticos 7 (sem lista justificada de excluídos) e 15 (viés de publicação não investigado) falham; reprovação só por qualidade, não por extração",
+    "Revista fora do MEDLINE (PubMed-not-MEDLINE)",
+    "Sobreposição de dados com o PMID 34900334 (mesmo grupo de Glasgow, Challoumas/Millar): esta revisão viva expande a revisão anterior de tendinopatia patelar e a meta-análise isométrico vs isotônico é a mesma (3 ECRs, IC -2,57 a 0,5, I2=70%, p=0,19); não contar como evidência independente nem duplicar linha na planilha"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "Participantes, intervenções, comparadores e desfechos definidos nos critérios de elegibilidade.", "trecho": "Studies assessing the effectiveness of any form and duration of exercise therapy with or without adjunct treatments were included."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "sim", "justificativa": "Registro prospectivo no PROSPERO e ausência de desvios declarada.", "trecho": "This living systematic review and network meta-analysis (NMA) was prospectively registered on PROSPERO (CRD42021289534)"},
+      {"item": "3. Justificativa para os desenhos de estudo incluídos", "atende": "nao", "justificativa": "Restringe a ECR sem justificar a escolha.", "trecho": "Randomised controlled trials (RCTs) of any type that investigated patellar and Achilles tendinopathies and GTPS were eligible for inclusion."},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Várias bases, registros de ensaios, literatura cinzenta e listas de referências; mas busca feita por um só autor e restrição a inglês não justificada; sem consulta a especialistas.", "trecho": "The following databases were screened for published and unpublished trials from inception to 15/03/22 by a single author"},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "sim", "justificativa": "Títulos, resumos e textos completos triados por dois autores independentes.", "trecho": "were screened for inclusion by two authors independently"},
+      {"item": "6. Extração de dados em duplicata", "atende": "sim", "justificativa": "Extração por dois autores.", "trecho": "by two authors (GC and DC) in a previously constructed data extraction table"},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Só o fluxograma PRISMA; nenhuma lista de excluídos com motivo no texto. Além disso, estudos sem dados completos foram excluídos sem que se liste quais.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "parcial", "justificativa": "Características dos estudos só no material suplementar (não disponível); o texto não traz dosagem dos exercícios.", "trecho": "Patient and trial characteristics (Additional file 1: Tables S1–S3)"},
+      {"item": "9. Técnica adequada de avaliação de risco de viés (crítico)", "atende": "sim", "justificativa": "Ferramenta Cochrane, dois avaliadores e terceiro em desacordo (julgamento global sem critério pré-especificado é fraqueza, mas a técnica é adequada).", "trecho": "Studies were assessed by two authors separately (GC and DC), and disagreements were resolved with the involvement of the senior author (NLM)."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "11. Métodos adequados de meta-análise (crítico)", "atende": "sim", "justificativa": "Efeitos aleatórios, MD bruta na mesma escala, heterogeneidade por chi2/I2, NMA frequentista; imputações (mediana como média, SD média, valores extraídos de gráficos) são fraquezas declaradas.", "trecho": "a random-effects model was employed in all meta-analyses"},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao", "justificativa": "Sem análise de sensibilidade por risco de viés.", "trecho": "Subgroup and sensitivity analyses were not performed as all pairwise meta-analyses had a maximum of only three RCTs."},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "GRADE rebaixa os resultados pelo alto risco de viés e as recomendações se limitam a evidência moderada/alta.", "trecho": "are considered as of low/very low strength of evidence due to the high overall risk of bias of the included studies and intransitivity"},
+      {"item": "14. Explicação da heterogeneidade", "atende": "parcial", "justificativa": "Heterogeneidade alta só rebaixa o GRADE; o I2=70% do isométrico vs isotônico não é explicado.", "trecho": "Where heterogeneity was found to be high (I2 = 50–75%), the strength of evidence was downgraded by one level"},
+      {"item": "15. Investigação de viés de publicação (crítico)", "atende": "nao", "justificativa": "Não investigado; justificam por menos de 10 estudos por comparação, sem nenhuma avaliação alternativa.", "trecho": "Potential publication bias was not assessed as no pairwise meta-analyses included more than 10 studies."},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Financiamento MRC e ausência de conflitos declarados.", "trecho": "There are no competing interests for any author."}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": ["Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Desfecho 0: diferenca_entre_grupos = 1.03 (positivo) copiado do paper, mas é incoerente com o IC (-2,57 a 0,5); a discussão diz 'a difference of 1 VAS point favouring isometric loading' e a revisão anterior (PMID 34900334) traz MD -1,03. O revisor deveria ter sinalizado o sinal provavelmente errado no paper; não muda o nível (não significativo)."
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "carga", "conclusao": "outro_grupo_ou_contexto", "justificativa": "55%/90% de 1RM é da resistência lenta (outro ECR), não do isométrico."},
+      {"exercicio": 0, "campo": "frequencia_semanal", "conclusao": "outro_grupo_ou_contexto", "justificativa": "'daily for 12 weeks' é o adesivo de GTN, não o exercício."},
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Definição dos períodos de seguimento da revisão; os ECRs do isométrico usaram uma única sessão (dor imediata pós-intervenção)."},
+      {"exercicio": 1, "campo": "carga", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Carga da resistência lenta de outro ECR, não do isotônico comparado ao isométrico."},
+      {"exercicio": 1, "campo": "frequencia_semanal", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Frequência do GTN tópico."},
+      {"exercicio": 1, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Períodos de seguimento; os '12 weeks' da recomendação final são opinião dos autores, não dosagem testada."},
+      {"exercicio": 2, "campo": "frequencia_semanal", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Frequência do GTN tópico, não da resistência lenta."},
+      {"exercicio": 2, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Períodos de seguimento da revisão; duração do programa do ECR não informada no texto."}
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "checar_integridade: ressalvas (PubMed-not-MEDLINE; DOI confere no Crossref, Sports Medicine - Open/Springer; sem retratação; PROSPERO CRD42021289534). checar_citacoes: 7/7 exatos. checar_numeros: sem números sem suporte; 8 possíveis omissões, nenhuma confirmada (carga/frequência de outros grupos ou períodos de seguimento). Fidelidade: n=1109, 31 ECRs, idade 28 conferem; isométrico vs isotônico: 3 ECRs, dor imediata pós uma sessão, p=0,19, não significativo, direção a favor do isométrico (sinal do MD incoerente no paper; ver erros_menores). Carga 55% vs 90% 1RM da resistência lenta confere com o texto. MCID: config/criterios.yaml diz 'Se o próprio paper declarar um MCID, use o do paper e registre a fonte'; o paper define MCRD de 1,5 pontos para VAS (usado no cálculo de tamanho ótimo de informação), e o revisor registrou a fonte, então segue a regra. Observação: 1,5 é mais brando que o valor da config (20 mm = 2 na EVA 0-10); aqui não faz diferença porque nenhum resultado foi significativo, e com 2 o nível seria o mesmo. Níveis: concordo com nao_atende nos três (sem diferença significativa entre grupos; ranking de NMA sem efeito, IC ou MCID e de um só ECR) e com especificidade 'generico'. AMSTAR 2: falhas críticas nos domínios 7 e 15 (4 parcial) -> criticamente_baixa -> reprova por regra; reprovação só por qualidade, não por extração (não precisa refazer). Certeza: alta (revisão de ECRs) rebaixada por risco de viés (AMSTAR 2 criticamente baixa; ECRs com alto risco de viés), imprecisão (IC largo, 3 ECRs pequenos) e inconsistência (I2=70% sem explicação), além de evidência indireta (uma sessão em atletas jovens) -> muito_baixa. Relação com PMID 34900334: mesmo grupo (Challoumas, Millar, Universidade de Glasgow); esta revisão viva declara expandir 'our previous systematic review of patellar tendinopathy' e repete a mesma meta-análise isométrico vs isotônico. É a mesma análise: não somar os dois papers como evidência independente nem criar linhas duplicadas na planilha (se um dos dois entrar via --elegivel, usar só este, que é o mais recente e registrado)."
+}

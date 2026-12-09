@@ -5,6 +5,7 @@
 - DOI existe no Crossref e o título bate com o PubMed
 - Revista indexada no MEDLINE
 - Registro do ensaio (NCT, ISRCTN, ACTRN, ChiCTR, ReBEC, PROSPERO...) e, para NCT, se existe no ClinicalTrials.gov
+  e se o registro é retrospectivo (primeiro envio depois do início do estudo)
 
 Grava data/checagens/<PMID>.integridade.json e imprime o resultado.
 Uso: python3 scripts/checar_integridade.py PMID [PMID ...]
@@ -15,6 +16,7 @@ import difflib
 import json
 import re
 import sys
+from datetime import date
 from urllib.parse import quote
 
 from comum import CHECAGENS, TEXTOS, agora, imprimir_json, ler_papers, sessao_http
@@ -41,6 +43,27 @@ def achar_registros(texto: str) -> list[dict]:
         for m in sorted(set(re.findall(padrao, texto))):
             achados.append({"registro": registro, "id": m})
     return achados
+
+
+def data_parcial(s: str | None) -> date | None:
+    """'2024-09-15', '2024-09' ou '2024' → date; parte que falta conta como o primeiro dia (do mês/ano)."""
+    m = re.fullmatch(r"\s*(\d{4})(?:-(\d{1,2}))?(?:-(\d{1,2}))?\s*", s or "")
+    if not m:
+        return None
+    return date(int(m.group(1)), int(m.group(2) or 1), int(m.group(3) or 1))
+
+
+def ressalvas_registro(registros: list[dict]) -> list[str]:
+    """Registro retrospectivo: NCT com primeiro envio posterior ao início do estudo."""
+    ressalvas = []
+    for reg in registros:
+        if reg.get("registro") != "ClinicalTrials.gov":
+            continue
+        envio, inicio = data_parcial(reg.get("primeiro_envio")), data_parcial(reg.get("data_inicio"))
+        if envio and inicio and envio > inicio:
+            ressalvas.append(f"registro retrospectivo ({reg['id']}): primeiro envio {reg['primeiro_envio']}, "
+                             f"início do estudo {reg['data_inicio']}")
+    return ressalvas
 
 
 def _similaridade(a: str, b: str) -> float:
@@ -120,6 +143,7 @@ def checar(paper: dict, http) -> dict:
             elif r.status_code == 404:
                 res["ressalvas"].append(f"{reg['id']} citado no texto mas não existe no ClinicalTrials.gov")
     ch["registros"] = registros
+    res["ressalvas"] += ressalvas_registro(registros)
     ch["texto_usado"] = "texto_completo" if arq.exists() and paper.get("fonte_texto") == "texto_completo" else "abstract"
     eh_ecr = "Randomized Controlled Trial" in (paper.get("tipos_publicacao") or [])
     if eh_ecr and not registros:

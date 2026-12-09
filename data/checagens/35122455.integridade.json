@@ -1,0 +1,22 @@
+{
+  "pmid": "35122455",
+  "doi": "10.1002/msc.1616",
+  "quando": "2026-12-08T23:53:44+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Does preoperative physiotherapy improve outcomes in patients undergoing total knee arthroplasty? A systematic review",
+      "similaridade_titulo": 1.0,
+      "revista": "Musculoskeletal Care",
+      "editora": "Wiley"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

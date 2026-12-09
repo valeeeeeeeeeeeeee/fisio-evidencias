@@ -1,0 +1,146 @@
+{
+ "pmid": "35395764",
+ "tipo_estudo": "revisao_sistematica",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "RS de ECRs: Tai Chi e Pilates vs controle sem reabilitação (espera) em ruptura parcial do LCA, com desfechos de dor e função."
+ },
+ "condicao": "lca",
+ "populacao": {
+  "descricao": "Adultos jovens e de meia-idade com ruptura parcial do LCA tratada de forma não operatória (2 ECRs)",
+  "n_total": 123,
+  "n_estudos": 2,
+  "idade_media": "25,6 ± 8,3 anos (intervenção); 25,3 ± 6,9 anos (controle)",
+  "trecho": "A total of 123 participants were randomised into control and intervention groups. Across both studies, there was a total of 60 participants allocated to the control group and 63 participants allocated to the intervention group. Both studies were of RCT design. A total of 108 participants (35 male, 73 female) remained at follow-up after dropouts. Mean participant age in the intervention group was 25.6 ± 8.3 years compared to 25.3 ± 6.9 years in the control group."
+ },
+ "grupos": [
+  {
+   "nome": "Tai Chi",
+   "tipo": "exercicio",
+   "n": 29
+  },
+  {
+   "nome": "Pilates",
+   "tipo": "exercicio",
+   "n": 24
+  },
+  {
+   "nome": "Controle (sem reabilitação)",
+   "tipo": "controle",
+   "n": 60
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Tai Chi",
+   "descricao": "Tai Chi estilo Yang (10 formas), conduzido por instrutor experiente (estudo de Buyukturan); sessões de 60 min.",
+   "grupo": "Tai Chi",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "3 sessões de 60 min (a revisão não informa 'por semana' explicitamente)",
+   "duracao_semanas": "24",
+   "progressao": null,
+   "supervisionado": true,
+   "trechos": [
+    "Tai Chi was found to significantly reduce pain scores at follow up compared to controls (large effect, SMD -2.17, 95%CI -2.83 to -1.52)",
+    "3 × 60 min sessions for 24 weeks of Tai Chi -Yang style (10 forms) by experienced instructor (> 5 years’ experience)"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Dor (VAS) no seguimento: SMD -2,17 (IC95% -2,83 a -1,52) vs controle, significativo e |SMD| >= 0,5 (regra provisória para SMD). Apenas 1 ECR, PEDro 6/10; dosagem não informada.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Pilates",
+   "descricao": "Aulas de Pilates conduzidas por fisioterapeuta, seguidas de programa domiciliar (estudo de Celik e Turkel); exercícios não listados.",
+   "grupo": "Pilates",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "3 aulas/semana",
+   "duracao_semanas": "6",
+   "progressao": null,
+   "supervisionado": true,
+   "trechos": [
+    "3 × 60-min Pilates classes per week for 6 weeks run by a trained physical therapist."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Dor não foi medida no estudo de Pilates e os desfechos de função (PROMs) não diferiram do controle; só houve ganho de força, que não conta.",
+    "desfechos_base": [
+     1
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VAS dor",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "seguimento (follow up)",
+   "grupo": "Tai Chi",
+   "comparacao": "Tai Chi vs controle sem reabilitação",
+   "resultado": "SMD -2.17, 95%CI -2.83 to -1.52",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -2.17,
+   "ic95_inferior": -2.83,
+   "ic95_superior": -1.52,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Tai Chi was found to significantly reduce pain scores at follow up compared to controls (large effect, SMD -2.17, 95%CI -2.83 to -1.52)"
+  },
+  {
+   "instrumento": "PROMs de função (IKDC, LKS, CKS)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "seguimento (follow up)",
+   "grupo": "Pilates",
+   "comparacao": "Pilates vs controle sem reabilitação",
+   "resultado": "Sem diferença significativa entre grupos",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": null,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Both interventions did not demonstrate a significant improvement in patient-reported quality of life or functional outcomes when compared to the control groups."
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Não informado no texto",
+  "trecho": null
+ },
+ "observacoes": "Revisão com apenas 2 ECRs (Tai Chi PEDro 6/10; Pilates 4/10), controle em espera, sem seguimento de longo prazo. Tai Chi: 3 sessões de 60 min por 24 semanas, estilo Yang, instrutor experiente; Pilates: 3x60 min/semana por 6 semanas. Séries, repetições e carga não informadas. n por grupo: Tai Chi 29 e Pilates 24 (Tabela 1); controle 60 = total das duas ECRs (texto; a Tabela 1 soma 55, discrepância do paper). Metodologia dos 2 ECRs é ponto para o verificador."
+}

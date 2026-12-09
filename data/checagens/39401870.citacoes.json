@@ -1,0 +1,16 @@
+{
+  "pmid": "39401870",
+  "quando": "2026-12-08T13:19:01+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Data from 65 high-quality RCTs involving 3796 participants informed 11 meta-analyses of interventions.",
+      "resultado": "exato"
+    }
+  ]
+}

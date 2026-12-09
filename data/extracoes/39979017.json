@@ -1,0 +1,18 @@
+{
+ "pmid": "39979017",
+ "tipo_estudo": "revisao_sistematica",
+ "fonte_texto": "abstract",
+ "triagem": {"incluido": false, "motivo": "pergunta 4: revisão narrativa de 143 artigos de tendinopatia de Aquiles e patelar, sem meta-análise e sem resultado separado da tendinopatia patelar; sem exercício dosável nem desfecho quantificado (só abstract disponível)."},
+ "condicao": "tendinopatia_patelar",
+ "populacao": {
+  "descricao": "Populações ativas (militares) com tendinopatia de Aquiles e patelar, 143 artigos incluídos",
+  "n_total": null,
+  "trecho": "a total of 143 were included for full review"
+ },
+ "grupos": [],
+ "exercicios": [],
+ "desfechos": [],
+ "eventos_adversos": {"descricao": "Não informado.", "trecho": null},
+ "financiamento_conflitos": {"descricao": "Não informado.", "trecho": null},
+ "observacoes": "Só abstract; sem resultado separado da tendinopatia patelar."
+}

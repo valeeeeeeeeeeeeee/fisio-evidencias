@@ -3,7 +3,7 @@
   "title": "Verificação de um paper (agente verificador)",
   "type": "object",
   "additionalProperties": false,
-  "required": ["pmid", "veredito", "motivos", "qualidade", "certeza", "integridade", "fidelidade",
+  "required": ["pmid", "veredito", "motivos", "qualidade", "integridade", "fidelidade",
                "concorda_classificacao", "observacoes"],
   "properties": {
     "pmid": {"type": "string", "pattern": "^[0-9]+$"},
@@ -13,10 +13,11 @@
       "type": "object", "additionalProperties": false,
       "required": ["instrumento", "nota", "classificacao", "itens"],
       "properties": {
-        "instrumento": {"enum": ["PEDro", "AMSTAR2", "outro"]},
-        "nota": {"type": ["number", "null"], "description": "PEDro 0-10; null para AMSTAR 2"},
+        "instrumento": {"enum": ["PEDro", "AMSTAR2"],
+                        "description": "PEDro para ECR; AMSTAR2 para revisão sistemática/meta-análise (tipos_publicacao do paper)"},
+        "nota": {"type": ["number", "null"], "description": "PEDro: itens 2-11 com sim (obrigatória); AMSTAR 2: null"},
         "classificacao": {"type": "string",
-                          "description": "PEDro: excelente/boa/regular/ruim; AMSTAR 2: alta/moderada/baixa/criticamente_baixa"},
+                          "description": "calculada pelos itens (validar.classificar_qualidade). PEDro: excelente/boa/regular/ruim; AMSTAR 2: alta/moderada/baixa/criticamente_baixa"},
         "itens": {
           "type": "array",
           "items": {
@@ -24,16 +25,16 @@
             "required": ["item", "atende", "justificativa"],
             "properties": {
               "item": {"type": "string"},
-              "atende": {"enum": ["sim", "nao", "parcial", "nao_informado"]},
+              "atende": {"enum": ["sim", "nao", "parcial", "nao_informado", "nao_aplicavel"],
+                         "description": "PEDro: sim/nao/nao_informado. AMSTAR 2: parcial só nos itens 2, 4, 7, 8, 9; nao_aplicavel só nos 11, 12, 15 sem meta-análise"},
               "justificativa": {"type": "string"},
-              "trecho": {"type": ["string", "null"]}
+              "trecho": {"type": ["string", "null"],
+                         "description": "literal do texto-fonte; obrigatório com sim/parcial (checar_citacoes.py --verificacao)"}
             }
           }
         }
       }
     },
-    "certeza": {"enum": ["alta", "moderada", "baixa", "muito_baixa"],
-                "description": "certeza da evidência no estilo GRADE, para este estudo isolado"},
     "integridade": {
       "type": "object", "additionalProperties": false,
       "required": ["resultado_script", "bloqueios", "ressalvas"],
@@ -50,7 +51,23 @@
         "citacoes_aprovadas": {"type": "boolean"},
         "nao_encontrados": {"type": "integer"},
         "erros_de_extracao": {"type": "array", "items": {"type": "string"},
-                              "description": "dados que existem no texto mas foram extraídos errado"}
+                              "description": "erros relevantes (mudam dosagem, resultado ou nível): reprovam. Skill conferir-fidelidade"},
+        "erros_menores": {"type": "array", "items": {"type": "string"},
+                          "description": "erros que não mudam a planilha: no máximo 'com ressalvas'"},
+        "omissoes_revisadas": {
+          "type": "array",
+          "description": "resposta a cada item de possiveis_omissoes em data/checagens/<PMID>.numeros.json",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["exercicio", "campo", "conclusao", "justificativa"],
+            "properties": {
+              "exercicio": {"type": "integer", "minimum": 0},
+              "campo": {"type": "string"},
+              "conclusao": {"enum": ["omissao", "outro_grupo_ou_contexto", "nao_e_dosagem"]},
+              "justificativa": {"type": "string"}
+            }
+          }
+        }
       }
     },
     "concorda_classificacao": {"type": "boolean",
@@ -63,6 +80,18 @@
         "properties": {
           "exercicio": {"type": "integer", "minimum": 0},
           "nivel": {"enum": ["recomendado", "promissor", "nao_atende"]},
+          "motivo": {"type": "string"}
+        }
+      }
+    },
+    "especificidade_corrigida": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["exercicio", "nivel", "motivo"],
+        "properties": {
+          "exercicio": {"type": "integer", "minimum": 0},
+          "nivel": {"enum": ["especifico", "programa", "generico"]},
           "motivo": {"type": "string"}
         }
       }

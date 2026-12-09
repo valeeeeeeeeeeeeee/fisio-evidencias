@@ -50,12 +50,31 @@
       "items": {
         "type": "object", "additionalProperties": false,
         "required": ["nome", "descricao", "grupo", "series", "repeticoes", "carga", "frequencia_semanal",
-                     "duracao_semanas", "progressao", "supervisionado", "trechos", "classificacao_satisfacao"],
+                     "duracao_semanas", "progressao", "supervisionado", "trechos", "classificacao_satisfacao",
+                     "especificidade"],
         "properties": {
           "nome": {"type": "string", "description": "nome em português; termo original entre parênteses"},
           "descricao": {"type": "string"},
           "grupo": {"$ref": "#/$defs/texto_ou_nulo"},
           "fase": {"$ref": "#/$defs/texto_ou_nulo"},
+          "fase_reabilitacao": {
+            "description": "fase em que o exercício foi aplicado; null se o paper não informa. Skill extrair-dosagem",
+            "oneOf": [
+              {"type": "null"},
+              {"type": "object", "additionalProperties": false, "required": ["nivel", "base", "trecho"],
+               "properties": {
+                 "nivel": {"enum": ["aguda", "subaguda", "cronica"]},
+                 "base": {"enum": ["termo", "tempo"],
+                          "description": "termo: o paper usa acute/subacute/chronic para a população; tempo: informa o tempo desde a lesão, cirurgia ou início dos sintomas"},
+                 "tempo": {"type": "object", "additionalProperties": false, "required": ["min", "max", "unidade"],
+                           "description": "tempo desde o evento no início do exercício (faixa dos participantes)",
+                           "properties": {"min": {"type": "number"}, "max": {"type": ["number", "null"]},
+                                          "min_exclusivo": {"type": "boolean", "description": "true para 'more than X' / '> X'"},
+                                          "unidade": {"enum": ["dias", "semanas", "meses", "anos"]}}},
+                 "trecho": {"$ref": "#/$defs/trecho"}
+               }}
+            ]
+          },
           "series": {"$ref": "#/$defs/texto_ou_nulo"},
           "repeticoes": {"$ref": "#/$defs/texto_ou_nulo"},
           "carga": {"$ref": "#/$defs/texto_ou_nulo"},
@@ -64,6 +83,16 @@
           "progressao": {"$ref": "#/$defs/texto_ou_nulo"},
           "supervisionado": {"$ref": "#/$defs/bool_ou_nulo"},
           "trechos": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/trecho"}},
+          "especificidade": {
+            "type": "object", "additionalProperties": false,
+            "required": ["nivel", "trecho"],
+            "properties": {
+              "nivel": {"enum": ["especifico", "programa", "generico"],
+                        "description": "dá para reproduzir só com o que o paper descreve? Skill extrair-dosagem"},
+              "trecho": {"type": ["string", "null"], "minLength": 1,
+                         "description": "trecho literal que descreve a execução (especifico) ou lista os exercícios (programa)"}
+            }
+          },
           "classificacao_satisfacao": {
             "type": "object", "additionalProperties": false,
             "required": ["nivel", "justificativa", "desfechos_base"],
@@ -89,9 +118,23 @@
           "dominio": {"enum": ["dor", "funcao", "satisfacao", "retorno_esporte", "forca", "outro"]},
           "primario": {"$ref": "#/$defs/bool_ou_nulo"},
           "momento": {"type": "string", "description": "ex.: 12 semanas"},
+          "grupo": {"$ref": "#/$defs/texto_ou_nulo",
+                    "description": "grupo a que se referem melhora_intragrupo/basal_grupo/final_grupo (nome em 'grupos'); um desfecho por braço"},
           "comparacao": {"type": "string", "description": "ex.: grupo A vs controle"},
           "resultado": {"type": "string", "description": "valores como no paper: diferença, IC95%, p"},
           "significativo_entre_grupos": {"$ref": "#/$defs/bool_ou_nulo"},
+          "diferenca_entre_grupos": {"$ref": "#/$defs/num_ou_nulo",
+                                     "description": "número do paper (unidade do instrumento ou SMD); base do atinge_mcid"},
+          "ic95_inferior": {"$ref": "#/$defs/num_ou_nulo", "description": "IC95% da diferença entre grupos"},
+          "ic95_superior": {"$ref": "#/$defs/num_ou_nulo"},
+          "p_valor": {"$ref": "#/$defs/num_ou_nulo", "description": "p da comparação entre grupos"},
+          "p_operador": {"enum": ["=", "<", "<=", null], "description": "como o paper relata: p = 0.03, p < 0.001"},
+          "basal_grupo": {"$ref": "#/$defs/num_ou_nulo",
+                          "description": "valor basal do grupo de exercício, como no paper (média ou mediana)"},
+          "final_grupo": {"$ref": "#/$defs/num_ou_nulo",
+                          "description": "valor final do grupo de exercício; com basal_grupo, o script calcula a melhora"},
+          "melhora_intragrupo": {"$ref": "#/$defs/num_ou_nulo",
+                                 "description": "mudança basal→final do grupo de exercício; base do melhora_intragrupo_atinge_mcid"},
           "mcid_referencia": {"$ref": "#/$defs/num_ou_nulo"},
           "mcid_fonte": {"$ref": "#/$defs/texto_ou_nulo"},
           "atinge_mcid": {"$ref": "#/$defs/bool_ou_nulo"},

@@ -1,0 +1,142 @@
+{
+  "pmid": "35395764",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "AMSTAR 2 baixa (1 falha crítica: item 7, sem lista justificada dos 44 textos completos excluídos)",
+    "Correções da refação conferidas: dosagem do Tai Chi (3 x 60 min, 24 semanas, estilo Yang 10 formas, instrutor experiente), idade média e n por grupo batem com o texto e a Tabela 1",
+    "Evidência de um único ECR por intervenção (Tai Chi PEDro 6/10; Pilates PEDro 4/10), controle em espera"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "baixa",
+    "itens": [
+      {
+        "item": "1. Pergunta e critérios incluem os componentes PICO",
+        "atende": "sim",
+        "justificativa": "População (ruptura parcial do LCA por RM), intervenção não operatória, controle sem reabilitação/espera e desfechos definidos.",
+        "trecho": "compared them to an independent control group. Controls were deemed individuals who did not have rehabilitation or surgery and/or a wait and see group."
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão (crítico)",
+        "atende": "parcial",
+        "justificativa": "Protocolo no PROSPERO (CRD42020179892, 2020; busca até fev/2022), mas sem relato de desvios do protocolo.",
+        "trecho": "The protocol for this systematic review was registered on the PROSPERO register"
+      },
+      {
+        "item": "3. Justificativa da escolha dos desenhos de estudo",
+        "atende": "nao",
+        "justificativa": "Restringe a ensaios randomizados sem justificar.",
+        "trecho": "Eligible studies included randomised trials involving humans of any age with a partial ACL tear"
+      },
+      {
+        "item": "4. Busca abrangente (crítico)",
+        "atende": "parcial",
+        "justificativa": "7 bases, listas de referências e citação direta; porém só inglês e sem registros de ensaios nem literatura cinzenta.",
+        "trecho": "Reference lists of included articles were screened and forward citation tracking completed"
+      },
+      {
+        "item": "5. Seleção em duplicata",
+        "atende": "sim",
+        "justificativa": "Dois revisores independentes com consenso/terceiro revisor.",
+        "trecho": "independently screened by two reviewers (MVG and MGK)"
+      },
+      {
+        "item": "6. Extração em duplicata",
+        "atende": "nao",
+        "justificativa": "Desfechos extraídos por um revisor, 50% conferidos por outro, sem concordância relatada.",
+        "trecho": "by one reviewer (MVG) with a random selection of 50% of the extracted data checked by another reviewer (MGK)"
+      },
+      {
+        "item": "7. Lista justificada de estudos excluídos (crítico)",
+        "atende": "nao",
+        "justificativa": "44 textos completos excluídos sem lista nem motivos individuais no texto.",
+        "trecho": "The remaining 46 full-text articles were assessed for eligibility with two studies meeting the inclusion/exclusion criteria."
+      },
+      {
+        "item": "8. Estudos incluídos descritos em detalhe adequado",
+        "atende": "sim",
+        "justificativa": "Tabela 1 com população, critérios, intervenção e controle.",
+        "trecho": null
+      },
+      {
+        "item": "9. Técnica adequada para risco de viés (crítico)",
+        "atende": "parcial",
+        "justificativa": "Não fizeram avaliação própria; usaram as notas PEDro do banco, que cobrem sigilo de alocação e cegamento, mas não relato seletivo.",
+        "trecho": "An independent assessment of RoB was not performed by the reviewers as all articles included in this review contained PEDro scores"
+      },
+      {
+        "item": "10. Fontes de financiamento dos estudos incluídos",
+        "atende": "nao",
+        "justificativa": "Não relatadas.",
+        "trecho": null
+      },
+      {
+        "item": "11. Métodos de meta-análise adequados (crítico)",
+        "atende": "parcial",
+        "justificativa": "Não se aplica: não houve meta-análise (síntese qualitativa por estudo); 'parcial' por falta de 'não aplicável' no enum.",
+        "trecho": "studies were not pooled in a meta-analysis"
+      },
+      {
+        "item": "12. Impacto do risco de viés na meta-análise",
+        "atende": "parcial",
+        "justificativa": "Não se aplica (sem meta-análise).",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação (crítico)",
+        "atende": "sim",
+        "justificativa": "A discussão pondera o risco de viés moderado ao interpretar.",
+        "trecho": "RoB was moderate in both studies suggesting that the study designs could have been improved"
+      },
+      {
+        "item": "14. Heterogeneidade explicada",
+        "atende": "sim",
+        "justificativa": "Discute a heterogeneidade das intervenções e por que não agrupou.",
+        "trecho": "have some heterogeneity in their exercise and rehabilitation protocols"
+      },
+      {
+        "item": "15. Viés de publicação investigado (crítico)",
+        "atende": "parcial",
+        "justificativa": "Não se aplica: sem meta-análise, com apenas 2 estudos.",
+        "trecho": null
+      },
+      {
+        "item": "16. Conflitos de interesse da revisão relatados",
+        "atende": "nao_informado",
+        "justificativa": "Declarações de financiamento/conflito não constam no texto obtido.",
+        "trecho": null
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Desfecho 1 (Pilates, PROMs de função): significativo_entre_grupos ficou null, mas o texto diz que não houve diferença significativa (deveria ser false). Não muda o nível (nao_atende).",
+      "grupos: n do controle registrado como 60 (texto), enquanto a Tabela 1 soma 29 + 26 = 55 e o braço intervenção soma 53 (texto diz 63). Discrepância do próprio paper, registrada em observacoes; não muda a planilha."
+    ],
+    "omissoes_revisadas": [
+      {
+        "exercicio": 0,
+        "campo": "carga",
+        "conclusao": "nao_e_dosagem",
+        "justificativa": "O trecho é o critério de exclusão por IMC > 30 kg/m2 da Tabela 1, não carga de exercício. A revisão não informa carga do Tai Chi."
+      },
+      {
+        "exercicio": 1,
+        "campo": "carga",
+        "conclusao": "nao_e_dosagem",
+        "justificativa": "Mesmo critério de exclusão por IMC no estudo de Pilates; carga não informada."
+      }
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Segunda verificação após refação. RS de 2 ECRs (Tai Chi, Buyukturan, PEDro 6/10; Pilates, Celik e Turkel, PEDro 4/10) em ruptura parcial do LCA, controle sem reabilitação/espera. Scripts: integridade ok (MEDLINE, DOI confere, PROSPERO CRD42020179892), citações 6/6 exatas, números sem problemas; 2 possíveis omissões de carga = critério de IMC (nao_e_dosagem). Correções conferidas no texto: Tabela 1 (colunas controle e depois intervenção) traz Tai Chi n=29 vs controle 29 e Pilates n=24 vs controle 26; '3 × 60 min sessions for 24 weeks of Tai Chi -Yang style (10 forms) by experienced instructor' registrado literalmente, sem inventar 'por semana' (correto pela regra de não deduzir dosagem); idade 25,6 ± 8,3 vs 25,3 ± 6,9 anos confere. Pilates 3x60 min/semana por 6 semanas com fisioterapeuta, depois programa domiciliar: correto. Dor VAS do Tai Chi no seguimento SMD -2,17 (IC95% -2,83 a -1,52) entre grupos, negativo favorece o Tai Chi (Fig. 2A): direção certa. Pilates não mediu dor; PROMs sem diferença; só força melhorou (não conta). Níveis: Tai Chi recomendado (SMD significativo e |SMD| >= 0,5, regra provisória) e Pilates nao_atende: corretos. Especificidade generico para ambos: correta (só a modalidade/estilo, sem execução nem lista de exercícios). AMSTAR 2 baixa: falha crítica só no item 7; itens 2, 4 e 9 parciais; 11, 12 e 15 marcados parcial por não se aplicarem (sem meta-análise; o enum não tem 'não aplicável'). Certeza baixa: de alta, -1 risco de viés (AMSTAR 2 baixa; ECRs sem sigilo de alocação nem ITT) e -1 imprecisão (um único ECR de n=58 por intervenção). Também é discrepância do paper: n do texto (60/63) não bate com a Tabela 1 (55/53)."
+}

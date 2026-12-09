@@ -1,326 +1,392 @@
 {
- "pmid": "43032781",
- "tipo_estudo": "meta_analise",
- "fonte_texto": "texto_completo",
- "triagem": {
-  "incluido": true,
-  "motivo": "Meta-análise em rede de ECRs de exercício em osteoartrite de joelho, com desfechos de dor e função."
- },
- "condicao": "oa_joelho",
- "populacao": {
-  "descricao": "Adultos com osteoartrite de joelho (51 ECRs; 71,7% mulheres; idade média 63,5 anos)",
-  "n_total": 3045,
-  "n_estudos": 51,
-  "idade_media": "63,5 anos",
-  "trecho": "A total of 51 studies involving 3,045 participants were included, comprising 863 males and 2,182 females, with a mean age of 63.5 years."
- },
- "grupos": [
-  {
-   "nome": "Exercício mente-corpo (MB)",
-   "tipo": "exercicio",
-   "n": 550
+  "pmid": "43032781",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Meta-análise em rede de ECRs de exercício vs controle sem exercício em OA de joelho, com dor e função (4 perguntas: sim)."
   },
-  {
-   "nome": "Treino de força (ST)",
-   "tipo": "exercicio",
-   "n": 752
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Adultos com osteoartrite de joelho (51 ECRs; 863 homens e 2.182 mulheres)",
+    "n_total": 3045,
+    "n_estudos": 51,
+    "idade_media": "63,5 anos",
+    "trecho": "A total of 51 studies involving 3,045 participants were included, comprising 863 males and 2,182 females, with a mean age of 63.5 years."
   },
-  {
-   "nome": "Exercício aeróbico (AE)",
-   "tipo": "exercicio",
-   "n": 379
+  "grupos": [
+    {
+      "nome": "Mente-corpo",
+      "tipo": "exercicio",
+      "n": 550
+    },
+    {
+      "nome": "Fortalecimento",
+      "tipo": "exercicio",
+      "n": 752
+    },
+    {
+      "nome": "Aeróbico",
+      "tipo": "exercicio",
+      "n": 379
+    },
+    {
+      "nome": "BFRT",
+      "tipo": "exercicio",
+      "n": 95
+    },
+    {
+      "nome": "Exercício misto",
+      "tipo": "exercicio",
+      "n": 104
+    },
+    {
+      "nome": "Controle sem exercício",
+      "tipo": "controle",
+      "n": 1165
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Exercício mente-corpo (mind-body exercise)",
+      "descricao": "Categoria que inclui Tai Chi, yoga, Pilates e Baduanjin, com movimento coordenado, respiração, controle postural e integração mente-corpo. Dosagem por estudo não consolidada no paper.",
+      "grupo": "Mente-corpo",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": "2-4 sessões/semana (faixa dos estudos da categoria)",
+      "duracao_semanas": "4-36 (faixa dos estudos da categoria)",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Mind-body exercise emphasizes coordinated movement, breathing regulation, postural control, and mind-body integration",
+        "Bokaeian et al. (2021) | Iran | 20/18/18 | 54.9/57.0/56.7 | MB/ST/AE | 3t/w | 4w | VAS; Muscle strength;",
+        "Kang et al. (2022) | CHINA | 12/15 | 63.4/64.7 | MB/CON | 3t/w | 36w | VAS; WOMAC function; Stiffness;",
+        "Wortley et al. (2013) | United States | 12/13/6 | 68.1/69.5/70.5 | MB/ST/CON | 2t/w | 10w | WOMAC pain; function; Stiffness;",
+        "Cheung et al. (2014) | United States | 18/18 | 71.9/71.9 | MB/CON | 4t/w | 8w | WOMAC pain; function; Stiffness;",
+        "Ni et al. (2010) | CHINA | 14/15 | 62.9/63.5 | MB/CON | 2-4t/w | 24w | WOMAC pain; function; Stiffness;"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "MB vs controle: SMD dor −1,13 e função −1,28, IC95% sem zero, acima do SMD de 0,5 do projeto. Certeza GRADE moderada a baixa para dor e baixa a muito baixa para função.",
+        "desfechos_base": [
+          0,
+          5
+        ]
+      }
+    },
+    {
+      "nome": "Fortalecimento (strength training)",
+      "descricao": "Treino de resistência externa ou com peso corporal para força e resistência muscular; séries, repetições e carga não informadas no paper.",
+      "grupo": "Fortalecimento",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": "2-3 sessões/semana (faixa dos estudos da categoria)",
+      "duracao_semanas": "4-24 (faixa dos estudos da categoria)",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "strength training uses external or bodyweight resistance to improve muscle strength and endurance",
+        "Bokaeian et al. (2021) | Iran | 20/18/18 | 54.9/57.0/56.7 | MB/ST/AE | 3t/w | 4w | VAS; Muscle strength;",
+        "Abafita et al. (2025) | Australia | 59/58 | 63.7/61.2 | ST/MB | 3t/w | 24w | WOMAC pain; function; Stiffness; Muscle strength;",
+        "Wortley et al. (2013) | United States | 12/13/6 | 68.1/69.5/70.5 | MB/ST/CON | 2t/w | 10w | WOMAC pain; function; Stiffness;",
+        "Jan et al. (2008) | CHINA | 34/30 | 63.3/62.8 | ST/CON | 3t/w | 8w | WOMAC pain; WOMAC function; Muscle strength;"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "ST vs controle: SMD dor −0,68 e função −0,91, significativos e >= 0,5.",
+        "desfechos_base": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "nome": "Exercício aeróbico (aerobic exercise)",
+      "descricao": "Atividades rítmicas contínuas para condicionamento cardiorrespiratório; dosagem por estudo não consolidada.",
+      "grupo": "Aeróbico",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": "2-3 sessões/semana (faixa dos estudos da categoria; 2 estudos não informam)",
+      "duracao_semanas": "4-48 (faixa dos estudos da categoria)",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Aerobic exercise mainly involves continuous rhythmic activities aimed at improving cardiorespiratory endurance",
+        "Hiyama et al. (2012) | Japan | 20/20 | 71.9/73.8 | AE/CON | - | 4w | JKOM",
+        "Brosseau et al. (2012) | Canada | 43/41 | 63.9/62.3 | AE/CON | 3t/w | 48w | WOMAC pain; function; Stiffness;",
+        "Salacinski et al. (2012) | United States | 19/18 | 55.1/60.6 | AE/CON | 2t/w | 12w | WOMAC pain; function; Stiffness; Muscle strength;",
+        "Wallis et al. (2017) | Australia | 23/23 | 68.0/67.0 | AE/CON | _ | 12w | WOMAC pain; Stiffness;"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "AE vs controle: SMD dor −0,87 e função −0,87, significativos e >= 0,5.",
+        "desfechos_base": [
+          2,
+          7
+        ]
+      }
+    },
+    {
+      "nome": "Treino com restrição de fluxo sanguíneo (blood flow restriction training, BFRT)",
+      "descricao": "Exercício de baixa carga com restrição externa de fluxo sanguíneo; séries, repetições e carga não informadas no paper.",
+      "grupo": "BFRT",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": "2-3 sessões/semana (faixa dos estudos da categoria)",
+      "duracao_semanas": "4-12 (faixa dos estudos da categoria)",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Blood flow restriction training (BFRT) refers to low-load exercise performed with external blood flow restriction as a defining training feature",
+        "Segal et al. (2015) | United States | 19/21 | 56.1/54.6 | BFRT/CON | 3t/w | 4w | KOOS; Muscle strength;",
+        "Branco Ferraz et al. (2018) | Brazil | 16/16 | 59.9/60.3 | ST/BFRT | 2t/w | 12w | WOMAC pain; function; Stiffness; Muscle strength;",
+        "Bryk et al. (2016) | Brazil | 17/17 | 62.3/60.4 | BFRT/CON | 3t/w | 6w | NPRS; Quadriceps strength;",
+        "Sari et al. (2023) | India | 14/14 | 61.4/57.7 | ST/BFRT | 2t/w | 6w | WOMAC pain; function; Stiffness;"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "BFRT vs controle: SMD dor −0,93 (IC95% −1,66 a −0,19), >= 0,5; função não significativa. IC largo.",
+        "desfechos_base": [
+          3
+        ]
+      }
+    },
+    {
+      "nome": "Exercício misto (mixed exercise)",
+      "descricao": "Combinação de dois ou mais componentes co-primários (ex.: aeróbico com fortalecimento); categoria heterogênea.",
+      "grupo": "Exercício misto",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": "2-4 sessões/semana (faixa dos estudos da categoria)",
+      "duracao_semanas": "8-24 (faixa dos estudos da categoria)",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "mixed exercise (MEx) was defined as an intervention combining two or more co-primary exercise components",
+        "Cheung et al. (2017) | United States | 32/28/23 | 68.9/74.4/71.8 | MB/MEx/CON | 4t/w | 8w | WOMAC pain; function; Stiffness;",
+        "Wang et al. (2021) | CHINA | 41/43/44 | 64.7/65.7/65.5 | ST/MB/MEx | 3t/w | 24w | WOMAC pain; function;",
+        "Gomiero et al. (2018) | Brazil | 32/32 | 61.8/61.6 | ST/MEx | 2t/w | 16w | VAS;"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "MEx vs controle: SMD dor −1,01 e função −1,43, significativos e >= 0,5; IC largos, poucos estudos (n=104).",
+        "desfechos_base": [
+          4,
+          8
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor (pain)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "não informado (efeito agrupado; intervenções de 4 a 48 semanas)",
+      "comparacao": "mente-corpo vs controle sem exercício",
+      "resultado": "MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -1.13,
+      "ic95_inferior": -1.47,
+      "ic95_superior": -0.79,
+      "p_valor": 0.001,
+      "p_operador": "<",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001)"
+    },
+    {
+      "instrumento": "Dor (pain)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "não informado (efeito agrupado; intervenções de 4 a 48 semanas)",
+      "comparacao": "fortalecimento vs controle sem exercício",
+      "resultado": "ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.68,
+      "ic95_inferior": -1.01,
+      "ic95_superior": -0.35,
+      "p_valor": 0.01,
+      "p_operador": "<",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01)"
+    },
+    {
+      "instrumento": "Dor (pain)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "não informado (efeito agrupado; intervenções de 4 a 48 semanas)",
+      "comparacao": "aeróbico vs controle sem exercício",
+      "resultado": "AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.87,
+      "ic95_inferior": -1.26,
+      "ic95_superior": -0.48,
+      "p_valor": 0.001,
+      "p_operador": "<",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001)"
+    },
+    {
+      "instrumento": "Dor (pain)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "não informado (efeito agrupado; intervenções de 4 a 48 semanas)",
+      "comparacao": "BFRT vs controle sem exercício",
+      "resultado": "BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.93,
+      "ic95_inferior": -1.66,
+      "ic95_superior": -0.19,
+      "p_valor": 0.014,
+      "p_operador": "=",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014)"
+    },
+    {
+      "instrumento": "Dor (pain)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "não informado (efeito agrupado; intervenções de 4 a 48 semanas)",
+      "comparacao": "exercício misto vs controle sem exercício",
+      "resultado": "MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -1.01,
+      "ic95_inferior": -1.79,
+      "ic95_superior": -0.22,
+      "p_valor": 0.012,
+      "p_operador": "=",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012)"
+    },
+    {
+      "instrumento": "Função (function)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "não informado (efeito agrupado; intervenções de 4 a 48 semanas)",
+      "comparacao": "mente-corpo vs controle sem exercício",
+      "resultado": "MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -1.28,
+      "ic95_inferior": -1.64,
+      "ic95_superior": -0.93,
+      "p_valor": 0.001,
+      "p_operador": "<",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001)"
+    },
+    {
+      "instrumento": "Função (function)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "não informado (efeito agrupado; intervenções de 4 a 48 semanas)",
+      "comparacao": "fortalecimento vs controle sem exercício",
+      "resultado": "ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.91,
+      "ic95_inferior": -1.29,
+      "ic95_superior": -0.53,
+      "p_valor": 0.001,
+      "p_operador": "<",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001)"
+    },
+    {
+      "instrumento": "Função (function)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "não informado (efeito agrupado; intervenções de 4 a 48 semanas)",
+      "comparacao": "aeróbico vs controle sem exercício",
+      "resultado": "AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.87,
+      "ic95_inferior": -1.36,
+      "ic95_superior": -0.38,
+      "p_valor": 0.001,
+      "p_operador": "<",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001)"
+    },
+    {
+      "instrumento": "Função (function)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "não informado (efeito agrupado; intervenções de 4 a 48 semanas)",
+      "comparacao": "exercício misto vs controle sem exercício",
+      "resultado": "MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -1.43,
+      "ic95_inferior": -2.31,
+      "ic95_superior": -0.55,
+      "p_valor": 0.001,
+      "p_operador": "<",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001)"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Não avaliados de forma sistemática; o paper cita 3 eventos adversos não graves no grupo ASE (aeróbico combinado com fortalecimento, braço separado da ioga) de um estudo incluído (Cheung et al., 2017).",
+    "trecho": "three non-serious adverse events were reported in the ASE group"
   },
-  {
-   "nome": "Treino com restrição de fluxo sanguíneo (BFRT)",
-   "tipo": "exercicio",
-   "n": 95
+  "financiamento_conflitos": {
+    "descricao": "Sem financiamento e sem conflitos de interesse declarados.",
+    "trecho": "Funding: The authors received no funding for this work."
   },
-  {
-   "nome": "Exercício misto (MEx)",
-   "tipo": "exercicio",
-   "n": 104
-  },
-  {
-   "nome": "Controle sem exercício (CON)",
-   "tipo": "controle",
-   "n": 1165
-  }
- ],
- "exercicios": [
-  {
-   "nome": "Exercício mente-corpo (mind-body exercise: Tai Chi, ioga, Pilates)",
-   "descricao": "Categoria de exercício que enfatiza movimento coordenado, regulação da respiração, controle postural e integração mente-corpo; inclui Tai Chi, ioga e Pilates. Dosagem específica não informada por categoria.",
-   "grupo": "Exercício mente-corpo (MB)",
-   "fase": null,
-   "series": null,
-   "repeticoes": null,
-   "carga": null,
-   "frequencia_semanal": "2-4x/semana (varia entre os estudos incluídos)",
-   "duracao_semanas": "4-48 (varia entre os estudos incluídos)",
-   "progressao": null,
-   "supervisionado": null,
-   "trechos": [
-    "Mind-body exercise emphasizes coordinated movement, breathing regulation, postural control, and mind-body integration",
-    "The intervention duration ranged from 4 to 48 weeks."
-   ],
-   "classificacao_satisfacao": {
-    "nivel": "recomendado",
-    "justificativa": "Dor: SMD agrupado −1,13 vs controle, significativo e acima do limiar de SMD 0,5 do projeto. Função: SMD −1,28. Certeza GRADE moderada a baixa para dor e baixa a muito baixa para função.",
-    "desfechos_base": [
-     0,
-     5
-    ]
-   }
-  },
-  {
-   "nome": "Treino de força (strength training)",
-   "descricao": "Exercício com resistência externa ou do peso corporal para melhorar força e resistência muscular. Dosagem específica não informada por categoria.",
-   "grupo": "Treino de força (ST)",
-   "fase": null,
-   "series": null,
-   "repeticoes": null,
-   "carga": null,
-   "frequencia_semanal": "2-4x/semana (varia entre os estudos incluídos)",
-   "duracao_semanas": "4-48 (varia entre os estudos incluídos)",
-   "progressao": null,
-   "supervisionado": null,
-   "trechos": [
-    "strength training uses external or bodyweight resistance to improve muscle strength and endurance",
-    "The intervention duration ranged from 4 to 48 weeks."
-   ],
-   "classificacao_satisfacao": {
-    "nivel": "recomendado",
-    "justificativa": "Dor: SMD agrupado −0,68 vs controle, significativo e acima do limiar de SMD 0,5 do projeto. Função: SMD −0,91. Certeza GRADE moderada a baixa para dor e baixa a muito baixa para função.",
-    "desfechos_base": [
-     1,
-     6
-    ]
-   }
-  },
-  {
-   "nome": "Exercício aeróbico (aerobic exercise)",
-   "descricao": "Atividades rítmicas contínuas para melhorar a resistência cardiorrespiratória. Dosagem específica não informada por categoria.",
-   "grupo": "Exercício aeróbico (AE)",
-   "fase": null,
-   "series": null,
-   "repeticoes": null,
-   "carga": null,
-   "frequencia_semanal": "2-4x/semana (varia entre os estudos incluídos)",
-   "duracao_semanas": "4-48 (varia entre os estudos incluídos)",
-   "progressao": null,
-   "supervisionado": null,
-   "trechos": [
-    "Aerobic exercise mainly involves continuous rhythmic activities aimed at improving cardiorespiratory endurance",
-    "The intervention duration ranged from 4 to 48 weeks."
-   ],
-   "classificacao_satisfacao": {
-    "nivel": "recomendado",
-    "justificativa": "Dor: SMD agrupado −0,87 vs controle, significativo e acima do limiar de SMD 0,5 do projeto. Função: SMD −0,87. Certeza GRADE moderada a baixa para dor e baixa a muito baixa para função.",
-    "desfechos_base": [
-     2,
-     7
-    ]
-   }
-  },
-  {
-   "nome": "Treino com restrição de fluxo sanguíneo (blood flow restriction training, BFRT)",
-   "descricao": "Exercício de baixa carga com restrição externa de fluxo sanguíneo como característica definidora. Dosagem específica não informada.",
-   "grupo": "Treino com restrição de fluxo sanguíneo (BFRT)",
-   "fase": null,
-   "series": null,
-   "repeticoes": null,
-   "carga": null,
-   "frequencia_semanal": "2-4x/semana (varia entre os estudos incluídos)",
-   "duracao_semanas": "4-48 (varia entre os estudos incluídos)",
-   "progressao": null,
-   "supervisionado": null,
-   "trechos": [
-    "low-load exercise performed with external blood flow restriction as a defining training feature",
-    "The intervention duration ranged from 4 to 48 weeks."
-   ],
-   "classificacao_satisfacao": {
-    "nivel": "recomendado",
-    "justificativa": "Dor: SMD agrupado −0,93 (IC95% −1,66 a −0,19) vs controle, significativo e acima de 0,5. Função não significativa. Certeza GRADE baixa a muito baixa para função.",
-    "desfechos_base": [
-     3
-    ]
-   }
-  },
-  {
-   "nome": "Exercício misto (mixed exercise)",
-   "descricao": "Combinação de dois ou mais componentes co-primários de exercício (ex.: aeróbico com fortalecimento). Dosagem específica não informada.",
-   "grupo": "Exercício misto (MEx)",
-   "fase": null,
-   "series": null,
-   "repeticoes": null,
-   "carga": null,
-   "frequencia_semanal": "2-4x/semana (varia entre os estudos incluídos)",
-   "duracao_semanas": "4-48 (varia entre os estudos incluídos)",
-   "progressao": null,
-   "supervisionado": null,
-   "trechos": [
-    "mixed exercise (MEx) was defined as an intervention combining two or more co-primary exercise components",
-    "The intervention duration ranged from 4 to 48 weeks."
-   ],
-   "classificacao_satisfacao": {
-    "nivel": "recomendado",
-    "justificativa": "Dor: SMD agrupado −1,01 vs controle, significativo e acima do limiar de SMD 0,5 do projeto. Função: SMD −1,43. Certeza GRADE moderada a baixa para dor e baixa a muito baixa para função.",
-    "desfechos_base": [
-     4,
-     8
-    ]
-   }
-  }
- ],
- "desfechos": [
-  {
-   "instrumento": "Dor (WOMAC dor, VAS, NRS/NPRS, KOOS dor; SMD agrupado)",
-   "dominio": "dor",
-   "primario": null,
-   "momento": "pós-intervenção (4 a 48 semanas, varia entre estudos)",
-   "comparacao": "MB vs controle sem exercício (meta-análise em rede)",
-   "resultado": "SMD −1.13 (IC95% −1.47 a −0.79)",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 para meta-análise (regra provisória do projeto)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012)."
-  },
-  {
-   "instrumento": "Dor (WOMAC dor, VAS, NRS/NPRS, KOOS dor; SMD agrupado)",
-   "dominio": "dor",
-   "primario": null,
-   "momento": "pós-intervenção (4 a 48 semanas, varia entre estudos)",
-   "comparacao": "ST vs controle sem exercício (meta-análise em rede)",
-   "resultado": "SMD −0.68 (IC95% −1,01 a −0,35)",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 para meta-análise (regra provisória do projeto)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012)."
-  },
-  {
-   "instrumento": "Dor (WOMAC dor, VAS, NRS/NPRS, KOOS dor; SMD agrupado)",
-   "dominio": "dor",
-   "primario": null,
-   "momento": "pós-intervenção (4 a 48 semanas, varia entre estudos)",
-   "comparacao": "AE vs controle sem exercício (meta-análise em rede)",
-   "resultado": "SMD −0.87 (IC95% −1,26 a −0,48)",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 para meta-análise (regra provisória do projeto)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012)."
-  },
-  {
-   "instrumento": "Dor (WOMAC dor, VAS, NRS/NPRS, KOOS dor; SMD agrupado)",
-   "dominio": "dor",
-   "primario": null,
-   "momento": "pós-intervenção (4 a 48 semanas, varia entre estudos)",
-   "comparacao": "BFRT vs controle sem exercício (meta-análise em rede)",
-   "resultado": "SMD −0.93 (IC95% −1,66 a −0,19)",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 para meta-análise (regra provisória do projeto)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012)."
-  },
-  {
-   "instrumento": "Dor (WOMAC dor, VAS, NRS/NPRS, KOOS dor; SMD agrupado)",
-   "dominio": "dor",
-   "primario": null,
-   "momento": "pós-intervenção (4 a 48 semanas, varia entre estudos)",
-   "comparacao": "MEx vs controle sem exercício (meta-análise em rede)",
-   "resultado": "SMD −1.01 (IC95% −1,79 a −0,22)",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 para meta-análise (regra provisória do projeto)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012)."
-  },
-  {
-   "instrumento": "Função (WOMAC função, KOOS função, outros; SMD agrupado)",
-   "dominio": "funcao",
-   "primario": null,
-   "momento": "pós-intervenção (4 a 48 semanas, varia entre estudos)",
-   "comparacao": "MB vs controle sem exercício (meta-análise em rede)",
-   "resultado": "SMD −1.28 (IC95% −1,64 a −0,93)",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 para meta-análise (regra provisória do projeto)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "For the function outcome, all exercise modalities showed significant improvements compared with the no-exercise control group, including MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001), ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001), AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001), and MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001)."
-  },
-  {
-   "instrumento": "Função (WOMAC função, KOOS função, outros; SMD agrupado)",
-   "dominio": "funcao",
-   "primario": null,
-   "momento": "pós-intervenção (4 a 48 semanas, varia entre estudos)",
-   "comparacao": "ST vs controle sem exercício (meta-análise em rede)",
-   "resultado": "SMD −0.91 (IC95% −1,29 a −0,53)",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 para meta-análise (regra provisória do projeto)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "For the function outcome, all exercise modalities showed significant improvements compared with the no-exercise control group, including MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001), ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001), AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001), and MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001)."
-  },
-  {
-   "instrumento": "Função (WOMAC função, KOOS função, outros; SMD agrupado)",
-   "dominio": "funcao",
-   "primario": null,
-   "momento": "pós-intervenção (4 a 48 semanas, varia entre estudos)",
-   "comparacao": "AE vs controle sem exercício (meta-análise em rede)",
-   "resultado": "SMD −0.87 (IC95% −1,36 a −0,38)",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 para meta-análise (regra provisória do projeto)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "For the function outcome, all exercise modalities showed significant improvements compared with the no-exercise control group, including MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001), ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001), AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001), and MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001)."
-  },
-  {
-   "instrumento": "Função (WOMAC função, KOOS função, outros; SMD agrupado)",
-   "dominio": "funcao",
-   "primario": null,
-   "momento": "pós-intervenção (4 a 48 semanas, varia entre estudos)",
-   "comparacao": "MEx vs controle sem exercício (meta-análise em rede)",
-   "resultado": "SMD −1.43 (IC95% −2,31 a −0,55)",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 para meta-análise (regra provisória do projeto)",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "For the function outcome, all exercise modalities showed significant improvements compared with the no-exercise control group, including MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001), ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001), AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001), and MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001)."
-  },
-  {
-   "instrumento": "Função (WOMAC função, KOOS função, outros; SMD agrupado)",
-   "dominio": "funcao",
-   "primario": null,
-   "momento": "pós-intervenção (4 a 48 semanas, varia entre estudos)",
-   "comparacao": "BFRT vs controle sem exercício (meta-análise em rede)",
-   "resultado": "SMD −1,07 (IC95% −2,18 a 0,04)",
-   "significativo_entre_grupos": false,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "config/criterios.yaml: SMD >= 0,5 para meta-análise (regra provisória do projeto)",
-   "atinge_mcid": false,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "−1.28 (−1.64, −0.93) | −0.91 (−1.29, −0.53) | −0.87 (−1.36, −0.38) | −1.07 (−2.18, 0.04) | −1.43 (−2.31, −0.55) | CON"
-  }
- ],
- "eventos_adversos": {
-  "descricao": "Não avaliados de forma sistemática na meta-análise; apenas menção a três eventos adversos não graves no grupo de ioga + aeróbico + força em um estudo.",
-  "trecho": "three non-serious adverse events were reported in the ASE group"
- },
- "financiamento_conflitos": {
-  "descricao": "Sem financiamento e sem conflitos de interesse declarados.",
-  "trecho": "Funding: The authors received no funding for this work."
- },
- "observacoes": "Meta-análise em rede por categoria de exercício: séries, repetições, carga e progressão não informadas (dosagem no Apêndice S3, indisponível). Frequência 2-4x/semana e duração 4-48 semanas vêm da Tabela 1 e variam entre os estudos. Mapeamento dor/função usa SMD >= 0,5 (regra provisória). Certeza GRADE moderada a baixa (dor) e baixa a muito baixa (função); apenas 'GRADE-based' sem CINeMA. PROSPERO CRD420251177632."
+  "observacoes": "Meta-análise em rede com SMD agrupado vs controle sem exercício. Dosagem (séries, carga, frequência) não consolidada por modalidade; duração e frequência por categoria vêm das faixas dos estudos na Tabela 1 (sem deduzir; séries e carga não informadas). Momento do desfecho não especificado; SMD negativo favorece o exercício em dor e função. Comparações diretas entre modalidades não usadas na classificação."
 }

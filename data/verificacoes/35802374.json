@@ -1,0 +1,66 @@
+{
+  "pmid": "35802374",
+  "veredito": "reprovado",
+  "motivos": [
+    "integridade bloqueada por checar_integridade.py: título no Crossref difere do PubMed (similaridade 0.79 < 0.8), possível DOI errado. Na leitura, o título do Crossref é o mesmo do PubMed sem o subtítulo ('Five-Year Follow-up of the ESCAPE Randomized Clinical Trial'), e revista e editora batem (JAMA Network Open, AMA). Parece falso positivo, mas o resultado do script não pode ser contrariado",
+    "ressalva de integridade: ECR sem número de registro no texto disponível (o abstract do PubMed cita NCT01850719, que o script não conferiu)",
+    "erros menores de extração (não mudam o nível): falta a estimativa global do desfecho primário (3,5 pontos a favor da cirurgia, IC95% 0,7 a 6,3, significativa e abaixo do MCID)"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 6,
+    "classificacao": "boa",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade especificados", "atende": "sim",
+       "justificativa": "Critérios de inclusão e de exclusão descritos.",
+       "trecho": "Patients had to be between ages 45 and 70 years and have a symptomatic, degenerative, magnetic resonance imaging–confirmed meniscal tear."},
+      {"item": "2. Alocação aleatória", "atende": "sim",
+       "justificativa": "Randomização por cronograma computadorizado, em blocos variáveis.",
+       "trecho": "using a computerized randomization schedule with a 1:1 ratio and varying block sizes up to a maximum of 6"},
+      {"item": "3. Alocação sigilosa", "atende": "nao_informado",
+       "justificativa": "O texto não descreve sigilo da alocação (só remete ao protocolo publicado).",
+       "trecho": null},
+      {"item": "4. Grupos semelhantes no início", "atende": "sim",
+       "justificativa": "Tabela 1 com características basais e IKDC/dor semelhantes.",
+       "trecho": "The groups had similar baseline characteristics."},
+      {"item": "5. Participantes cegos", "atende": "nao",
+       "justificativa": "Pacientes não cegos.",
+       "trecho": "patients, clinicians, and research staff, with the exception of the radiologist in charge of examining the radiographic images, were not blinded to treatment allocation during data collection"},
+      {"item": "6. Terapeutas cegos", "atende": "nao",
+       "justificativa": "Clínicos não cegos.",
+       "trecho": "patients, clinicians, and research staff, with the exception of the radiologist in charge of examining the radiographic images, were not blinded to treatment allocation during data collection"},
+      {"item": "7. Avaliadores cegos para pelo menos um desfecho-chave", "atende": "nao",
+       "justificativa": "O desfecho-chave (IKDC) é autorrelatado por pacientes não cegos; só o radiologista (desfecho secundário de OA radiográfica) era cego.",
+       "trecho": null},
+      {"item": "8. Desfecho-chave medido em > 85% dos alocados", "atende": "sim",
+       "justificativa": "278 de 321 randomizados (86,6%) completaram o seguimento de 5 anos.",
+       "trecho": "After 5 years, 278 participants (87.1%) completed the follow-up: 139 in each group"},
+      {"item": "9. Análise por intenção de tratar", "atende": "sim",
+       "justificativa": "Análise por ITT com os grupos da randomização (modelo misto).",
+       "trecho": "In the intention-to-treat analysis, patients were analyzed in 2 groups according to their randomly allocated treatment."},
+      {"item": "10. Comparação estatística entre grupos", "atende": "sim",
+       "justificativa": "Diferença entre grupos no IKDC por modelo misto.",
+       "trecho": "The crude mixed-model analysis found a mean between-group difference in patient-reported knee function on the IKDC at the 5-year follow-up of 2.8 points"},
+      {"item": "11. Medidas de efeito e de variabilidade", "atende": "sim",
+       "justificativa": "Diferença média com IC95%.",
+       "trecho": "2.8 points (95% CI, −0.9 to 6.5 points; P < .001 for noninferiority)"}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "bloqueado",
+    "bloqueios": ["Título no Crossref difere do PubMed (similaridade 0.79): possível DOI errado"],
+    "ressalvas": ["ECR sem número de registro encontrado no texto disponível"]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Desfecho primário definido como IKDC 'over a period of 5 years': a extração traz só o ponto de 5 anos (2,8; IC95% -0,9 a 6,5, sem significância) e omite a estimativa global (3,5; IC95% 0,7 a 6,3), estatisticamente a favor da cirurgia, mas abaixo do MCID de 11. O nível 'promissor' não muda, mas a justificativa 'sem diferença significativa' só vale para o ponto de 5 anos.",
+      "Desfecho intragrupo com basal_grupo e final_grupo null, embora o trecho traga 46,5 e 73,1; a significância da melhora intragrupo não é testada formalmente no texto (25,1 ± 17,8 com cerca de 139 pacientes)."
+    ],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Dosagem conferida: 16 sessões de 30 min em 8 semanas, programa incremental conduzido por fisioterapeuta; séries, repetições, carga e exercícios estão no eAppendix (Supplement 2), não disponível. frequencia_semanal null é conservador (o texto não diz 2x/semana explicitamente). Direção do efeito correta: valor positivo favorece a cirurgia. Números do intragrupo (25,1 pontos; MCID 11 declarado no paper) e do ponto de 5 anos conferem. Especificidade 'generico' correta. Inconsistências internas do paper (não afetam o desfecho primário): 52 cirurgias tardias, mas 44 + 5 = 49 nos subtotais; a seção de limitações troca o número de perdas por grupo (19 PT/22 APM contra 22 PT/19 APM nos resultados). Financiamento e conflitos não constam do texto disponível; as 16 sessões foram pagas pelo estudo. O bloqueio de integridade parece falso positivo (Crossref sem o subtítulo); sem ele, o veredito seria 'aprovado_com_ressalvas' (registro não encontrado no texto e erros menores)."
+}

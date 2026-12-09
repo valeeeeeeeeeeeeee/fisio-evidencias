@@ -25,7 +25,6 @@
       {"item": "11. Medidas de efeito e variabilidade", "atende": "nao", "justificativa": "Nenhuma estimativa pontual com variabilidade por grupo; o único SD citado é da norma populacional do SF-12.", "trecho": null}
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],

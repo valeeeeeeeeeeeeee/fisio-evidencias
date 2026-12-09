@@ -1,0 +1,27 @@
+{
+  "pmid": "36115573",
+  "doi": "10.1016/j.rehab.2022.101705",
+  "quando": "2026-12-08T18:12:19+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Prehabilitation before total knee arthroplasty: A systematic review on the use and efficacy of stratified care",
+      "similaridade_titulo": 1.0,
+      "revista": "Annals of Physical and Rehabilitation Medicine",
+      "editora": "Elsevier BV"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42021221098"
+      }
+    ],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

@@ -1,0 +1,127 @@
+{
+  "pmid": "39625083",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: 3 domínios críticos não relatados no texto disponível (2. protocolo, 7. lista de excluídos, 15. viés de publicação); 'nao_informado' conta como falha. Reprovação só por qualidade (avaliação limitada ao abstract), não por erro de extração.",
+    "Extração baseada só no abstract (texto completo indisponível: Europe PMC com erro 500)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {
+        "item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO",
+        "atende": "sim",
+        "justificativa": "População (OA de joelho), intervenção (exercício terrestre), três comparadores e desfechos explicitados.",
+        "trecho": "We aimed to assess the effects of land-based exercise for people with knee osteoarthritis (OA) by comparing: 1) exercise versus attention control or placebo; 2) exercise versus no treatment, usual care, or limited education; 3) exercise added to another co-intervention versus the co-intervention alone."
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão (crítico)",
+        "atende": "nao_informado",
+        "justificativa": "O abstract não menciona protocolo; é atualização de revisão Cochrane (que costuma ter protocolo), mas isso não está relatado no texto disponível.",
+        "trecho": null
+      },
+      {
+        "item": "3. Justificativa para os desenhos de estudo incluídos",
+        "atende": "nao_informado",
+        "justificativa": "Inclui só ECR, sem justificativa no abstract.",
+        "trecho": null
+      },
+      {
+        "item": "4. Busca abrangente (crítico)",
+        "atende": "sim",
+        "justificativa": "CENTRAL, MEDLINE, Embase, dois registros de ensaios e listas de referências, sem restrição de idioma, até jan/2024 (publicada em 2024).",
+        "trecho": "We searched the Cochrane Central Register of Controlled Trials (CENTRAL), MEDLINE, Embase, and two trial registries (ClinicalTrials.gov and World Health Organisation International Clinical Trials Registry Platform), together with reference lists"
+      },
+      {
+        "item": "5. Seleção de estudos em duplicata",
+        "atende": "nao_informado",
+        "justificativa": "Só a menção genérica a procedimentos Cochrane.",
+        "trecho": "We used the standard methodological procedures expected by Cochrane for systematic reviews of interventions."
+      },
+      {
+        "item": "6. Extração de dados em duplicata",
+        "atende": "nao_informado",
+        "justificativa": "Só a menção genérica a procedimentos Cochrane.",
+        "trecho": null
+      },
+      {
+        "item": "7. Lista justificada de estudos excluídos (crítico)",
+        "atende": "nao_informado",
+        "justificativa": "Não relatado no abstract.",
+        "trecho": null
+      },
+      {
+        "item": "8. Descrição detalhada dos estudos incluídos",
+        "atende": "parcial",
+        "justificativa": "Número de ensaios e participantes por comparação e faixa de duração; sem detalhes de população e protocolos.",
+        "trecho": "Interventions varied substantially in duration, ranging from 2 to 104 weeks."
+      },
+      {
+        "item": "9. Técnica adequada de avaliação de risco de viés (crítico)",
+        "atende": "sim",
+        "justificativa": "Risco de viés avaliado por domínio (seleção, performance, detecção, atrito, relato seletivo), padrão Cochrane.",
+        "trecho": "Most of the trials were at unclear or high risk of bias, in particular, performance bias (94% of trials), detection bias (94%), selective reporting bias (68%), selection bias (57%), and attrition bias (48%)."
+      },
+      {
+        "item": "10. Fontes de financiamento dos estudos incluídos",
+        "atende": "nao_informado",
+        "justificativa": "Não relatado.",
+        "trecho": null
+      },
+      {
+        "item": "11. Métodos adequados de meta-análise (crítico)",
+        "atende": "parcial",
+        "justificativa": "MD agrupadas com IC95%, subgrupos e meta-regressão; modelo estatístico e tratamento da heterogeneidade não descritos no abstract.",
+        "trecho": "Subgroup analysis and meta-regression We did not find any differences in effects between different types of exercise"
+      },
+      {
+        "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+        "atende": "parcial",
+        "justificativa": "Certeza GRADE por desfecho reflete o risco de viés; sem análise de sensibilidade relatada.",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação (crítico)",
+        "atende": "sim",
+        "justificativa": "Conclusão discute a falta de cegamento como possível causa da melhora.",
+        "trecho": "Participants in most trials were not blinded and were therefore aware of their treatment, and this may have contributed to reported improvements."
+      },
+      {
+        "item": "14. Explicação da heterogeneidade",
+        "atende": "parcial",
+        "justificativa": "Subgrupos por tipo de exercício e meta-regressão por número de sessões; I² não relatado.",
+        "trecho": null
+      },
+      {
+        "item": "15. Investigação de viés de publicação (crítico)",
+        "atende": "nao_informado",
+        "justificativa": "Não relatado no abstract.",
+        "trecho": null
+      },
+      {
+        "item": "16. Conflitos de interesse dos autores da revisão",
+        "atende": "nao_informado",
+        "justificativa": "Não relatado no abstract.",
+        "trecho": null
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "eventos_adversos.descricao omite a terceira comparação: exercício + co-intervenção vs co-intervenção isolada também aumenta levemente eventos adversos (RR 1.72, IC95% 1.07 a 2.76; 19 estudos). Não muda dosagem, resultado nem nível."
+    ],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Texto-fonte conferido: data/textos/39625083.txt (gravado pelo revisor com cliente HTTP simulado) é idêntico ao abstract de data/papers.jsonl e todas as 31 frases batem com o abstract atual do PubMed (efetch); título confere. Texto completo de fato indisponível (Europe PMC fullTextXML do PMC11613324 retorna 500). Fidelidade: n por comparação (3065/4834/4569), as 6 MD com IC95%, nº de estudos/participantes, momento (imediatamente pós-intervenção) e direção (todas a favor do exercício) conferem com o abstract; dosagem null corretamente (abstract não informa), duração 2 a 104 semanas correta. MCID: usar o MID declarado pelo paper (dor 12, função 13 em 0-100) segue a regra de config/criterios.yaml ('Se o próprio paper declarar um MCID, use o do paper') e da skill classificar-satisfacao; mcid_fonte registrado. Classificação: concordo com os três níveis pela regra (estimativa pontual agrupada significativa e >= MCID). Exercício 1 (vs nenhum tratamento) fica 'recomendado' por dor 13,14 >= 12, mas o limite inferior do IC (10,36) fica abaixo do MID, a certeza da dor é baixa segundo os próprios autores e eles julgam a importância clínica incerta; função 12,53 < 13. É um 'recomendado' frágil, no limite. Eventos adversos aumentados nessa comparação (RR 3,17, IC95% 1,17 a 8,57, baixa certeza). Qualidade: AMSTAR 2 pelo abstract; itens críticos 2, 7 e 15 não relatados = falhas (armadilha da skill avaliar-qualidade), logo criticamente baixa e reprovação por qualidade. É provável que o texto completo Cochrane atenda esses itens; se ficar disponível, vale reavaliar. Certeza (GRADE, estudo isolado): alta → rebaixada por risco de viés (AMSTAR 2 criticamente baixa e maioria dos ECR com risco alto/incerto), imprecisão (IC cruza o MID), evidência indireta (exercício heterogêneo e sem dosagem, 2 a 104 semanas) e base só no abstract → muito_baixa. Integridade: script ok (DOI Crossref confere, MEDLINE, sem retratação). Financiamento/conflitos não avaliáveis pelo abstract."
+}

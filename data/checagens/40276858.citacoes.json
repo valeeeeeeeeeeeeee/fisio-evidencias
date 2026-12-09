@@ -1,0 +1,16 @@
+{
+  "pmid": "40276858",
+  "quando": "2026-12-08T13:19:59+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Thirty-six studies with 2326 patients undergoing prehabilitation and ACLR were included.",
+      "resultado": "exato"
+    }
+  ]
+}

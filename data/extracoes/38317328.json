@@ -1,0 +1,27 @@
+{
+ "pmid":"38317328","tipo_estudo":"meta_analise","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"MA de ECRs de exercício resistido em OA de joelho/quadril com desfechos de dor e função; exercício comparado a nenhuma intervenção ou outra intervenção"},
+ "condicao":"oa_joelho",
+ "populacao":{"descricao":"Adultos com osteoartrite de joelho e quadril (280 estudos; n de participantes não informado no abstract)","n_total":null,"n_estudos":280,"idade_media":null,
+  "trecho":"For both knee and hip, data from 280 studies showed moderate benefit for pain, physical function ADL, and physical function SPORT in favor of interventions 3 to 6 months."},
+ "grupos":[{"nome":"Exercício resistido","tipo":"exercicio","n":null},{"nome":"Sem intervenção ou outra intervenção","tipo":"controle","n":null}],
+ "exercicios":[{
+  "nome":"Exercício resistido terrestre (land-based resistance exercise), 3 a 6 meses",
+  "descricao":"Intervenções de exercício resistido isolado, em solo, com duração de 3 a 6 meses; dosagem específica não informada no abstract.",
+  "grupo":"Exercício resistido","fase":null,"series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":null,"progressao":null,"supervisionado":null,
+  "trechos":["randomized controlled trials comparing land-based, resistance exercise-only interventions with no intervention, or any other intervention"],
+  "especificidade":{"nivel":"generico","trecho":null},
+  "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"Abstract relata apenas 'moderate benefit' sem tamanho de efeito, IC95% ou p; sem dados numéricos para comparar com o MCID/SMD.","desfechos_base":[0]}
+ }],
+ "desfechos":[{
+  "instrumento":"Dor (escalas agrupadas)","dominio":"dor","primario":null,"momento":"imediatamente pós-intervenção, intervenções de 3 a 6 meses","grupo":"Exercício resistido",
+  "comparacao":"exercício resistido vs nenhuma intervenção ou outra intervenção",
+  "resultado":"Benefício moderado a favor de intervenções de 3 a 6 meses; valores numéricos não informados no abstract",
+  "significativo_entre_grupos":null,"diferenca_entre_grupos":null,"ic95_inferior":null,"ic95_superior":null,"p_valor":null,"p_operador":null,
+  "basal_grupo":null,"final_grupo":null,"melhora_intragrupo":null,"mcid_referencia":null,"mcid_fonte":null,"atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+  "trecho":"data from 280 studies showed moderate benefit for pain, physical function ADL, and physical function SPORT in favor of interventions 3 to 6 months"
+ }],
+ "eventos_adversos":{"descricao":"não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Apenas abstract disponível. Metanálise conjunta joelho e quadril; conclusão de que volume e adesão não influenciam o efeito. Sem dosagem nem valores numéricos."
+}

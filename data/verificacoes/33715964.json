@@ -1,0 +1,47 @@
+{
+  "pmid": "33715964",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: domínios críticos 2 (protocolo), 7 (lista de excluídos), 9 (risco de viés), 11 (métodos de meta-análise), 13 (risco de viés na interpretação) e 15 (viés de publicação) não relatados no texto disponível; 'nao_informado' conta como falha crítica",
+    "Extração baseada só no abstract (sem texto completo aberto)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "parcial", "justificativa": "População (pós-operatório precoce de ATQ/ATJ), intervenção (PRT) e desfechos (força, capacidade funcional) citados; comparador (SR) só aparece na conclusão; critérios de inclusão não descritos.", "trecho": "it's vital to investigate the effect of PRT on muscle strength and functional capacity early postoperative total hip arthroplasty (THA) or total knee arthroplasty (TKA)."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Abstract não menciona PROSPERO nem protocolo prévio.", "trecho": null},
+      {"item": "3. Justificativa para os desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Desenho dos estudos incluídos não informado.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Três bases (Medline, Web of Science, Cochrane Library), 2002 a maio de 2020; sem menção a listas de referências, registros de ensaios ou literatura cinzenta; restrição de data não justificada.", "trecho": "Relevant studies were identified via a search of Medline, Web of science and Cochrane Library from 2002 to 12 May 2020."},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "6. Extração de dados em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Só número de estudos e de pacientes; contagem incoerente (15 estudos, mas 6 ATQ + 8 ATJ = 14).", "trecho": "Fifteen of 704 studies which comprised 6 THAs and 8 TKAs, involving 1021 adult patients were eligible for inclusion in the meta-analysis."},
+      {"item": "9. Técnica adequada de avaliação de risco de viés (crítico)", "atende": "nao_informado", "justificativa": "Nenhuma ferramenta de risco de viés citada.", "trecho": null},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "11. Métodos adequados de meta-análise (crítico)", "atende": "nao_informado", "justificativa": "Modelo (efeitos fixos/aleatórios), medida de efeito e estimativa pontual não informados; só ICs.", "trecho": null},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "nao_informado", "justificativa": "Conclusão não pondera risco de viés dos estudos.", "trecho": null},
+      {"item": "14. Explicação da heterogeneidade", "atende": "nao_informado", "justificativa": "Heterogeneidade não relatada.", "trecho": null},
+      {"item": "15. Investigação de viés de publicação (crítico)", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "nao_informado", "justificativa": "Não relatado no texto disponível.", "trecho": null}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "'within 1/3/12 months' são momentos de seguimento dos desfechos (6-WMT, TUG), não a duração prescrita do PRT; o abstract não informa a duração do programa."}
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "checar_integridade: ok (MEDLINE; DOI confere no Crossref; sem retratação). checar_citacoes: 5/5 exatos. checar_numeros: sem números sem suporte; 1 possível omissão (duracao_semanas) respondida como nao_e_dosagem. Fidelidade conferida no abstract: n=1021 e 15 estudos corretos; 6-WMT até 1 mês IC95% -0,41 a 1,53 e TUG até 1 mês IC95% -1,75 a 0,77, ambos PRT vs SR após ATJ, sem diferença significativa; dosagem toda null porque o abstract não a informa (limitação do paper, não erro); eventos adversos corretos. Incoerência do próprio paper: 'Fifteen' estudos mas 6 ATQ + 8 ATJ = 14. AMSTAR 2: domínios críticos 2, 7, 9, 11, 13 e 15 nao_informado = 6 falhas críticas -> criticamente_baixa -> reprova (regra obrigatória); item 4 parcial. Reprovação só por qualidade, não por extração. Certeza: parte de alta (revisão), rebaixada por risco de viés (AMSTAR 2 criticamente baixa), por base só no abstract e por evidência indireta (dosagem e protocolo de PRT desconhecidos; parte dos estudos é ATQ) -> muito_baixa. Concordo com 'nao_atende' (sem diferença entre grupos, ICs cruzam o zero) e com especificidade 'generico' (nenhuma descrição de execução)."
+}

@@ -1,0 +1,38 @@
+{
+ "pmid": "34924251",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "abstract",
+ "triagem": {"incluido": true, "motivo": "Lesão meniscal degenerativa pós-meniscectomia parcial; exercício aquático vs exercício em solo (exercício difere entre braços); desfechos de dor, função e qualidade de vida; ECR com resultados."},
+ "condicao": "menisco",
+ "populacao": {"descricao": "Pacientes ativos de meia-idade (35-50 anos) após meniscectomia parcial artroscópica por lesão meniscal degenerativa", "n_total": 30, "idade_media": null,
+  "trecho": "This randomized controlled study included 30 middle-aged (35-50), physically active patients who were randomized into LBE (n = 15) and AE (n = 15) groups after APM for a degenerative meniscal tear."},
+ "grupos": [
+  {"nome": "Exercício em solo (LBE)", "tipo": "exercicio", "n": 15},
+  {"nome": "Exercício aquático (AE)", "tipo": "exercicio", "n": 15}
+ ],
+ "exercicios": [
+  {"nome": "Programa de exercício aquático (aquatic exercise)", "descricao": "Programa de exercício aquático pós-meniscectomia parcial; os exercícios componentes não são descritos no abstract.", "grupo": "Exercício aquático (AE)", "fase": null,
+   "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": "3x/semana (sessões de 1 h)", "duracao_semanas": "4", "progressao": null, "supervisionado": null,
+   "trechos": ["The exercise sessions were conducted in 1-h sessions per day, three days a week for a total of four weeks."],
+   "especificidade": {"nivel": "generico", "trecho": null},
+   "classificacao_satisfacao": {"nivel": "nao_atende", "justificativa": "Melhora intragrupo relatada como significativa, mas sem valores numéricos no abstract e sem diferença entre grupos; sem dados para comparar com o MCID.", "desfechos_base": [0]}
+  },
+  {"nome": "Programa de exercício em solo (land-based exercise)", "descricao": "Programa de exercício em solo pós-meniscectomia parcial; os exercícios componentes não são descritos no abstract.", "grupo": "Exercício em solo (LBE)", "fase": null,
+   "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": "3x/semana (sessões de 1 h)", "duracao_semanas": "4", "progressao": null, "supervisionado": null,
+   "trechos": ["The exercise sessions were conducted in 1-h sessions per day, three days a week for a total of four weeks."],
+   "especificidade": {"nivel": "generico", "trecho": null},
+   "classificacao_satisfacao": {"nivel": "nao_atende", "justificativa": "Melhora intragrupo relatada como significativa, mas sem valores numéricos no abstract e sem diferença entre grupos; sem dados para comparar com o MCID.", "desfechos_base": [0]}
+  }
+ ],
+ "desfechos": [
+  {"instrumento": "VAS (dor)", "dominio": "dor", "primario": null, "momento": "4 e 8 semanas", "grupo": null,
+   "comparacao": "exercício aquático vs exercício em solo",
+   "resultado": "Melhora significativa em ambos os grupos; sem diferença significativa entre grupos em nenhum seguimento; valores numéricos não informados no abstract.",
+   "significativo_entre_grupos": null, "diferenca_entre_grupos": null, "ic95_inferior": null, "ic95_superior": null, "p_valor": null, "p_operador": null,
+   "basal_grupo": null, "final_grupo": null, "melhora_intragrupo": null, "mcid_referencia": null, "mcid_fonte": null, "atinge_mcid": null, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Significant improvement was observed in the VAS, single-leg hop test, Lysholm questionnaire, and most of SF-36 subscale scores in both groups at both fourth and eighth follow-ups. ... There was no significant difference between groups for any of these parameters at any of the follow-ups."}
+ ],
+ "eventos_adversos": {"descricao": "Não informado", "trecho": null},
+ "financiamento_conflitos": {"descricao": "Não informado", "trecho": null},
+ "observacoes": "Apenas abstract disponível; dosagem dos exercícios e valores numéricos não informados."
+}

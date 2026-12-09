@@ -1,0 +1,51 @@
+{
+  "pmid": "39354997",
+  "quando": "2026-12-08T23:45:30+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Seventy-six patients with confirmed meniscal injuries participated in the study, divided into an intervention group (n = 38) and a control group (n = 38).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "In addition to standard care, participates received a personalized exercise prescription based on the FITT-VP principle.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Under the FITT-VP principle, the exercise intensity was gradually adjusted during training.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "Currently, commonly used exercise modalities include strength training, aerobic training, flexibility training, neuromuscular training and aquatic exercise.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The EPI group had a significantly lower VAS score at 1 month (1.921 ± 0.673) than the CON group (2.710 ± 1.112) (p < 0.001).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "The EPI group’s LRS score at 1 month (86.316 ± 3.750) was significantly higher than the CON group’s (82.579 ± 3.818) (p < 0.001).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "IKDC | 71.079 ± 3.996 | 70.131 ± 3.677 | 0.286 ... 6-month follow-up | 87.789 ± 4.437 | 93.315 ± 1.847 | <0.001",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

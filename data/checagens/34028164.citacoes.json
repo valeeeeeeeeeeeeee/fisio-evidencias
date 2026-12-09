@@ -1,0 +1,21 @@
+{
+  "pmid": "34028164",
+  "quando": "2026-12-08T23:32:33+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Seven studies were included, with a combined total sample of 397 participants (73% female).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "No significant adverse effects were reported.",
+      "resultado": "exato"
+    }
+  ]
+}

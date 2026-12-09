@@ -1,0 +1,36 @@
+{
+  "pmid": "35122455",
+  "quando": "2026-12-08T23:53:46+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "patients undergoing TKA for severe Osteoarthritis (OA). A total of 24 RCTs were included at the end of the evaluation process.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "if they compared a preoperative physiotherapy exercise intervention with no intervention group for patients undergoing TKA",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "if they compared a preoperative physiotherapy exercise intervention with no intervention group for patients undergoing TKA",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Many studies showed a significant improvement in terms of preoperative pain, length of hospital stay and functional performance shortly after the operation",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "all studies failed to show a prolonged effect on knee motion or patient function between 3 and 12 months",
+      "resultado": "exato"
+    }
+  ]
+}

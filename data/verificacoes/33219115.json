@@ -1,0 +1,120 @@
+{
+  "pmid": "33219115",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "Correções da 1ª verificação conferidas: duracao_semanas = 24 (programa total, estágios individualizados) nos três exercícios do PTLE e progressao da isometria (estágio 1) preenchida com o critério do paper; especificidade da pliometria corrigida para 'programa'",
+    "Ressalva de integridade: abstract e Resultados divergem em desfechos secundários (satisfação às 24 semanas p=0,54 no abstract vs p=0,81 nos Resultados; retorno ao esporte às 24 semanas p=0,13 no abstract vs p=0,16 nos Resultados). Não afeta o desfecho primário",
+    "Erro menor: a progressao da isometria [0] e do agachamento declinado [3] não menciona a manutenção 2x/semana após o retorno ao esporte",
+    "PEDro 7/10 (boa); certeza baixa (risco de viés e imprecisão)"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 7,
+    "classificacao": "boa",
+    "itens": [
+      {
+        "item": "1. Critérios de elegibilidade especificados",
+        "atende": "sim",
+        "justificativa": "Critérios de inclusão e exclusão detalhados.",
+        "trecho": "Inclusion criteria were: age 18–35 years old; history of knee pain localised in the region of the patellar tendon in association with training and competition"
+      },
+      {
+        "item": "2. Alocação aleatória",
+        "atende": "sim",
+        "justificativa": "Randomização central por computador em blocos de tamanho variável (4 a 10).",
+        "trecho": "Centralised computer-based randomisation was performed in a 1:1 ratio to PTLE (interventional treatment) or EET (control treatment), using computer-generated block randomisation with a variable block size ranging from 4 to 10."
+      },
+      {
+        "item": "3. Alocação sigilosa",
+        "atende": "sim",
+        "justificativa": "Sequência declarada oculta até a inclusão e alocação, randomização central. Observação: o mesmo médico que guardava a lista fez a avaliação clínica de elegibilidade, mas o paper afirma o sigilo até a alocação.",
+        "trecho": "The allocation sequence was concealed until patients were enrolled and assigned to interventions."
+      },
+      {
+        "item": "4. Grupos semelhantes no início",
+        "atende": "sim",
+        "justificativa": "VISA-P basal (desfecho-chave e gravidade) semelhante (56 vs 57); diferença em duração dos sintomas (ambos crônicos) e erosões patelares, com ajuste pré-definido para duração dos sintomas.",
+        "trecho": "There were no between-group differences in baseline characteristics, except for a longer symptom duration in the intervention group (119 vs 78 weeks)"
+      },
+      {
+        "item": "5. Participantes cegos",
+        "atende": "nao",
+        "justificativa": "Os autores declaram que os pacientes não puderam ser cegados.",
+        "trecho": "blinding of the intervention was not possible for the study patients"
+      },
+      {
+        "item": "6. Terapeutas cegos",
+        "atende": "nao",
+        "justificativa": "Programa não supervisionado, instruído por médico do esporte que conhecia a alocação; sem cegamento de quem aplicou a terapia.",
+        "trecho": null
+      },
+      {
+        "item": "7. Avaliadores cegos para pelo menos um desfecho-chave",
+        "atende": "nao",
+        "justificativa": "O desfecho-chave (VISA-P) é autoaplicado por participantes não cegos; pelo PEDro, desfecho autorrelatado só conta como avaliado às cegas se o participante for cego.",
+        "trecho": "The VISA-P questionnaire was self-administered without assistance at baseline, 12 weeks and 24 weeks"
+      },
+      {
+        "item": "8. Desfecho-chave medido em > 85% dos alocados",
+        "atende": "sim",
+        "justificativa": "67/76 (88%) com seguimento; perda desigual (1 PTLE vs 8 EET, 21% no EET).",
+        "trecho": "Nine patients (12%) were lost to follow-up; 1 in the intervention group and 8 in the control group."
+      },
+      {
+        "item": "9. Análise por intenção de tratar",
+        "atende": "sim",
+        "justificativa": "Análise por ITT declarada (GEE com todos os dados disponíveis, sem imputação).",
+        "trecho": "Statistical analyses following an intention-to-treat approach were performed by the main investigator (SJB) under supervision of a biomedical statistician (JZ)."
+      },
+      {
+        "item": "10. Comparação estatística entre grupos",
+        "atende": "sim",
+        "justificativa": "Diferença ajustada entre grupos no VISA-P com IC95% e p.",
+        "trecho": "The adjusted mean between-group difference in VISA-P score was not significant at 12 weeks (1 (95% CI −6 to 8); p=0.69) and significant at 24 weeks (9 (95% CI 1 to 16); p=0.023), in favour of the PTLE group."
+      },
+      {
+        "item": "11. Medidas de efeito e de variabilidade",
+        "atende": "sim",
+        "justificativa": "Médias estimadas com IC95% por grupo e diferença entre grupos com IC95%.",
+        "trecho": "The estimated mean VISA-P score improved significantly from 56 (95% CI 52 to 61) at baseline to 84 (95% CI 79 to 89); p<0.001 at 24 weeks in the PTLE group"
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": [
+      "inconsistência numérica entre abstract e Resultados em desfechos secundários: satisfação às 24 semanas p=0,54 (abstract) vs p=0,81 (Resultados); retorno ao esporte às 24 semanas p=0,13 (abstract) vs p=0,16 (Resultados, onde 0,13 é o de 12 semanas). Não afeta o desfecho primário"
+    ]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "exercicios[0] (isometria) e [3] (agachamento declinado): progressao não menciona a manutenção 2x/semana após o retorno ao esporte ('stage 1 and 2 maintenance exercises were advised twice per week'; 'Maintenance exercises consisted of stage 1 exercises twice a week'), nem que a isometria passa a dias alternados nos estágios 2-3 (está no exercício [1]). Não muda séries, repetições, carga nem nível."
+    ],
+    "omissoes_revisadas": [
+      {
+        "exercicio": 0,
+        "campo": "series",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'4 sets' e '3 sets' são do isotônico (estágio 2) e da pliometria (estágio 3); a isometria do estágio 1 só tem '5 repetitions of 45 s', sem séries no texto."
+      },
+      {
+        "exercicio": 3,
+        "campo": "series",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "As séries do texto são do PTLE; o paper não informa séries do agachamento declinado do EET (só no suplemento, não disponível)."
+      },
+      {
+        "exercicio": 3,
+        "campo": "repeticoes",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "As repetições do texto são da isometria e do isotônico do PTLE; o paper não informa repetições do EET."
+      }
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Segunda verificação. Conferidos no texto: dosagem dos 4 exercícios no grupo certo (PTLE estágio 1: isometria diária 5 x 45 s a 60° e 70% CVM; estágio 2: isotônico 4x15 -> 4x6 em dias alternados; estágio 3: pliometria 3x10 bipodal -> 6x10 unipodal a cada 3 dias; critério de progressão VAS <= 3 no agachamento unipodal e mínimo de 1 semana; programa de 24 semanas, não supervisionado. EET: agachamento declinado 25°, 2x/dia por 12 semanas no estágio 1, com dor VAS >= 5, carga em mochila não quantificada). Desfechos: VISA-P às 24 semanas PTLE 56 -> 84, EET 57 -> 75, diferença ajustada 9 (IC95% 1 a 16; p=0,023) a favor do PTLE; satisfação 81% vs 83% (p=0,81). Direção do efeito correta. Níveis 'promissor' corretos nos 4: diferença entre grupos significativa mas < MCID 13 (declarado no paper, igual ao do config); melhora intragrupo significativa (p<0,001) e >= MCID nos dois braços (28 e 18 pontos). Especificidade conferida: [0], [1] e [3] 'especifico', [2] 'programa' (já corrigido pelo revisor). Registro NCT02938143 prospectivo (primeiro envio 2016-10-03, recrutamento a partir de janeiro de 2017). Financiamento NBA/GE Healthcare (equipamento de ultrassom, não é o produto testado): sem ressalva. Ambos os braços fizeram exercícios para fatores de risco (flexibilidade, abdutores/extensores do quadril com faixa elástica, panturrilha, core) e educação: cointervenção a citar no resumo. Adesão baixa nos dois grupos (40% vs 49% às 24 semanas)."
+}

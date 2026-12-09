@@ -1,8 +1,8 @@
 {
   "pmid": "43032781",
-  "quando": "2026-12-08T03:16:43+00:00",
-  "total": 23,
-  "exatos": 23,
+  "quando": "2026-12-08T14:45:04+00:00",
+  "total": 37,
+  "exatos": 37,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -19,7 +19,27 @@
     },
     {
       "caminho": "exercicios[0].trechos[1]",
-      "trecho": "The intervention duration ranged from 4 to 48 weeks.",
+      "trecho": "Bokaeian et al. (2021) | Iran | 20/18/18 | 54.9/57.0/56.7 | MB/ST/AE | 3t/w | 4w | VAS; Muscle strength;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[2]",
+      "trecho": "Kang et al. (2022) | CHINA | 12/15 | 63.4/64.7 | MB/CON | 3t/w | 36w | VAS; WOMAC function; Stiffness;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[3]",
+      "trecho": "Wortley et al. (2013) | United States | 12/13/6 | 68.1/69.5/70.5 | MB/ST/CON | 2t/w | 10w | WOMAC pain; function; Stiffness;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[4]",
+      "trecho": "Cheung et al. (2014) | United States | 18/18 | 71.9/71.9 | MB/CON | 4t/w | 8w | WOMAC pain; function; Stiffness;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[5]",
+      "trecho": "Ni et al. (2010) | CHINA | 14/15 | 62.9/63.5 | MB/CON | 2-4t/w | 24w | WOMAC pain; function; Stiffness;",
       "resultado": "exato"
     },
     {
@@ -29,7 +49,22 @@
     },
     {
       "caminho": "exercicios[1].trechos[1]",
-      "trecho": "The intervention duration ranged from 4 to 48 weeks.",
+      "trecho": "Bokaeian et al. (2021) | Iran | 20/18/18 | 54.9/57.0/56.7 | MB/ST/AE | 3t/w | 4w | VAS; Muscle strength;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[2]",
+      "trecho": "Abafita et al. (2025) | Australia | 59/58 | 63.7/61.2 | ST/MB | 3t/w | 24w | WOMAC pain; function; Stiffness; Muscle strength;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[3]",
+      "trecho": "Wortley et al. (2013) | United States | 12/13/6 | 68.1/69.5/70.5 | MB/ST/CON | 2t/w | 10w | WOMAC pain; function; Stiffness;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[4]",
+      "trecho": "Jan et al. (2008) | CHINA | 34/30 | 63.3/62.8 | ST/CON | 3t/w | 8w | WOMAC pain; WOMAC function; Muscle strength;",
       "resultado": "exato"
     },
     {
@@ -39,17 +74,47 @@
     },
     {
       "caminho": "exercicios[2].trechos[1]",
-      "trecho": "The intervention duration ranged from 4 to 48 weeks.",
+      "trecho": "Hiyama et al. (2012) | Japan | 20/20 | 71.9/73.8 | AE/CON | - | 4w | JKOM",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[2]",
+      "trecho": "Brosseau et al. (2012) | Canada | 43/41 | 63.9/62.3 | AE/CON | 3t/w | 48w | WOMAC pain; function; Stiffness;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[3]",
+      "trecho": "Salacinski et al. (2012) | United States | 19/18 | 55.1/60.6 | AE/CON | 2t/w | 12w | WOMAC pain; function; Stiffness; Muscle strength;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[4]",
+      "trecho": "Wallis et al. (2017) | Australia | 23/23 | 68.0/67.0 | AE/CON | _ | 12w | WOMAC pain; Stiffness;",
       "resultado": "exato"
     },
     {
       "caminho": "exercicios[3].trechos[0]",
-      "trecho": "low-load exercise performed with external blood flow restriction as a defining training feature",
+      "trecho": "Blood flow restriction training (BFRT) refers to low-load exercise performed with external blood flow restriction as a defining training feature",
       "resultado": "exato"
     },
     {
       "caminho": "exercicios[3].trechos[1]",
-      "trecho": "The intervention duration ranged from 4 to 48 weeks.",
+      "trecho": "Segal et al. (2015) | United States | 19/21 | 56.1/54.6 | BFRT/CON | 3t/w | 4w | KOOS; Muscle strength;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[2]",
+      "trecho": "Branco Ferraz et al. (2018) | Brazil | 16/16 | 59.9/60.3 | ST/BFRT | 2t/w | 12w | WOMAC pain; function; Stiffness; Muscle strength;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[3]",
+      "trecho": "Bryk et al. (2016) | Brazil | 17/17 | 62.3/60.4 | BFRT/CON | 3t/w | 6w | NPRS; Quadriceps strength;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[4]",
+      "trecho": "Sari et al. (2023) | India | 14/14 | 61.4/57.7 | ST/BFRT | 2t/w | 6w | WOMAC pain; function; Stiffness;",
       "resultado": "exato"
     },
     {
@@ -59,57 +124,62 @@
     },
     {
       "caminho": "exercicios[4].trechos[1]",
-      "trecho": "The intervention duration ranged from 4 to 48 weeks.",
+      "trecho": "Cheung et al. (2017) | United States | 32/28/23 | 68.9/74.4/71.8 | MB/MEx/CON | 4t/w | 8w | WOMAC pain; function; Stiffness;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[2]",
+      "trecho": "Wang et al. (2021) | CHINA | 41/43/44 | 64.7/65.7/65.5 | ST/MB/MEx | 3t/w | 24w | WOMAC pain; function;",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[3]",
+      "trecho": "Gomiero et al. (2018) | Brazil | 32/32 | 61.8/61.6 | ST/MEx | 2t/w | 16w | VAS;",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[0].trecho",
-      "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012).",
+      "trecho": "MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001)",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[1].trecho",
-      "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012).",
+      "trecho": "ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01)",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[2].trecho",
-      "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012).",
+      "trecho": "AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001)",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[3].trecho",
-      "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012).",
+      "trecho": "BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014)",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[4].trecho",
-      "trecho": "Specifically, significant effects were observed for MB (SMD = −1.13; 95% CI [−1.47 to −0.79]; P < 0.001), ST (SMD = −0.68; 95% CI [−1.01 to −0.35]; P < 0.01), AE (SMD = −0.87; 95% CI [−1.26 to −0.48]; P < 0.001), BFRT (SMD = −0.93; 95% CI [−1.66 to −0.19]; P = 0.014), and MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012).",
+      "trecho": "MEx (SMD = −1.01; 95% CI [−1.79 to −0.22]; P = 0.012)",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[5].trecho",
-      "trecho": "For the function outcome, all exercise modalities showed significant improvements compared with the no-exercise control group, including MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001), ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001), AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001), and MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001).",
+      "trecho": "MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001)",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[6].trecho",
-      "trecho": "For the function outcome, all exercise modalities showed significant improvements compared with the no-exercise control group, including MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001), ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001), AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001), and MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001).",
+      "trecho": "ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001)",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[7].trecho",
-      "trecho": "For the function outcome, all exercise modalities showed significant improvements compared with the no-exercise control group, including MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001), ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001), AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001), and MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001).",
+      "trecho": "AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001)",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[8].trecho",
-      "trecho": "For the function outcome, all exercise modalities showed significant improvements compared with the no-exercise control group, including MB (SMD = −1.28; 95% CI [−1.64 to −0.93]; P < 0.001), ST (SMD = −0.91; 95% CI [−1.29 to −0.53]; P < 0.001), AE (SMD = −0.87; 95% CI [−1.36 to −0.38]; P < 0.001), and MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001).",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "desfechos[9].trecho",
-      "trecho": "−1.28 (−1.64, −0.93) | −0.91 (−1.29, −0.53) | −0.87 (−1.36, −0.38) | −1.07 (−2.18, 0.04) | −1.43 (−2.31, −0.55) | CON",
+      "trecho": "MEx (SMD = −1.43; 95% CI [−2.31 to −0.55]; P < 0.001)",
       "resultado": "exato"
     },
     {

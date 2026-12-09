@@ -1,0 +1,21 @@
+{
+  "pmid": "38591459",
+  "quando": "2026-12-08T15:31:24+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "The 5 included studies compared an intervention (BFR-t) group and a non–BFR-t group, with a total of 130 participants",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declared that they have no conflicts of interest in the authorship and publication of this contribution.",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "pmid": "35802374",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": true, "motivo": "Menisco (condição ativa); fisioterapia com exercício vs meniscectomia parcial artroscópica; IKDC; ECR com resultados de 5 anos"},
+  "condicao": "menisco",
+  "populacao": {
+    "descricao": "Pacientes de 45 a 70 anos com lesão meniscal degenerativa confirmada por RM (ensaio ESCAPE, seguimento de 5 anos)",
+    "n_total": 321,
+    "n_estudos": null,
+    "idade_media": "58 anos",
+    "trecho": "We included and randomized a total of 321 patients (mean [SD] age, 58 [6.6] years; 161 women [50.2%], 160 men [49.8%]) to either surgery (n = 159) or physical therapy (n = 162)."
+  },
+  "grupos": [
+    {"nome": "Fisioterapia com exercício", "tipo": "exercicio", "n": 162},
+    {"nome": "Meniscectomia parcial artroscópica", "tipo": "controle", "n": 159}
+  ],
+  "exercicios": [
+    {
+      "nome": "Programa de fisioterapia com exercícios incrementais (exercise-based physical therapy)",
+      "descricao": "Programa de exercícios incremental conduzido por fisioterapeuta, 16 sessões de 30 minutos em 8 semanas. Os exercícios individuais constam no apêndice (eAppendix, Supplement 2), não disponível no texto.",
+      "grupo": "Fisioterapia com exercício",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": "8",
+      "progressao": "Programa incremental (detalhes não informados no texto)",
+      "supervisionado": true,
+      "trechos": ["The treatment protocol consisted of a physical therapist–led incremental exercise program over a period of 8 weeks, consisting of 16 sessions of 30 minutes each."],
+      "especificidade": {"nivel": "generico", "trecho": null},
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "IKDC em 5 anos: sem diferença significativa entre fisioterapia e cirurgia (2,8 pontos a favor da cirurgia, IC95% -0,9 a 6,5) e melhora intragrupo de 25,1 pontos, acima do MCID de 11 do paper. Não inferior à cirurgia, sem superioridade demonstrada.",
+        "desfechos_base": [1]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "IKDC Subjective Knee Form (0-100)",
+      "dominio": "funcao",
+      "primario": true,
+      "momento": "5 anos",
+      "grupo": null,
+      "comparacao": "Cirurgia vs fisioterapia (valor positivo favorece a cirurgia)",
+      "resultado": "Diferença bruta 2,8 pontos (IC95% -0,9 a 6,5); P < 0,001 para não inferioridade",
+      "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": 2.8,
+      "ic95_inferior": -0.9,
+      "ic95_superior": 6.5,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 11,
+      "mcid_fonte": "Declarado no paper (minimal important change em lesão meniscal degenerativa)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "The crude mixed-model analysis found a mean between-group difference in patient-reported knee function on the IKDC at the 5-year follow-up of 2.8 points (95% CI, −0.9 to 6.5 points; P < .001 for noninferiority)."
+    },
+    {
+      "instrumento": "IKDC Subjective Knee Form (0-100)",
+      "dominio": "funcao",
+      "primario": true,
+      "momento": "5 anos",
+      "grupo": "Fisioterapia com exercício",
+      "comparacao": "Melhora intragrupo, basal a 5 anos",
+      "resultado": "Melhora média de 25,1 pontos (de 46,5 para 73,1)",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": 25.1,
+      "mcid_referencia": 11,
+      "mcid_fonte": "Declarado no paper (minimal important change em lesão meniscal degenerativa)",
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": true,
+      "trecho": "the exercise-based physical therapy group had a mean improvement of 25.1 (17.8) points (from 46.5 [14.6] to 73.1 [17.7] points) on the IKDC questionnaire score for knee function."
+    }
+  ],
+  "eventos_adversos": {"descricao": "Eventos adversos até 2 anos foram relatados antes; neste seguimento, 52 pacientes (32,1%) do grupo de fisioterapia fizeram meniscectomia tardia por persistência dos sintomas.", "trecho": "52 of 162 participants (32.1%) in the physical therapy group underwent delayed arthroscopic partial meniscectomy due to persistence of knee symptoms"},
+  "financiamento_conflitos": {"descricao": "Não informado no texto disponível", "trecho": null},
+  "observacoes": "Dosagem dos exercícios no eAppendix (Supplement 2), material suplementar não disponível. Comparador é cirurgia, não controle sem tratamento. Dor (VAS) sem diferença significativa entre grupos, sem valores numéricos no texto."
+}

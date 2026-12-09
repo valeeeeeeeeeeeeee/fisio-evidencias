@@ -1,0 +1,30 @@
+{
+  "pmid": "38319181",
+  "doi": "10.1056/EVIDoa2100038",
+  "quando": "2026-12-08T18:15:06+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Early Surgery or Exercise and Education for Meniscal Tears in Young Adults",
+      "similaridade_titulo": 1.0,
+      "revista": "NEJM Evidence",
+      "editora": "Massachusetts Medical Society"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT02995551",
+        "existe": true,
+        "data_inicio": "2017-01",
+        "primeiro_envio": "2016-12-08"
+      }
+    ],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

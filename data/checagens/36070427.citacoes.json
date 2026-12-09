@@ -1,0 +1,46 @@
+{
+  "pmid": "36070427",
+  "quando": "2026-12-08T14:44:15+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "We included 65 RCTs.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "knee-targeted exercise therapy for pain (standardized mean difference [SMD], 1.16; 95% CI: 0.66, 1.66) and function (SMD, 1.19; 95% CI: 0.51, 1.88)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "hip-and-knee-targeted exercise therapy for pain (SMD, 1.02; 95% CI: 0.58, 1.46) and function (SMD, 1.03; 95% CI: 0.61, 1.45)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "knee-targeted exercise therapy for pain (standardized mean difference [SMD], 1.16; 95% CI: 0.66, 1.66)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "knee-targeted exercise therapy for pain (standardized mean difference [SMD], 1.16; 95% CI: 0.66, 1.66) and function (SMD, 1.19; 95% CI: 0.51, 1.88)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "hip-and-knee-targeted exercise therapy for pain (SMD, 1.02; 95% CI: 0.58, 1.46)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "hip-and-knee-targeted exercise therapy for pain (SMD, 1.02; 95% CI: 0.58, 1.46) and function (SMD, 1.03; 95% CI: 0.61, 1.45)",
+      "resultado": "exato"
+    }
+  ]
+}

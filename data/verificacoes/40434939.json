@@ -1,0 +1,45 @@
+{
+  "pmid": "40434939",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: só o abstract está disponível e os domínios críticos 2 (protocolo prévio), 7 (lista justificada de excluídos) e 15 (viés de publicação) não são relatados, o que conta como falha crítica",
+    "Extração baseada só no abstract (sem texto completo aberto): sem dosagem dos protocolos de maior e menor volume"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "População (PFP), intervenção (treino resistido com volume equalizado ou não), comparador e desfechos (dor, incapacidade, força) definidos.", "trecho": "To investigate the effect of equalizing and nonequalizing resistance training volume on pain intensity, disability, and strength in individuals with patellofemoral pain (PFP)."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Abstract não menciona PROSPERO nem protocolo prévio.", "trecho": null},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Só ECRs, sem justificativa no abstract.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Oito bases, do início a dezembro de 2024; sem informação sobre literatura cinzenta, listas de referências ou restrição de idioma.", "trecho": "MEDLINE, EMBASE, Cochrane, CINAHL, Physiotherapy Evidence Database, Scopus, SPORTDiscus, and Epistemonikos were searched from inception to December 2024."},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "6. Extração de dados em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Abstract não descreve protocolos, volumes nem populações dos ECRs.", "trecho": null},
+      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "Cochrane RoB 2.", "trecho": "Risk of bias was assessed using the Cochrane Risk of Bias 2"},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "Meta-análises de efeitos aleatórios separadas para volume equalizado e não equalizado.", "trecho": "Separate random-effects meta-analyses comparing equalizing (experimental versus control) and nonequalizing (higher versus lower) resistance training volume were conducted."},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao_informado", "justificativa": "Sem análise de sensibilidade por risco de viés relatada.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "parcial", "justificativa": "GRADE aplicado e a conclusão declara certeza muito baixa, mas o abstract não discute explicitamente o risco de viés dos ECRs.", "trecho": "There was very low-certainty evidence that higher resistance training volume yielded better outcomes for pain intensity and disability compared to a lower volume."},
+      {"item": "14. Heterogeneidade explicada", "atende": "nao_informado", "justificativa": "Abstract não relata heterogeneidade.", "trecho": null},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "16. Conflitos de interesse declarados", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Texto-fonte é só o abstract (JOSPT 2025, MEDLINE; integridade ok, DOI confere). Dosagem toda null, coerente com o abstract. Números conferidos no texto: dor imediata SMD -0,88 (IC95% -1,39 a -0,36), incapacidade imediata SMD 0,66 (0,19 a 1,12), dor além da intervenção MD -1,66 (-3,02 a -0,31), incapacidade além da intervenção SMD 1,03 (0,22 a 1,84); comparação maior vs menor volume, momentos corretos, direção a favor do maior volume em todos (o abstract diz 'improved'). MD -1,66 sem escala: MCID null mantido, sem deduzir escala. Classificação 'recomendado' do exercício 0 está correta pela regra da config (SMD >= 0,5, IC sem o nulo); exercício 1 'nao_atende' correto. Especificidade 'generico' correta nos dois. Observação para o usuário (sem mudar o nível): o 'recomendado' se apoia em evidência que os próprios autores classificam como de certeza muito baixa, a regra provisória SMD >= 0,5 compara volume de treino (não um exercício específico) e não há dosagem do que seria 'maior volume'; o item é pouco acionável para a planilha. Certeza: alta -> rebaixada por risco de viés (AMSTAR 2 criticamente baixa; GRADE dos autores muito baixa), inconsistência/imprecisão (IC amplos) e base só no abstract = muito_baixa. Reprovação apenas por qualidade (AMSTAR 2), não por integridade, citações ou extração; vale reobter o texto completo, que pode resolver os domínios 2, 7 e 15."
+}

@@ -1,0 +1,128 @@
+{
+  "pmid": "34932514",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: domínios críticos 2 (protocolo), 7 (lista de excluídos) e 13 (risco de viés na interpretação) não relatados no abstract, que contam como falha crítica",
+    "Extração baseada só no abstract (sem texto completo aberto)",
+    "Abstract sem nenhum número de resultado: todos os exercícios ficam nao_atende"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {
+        "item": "1. PICO na pergunta e critérios de inclusão",
+        "atende": "parcial",
+        "justificativa": "Pergunta ampla (reabilitação pós-reconstrução do LCA) e inclusão só de estudos nível I/II; PICO não detalhado.",
+        "trecho": "Fifty Level-I or II studies met inclusion criteria"
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão (crítico)",
+        "atende": "nao_informado",
+        "justificativa": "Nenhum registro/protocolo citado no abstract. Não relatado = falha crítica.",
+        "trecho": null
+      },
+      {
+        "item": "3. Justificativa dos desenhos incluídos",
+        "atende": "nao_informado",
+        "justificativa": "Só diz nível I ou II, sem justificar.",
+        "trecho": null
+      },
+      {
+        "item": "4. Busca abrangente (crítico)",
+        "atende": "parcial",
+        "justificativa": "Diz 'multiple search engines' e período 2012-2020, sem nomear bases nem estratégia.",
+        "trecho": "A total of 824 articles from 2012 to 2020 were identified using multiple search engines."
+      },
+      {
+        "item": "5. Seleção em duplicata",
+        "atende": "nao_informado",
+        "justificativa": "Não informado no abstract.",
+        "trecho": null
+      },
+      {
+        "item": "6. Extração em duplicata",
+        "atende": "nao_informado",
+        "justificativa": "Não informado no abstract.",
+        "trecho": null
+      },
+      {
+        "item": "7. Lista justificada de excluídos (crítico)",
+        "atende": "nao_informado",
+        "justificativa": "Não informado no abstract. Não relatado = falha crítica.",
+        "trecho": null
+      },
+      {
+        "item": "8. Descrição detalhada dos estudos incluídos",
+        "atende": "nao_informado",
+        "justificativa": "Não informado no abstract.",
+        "trecho": null
+      },
+      {
+        "item": "9. Avaliação de risco de viés adequada (crítico)",
+        "atende": "parcial",
+        "justificativa": "Usou CONSORT (checklist de relato, não de risco de viés) e as ferramentas de qualidade do NIH; avaliação existe, mas adequação não verificável.",
+        "trecho": "evaluated using the Consolidated Standards of Reporting Trials (CONSORT) criteria and National Institutes of Health (NIH) Study Quality Assessment Tools"
+      },
+      {
+        "item": "10. Financiamento dos estudos incluídos",
+        "atende": "nao_informado",
+        "justificativa": "Não informado no abstract.",
+        "trecho": null
+      },
+      {
+        "item": "11. Métodos de meta-análise adequados (crítico)",
+        "atende": "parcial",
+        "justificativa": "Não aplicável: o abstract não relata meta-análise (síntese narrativa). Não contado como falha.",
+        "trecho": null
+      },
+      {
+        "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+        "atende": "parcial",
+        "justificativa": "Não aplicável: sem meta-análise relatada.",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação (crítico)",
+        "atende": "nao_informado",
+        "justificativa": "Resultados e conclusões não mencionam a qualidade/risco de viés dos estudos por modalidade. Não relatado = falha crítica.",
+        "trecho": null
+      },
+      {
+        "item": "14. Heterogeneidade discutida",
+        "atende": "nao_informado",
+        "justificativa": "Não informado no abstract.",
+        "trecho": null
+      },
+      {
+        "item": "15. Viés de publicação investigado (crítico)",
+        "atende": "parcial",
+        "justificativa": "Não aplicável: sem meta-análise relatada. Não contado como falha.",
+        "trecho": null
+      },
+      {
+        "item": "16. Conflitos de interesse da revisão",
+        "atende": "nao_informado",
+        "justificativa": "Não informado no abstract.",
+        "trecho": null
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Exercício 2 (reabilitação supervisionada): campo supervisionado ficou null, embora o próprio trecho diga 'Supervised rehabilitation'; o nome do exercício já informa a supervisão e não muda dosagem, resultado nem nível."
+    ],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Reverificação após re-extração. Conferência no texto (só abstract): os 6 trechos são literais (checar_citacoes 6/6) e estão no contexto certo; os 3 exercícios antes omitidos (reabilitação supervisionada, acelerada e BFR + alta intensidade) foram incluídos; direções corretas (OKC precoce 'may improve'; pliometria de alta intensidade 'not effective'; supervisionada 'more effective than unsupervised'; acelerada 'can be effective' em enxerto semitendíneo-grácil; BFR com alta intensidade 'not effective'). Sem dosagem no texto: null corretos; checar_numeros sem possíveis omissões. observacoes da extração agora listam o que ficou de fora (modalidades passivas, EMG-biofeedback, vibração de corpo inteiro, desfechos preditivos); a exclusão de EMG-biofeedback e vibração é defensável (recursos adjuntos, sem programa de exercício descrito) e não mudaria nada, pois seriam nao_atende. Níveis nao_atende corretos para os 5: o abstract não traz diferença, p, IC95% nem tamanho de efeito. AMSTAR 2: itens 11, 12 e 15 marcados 'parcial' por não se aplicarem (sem meta-análise relatada; o enum não tem 'não aplicável'). Mesmo assim, 3 falhas críticas (2, 7, 13) → criticamente_baixa → reprovado por regra obrigatória. Certeza muito_baixa: partindo de alta, rebaixada por risco de viés (AMSTAR 2 criticamente baixa), inconsistência/evidência indireta não avaliável (síntese narrativa de 50 estudos de modalidades heterogêneas) e base só no abstract. Integridade: script ok (MEDLINE, DOI 10.2106/JBJS.21.00688 confere, sem retratação); financiamento/conflitos não avaliáveis só pelo abstract. A reprovação agora é só por qualidade (integridade, citações e extração passaram)."
+}

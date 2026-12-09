@@ -4,38 +4,41 @@
   "motivos": [
     "ECR com PEDro 4/10 (regular), pontuado só pelo abstract: ressalva obrigatória",
     "Extração baseada só no abstract (sem texto completo aberto)",
-    "Registro ACTRN12620001164987 sem data de primeiro envio nem início de recrutamento no abstract: registro prospectivo não confirmado",
-    "Diferença entre grupos no KOOS4 (4,8; IC95% 1,4 a 8,2) abaixo do MCID de 8; significância intragrupo não relatada explicitamente"
+    "Registro ACTRN12620001164987 identificado, mas o início do recrutamento não consta no abstract: caráter prospectivo não confirmado",
+    "Nível 'promissor' mantido com ressalva: superioridade entre grupos significativa no KOOS4 (4,8; IC95% 1,4 a 8,2) mas abaixo do MCID 8; melhora intragrupo de 14,1 >= 8, com significância intragrupo não relatada explicitamente (inferida do IC da diferença)"
   ],
   "qualidade": {
     "instrumento": "PEDro",
     "nota": 4,
     "classificacao": "regular",
     "itens": [
-      {"item": "1. Critérios de elegibilidade (não pontua)", "atende": "parcial", "justificativa": "Faixa etária e tempo desde a ACLR informados; critérios completos não constam no abstract.", "trecho": "184 young adults (aged 18 to 40 years) with persistent knee problems 9 to 36 months after ACLR"},
+      {"item": "1. Critérios de elegibilidade (não pontua)", "atende": "parcial", "justificativa": "Só faixa etária, problema persistente e janela de 9 a 36 meses pós-ACLR; critérios completos não constam no abstract.", "trecho": "184 young adults (aged 18 to 40 years) with persistent knee problems 9 to 36 months after ACLR"},
       {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Ensaio randomizado de grupos paralelos.", "trecho": "184 participants were randomly assigned"},
       {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Não relatada no abstract.", "trecho": null},
-      {"item": "4. Grupos semelhantes na linha de base", "atende": "nao_informado", "justificativa": "Só média geral de idade e tempo pós-ACLR, sem comparação entre grupos.", "trecho": null},
+      {"item": "4. Grupos semelhantes na linha de base", "atende": "nao_informado", "justificativa": "Abstract dá só médias gerais (idade, tempo pós-ACLR), sem comparação entre grupos.", "trecho": null},
       {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Limitação declarada pelos autores.", "trecho": "LIMITATION: Unblinded participants."},
-      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado; improvável em fisioterapia supervisionada.", "trecho": null},
-      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Desfecho primário é autorrelatado por participantes não cegos; cegamento de avaliador não relatado.", "trecho": null},
-      {"item": "8. Seguimento > 85%", "atende": "sim", "justificativa": "97% completaram o seguimento de 4 meses (desfecho primário).", "trecho": "178 (97%) and 174 (95%) completed 4-month and 12-month follow-up"},
-      {"item": "9. Intenção de tratar", "atende": "nao_informado", "justificativa": "Abstract não menciona ITT.", "trecho": null},
-      {"item": "10. Comparação estatística entre grupos", "atende": "sim", "justificativa": "Diferença média ajustada entre grupos com IC95%.", "trecho": "adjusted mean difference, 4.8 [95% CI, 1.4 to 8.2]"},
-      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Estimativa pontual com IC95% para o desfecho primário.", "trecho": "adjusted mean difference, 4.8 [95% CI, 1.4 to 8.2]"}
+      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado; implausível em exercício supervisionado por fisioterapeuta.", "trecho": null},
+      {"item": "7. Avaliadores cegos para desfecho-chave", "atende": "nao", "justificativa": "Desfecho primário (KOOS4) é autorrelatado; o avaliador é o próprio participante, que não era cego.", "trecho": "LIMITATION: Unblinded participants."},
+      {"item": "8. Desfecho-chave em > 85% dos alocados", "atende": "sim", "justificativa": "97% completaram o seguimento de 4 meses (momento do desfecho primário).", "trecho": "178 (97%) and 174 (95%) completed 4-month and 12-month follow-up"},
+      {"item": "9. Intenção de tratar", "atende": "nao_informado", "justificativa": "Abstract não menciona análise por intenção de tratar.", "trecho": null},
+      {"item": "10. Comparação estatística entre grupos", "atende": "sim", "justificativa": "Diferença média ajustada entre grupos no desfecho primário.", "trecho": "adjusted mean difference, 4.8 [95% CI, 1.4 to 8.2]"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Estimativa pontual com IC95% no desfecho primário.", "trecho": "adjusted mean difference, 4.8 [95% CI, 1.4 to 8.2]"}
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],
-    "ressalvas": []
+    "ressalvas": [
+      "Verificador: registro ANZCTR ACTRN12620001164987 sem data de primeiro envio nem início de recrutamento no abstract; registro prospectivo não confirmado"
+    ]
   },
   "fidelidade": {
     "citacoes_aprovadas": true,
     "nao_encontrados": 0,
-    "erros_de_extracao": []
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
   },
   "concorda_classificacao": true,
-  "observacoes": "Integridade: script ok (DOI 10.7326/ANNALS-26-02460 confere no Crossref, sem retratação, MEDLINE, Annals of Internal Medicine). Registro ANZCTR ACTRN12620001164987 identificado, mas sem data de primeiro envio; início do recrutamento não consta no abstract, então o caráter prospectivo não foi confirmado (ressalva). Financiamento NHMRC, sem fabricante envolvido; conflitos não informados no abstract. Fidelidade conferida no texto: n = 184 (92/92), idade 30 (DP 6), programa 2x/semana por 4 meses supervisionado por fisioterapeuta com educação, KOOS4 14,1 vs 9,4, diferença ajustada 4,8 (IC95% 1,4 a 8,2), estreitamento das diferenças aos 12 meses, financiamento NHMRC: tudo correto. Observação menor: KOOS4 é composto (dor, sintomas, esporte/recreação, qualidade de vida), não só função; o domínio 'funcao' é aproximação. Classificação 'promissor' mantida: superioridade entre grupos significativa, mas 4,8 < MCID 8 (não chega a recomendado); melhora intragrupo de 14,1 >= 8. A significância intragrupo não é relatada explicitamente no abstract; pelo IC da diferença (erro-padrão ~1,7, ~1,2 por grupo) a melhora de 14,1 é muito provavelmente significativa e com limite inferior acima de 8, mas convém confirmar no texto completo. Note que o controle (educação + exercício autodirigido) também melhorou 9,4, ou seja, parte da melhora intragrupo pode ser história natural/regressão à média. Dosagem detalhada (exercícios, séries, carga) não informada. Certeza muito_baixa: rebaixada por risco de viés (PEDro 4, participantes não cegos em desfecho autorrelatado), imprecisão (IC da diferença 1,4 a 8,2 cruza o MCID de 8) e base só no abstract; n = 184 não gera rebaixamento por tamanho."
+  "observacoes": "Integridade: script ok (DOI 10.7326/ANNALS-26-02460 confere no Crossref, sem retratação nem expressão de preocupação, MEDLINE, Annals of Internal Medicine). Financiamento NHMRC (público, sem fabricante); conflitos de interesse não constam no abstract. checar_citacoes: 4/4 exatos; checar_numeros: aprovado, sem possíveis omissões. Fidelidade conferida no texto, item a item: n 184 (92/92), idade 30 (DP 6), janela 9 a 36 meses pós-ACLR; dosagem do SUPER = 2x/semana por 4 meses, supervisionado por fisioterapeuta, com educação (grupo certo; séries, repetições, carga e progressão realmente não informados no abstract, null correto); desfecho primário KOOS4 aos 4 meses (momento certo), melhora 14,1 (SUPER) vs 9,4 (controle), diferença ajustada 4,8 (IC95% 1,4 a 8,2), direção a favor do SUPER; estreitamento das diferenças aos 12 meses corretamente registrado em observações. Sem erros de extração. Nota (não é erro): KOOS4 é composto (dor, sintomas, esporte/recreação, qualidade de vida), então o domínio 'funcao' é aproximação; não muda o nível porque o desfecho cobre dor e função. Classificação: não é 'recomendado' (4,8 < MCID 8, e o IC 1,4 a 8,2 inclui valores abaixo e só toca o MCID no limite superior). 'Promissor' mantido: a melhora intragrupo de 14,1 é >= 8; a significância intragrupo não é relatada, mas o IC da diferença implica EP ~1,7 (~1,2 por grupo), o que torna a melhora de 14,1 claramente significativa (IC aproximado 11,7 a 16,5, acima do MCID). A definição literal de 'promissor' fala em 'sem superioridade demonstrada entre grupos'; aqui houve superioridade estatística, porém sub-MCID. Tratar como 'promissor' é o enquadramento coerente (seria incoerente rebaixar a 'nao_atende' um estudo melhor que um com grupos iguais), mas a regra de criterios.yaml não cobre explicitamente esse caso. Cautela clínica: o controle (educação + exercício autodirigido) também melhorou 9,4 e continuou melhorando até 12 meses, quando a diferença entre grupos se estreitou; parte da melhora intragrupo pode ser efeito contextual/história natural. Certeza muito_baixa: rebaixamentos por risco de viés (PEDro 4; participantes não cegos em desfecho autorrelatado), imprecisão (IC da diferença 1,4 a 8,2 não exclui efeito abaixo do MCID) e base só no abstract; n = 184 não gera rebaixamento por tamanho; sem evidência indireta."
 }

@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(python3 scripts/estado.py aprovar:*)",
+      "Bash(python scripts/estado.py aprovar:*)",
+      "Bash(python3 scripts/estado.py rejeitar:*)",
+      "Bash(python scripts/estado.py rejeitar:*)"
+    ],
+    "deny": [
+      "Edit(**/data/papers.jsonl)",
+      "Write(**/data/papers.jsonl)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if command -v python3 >/dev/null 2>&1; then P=python3; else P=python; fi; \"$P\" \"$CLAUDE_PROJECT_DIR/scripts/hook_validar.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

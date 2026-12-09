@@ -1,0 +1,41 @@
+{
+  "pmid": "38926896",
+  "quando": "2026-12-08T23:44:08+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 16 randomized controlled trials involving 3,015participants were included, with 1,519 participants in the intervention group and 1,496 in the control group.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The intervention group received HBE, without restrictions on specific forms of exercise",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "HBE significantly improved pain [SMD=-0.38, 95% CI (-0.58, -0.18); P = 0.001]",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "joint function [SMD=-0.60, 95% CI (-1.01, -0.19); P = 0.004]",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "HBE can significantly improve the joint function [SMD=-0.91, 95% CI (-1.66, -0.17); P = 0.016]",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare that they have no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pmid": "36050795",
+  "quando": "2026-12-08T23:38:10+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "From 3263 records identified, 52 studies were included (29 outcomes studies, 21 views studies, two outcomes/views studies).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "National Institute for Health and Care Research (ICA-CDRF-2018-04-ST2-006).",
+      "resultado": "exato"
+    }
+  ]
+}

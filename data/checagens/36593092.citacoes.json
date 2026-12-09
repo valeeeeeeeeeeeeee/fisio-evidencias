@@ -1,0 +1,51 @@
+{
+  "pmid": "36593092",
+  "quando": "2026-12-08T23:56:30+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of n=152 RCTs (17 431 participants) were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Any form of exercise therapy was eligible, regardless of content, duration, frequency or intensity.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "For pain relief, exercise was more effective than usual care at or nearest to four (SMD=1.31, 95% CrI 0.61 to 2.01), eight (SMD=0.78, 95% CrI 0.58 to 0.98) and 24 weeks (SMD=0.19, 95% CrI 0.00 to 0.38).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "For functional improvement, exercise was also more effective than usual care at or nearest to 4 (SMD=1.08, 95% CrI 0.29 to 1.88), 8 (SMD=0.94, 95% CrI 0.70 to 1.18) and 24 weeks (SMD=0.20, 95% CrI 0.04 to 0.37).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "For pain relief, exercise was more effective than usual care at or nearest to four (SMD=1.31, 95% CrI 0.61 to 2.01), eight (SMD=0.78, 95% CrI 0.58 to 0.98) and 24 weeks (SMD=0.19, 95% CrI 0.00 to 0.38).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "there was no statistical difference between exercise and oral NSAIDs and paracetamol in pain relief at or nearest to 4 (SMD=−0.12, 95% CrI −1.74 to 1.50), 8 (SMD=0.22, 95% CrI −0.05 to 0.49) and 24 weeks (SMD=0.17, 95% CrI −0.77 to 1.12).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "there is no direct evidence that exercise has significant side effects in the treatment of knee or hip OA",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Competing interests: None declared.",
+      "resultado": "exato"
+    }
+  ]
+}

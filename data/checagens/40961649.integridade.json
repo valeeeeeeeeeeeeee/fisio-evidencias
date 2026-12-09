@@ -1,0 +1,22 @@
+{
+  "pmid": "40961649",
+  "doi": "10.1016/j.msksp.2025.103392",
+  "quando": "2026-12-08T13:20:49+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Exercise-based rehabilitation for ACL injuries: a systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Musculoskeletal Science and Practice",
+      "editora": "Elsevier BV"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

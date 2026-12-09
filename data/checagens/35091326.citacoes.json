@@ -1,0 +1,36 @@
+{
+  "pmid": "35091326",
+  "quando": "2026-12-08T15:38:56+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "a final selection of 19 RCTs involving 1250 participants; of these, 18 RCTs were included in the final meta-analysis",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "When stretching exercises were used alone, the reduction of pain using a visual analogue scale was both significant and clinically meaningful (WMD 1.86; 95% CI 1.31 to 2.41).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "When stretching exercises were used in combination with other exercises, the pain reduction was still significant but its clinical significance became questionable (WMD 1.31; 95% CI 0.77 to 1.85).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "When stretching exercises were used alone, the reduction of pain using a visual analogue scale was both significant and clinically meaningful (WMD 1.86; 95% CI 1.31 to 2.41).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "When stretching exercises were used in combination with other exercises, the pain reduction was still significant but its clinical significance became questionable (WMD 1.31; 95% CI 0.77 to 1.85).",
+      "resultado": "exato"
+    }
+  ]
+}

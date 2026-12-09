@@ -1,0 +1,30 @@
+{
+  "pmid": "33219115",
+  "doi": "10.1136/bjsports-2020-103403",
+  "quando": "2026-12-08T23:54:39+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effectiveness of progressive tendon-loading exercise therapy in patients with patellar tendinopathy: a randomised clinical trial",
+      "similaridade_titulo": 1.0,
+      "revista": "British Journal of Sports Medicine",
+      "editora": "BMJ"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT02938143",
+        "existe": true,
+        "data_inicio": "2017-01",
+        "primeiro_envio": "2016-10-03"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

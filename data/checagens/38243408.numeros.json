@@ -1,0 +1,27 @@
+{
+  "pmid": "38243408",
+  "quando": "2026-12-08T18:14:54+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "erventions) showed reduced pain and physical impairments at 3-month follow-up. However, when a physical therapist intervention",
+        "terventions: 0.73 [95% CI = 0.29 to 1.16]) were observed at 3 months. By contrast, no differences were found between treatments",
+        "ntrast, no differences were found between treatments beyond 3 months. CONCLUSION: Physical therapist interventions based on exer"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "erventions) showed reduced pain and physical impairments at 3-month follow-up. However, when a physical therapist intervention",
+        "terventions: 0.73 [95% CI = 0.29 to 1.16]) were observed at 3 months. By contrast, no differences were found between treatments",
+        "ntrast, no differences were found between treatments beyond 3 months. CONCLUSION: Physical therapist interventions based on exer"
+      ]
+    }
+  ]
+}

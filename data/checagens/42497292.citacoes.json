@@ -1,8 +1,8 @@
 {
   "pmid": "42497292",
-  "quando": "2026-12-08T03:14:49+00:00",
-  "total": 16,
-  "exatos": 16,
+  "quando": "2026-12-08T14:44:44+00:00",
+  "total": 44,
+  "exatos": 44,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -14,67 +14,207 @@
     },
     {
       "caminho": "exercicios[0].trechos[0]",
-      "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "exercicios[0].trechos[1]",
-      "trecho": "Advancement to higher exercise difficulty levels was permitted only when participants maintained pain below 3/10 on the Numeric Pain Rating Scale during exercise, demonstrated correct movement quality, stable postural control, and absence of compensatory movement patterns.",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "exercicios[0].trechos[2]",
       "trecho": "Weeks 1–2 | Double-leg and single-leg balance on stable surface; foam-pad stance; low-level perturbation drills; 2–3 sets × 10 reps/30 sec hold",
       "resultado": "exato"
     },
     {
-      "caminho": "exercicios[0].trechos[3]",
-      "trecho": "Weeks 11–12 | High-level reactive neuromuscular drills, sprint-specific proprioceptive tasks, advanced perturbation and agility exercises; 4 sets × 15–20 reps",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "exercicios[0].trechos[4]",
-      "trecho": "Specific exercises included: (a) single-leg stance with perturbation on foam pads with eyes open and eyes closed; (b) dynamic single-leg squats on BOSU balls",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "exercicios[1].trechos[0]",
+      "caminho": "exercicios[0].trechos[1]",
       "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
       "resultado": "exato"
     },
     {
-      "caminho": "exercicios[1].trechos[1]",
+      "caminho": "exercicios[0].trechos[2]",
       "trecho": "Advancement to higher exercise difficulty levels was permitted only when participants maintained pain below 3/10 on the Numeric Pain Rating Scale during exercise, demonstrated correct movement quality, stable postural control, and absence of compensatory movement patterns.",
       "resultado": "exato"
     },
     {
-      "caminho": "exercicios[1].trechos[2]",
-      "trecho": "Isometric quadriceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps",
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "Weeks 1–2 | Double-leg and single-leg balance on stable surface; foam-pad stance; low-level perturbation drills; 2–3 sets × 10 reps/30 sec hold",
       "resultado": "exato"
     },
     {
-      "caminho": "exercicios[1].trechos[3]",
-      "trecho": "High-resistance functional strengthening and endurance-based repetitions at 80% 1-RM; 3–4 sets × 15 reps",
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Weeks 3–4 | Single-leg stance on foam with eyes closed; wobble board weight shifts; multidirectional reach tasks; 3 sets × 12 reps",
       "resultado": "exato"
     },
     {
-      "caminho": "exercicios[1].trechos[4]",
-      "trecho": "Participants performed 3 sets of 10–15 repetitions for each exercise with 60–90 seconds of rest between sets.",
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "Weeks 3–4 | Single-leg stance on foam with eyes closed; wobble board weight shifts; multidirectional reach tasks; 3 sets × 12 reps",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "Weeks 5–6 | Dynamic BOSU squats, reactive stepping drills, perturbation balance training; 3 sets × 12–15 reps",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].especificidade.trecho",
+      "trecho": "Weeks 5–6 | Dynamic BOSU squats, reactive stepping drills, perturbation balance training; 3 sets × 12–15 reps",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "Weeks 7–8 | Single-leg hop-and-hold on unstable surfaces, multidirectional perturbation tasks, reactive agility drills; 3–4 sets × 15 reps",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[1]",
+      "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].especificidade.trecho",
+      "trecho": "Weeks 7–8 | Single-leg hop-and-hold on unstable surfaces, multidirectional perturbation tasks, reactive agility drills; 3–4 sets × 15 reps",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[0]",
+      "trecho": "Weeks 9–10 | Sport-specific bounding drills, acceleration–deceleration perturbation exercises, unstable landing mechanics; 4 sets × 15 reps",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[1]",
+      "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].especificidade.trecho",
+      "trecho": "Weeks 9–10 | Sport-specific bounding drills, acceleration–deceleration perturbation exercises, unstable landing mechanics; 4 sets × 15 reps",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[0]",
+      "trecho": "Weeks 11–12 | High-level reactive neuromuscular drills, sprint-specific proprioceptive tasks, advanced perturbation and agility exercises; 4 sets × 15–20 reps",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[1]",
+      "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[6].trechos[0]",
+      "trecho": "Isometric quadriceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps | Pain maintained <3/10 NPRS, correct movement pattern, no post-exercise symptom aggravation",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[6].trechos[1]",
+      "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[6].especificidade.trecho",
+      "trecho": "Isometric quadriceps sets, straight leg raises, mini squats, clamshells at 60% 1-RM; 3 sets × 10 reps | Pain maintained <3/10 NPRS, correct movement pattern, no post-exercise symptom aggravation",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[7].trechos[0]",
+      "trecho": "Progression to resisted band walks, unilateral mini squats, seated knee extension at 65–70% 1-RM; 3 sets × 12 reps | Ability to complete all exercises with stable alignment and minimal compensatory movement",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[7].trechos[1]",
+      "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[7].especificidade.trecho",
+      "trecho": "Progression to resisted band walks, unilateral mini squats, seated knee extension at 65–70% 1-RM; 3 sets × 12 reps | Ability to complete all exercises with stable alignment and minimal compensatory movement",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[8].trechos[0]",
+      "trecho": "Increased resistance for hip abductors/external rotators; unilateral strengthening exercises at 70% 1-RM; 3 sets × 12 reps | Successful completion of previous level without pain increase or balance loss",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[8].trechos[1]",
+      "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[9].trechos[0]",
+      "trecho": "Advanced closed kinetic chain strengthening, lateral band walks with higher resistance, squat progression at 75% 1-RM | Maintenance of dynamic knee control and exercise tolerance during functional tasks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[9].trechos[1]",
+      "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[9].trechos[2]",
+      "trecho": "Participants performed 3 sets of 10–15 repetitions for each exercise",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[9].especificidade.trecho",
+      "trecho": "Advanced closed kinetic chain strengthening, lateral band walks with higher resistance, squat progression at 75% 1-RM | Maintenance of dynamic knee control and exercise tolerance during functional tasks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[10].trechos[0]",
+      "trecho": "Functional strengthening with increased load and complexity, unilateral squat/lunge variations at 75–80% 1-RM | Completion of exercises with symmetrical movement and controlled landing mechanics",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[10].trechos[1]",
+      "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[10].trechos[2]",
+      "trecho": "Participants performed 3 sets of 10–15 repetitions for each exercise",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[10].especificidade.trecho",
+      "trecho": "Functional strengthening with increased load and complexity, unilateral squat/lunge variations at 75–80% 1-RM | Completion of exercises with symmetrical movement and controlled landing mechanics",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[11].trechos[0]",
+      "trecho": "High-resistance functional strengthening and endurance-based repetitions at 80% 1-RM; 3–4 sets × 15 reps | Independent performance with proper neuromuscular control, pain-free functional execution, and readiness for sport-specific activity",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[11].trechos[1]",
+      "trecho": "Both intervention groups received supervised treatment sessions three times per week for 12 consecutive weeks, totaling 36 sessions.",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[0].trecho",
-      "trecho": "between-group differences favored DPT for pain reduction (MD = 1.01 NPRS points, 95% CI: 0.61–1.41)",
+      "trecho": "At 12 weeks, between-group differences favored DPT for pain reduction (MD = 1.01 NPRS points, 95% CI: 0.61–1.41)",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[1].trecho",
-      "trecho": "The SP group showed a comparatively attenuated trajectory, declining from 5.28 ± 0.77 to 4.27 ± 0.77 and 3.19 ± 0.85 at the respective timepoints.",
+      "trecho": "At 12 weeks, between-group differences favored DPT for pain reduction (MD = 1.01 NPRS points, 95% CI: 0.61–1.41), dynamic balance (MD = 5.73 cm, 95% CI: 4.31–7.15), and hop performance (MD = 35.84 mm, 95% CI: 16.84–54.85).",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[2].trecho",
-      "trecho": "dynamic balance (MD = 5.73 cm, 95% CI: 4.31–7.15)",
+      "trecho": "At 12 weeks, between-group differences favored DPT for pain reduction (MD = 1.01 NPRS points, 95% CI: 0.61–1.41), dynamic balance (MD = 5.73 cm, 95% CI: 4.31–7.15), and hop performance (MD = 35.84 mm, 95% CI: 16.84–54.85).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "In the DPT group, NPRS scores decreased from 5.16 ± 0.65 at baseline to 3.62 ± 0.70 at 6 weeks and 2.18 ± 0.74 at 12 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "The SP group showed a comparatively attenuated trajectory, declining from 5.28 ± 0.77 to 4.27 ± 0.77 and 3.19 ± 0.85 at the respective timepoints.",
       "resultado": "exato"
     },
     {

@@ -1,0 +1,22 @@
+{
+  "pmid": "39985872",
+  "doi": "10.1016/j.ptsp.2025.02.005",
+  "quando": "2026-12-08T13:19:51+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effect of open kinetic chain exercises during the first weeks of anterior cruciate ligament reconstruction rehabilitation: A systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Physical Therapy in Sport",
+      "editora": "Elsevier BV"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

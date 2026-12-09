@@ -1,0 +1,20 @@
+{
+  "pmid": "39718487",
+  "tipo_estudo": "outro",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "pergunta 4: análise de mediação (estudo de associação) sobre ECR já existente; sem resultados comparativos entre PTLE e EET nem dosagem no texto disponível (só abstract)"},
+  "condicao": "tendinopatia_patelar",
+  "populacao": {
+    "descricao": "Atletas com tendinopatia patelar (análise de mediação de um ECR)",
+    "n_total": 76,
+    "n_estudos": null,
+    "idade_media": null,
+    "trecho": "Mediation analyses based on a randomized clinical trial (n = 76) in patellar tendinopathy comparing PTLE with eccentric exercise therapy (EET)."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Só abstract disponível; análise de mediação, não de eficácia."
+}

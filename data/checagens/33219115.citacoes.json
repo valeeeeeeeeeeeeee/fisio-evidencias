@@ -1,0 +1,146 @@
+{
+  "pmid": "33219115",
+  "quando": "2026-12-08T23:54:43+00:00",
+  "total": 27,
+  "exatos": 27,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "76 patients with clinically diagnosed and ultrasound-confirmed PT were randomly assigned in a 1:1 ratio to receive either PTLE or EET",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "stage 1 consisted of daily isometric exercises (single-leg leg-press or leg-extension, 5 repetitions of 45 s mid-range (60° knee flexion) quadriceps isometric hold at 70% of maximum voluntary contraction)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "We have provided detailed information regarding the unsupervised exercise programmes in the patient information brochures",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[2]",
+      "trecho": "Patients were randomly assigned to PTLE within the limits of acceptable pain (interventional treatment) or pain-provoking EET (control treatment) during 24 weeks (figure 2).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[3]",
+      "trecho": "Progression to each subsequent stage was defined using individualised progression criteria, based on the level of pain experienced during a pain provocation test that consisted of one single-leg squat. If the VAS-score was 3 or less and exercises of the stage were performed for at least 1 week, progression to the next stage was advised.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "stage 1 consisted of daily isometric exercises (single-leg leg-press or leg-extension, 5 repetitions of 45 s mid-range (60° knee flexion) quadriceps isometric hold at 70% of maximum voluntary contraction)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Stage 2 consisted of the isometric exercises of stage 1 on every first day, and new isotonic exercises performed on every second day.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "The isotonic exercises were also performed as a single-leg leg-press or leg-extension, and started with 4 sets of 15 repetitions between 10° and 60° of knee flexion and slowly progressed to 4 sets of 6 repetitions with increasing load and knee angles between almost full extension and 90° flexion.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[2]",
+      "trecho": "Progression to each subsequent stage was defined using individualised progression criteria, based on the level of pain experienced during a pain provocation test that consisted of one single-leg squat. If the VAS-score was 3 or less and exercises of the stage were performed for at least 1 week, progression to the next stage was advised.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[3]",
+      "trecho": "Patients were randomly assigned to PTLE within the limits of acceptable pain (interventional treatment) or pain-provoking EET (control treatment) during 24 weeks (figure 2).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "The isotonic exercises were also performed as a single-leg leg-press or leg-extension, and started with 4 sets of 15 repetitions between 10° and 60° of knee flexion and slowly progressed to 4 sets of 6 repetitions with increasing load and knee angles between almost full extension and 90° flexion.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "Stage 3 consisted of plyometric (energy storage) loading and running exercises (jump squats, box jumps and cutting manoeuvers) on every third day, starting with 3 sets of 10 repetitions using both legs and slowly progressed to 6 sets of 10 repetitions using one leg.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "Progression to each subsequent stage was defined using individualised progression criteria, based on the level of pain experienced during a pain provocation test that consisted of one single-leg squat. If the VAS-score was 3 or less and exercises of the stage were performed for at least 1 week, progression to the next stage was advised.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[2]",
+      "trecho": "Patients were randomly assigned to PTLE within the limits of acceptable pain (interventional treatment) or pain-provoking EET (control treatment) during 24 weeks (figure 2).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].especificidade.trecho",
+      "trecho": "Stage 3 consisted of plyometric (energy storage) loading and running exercises (jump squats, box jumps and cutting manoeuvers) on every third day, starting with 3 sets of 10 repetitions using both legs and slowly progressed to 6 sets of 10 repetitions using one leg.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "The control treatment was pain-provoking EET, performed twice daily for a duration of 12 weeks (first stage).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[1]",
+      "trecho": "Stage 1 of the EET consisted of a single-leg decline squat, where the downward component (eccentric phase) was performed with the symptomatic leg and the upward component (concentric phase) mainly performed using the contralateral leg.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[2]",
+      "trecho": "The eccentric exercises were performed on a decline board with a 25° slope",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[3]",
+      "trecho": "Additional load in a backpack was advised to increase the intensity of the exercise if no or only minimal pain was experienced when performing the exercises.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[4]",
+      "trecho": "Patients were instructed to perform the exercises with pain (VAS score ≥5 points on a scale 0–10 during the exercises).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[5]",
+      "trecho": "We have provided detailed information regarding the unsupervised exercise programmes in the patient information brochures",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].especificidade.trecho",
+      "trecho": "Stage 1 of the EET consisted of a single-leg decline squat, where the downward component (eccentric phase) was performed with the symptomatic leg and the upward component (concentric phase) mainly performed using the contralateral leg.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The estimated mean VISA-P score improved significantly from 56 (95% CI 52 to 61) at baseline to 84 (95% CI 79 to 89); p<0.001 at 24 weeks in the PTLE group ... The adjusted mean between-group difference in VISA-P score was not significant at 12 weeks (1 (95% CI −6 to 8); p=0.69) and significant at 24 weeks (9 (95% CI 1 to 16); p=0.023), in favour of the PTLE group.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "The estimated mean VISA-P score improved significantly from 56 (95% CI 52 to 61) at baseline to 84 (95% CI 79 to 89); p<0.001 at 24 weeks in the PTLE group and from 57 (95% CI 53 to 62) to 75 (95% CI 69 to 82); p<0.001 in the EET group",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "After 24 weeks, this was 81% (n=30) in the PTLE group and 83% (n=25) in the EET group. The dichotomised patient satisfaction was not statistically different between both groups at 12 weeks (p=0.18) and 24 weeks (p=0.81).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "No serious adverse events occurred while performing the specific exercises of PTLE and EET during the trial. Two patients sustained ankle sprains while playing sports during the follow-up period.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Funding: Research grant from the National Basketball Association (NBA) and GE Healthcare Orthopaedics and Sports Medicine Collaboration. Ultrasound equipment for this study provided by GE Healthcare.",
+      "resultado": "exato"
+    }
+  ]
+}

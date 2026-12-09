@@ -1,0 +1,30 @@
+{
+  "pmid": "39326908",
+  "doi": "10.1136/bjsports-2024-108644",
+  "quando": "2026-12-08T18:15:26+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Arthroscopic partial meniscectomy versus exercise therapy for degenerative meniscal tears: 10-year follow-up of the OMEX randomised controlled trial",
+      "similaridade_titulo": 1.0,
+      "revista": "British Journal of Sports Medicine",
+      "editora": "BMJ"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT01002794",
+        "existe": true,
+        "data_inicio": "2009-11",
+        "primeiro_envio": "2009-10-25"
+      }
+    ],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

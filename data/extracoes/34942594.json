@@ -1,0 +1,37 @@
+{
+ "pmid": "34942594",
+ "tipo_estudo": "revisao_sistematica",
+ "fonte_texto": "abstract",
+ "triagem": {"incluido": true, "motivo": "Revisão sistemática de exercício terapêutico em tendinopatia patelar (condição ativa), com desfechos de dor/função; texto completo indisponível, confirmado só pelo abstract."},
+ "condicao": "tendinopatia_patelar",
+ "populacao": {"descricao": "Pacientes com tendinopatia patelar, sem limite de idade ou sexo; 12 ensaios clínicos incluídos", "n_total": null, "n_estudos": 12,
+  "trecho": "A total of 136 articles were identified, of which 12 met the eligibility criteria."},
+ "grupos": [{"nome": "Exercício terapêutico e controle de carga", "tipo": "exercicio", "n": null}],
+ "exercicios": [{
+  "nome": "Exercício terapêutico com monitoramento e controle de carga (therapeutic exercise with load monitoring)",
+  "descricao": "Categoria agrupada de exercício terapêutico e controle de carga na tendinopatia patelar; o abstract não descreve exercícios específicos.",
+  "grupo": "Exercício terapêutico e controle de carga",
+  "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": null, "duracao_semanas": null, "progressao": null, "supervisionado": null,
+  "trechos": ["A treatment based on load monitoring and physical exercise has proven to be effective in rehabilitating patellar tendinopathy, with positive results in the short and medium term."],
+  "especificidade": {"nivel": "generico", "trecho": null},
+  "classificacao_satisfacao": {"nivel": "nao_atende", "justificativa": "Síntese qualitativa no abstract, sem diferenças, IC95% ou MCID; dados numéricos insuficientes.", "desfechos_base": [0]}
+ }],
+ "desfechos": [{
+  "instrumento": "Função, dor e força (síntese qualitativa)",
+  "dominio": "funcao",
+  "primario": null,
+  "momento": "curto e médio prazo",
+  "comparacao": "exercício terapêutico vs comparadores (síntese descritiva)",
+  "resultado": "Melhora significativa de função, dor e força, sem valores numéricos no abstract",
+  "significativo_entre_grupos": null,
+  "diferenca_entre_grupos": null, "ic95_inferior": null, "ic95_superior": null, "p_valor": null, "p_operador": null,
+  "melhora_intragrupo": null,
+  "mcid_referencia": null,
+  "atinge_mcid": null,
+  "melhora_intragrupo_atinge_mcid": null,
+  "trecho": "Recovering patellar tendinopathy with therapeutic exercise seems to significantly improve function, pain, and strength after intervention and even lasted over time."
+ }],
+ "eventos_adversos": {"descricao": "Não informado", "trecho": null},
+ "financiamento_conflitos": {"descricao": "Não informado", "trecho": null},
+ "observacoes": "Só abstract disponível; revisão qualitativa sem dosagem nem dados numéricos."
+}

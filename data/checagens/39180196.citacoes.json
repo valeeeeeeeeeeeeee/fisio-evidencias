@@ -1,0 +1,26 @@
+{
+  "pmid": "39180196",
+  "quando": "2026-12-08T23:44:14+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "four articles were ultimately included",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Core exercises were administered for three to 6 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The administration of core exercises along with the standard knee rehabilitation programme significantly improved balance, mobility, knee function, transverse abdominis muscle thickness, transversus abdominis contraction, and quality of life after TKA (p < 0.05).",
+      "resultado": "exato"
+    }
+  ]
+}

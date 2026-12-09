@@ -1,0 +1,112 @@
+{
+  "pmid": "34985237",
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "ECR com PEDro 4/10 (regular), avaliado só pelo abstract: sigilo de alocação, comparabilidade basal, perdas e ITT não relatados",
+    "Extração baseada só no abstract (PMC9980495 não é open access; Europe PMC devolveu HTTP 500 no fullTextXML)",
+    "ECR sem número de registro encontrado no texto disponível (registro prospectivo não identificado)",
+    "Nenhum exercício atinge o MCID: os dois braços ficam como nao_atende (Kujala sem diferença entre grupos e sem valores; worst pain 0,76 vs 1,30, diferença ~0,5 sem escala/MCID)"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 4,
+    "classificacao": "regular",
+    "itens": [
+      {
+        "item": "1. Critérios de elegibilidade",
+        "atende": "nao_informado",
+        "justificativa": "O abstract só descreve a população (18-40 anos, dor patelofemoral); critérios de inclusão/exclusão não listados.",
+        "trecho": null
+      },
+      {
+        "item": "2. Alocação aleatória",
+        "atende": "sim",
+        "justificativa": "Alocação declarada aleatória; método de geração da sequência não descrito no abstract.",
+        "trecho": "Participants were randomly assigned to (1 reference group) hip and knee strengthening"
+      },
+      {
+        "item": "3. Alocação sigilosa",
+        "atende": "nao_informado",
+        "justificativa": "Sigilo de alocação não relatado no abstract.",
+        "trecho": null
+      },
+      {
+        "item": "4. Grupos semelhantes no início",
+        "atende": "nao_informado",
+        "justificativa": "Comparabilidade basal não relatada no abstract.",
+        "trecho": null
+      },
+      {
+        "item": "5. Participantes cegos",
+        "atende": "nao_informado",
+        "justificativa": "Cegamento dos participantes não relatado (improvável com BFR vs carga alta).",
+        "trecho": null
+      },
+      {
+        "item": "6. Terapeutas cegos",
+        "atende": "nao_informado",
+        "justificativa": "Cegamento dos terapeutas não relatado.",
+        "trecho": null
+      },
+      {
+        "item": "7. Avaliadores cegos",
+        "atende": "sim",
+        "justificativa": "Desenho declarado 'observed-blind' (erro de digitação de observer-blind = avaliador cego). Aceito com cautela; sem descrição do procedimento no abstract.",
+        "trecho": "DESIGN: A randomized observed-blind controlled trial."
+      },
+      {
+        "item": "8. Desfecho medido em > 85% dos alocados",
+        "atende": "nao_informado",
+        "justificativa": "Perdas não relatadas. Os graus de liberdade F(1,58) sugerem 60 analisados, mas isso não distingue dados completos de imputação; não se deduz.",
+        "trecho": null
+      },
+      {
+        "item": "9. Análise por intenção de tratar",
+        "atende": "nao_informado",
+        "justificativa": "Tipo de análise não relatado no abstract.",
+        "trecho": null
+      },
+      {
+        "item": "10. Comparação entre grupos",
+        "atende": "sim",
+        "justificativa": "Comparação estatística entre grupos relatada (ANOVA) para força e worst pain.",
+        "trecho": "Between group differences showed a significant difference for isometric strength of Knee extensor values at 2 month follow-up F(1,58)=5.56, P=0.02"
+      },
+      {
+        "item": "11. Medidas de efeito e variabilidade",
+        "atende": "sim",
+        "justificativa": "Médias com intervalos por grupo para worst pain pós-tratamento.",
+        "trecho": "0.76 (0.48, 1.04) vs. reference group 1.30 (0.91, 1.68)"
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": [
+      "ECR sem número de registro encontrado no texto disponível"
+    ]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {
+        "exercicio": 0,
+        "campo": "repeticoes",
+        "conclusao": "nao_e_dosagem",
+        "justificativa": "'1 repetition maximum' é a referência da carga (70% de 1RM), já registrada em carga; o abstract não informa séries nem repetições."
+      },
+      {
+        "exercicio": 1,
+        "campo": "repeticoes",
+        "conclusao": "nao_e_dosagem",
+        "justificativa": "'1 repetition maximum' é a referência da carga (30% de 1RM com BFR), já registrada em carga; o abstract não informa séries nem repetições."
+      }
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Dosagem conferida no abstract: 70% de 1RM (referência) vs 30% de 1RM com 70% da pressão de oclusão (BFR), 3x/semana por 4 semanas; grupos, momento (pós-tratamento) e direção do worst pain (favorece BFR) corretos. Os dois exercícios ficam nao_atende: Kujala sem diferença entre grupos e sem magnitude intragrupo; worst pain com diferença de ~0,5 ponto sem escala nem MCID (se NPRS 0-10, abaixo do MCID de 2). Especificidade 'generico' correta (exercícios individuais não listados). Elegibilidade (pergunta 2 da triar-elegibilidade): os braços diferem na dosagem do exercício (70% vs 30% de 1RM + BFR); não é o mesmo programa com BFR acrescentado, então pela régua literal o paper passa na pergunta 2, diferente dos papers em que o BFR é adicionado a exercício idêntico. Item 7 PEDro aceito pela declaração 'observed-blind'; sem ele a nota seria 3 (ruim, reprova)."
+}

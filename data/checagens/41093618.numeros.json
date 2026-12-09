@@ -1,0 +1,63 @@
+{
+  "pmid": "41093618",
+  "quando": "2026-12-08T13:22:52+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ity of life, assessed at short term (four weeks), mid-term (12 weeks), and long term (24 weeks) follow-up. When exact time point",
+        "hort term (four weeks), mid-term (12 weeks), and long term (24 weeks) follow-up. When exact time points were unavailable, data f",
+        "ty of life scores reported at baseline and at four, 12, and 24 weeks after initiation of the exercise intervention. If measureme"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ity of life, assessed at short term (four weeks), mid-term (12 weeks), and long term (24 weeks) follow-up. When exact time point",
+        "hort term (four weeks), mid-term (12 weeks), and long term (24 weeks) follow-up. When exact time points were unavailable, data f",
+        "ty of life scores reported at baseline and at four, 12, and 24 weeks after initiation of the exercise intervention. If measureme"
+      ]
+    },
+    {
+      "exercicio": 2,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ity of life, assessed at short term (four weeks), mid-term (12 weeks), and long term (24 weeks) follow-up. When exact time point",
+        "hort term (four weeks), mid-term (12 weeks), and long term (24 weeks) follow-up. When exact time points were unavailable, data f",
+        "ty of life scores reported at baseline and at four, 12, and 24 weeks after initiation of the exercise intervention. If measureme"
+      ]
+    },
+    {
+      "exercicio": 3,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ity of life, assessed at short term (four weeks), mid-term (12 weeks), and long term (24 weeks) follow-up. When exact time point",
+        "hort term (four weeks), mid-term (12 weeks), and long term (24 weeks) follow-up. When exact time points were unavailable, data f",
+        "ty of life scores reported at baseline and at four, 12, and 24 weeks after initiation of the exercise intervention. If measureme"
+      ]
+    },
+    {
+      "exercicio": 4,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ity of life, assessed at short term (four weeks), mid-term (12 weeks), and long term (24 weeks) follow-up. When exact time point",
+        "hort term (four weeks), mid-term (12 weeks), and long term (24 weeks) follow-up. When exact time points were unavailable, data f",
+        "ty of life scores reported at baseline and at four, 12, and 24 weeks after initiation of the exercise intervention. If measureme"
+      ]
+    },
+    {
+      "exercicio": 5,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ity of life, assessed at short term (four weeks), mid-term (12 weeks), and long term (24 weeks) follow-up. When exact time point",
+        "hort term (four weeks), mid-term (12 weeks), and long term (24 weeks) follow-up. When exact time points were unavailable, data f",
+        "ty of life scores reported at baseline and at four, 12, and 24 weeks after initiation of the exercise intervention. If measureme"
+      ]
+    }
+  ]
+}

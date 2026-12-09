@@ -1,0 +1,81 @@
+{
+  "pmid": "38561773",
+  "quando": "2026-12-08T23:45:17+00:00",
+  "total": 14,
+  "exatos": 14,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Twenty-eight male and female patients with patellofemoral pain syndrome with age ranged from 18 to 35 years old participated in this study.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The elevated MLA position would be maintained for five seconds in each repetition.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Participants performed the SFE in 3 sets of 15 repetitions each day for two days per week for 6 weeks (with at least one day between each session)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[2]",
+      "trecho": "The participants had to start the exercise in a sitting position (in the first and second weeks) and then progress to a double stance (in the third and fourth weeks), then a single-leg stance position (in the fifth and sixth weeks)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "To perform SFE, participants were A to elevate the MLA, shorten the foot in the anterior-posterior line, and approximate the first metatarsal head toward the heel without toe flexion.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "For the hip and knee focused exercises: the number of repetitions is increased from 3 sets of 10 repetitions to a maximum of 3 sets of 20 repetitions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Thereafter resistance is increased using a weight cuff or resistance tubing.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[2]",
+      "trecho": "Participants received their interventions during 6 consecutive weeks (12 sessions).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "The hip-focused exercises were based on previous studies and consisted of side-lying hip abduction, hip external rotation (clamshell), and prone hip extension... consisted of supine straight leg raises, supine terminal knee extensions (from 10° flexion to full extension), and a mini-squat (45° flexion) with the back supported against the wall",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Post-treatment | 3.3 ± 1.2 | 0.7 ± 0.6 | 0.001* | 2.6 (1.8, 3.4) | 0.64 ... MD (95% CI), (Baseline – post) | 2.9 (2, 3.7) | 5.1 (4.3, 5.9) |  |  |",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "MD (95% CI), (Baseline – post) | 2.9 (2, 3.7) | 5.1 (4.3, 5.9) |  |  |",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "Post-treatment | 92.6 ± 3.7 | 96.6 ± 3.9 | 0.010* | -4 (-7, -1) | 0.23 ... Pre-treatment | 81 ± 5.3 | 79.6 ± 4.9 | 0.419 | 1.6 (-2.4, 5.5) | 0.03",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "Post-treatment | 92.6 ± 3.7 | 96.6 ± 3.9 | 0.010* | -4 (-7, -1) | 0.23 ... Pre-treatment | 81 ± 5.3 | 79.6 ± 4.9 | 0.419 | 1.6 (-2.4, 5.5) | 0.03",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "This study was self-funded.",
+      "resultado": "exato"
+    }
+  ]
+}

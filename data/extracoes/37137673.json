@@ -1,0 +1,306 @@
+{
+ "pmid": "37137673",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "ECR de equivalência: exercício de quadríceps vs de quadril na dor patelofemoral; desfechos AKPS/KOOS"
+ },
+ "condicao": "patelofemoral",
+ "populacao": {
+  "descricao": "Adultos com dor patelofemoral (diagnóstico clínico), idade média 27,2 anos, 69% mulheres",
+  "n_total": 200,
+  "n_estudos": null,
+  "idade_media": "27.2 anos",
+  "trecho": "200 participants underwent randomization; 100 assigned to QE and 100 to HE (mean age 27.2 years (SD 6.4); 69% female)."
+ },
+ "grupos": [
+  {
+   "nome": "Exercício focado no quadríceps (QE)",
+   "tipo": "exercicio",
+   "n": 100
+  },
+  {
+   "nome": "Exercício focado no quadril (HE)",
+   "tipo": "exercicio",
+   "n": 100
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Extensão de joelho sentado (sitting leg extension)",
+   "descricao": "Extensão de joelho sentado (sitting leg extension). Programa domiciliar de fortalecimento focado no quadríceps.",
+   "grupo": "Exercício focado no quadríceps (QE)",
+   "fase": null,
+   "series": "3",
+   "repeticoes": "8-12",
+   "carga": null,
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "12",
+   "progressao": "Adicionar faixas elásticas nos tornozelos; aumentar a resistência quando conseguir 14 repetições na série",
+   "supervisionado": false,
+   "trechos": [
+    "QE-1: Sitting leg\nextension\n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands on ankles 3/week",
+    "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+    "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set."
+   ],
+   "especificidade": {
+    "nivel": "programa",
+    "trecho": "QE-1: Sitting leg\nextension\n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands on ankles 3/week"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Desfecho primário AKPS: sem diferença entre grupos (0.6; IC95% -2.0 a 3.2) e melhora intragrupo de 7.6 < MCID 10. KOOS dor do QE (9.3) passou do MCID 8 como desfecho secundário, mas não é o primário.",
+    "desfechos_base": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "nome": "Agachamento (squat)",
+   "descricao": "Agachamento (squat). Programa domiciliar de fortalecimento focado no quadríceps.",
+   "grupo": "Exercício focado no quadríceps (QE)",
+   "fase": null,
+   "series": "3",
+   "repeticoes": "8-12",
+   "carga": null,
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "12",
+   "progressao": "Adicionar peso em mochila ou halteres nas mãos; aumentar a resistência quando conseguir 14 repetições na série",
+   "supervisionado": false,
+   "trechos": [
+    "QE-2: Squat 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding weight in a backpack\n(e.g. sand, flour, bottles of water)\nor by holding dumbbells in the\nhands. \n3/week",
+    "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+    "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set."
+   ],
+   "especificidade": {
+    "nivel": "programa",
+    "trecho": "QE-2: Squat 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding weight in a backpack\n(e.g. sand, flour, bottles of water)\nor by holding dumbbells in the\nhands. \n3/week"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Desfecho primário AKPS: sem diferença entre grupos (0.6; IC95% -2.0 a 3.2) e melhora intragrupo de 7.6 < MCID 10. KOOS dor do QE (9.3) passou do MCID 8 como desfecho secundário, mas não é o primário.",
+    "desfechos_base": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "nome": "Avanço (forward lunge)",
+   "descricao": "Avanço (forward lunge). Programa domiciliar de fortalecimento focado no quadríceps.",
+   "grupo": "Exercício focado no quadríceps (QE)",
+   "fase": null,
+   "series": "3",
+   "repeticoes": "8-12",
+   "carga": null,
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "12",
+   "progressao": "Como no agachamento: peso em mochila ou halteres; aumentar a resistência quando conseguir 14 repetições na série",
+   "supervisionado": false,
+   "trechos": [
+    "QE-3: Lunge 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAs above 3/week",
+    "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+    "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set."
+   ],
+   "especificidade": {
+    "nivel": "programa",
+    "trecho": "QE-3: Lunge 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAs above 3/week"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Desfecho primário AKPS: sem diferença entre grupos (0.6; IC95% -2.0 a 3.2) e melhora intragrupo de 7.6 < MCID 10. KOOS dor do QE (9.3) passou do MCID 8 como desfecho secundário, mas não é o primário.",
+    "desfechos_base": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "nome": "Rotação externa do quadril em concha (clam shell)",
+   "descricao": "Rotação externa do quadril em concha (clam shell). Programa domiciliar de fortalecimento focado no quadril.",
+   "grupo": "Exercício focado no quadril (HE)",
+   "fase": null,
+   "series": "3",
+   "repeticoes": "8-12",
+   "carga": null,
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "12",
+   "progressao": "Adicionar faixas elásticas logo acima dos joelhos; aumentar a resistência quando conseguir 14 repetições na série",
+   "supervisionado": false,
+   "trechos": [
+    "HE-1: Clam-shell 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands just above\nboth knees \n3/week",
+    "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+    "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set."
+   ],
+   "especificidade": {
+    "nivel": "programa",
+    "trecho": "HE-1: Clam-shell 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands just above\nboth knees \n3/week"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Desfecho primário AKPS: sem diferença entre grupos (0.6; IC95% -2.0 a 3.2) e melhora intragrupo de 7.0 < MCID 10. KOOS dor do QE (9.3) passou do MCID 8 como desfecho secundário, mas não é o primário.",
+    "desfechos_base": [
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "nome": "Abdução do quadril em decúbito lateral/em pé (side-lying/standing hip abduction)",
+   "descricao": "Abdução do quadril em decúbito lateral/em pé (side-lying/standing hip abduction). Programa domiciliar de fortalecimento focado no quadril.",
+   "grupo": "Exercício focado no quadril (HE)",
+   "fase": null,
+   "series": "3",
+   "repeticoes": "8-12",
+   "carga": null,
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "12",
+   "progressao": "Como na concha: faixas elásticas logo acima dos joelhos; aumentar a resistência quando conseguir 14 repetições na série",
+   "supervisionado": false,
+   "trechos": [
+    "HE-2: Side-\nlying/standing hip\nabduction \n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAs above \n3/week",
+    "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+    "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set."
+   ],
+   "especificidade": {
+    "nivel": "programa",
+    "trecho": "HE-2: Side-\nlying/standing hip\nabduction \n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAs above \n3/week"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Desfecho primário AKPS: sem diferença entre grupos (0.6; IC95% -2.0 a 3.2) e melhora intragrupo de 7.0 < MCID 10. KOOS dor do QE (9.3) passou do MCID 8 como desfecho secundário, mas não é o primário.",
+    "desfechos_base": [
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "nome": "Extensão do quadril em pé (standing hip extension)",
+   "descricao": "Extensão do quadril em pé (standing hip extension). Programa domiciliar de fortalecimento focado no quadril.",
+   "grupo": "Exercício focado no quadril (HE)",
+   "fase": null,
+   "series": "3",
+   "repeticoes": "8-12",
+   "carga": null,
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "12",
+   "progressao": "Adicionar faixa elástica do pé até o joelho do membro que se move; aumentar a resistência quando conseguir 14 repetições na série",
+   "supervisionado": false,
+   "trechos": [
+    "HE-3: Standing\nhip extension \n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands from\nunderneath the foot to the knee of\nthe moving limb \n3/week",
+    "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+    "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set."
+   ],
+   "especificidade": {
+    "nivel": "programa",
+    "trecho": "HE-3: Standing\nhip extension \n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands from\nunderneath the foot to the knee of\nthe moving limb \n3/week"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Desfecho primário AKPS: sem diferença entre grupos (0.6; IC95% -2.0 a 3.2) e melhora intragrupo de 7.0 < MCID 10. KOOS dor do QE (9.3) passou do MCID 8 como desfecho secundário, mas não é o primário.",
+    "desfechos_base": [
+     1,
+     3
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "AKPS (0-100)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "12 semanas",
+   "grupo": "Exercício focado no quadríceps (QE)",
+   "comparacao": "QE vs HE (equivalência)",
+   "resultado": "Mudança QE 7.6; diferença 0.6 (IC95% -2.0 a 3.2); p=0.636 superioridade",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.6,
+   "ic95_inferior": -2.0,
+   "ic95_superior": 3.2,
+   "p_valor": 0.636,
+   "p_operador": "=",
+   "melhora_intragrupo": 7.6,
+   "mcid_referencia": 10,
+   "mcid_fonte": "MCID de config/criterios.yaml (Kujala/AKPS 10); o paper cita 8-10",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": false,
+   "trecho": "The mean changes in AKPS questionnaire score from baseline to week 12 were 7.6 (95%CI 5.8 to 9.5) in the QE group and 7.0 (95%CI 5.2 to 8.9) in the HE group (group difference: 0.6 points, 95% CI −2.0 to 3.2; p=0.636 for test of superiority)."
+  },
+  {
+   "instrumento": "AKPS (0-100)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "12 semanas",
+   "grupo": "Exercício focado no quadril (HE)",
+   "comparacao": "QE vs HE (equivalência)",
+   "resultado": "Mudança HE 7.0; diferença 0.6 (IC95% -2.0 a 3.2); p=0.636 superioridade",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.6,
+   "ic95_inferior": -2.0,
+   "ic95_superior": 3.2,
+   "p_valor": 0.636,
+   "p_operador": "=",
+   "melhora_intragrupo": 7.0,
+   "mcid_referencia": 10,
+   "mcid_fonte": "MCID de config/criterios.yaml (Kujala/AKPS 10); o paper cita 8-10",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": false,
+   "trecho": "The mean changes in AKPS questionnaire score from baseline to week 12 were 7.6 (95%CI 5.8 to 9.5) in the QE group and 7.0 (95%CI 5.2 to 8.9) in the HE group (group difference: 0.6 points, 95% CI −2.0 to 3.2; p=0.636 for test of superiority)."
+  },
+  {
+   "instrumento": "KOOS dor (0-100)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "12 semanas",
+   "grupo": "Exercício focado no quadríceps (QE)",
+   "comparacao": "QE vs HE",
+   "resultado": "Mudança QE 9.3 (IC95% 6.8 a 11.8); diferença 2.9 (IC95% -0.6 a 6.5)",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 2.9,
+   "ic95_inferior": -0.6,
+   "ic95_superior": 6.5,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": 9.3,
+   "mcid_referencia": 8,
+   "mcid_fonte": "MCID de config/criterios.yaml (KOOS 8)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "Change in KOOS Pain – score (0-100) 9.3 (6.8 to 11.8) 6.4 (3.8 to 8.9) 2.9 (-0.6 to 6.5)"
+  },
+  {
+   "instrumento": "KOOS dor (0-100)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "12 semanas",
+   "grupo": "Exercício focado no quadril (HE)",
+   "comparacao": "QE vs HE",
+   "resultado": "Mudança HE 6.4 (IC95% 3.8 a 8.9); diferença 2.9 (IC95% -0.6 a 6.5)",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 2.9,
+   "ic95_inferior": -0.6,
+   "ic95_superior": 6.5,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": 6.4,
+   "mcid_referencia": 8,
+   "mcid_fonte": "MCID de config/criterios.yaml (KOOS 8)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": false,
+   "trecho": "Change in KOOS Pain – score (0-100) 9.3 (6.8 to 11.8) 6.4 (3.8 to 8.9) 2.9 (-0.6 to 6.5)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Eventos leves a moderados, principalmente dor muscular, semelhantes nos dois grupos; 2 exacerbações graves de dor no joelho.",
+  "trecho": "Adverse events were typically mild to moderate, mostly related to muscle soreness, and were similar in the two groups (table 4)."
+ },
+ "financiamento_conflitos": {
+  "descricao": "Sem financiamento externo; sem conflitos declarados.",
+  "trecho": "There was no external funding."
+ },
+ "observacoes": "Descrição completa e progressão detalhada estão no arquivo suplementar, não disponível. Registro prospectivo: NCT03069547. Exercícios nomeados sem descrição da execução: classificados como programa."
+}

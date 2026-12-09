@@ -1,0 +1,28 @@
+{
+ "pmid":"39934098","tipo_estudo":"meta_analise","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"MA de ECRs: fortalecimento de quadril e joelho vs só joelho em dor patelofemoral; dor e função; exercício difere entre braços"},
+ "condicao":"patelofemoral",
+ "populacao":{"descricao":"Pacientes com dor patelofemoral (96,3% mulheres); 6 ECRs","n_total":241,"n_estudos":6,"idade_media":null,
+  "trecho":"Six RCTs involving 241 patients (96.3% females) were included."},
+ "grupos":[
+  {"nome":"Fortalecimento de quadril e joelho (HKS)","tipo":"exercicio","n":null},
+  {"nome":"Fortalecimento só de joelho (KS)","tipo":"controle","n":null}],
+ "exercicios":[{
+  "nome":"Programa de fortalecimento de quadril e joelho (hip and knee muscle strengthening, HKS)",
+  "descricao":"Fortalecimento combinado dos músculos do quadril e do joelho, comparado com fortalecimento só do joelho; exercícios individuais não descritos no abstract.",
+  "grupo":"Fortalecimento de quadril e joelho (HKS)","fase":null,"series":null,"repeticoes":null,"carga":null,
+  "frequencia_semanal":null,"duracao_semanas":null,"progressao":null,"supervisionado":null,
+  "trechos":["This systematic review and meta-analysis compares the efficacy of hip and knee muscle strengthening (HKS) versus knee muscle strengthening alone (KS) in managing PFPS."],
+  "especificidade":{"nivel":"generico","trecho":null},
+  "classificacao_satisfacao":{"nivel":"recomendado","justificativa":"Meta-análise: dor SMD -1,29 (IC95% -1,98 a -0,59) e função SMD 0,99 (IC95% 0,22 a 1,76) a favor de HKS vs KS, ambos significativos e acima de SMD 0,5; alta heterogeneidade (I2 87-88%).","desfechos_base":[0,1]}
+ }],
+ "desfechos":[
+  {"instrumento":"Dor (SMD agrupada)","dominio":"dor","primario":null,"momento":"não informado","grupo":"Fortalecimento de quadril e joelho (HKS)","comparacao":"HKS vs KS","resultado":"SMD = -1.29, 95% CI [-1.98, -0.59], p = 0.0003, I2 = 87%","significativo_entre_grupos":true,"diferenca_entre_grupos":-1.29,"ic95_inferior":-1.98,"ic95_superior":-0.59,"p_valor":0.0003,"p_operador":"=","basal_grupo":null,"final_grupo":null,"melhora_intragrupo":null,"mcid_referencia":0.5,"mcid_fonte":"config/criterios.yaml: SMD >= 0,5","atinge_mcid":true,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"HKS significantly improved pain (SMD = -1.29, 95% CI [-1.98, -0.59], p = 0.0003, I2 = 87%)"},
+  {"instrumento":"Função (SMD agrupada)","dominio":"funcao","primario":null,"momento":"não informado","grupo":"Fortalecimento de quadril e joelho (HKS)","comparacao":"HKS vs KS","resultado":"SMD = 0.99, 95% CI [0.22, 1.76], p = 0.01, I2 = 88%","significativo_entre_grupos":true,"diferenca_entre_grupos":0.99,"ic95_inferior":0.22,"ic95_superior":1.76,"p_valor":0.01,"p_operador":"=","basal_grupo":null,"final_grupo":null,"melhora_intragrupo":null,"mcid_referencia":0.5,"mcid_fonte":"config/criterios.yaml: SMD >= 0,5","atinge_mcid":true,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"functional activity (SMD = 0.99, 95% CI [0.22, 1.76], p = 0.01, I2 = 88%)"}
+ ],
+ "eventos_adversos":{"descricao":"não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Só abstract disponível; dosagem e exercícios individuais não informados. Direção: SMD de dor negativo favorece HKS; função positivo favorece HKS."
+}

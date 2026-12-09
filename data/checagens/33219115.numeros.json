@@ -1,0 +1,36 @@
+{
+  "pmid": "33219115",
+  "quando": "2026-12-08T23:54:43+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "series",
+      "trechos_no_texto": [
+        "s a single-leg leg-press or leg-extension, and started with 4 sets of 15 repetitions between 10° and 60° of knee flexion and s",
+        "etween 10° and 60° of knee flexion and slowly progressed to 4 sets of 6 repetitions with increasing load and knee angles betwe",
+        "s and cutting manoeuvers) on every third day, starting with 3 sets of 10 repetitions using both legs and slowly progressed to"
+      ]
+    },
+    {
+      "exercicio": 3,
+      "campo": "series",
+      "trechos_no_texto": [
+        "s a single-leg leg-press or leg-extension, and started with 4 sets of 15 repetitions between 10° and 60° of knee flexion and s",
+        "etween 10° and 60° of knee flexion and slowly progressed to 4 sets of 6 repetitions with increasing load and knee angles betwe",
+        "s and cutting manoeuvers) on every third day, starting with 3 sets of 10 repetitions using both legs and slowly progressed to"
+      ]
+    },
+    {
+      "exercicio": 3,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "isometric exercises (single-leg leg-press or leg-extension, 5 repetitions of 45 s mid-range (60° knee flexion) quadriceps isometric h",
+        "-leg leg-press or leg-extension, and started with 4 sets of 15 repetitions between 10° and 60° of knee flexion and slowly progressed t",
+        "and 60° of knee flexion and slowly progressed to 4 sets of 6 repetitions with increasing load and knee angles between almost full ex"
+      ]
+    }
+  ]
+}

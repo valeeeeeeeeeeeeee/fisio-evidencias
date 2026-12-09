@@ -1,0 +1,22 @@
+{
+  "pmid": "33666347",
+  "doi": "10.1002/msc.1538",
+  "quando": "2026-12-08T15:36:13+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effects of exercise on knee osteoarthritis: A systematic review",
+      "similaridade_titulo": 1.0,
+      "revista": "Musculoskeletal Care",
+      "editora": "Wiley"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

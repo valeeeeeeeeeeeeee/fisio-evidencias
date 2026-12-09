@@ -1,0 +1,44 @@
+{
+  "pmid": "38243408",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: 4 domínios críticos não relatados no texto disponível (2. protocolo, 7. lista de excluídos, 13. risco de viés na interpretação, 15. viés de publicação); 'nao_informado' conta como falha crítica. Reprovação só por qualidade: integridade, citações e extração estão corretas",
+    "Extração baseada só no abstract (sem texto completo aberto)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "parcial", "justificativa": "População, intervenções e comparador explícitos; desfechos não definidos no objetivo.", "trecho": "This study aimed to synthesize the evidence from randomized clinical trials in people with nontraumatic degenerative meniscal pathology by comparing physical therapist interventions versus or combined with arthroscopic partial meniscectomy (APM)."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Abstract não menciona PROSPERO nem protocolo prévio.", "trecho": null},
+      {"item": "3. Justificativa para os desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Inclui só ECR, sem justificativa no texto disponível.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Sete bases eletrônicas; sem menção a listas de referências, registros de ensaios ou literatura cinzenta.", "trecho": "Seven electronic databases were searched."},
+      {"item": "5. Seleção de estudos em duplicidade", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "6. Extração de dados em duplicidade", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Só o número de registros triados (2103); sem lista de excluídos.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado no abstract (sem dosagem nem características dos programas).", "trecho": null},
+      {"item": "9. Avaliação adequada de risco de viés (crítico)", "atende": "parcial", "justificativa": "Usou a escala PEDro (qualidade metodológica), que cobre sigilo de alocação e cegamento, mas não é ferramenta de risco de viés (RoB 2) e não cobre relato seletivo.", "trecho": "Methodological quality was evaluated using the Physiotherapy Evidence Database scale."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "parcial", "justificativa": "Meta-análise em rede de efeitos aleatórios com SMD; não é possível conferir avaliação de transitividade/inconsistência no abstract.", "trecho": "Data synthesis was performed with random-effects network meta-analysis, and results were summarized using the standardized mean differences."},
+      {"item": "12. Impacto do risco de viés nos resultados agrupados", "atende": "nao_informado", "justificativa": "Sem análise de sensibilidade por qualidade relatada.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "nao_informado", "justificativa": "A conclusão não discute risco de viés; só cita que 90% dos ECR eram de boa qualidade.", "trecho": null},
+      {"item": "14. Explicação da heterogeneidade", "atende": "nao_informado", "justificativa": "Heterogeneidade não relatada.", "trecho": null},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "16. Conflitos de interesse relatados", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null}
+    ]
+  },
+  "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "'3 months' é o momento de seguimento dos desfechos, não a duração do programa de exercício; o abstract não informa a duração da intervenção."},
+      {"exercicio": 1, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "'3 months' é o momento de seguimento dos desfechos, não a duração do programa de exercício; o abstract não informa a duração da intervenção."}
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferido no texto: SMD 0,73 (IC95% 0,20 a 1,26) e 0,59 (IC95% 0,15 a 1,03) de dor em repouso aos 3 meses, comparações e momento corretos. Direção do efeito: explícita no abstract, não deduzida ('when a physical therapist intervention was included, greater reductions in pain at rest (APM vs physical therapist interventions: 0.73 ...'), e a conclusão confirma superioridade da fisioterapia. Sem diferença após 3 meses ('no differences were found between treatments beyond 3 months'), corretamente registrado. Pela regra da config (efeito agrupado significativo e SMD >= 0,5) os dois 'recomendado' estão corretos; especificidade 'generico' correta (abstract não descreve exercícios). Força de extensores (SMD 0,44 e 0,73) não foi usada para o nível, correto (não é dor/função/satisfação). Certeza muito_baixa: rebaixada por risco de viés (AMSTAR 2 criticamente baixa), só abstract e imprecisão (IC inferior 0,20 e 0,15 cruza o limiar de 0,5); evidência indireta também pesa (intervenções de fisioterapia heterogêneas, possivelmente não só exercício, sem dosagem). Reprovação só por qualidade (AMSTAR 2 pelo abstract); integridade, citações e extração estão ok, então gerar_planilha --elegivel pode liberar. Observação para o usuário (sem mudar o nível): a regra SMD >= 0,5 usa só a estimativa pontual; nos dois casos o limite inferior do IC (0,20 e 0,15) fica abaixo de 0,5, e o efeito é só de curto prazo (3 meses) em dor em repouso. Vale considerar exigir IC inferior >= 0,5 (ou rebaixar para 'promissor') e efeito sustentado, ou tentar o texto completo para AMSTAR 2 e análise de sensibilidade."
+}

@@ -19,20 +19,20 @@ escopo:
       ativo: true
       termos_mesh: ["Patellofemoral Pain Syndrome"]
       termos_livres: ["patellofemoral pain"]
-    # Condições para ativar depois que as três acima estiverem calibradas:
+    # Ativadas em 2026-12-08 a pedido do usuário:
     - id: tendinopatia_patelar
       nome: Tendinopatia patelar
-      ativo: false
+      ativo: true
       termos_mesh: []
       termos_livres: ["patellar tendinopathy", "jumper's knee"]
     - id: menisco
       nome: Lesão meniscal
-      ativo: false
+      ativo: true
       termos_mesh: ["Tibial Meniscus Injuries"]
       termos_livres: ["meniscal tear", "meniscus injury"]
     - id: artroplastia
       nome: Reabilitação pós-artroplastia total de joelho
-      ativo: false
+      ativo: true
       termos_mesh: ["Arthroplasty, Replacement, Knee"]
       termos_livres: ["total knee arthroplasty rehabilitation"]
 
@@ -49,9 +49,9 @@ busca:
     - 'exercise[Title/Abstract]'
     - 'strengthening[Title/Abstract]'
     - '"neuromuscular training"[Title/Abstract]'
-    - 'rehabilitation[Title/Abstract]'
   max_por_condicao: 10       # papers novos por condição em cada execução
-  ordem: recentes            # recentes | relevancia
+  ordem: relevancia          # recentes | relevancia
+  priorizar_revisoes: true   # busca revisões sistemáticas/meta-análises antes dos ECRs
 
 triagem:
   incluir:
@@ -63,6 +63,15 @@ triagem:
     - Intervenção só passiva (eletroterapia, terapia manual, órtese, medicamento) sem braço de exercício
     - Estudo só de cirurgia, sem reabilitação por exercício como intervenção comparada
     - Animais, cadáveres, modelos computacionais
+
+# Texto completo obrigatório. Aprovado pelo usuário em 2026-12-09.
+# Conta como texto completo: o artigo inteiro de acesso aberto (Europe PMC em JATS ou PDF via Unpaywall),
+# com pelo menos `min_caracteres_corpo` caracteres além do título e do abstract. Sem isso, o paper é
+# excluído na revisão (excluido_revisao, motivo "sem texto completo") e não é extraído: imposto por
+# scripts/obter_texto.py, scripts/comum.py (triado → extraido) e scripts/validar.py.
+texto_completo:
+  obrigatorio: true
+  min_caracteres_corpo: 5000
 
 satisfacao:
   # Classificação de cada exercício extraído:
@@ -78,6 +87,14 @@ satisfacao:
 # Valores de referência da diferença mínima clinicamente importante (MCID).
 # ATENÇÃO: valores típicos da literatura para orientar a IA; revise com seu julgamento clínico.
 # Se o próprio paper declarar um MCID, use o do paper e registre a fonte.
+# Fase da reabilitação de cada exercício (coluna da planilha). Aprovado pelo usuário em 2026-12-09.
+# Vale o termo explícito sobre a população estudada (acute / subacute / chronic) ou o tempo que o paper informa
+# desde a lesão, a cirurgia ou o início dos sintomas, classificado por código (scripts/validar.py). Sem isso: null.
+fase_reabilitacao:
+  aguda_ate_semanas: 6        # < 6 semanas = aguda
+  subaguda_ate_semanas: 12    # 6 a 12 semanas = subaguda; > 12 = crônica
+  # Faixa de tempo que cruza duas fases: não classifica (null).
+
 mcid:
   NPRS (0-10): 2
   EVA/VAS dor (0-100 mm): 20
@@ -103,7 +120,6 @@ verificacao:
   ressalvas_se:
     - ECR com PEDro 4 ou 5
     - Revisão sistemática com AMSTAR 2 "baixa"
-    - Extração baseada só no abstract (sem texto completo aberto)
     - ECR sem registro prospectivo identificado
     - Revista fora do MEDLINE
     - Financiamento ou conflito de interesse com fabricante do produto testado

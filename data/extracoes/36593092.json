@@ -1,0 +1,90 @@
+{
+ "pmid": "36593092",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {"incluido": true, "motivo": "Meta-análise em rede de ECRs de exercício vs cuidado usual e vs AINEs/paracetamol em OA de joelho (83,6% dos estudos) ou quadril; desfechos de dor e função. Ressalva: população mista joelho/quadril, sem resultado separado."},
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Adultos com osteoartrite de joelho ou quadril (83,6% dos ECRs em joelho, 7,9% quadril, 8,6% misto)",
+  "n_total": 17431,
+  "n_estudos": 152,
+  "idade_media": null,
+  "trecho": "A total of n=152 RCTs (17 431 participants) were included."
+ },
+ "grupos": [
+  {"nome": "Exercício terapêutico (qualquer modalidade)", "tipo": "exercicio", "n": null},
+  {"nome": "Cuidado usual / sem tratamento", "tipo": "controle", "n": null},
+  {"nome": "AINEs orais e paracetamol", "tipo": "outro", "n": null}
+ ],
+ "exercicios": [
+  {
+   "nome": "Exercício terapêutico misto ou não especificado (exercise therapy: aerobic, strengthening, flexibility/neuromotor, mind-body)",
+   "descricao": "Categoria agrupada de exercício terapêutico (aeróbico, fortalecimento, flexibilidade/habilidade neuromotora ou mente-corpo; misto quando mais de um tipo) em 152 ECRs. Dosagem não informada: qualquer conteúdo, duração, frequência ou intensidade era elegível.",
+   "grupo": "Exercício terapêutico (qualquer modalidade)",
+   "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": null,
+   "duracao_semanas": null, "progressao": null, "supervisionado": null,
+   "trechos": ["Any form of exercise therapy was eligible, regardless of content, duration, frequency or intensity."],
+   "especificidade": {"nivel": "generico", "trecho": null},
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Contra cuidado usual, dor em 4 semanas SMD 1,31 (CrI 0,61 a 2,01) e função SMD 1,08 (CrI 0,29 a 1,88), significativos e acima do MCID de 0,37 DP declarado pelo paper; efeito cai para SMD 0,19-0,20 em 24 semanas. Contra AINEs/paracetamol, sem diferença.",
+    "desfechos_base": [0, 1]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Dor (SMD agrupado de escalas diversas)", "dominio": "dor", "primario": true,
+   "momento": "4 semanas (ou mais próximo)", "grupo": "Exercício terapêutico (qualquer modalidade)",
+   "comparacao": "exercício vs cuidado usual",
+   "resultado": "SMD=1.31, 95% CrI 0.61 to 2.01",
+   "significativo_entre_grupos": true, "diferenca_entre_grupos": 1.31, "ic95_inferior": 0.61, "ic95_superior": 2.01,
+   "p_valor": null, "p_operador": null, "melhora_intragrupo": null,
+   "mcid_referencia": 0.37, "mcid_fonte": "MCID de 0,37 DP pré-especificado pelo paper (equivale a 0,9 cm na EVA de 10 cm)",
+   "atinge_mcid": true, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "For pain relief, exercise was more effective than usual care at or nearest to four (SMD=1.31, 95% CrI 0.61 to 2.01), eight (SMD=0.78, 95% CrI 0.58 to 0.98) and 24 weeks (SMD=0.19, 95% CrI 0.00 to 0.38)."
+  },
+  {
+   "instrumento": "Função (SMD agrupado; WOMAC função preferencial)", "dominio": "funcao", "primario": true,
+   "momento": "4 semanas (ou mais próximo)", "grupo": "Exercício terapêutico (qualquer modalidade)",
+   "comparacao": "exercício vs cuidado usual",
+   "resultado": "SMD=1.08, 95% CrI 0.29 to 1.88",
+   "significativo_entre_grupos": true, "diferenca_entre_grupos": 1.08, "ic95_inferior": 0.29, "ic95_superior": 1.88,
+   "p_valor": null, "p_operador": null, "melhora_intragrupo": null,
+   "mcid_referencia": 0.37, "mcid_fonte": "MCID de 0,37 DP pré-especificado pelo paper",
+   "atinge_mcid": true, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "For functional improvement, exercise was also more effective than usual care at or nearest to 4 (SMD=1.08, 95% CrI 0.29 to 1.88), 8 (SMD=0.94, 95% CrI 0.70 to 1.18) and 24 weeks (SMD=0.20, 95% CrI 0.04 to 0.37)."
+  },
+  {
+   "instrumento": "Dor (SMD agrupado de escalas diversas)", "dominio": "dor", "primario": true,
+   "momento": "24 semanas", "grupo": "Exercício terapêutico (qualquer modalidade)",
+   "comparacao": "exercício vs cuidado usual",
+   "resultado": "SMD=0.19, 95% CrI 0.00 to 0.38",
+   "significativo_entre_grupos": null, "diferenca_entre_grupos": 0.19, "ic95_inferior": 0.0, "ic95_superior": 0.38,
+   "p_valor": null, "p_operador": null, "melhora_intragrupo": null,
+   "mcid_referencia": 0.37, "mcid_fonte": "MCID de 0,37 DP pré-especificado pelo paper",
+   "atinge_mcid": false, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "For pain relief, exercise was more effective than usual care at or nearest to four (SMD=1.31, 95% CrI 0.61 to 2.01), eight (SMD=0.78, 95% CrI 0.58 to 0.98) and 24 weeks (SMD=0.19, 95% CrI 0.00 to 0.38)."
+  },
+  {
+   "instrumento": "Dor (SMD agrupado de escalas diversas)", "dominio": "dor", "primario": true,
+   "momento": "4 semanas (ou mais próximo)", "grupo": "Exercício terapêutico (qualquer modalidade)",
+   "comparacao": "exercício vs AINEs orais e paracetamol",
+   "resultado": "SMD=-0.12, 95% CrI -1.74 to 1.50 (sem diferença)",
+   "significativo_entre_grupos": false, "diferenca_entre_grupos": -0.12, "ic95_inferior": -1.74, "ic95_superior": 1.50,
+   "p_valor": null, "p_operador": null, "melhora_intragrupo": null,
+   "mcid_referencia": 0.37, "mcid_fonte": "MCID de 0,37 DP pré-especificado pelo paper",
+   "atinge_mcid": false, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "there was no statistical difference between exercise and oral NSAIDs and paracetamol in pain relief at or nearest to 4 (SMD=−0.12, 95% CrI −1.74 to 1.50), 8 (SMD=0.22, 95% CrI −0.05 to 0.49) and 24 weeks (SMD=0.17, 95% CrI −0.77 to 1.12)."
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não avaliados sistematicamente; os autores afirmam não haver evidência direta de efeitos colaterais importantes do exercício.",
+  "trecho": "there is no direct evidence that exercise has significant side effects in the treatment of knee or hip OA"
+ },
+ "financiamento_conflitos": {
+  "descricao": "Financiado por fundações científicas chinesas; sem conflitos declarados.",
+  "trecho": "Competing interests: None declared."
+ },
+ "observacoes": "Meta-análise em rede com população mista joelho/quadril (resultados não separados). Dosagem não informada (categoria agrupada). MCID do paper (0,37 DP) usado em vez do SMD 0,5 do config. Tipo de estudo: corrigido pela revista para revisão sistemática."
+}

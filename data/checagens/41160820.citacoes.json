@@ -1,0 +1,26 @@
+{
+  "pmid": "41160820",
+  "quando": "2026-12-08T15:37:49+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "We randomized 879 participants with mean age 59.2 (SD 7.8) years.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "Adverse events were rare, generally minor, and evenly distributed overall across arms.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Supported by NIH/NIAMS U01AR071658; R21AR076156; P30AR072577; K01AR075879 (Dr. Collins).",
+      "resultado": "exato"
+    }
+  ]
+}

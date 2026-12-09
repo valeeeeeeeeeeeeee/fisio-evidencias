@@ -9,7 +9,12 @@ data/textos/<PMID>.txt. Resultado por trecho:
 Trechos com "..." são divididos e cada parte precisa ser encontrada.
 
 Grava data/checagens/<PMID>.citacoes.json. Código de saída 1 se algum trecho não for encontrado.
+
+Com --verificacao, confere os trechos da avaliação de qualidade (qualidade.itens[*].trecho) de
+data/verificacoes/<PMID>.json (ou do arquivo indicado) e grava data/checagens/<PMID>.citacoes_qualidade.json.
+
 Uso: python3 scripts/checar_citacoes.py PMID [--extracao caminho.json] [--texto caminho.txt]
+     python3 scripts/checar_citacoes.py PMID --verificacao [caminho.json] [--texto caminho.txt]
 """
 from __future__ import annotations
 
@@ -21,7 +26,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
-from comum import CHECAGENS, EXTRACOES, TEXTOS, agora
+from comum import CHECAGENS, EXTRACOES, TEXTOS, VERIFICACOES, agora
 
 LIMIAR_APROXIMADO = 0.92
 MIN_PALAVRAS = 4
@@ -109,11 +114,11 @@ def checar_trecho(trecho: str, texto_norm: str, palavras: list[str]) -> dict:
     return res
 
 
-def checar(extracao: dict, texto: str) -> dict:
+def _checar_trechos(trechos: list[tuple[str, str]], texto: str, exige_algum: bool) -> dict:
     texto_norm = normalizar(texto)
     palavras = texto_norm.split()
     itens = []
-    for caminho, trecho in coletar_trechos(extracao):
+    for caminho, trecho in trechos:
         r = checar_trecho(trecho, texto_norm, palavras)
         itens.append({"caminho": caminho, "trecho": trecho, **r})
     falhas = [i for i in itens if i["resultado"] == "nao_encontrado"]
@@ -122,15 +127,33 @@ def checar(extracao: dict, texto: str) -> dict:
         "exatos": sum(i["resultado"] == "exato" for i in itens),
         "aproximados": sum(i["resultado"] == "aproximado" for i in itens),
         "nao_encontrados": len(falhas),
-        "aprovado": len(itens) > 0 and not falhas,
+        "aprovado": (len(itens) > 0 or not exige_algum) and not falhas,
         "itens": itens,
     }
+
+
+def checar(extracao: dict, texto: str) -> dict:
+    return _checar_trechos(coletar_trechos(extracao), texto, exige_algum=True)
+
+
+def trechos_qualidade(verificacao: dict) -> list[tuple[str, str]]:
+    """Trechos não vazios de qualidade.itens (itens 'sim'/'parcial' sem trecho são recusados por validar.py)."""
+    return [(f"qualidade.itens[{i}].trecho", it["trecho"])
+            for i, it in enumerate(verificacao["qualidade"]["itens"])
+            if isinstance(it.get("trecho"), str) and it["trecho"].strip()]
+
+
+def checar_qualidade(verificacao: dict, texto: str) -> dict:
+    """Confere os trechos da avaliação de qualidade (PEDro/AMSTAR 2) do verificador."""
+    return _checar_trechos(trechos_qualidade(verificacao), texto, exige_algum=False)
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("pmid")
     ap.add_argument("--extracao", type=Path)
+    ap.add_argument("--verificacao", nargs="?", const="", metavar="ARQUIVO",
+                    help="confere os trechos da avaliação de qualidade (padrão: data/verificacoes/<PMID>.json)")
     ap.add_argument("--texto", type=Path)
     ap.add_argument("--nao-gravar", action="store_true")
     args = ap.parse_args()
@@ -141,12 +164,18 @@ def main() -> int:
         print(f"Texto-fonte não encontrado: {arq_txt}. Rode: python3 scripts/obter_texto.py {args.pmid}",
               file=sys.stderr)
         return 2
-    res = checar(json.loads(arq_ext.read_text(encoding="utf-8")), arq_txt.read_text(encoding="utf-8"))
+    texto = arq_txt.read_text(encoding="utf-8")
+    if args.verificacao is not None:
+        arq_ver = Path(args.verificacao) if args.verificacao else VERIFICACOES / f"{args.pmid}.json"
+        res = checar_qualidade(json.loads(arq_ver.read_text(encoding="utf-8")), texto)
+        destino = CHECAGENS / f"{args.pmid}.citacoes_qualidade.json"
+    else:
+        res = checar(json.loads(arq_ext.read_text(encoding="utf-8")), texto)
+        destino = CHECAGENS / f"{args.pmid}.citacoes.json"
     res = {"pmid": args.pmid, "quando": agora(), **res}
     if not args.nao_gravar:
         CHECAGENS.mkdir(parents=True, exist_ok=True)
-        (CHECAGENS / f"{args.pmid}.citacoes.json").write_text(
-            json.dumps(res, ensure_ascii=False, indent=2), encoding="utf-8")
+        destino.write_text(json.dumps(res, ensure_ascii=False, indent=2), encoding="utf-8")
     resumo = {k: res[k] for k in ("pmid", "total", "exatos", "aproximados", "nao_encontrados", "aprovado")}
     resumo["problemas"] = [i for i in res["itens"] if i["resultado"] != "exato" or "aviso" in i]
     print(json.dumps(resumo, ensure_ascii=False, indent=2))

@@ -4,11 +4,11 @@
   "fonte_texto": "texto_completo",
   "triagem": {
     "incluido": true,
-    "motivo": "Revisão sistemática com meta-análise de ECRs de exercício em dor patelofemoral, com desfechos de dor e função."
+    "motivo": "Meta-análise de ECRs comparando exercício não focado no joelho vs focado no joelho em dor patelofemoral; exercício difere entre braços; desfechos de dor e função."
   },
   "condicao": "patelofemoral",
   "populacao": {
-    "descricao": "Indivíduos com dor patelofemoral; 13 ECRs (11 na meta-análise)",
+    "descricao": "Indivíduos com dor patelofemoral, 13 ECRs (11 na meta-análise)",
     "n_total": 877,
     "n_estudos": 13,
     "idade_media": null,
@@ -16,35 +16,40 @@
   },
   "grupos": [
     {
-      "nome": "NKT",
+      "nome": "Treino não focado no joelho (NKT)",
       "tipo": "exercicio",
       "n": null
     },
     {
-      "nome": "KT",
+      "nome": "Treino focado no joelho (KT)",
       "tipo": "exercicio",
       "n": null
     }
   ],
   "exercicios": [
     {
-      "nome": "Programa de exercícios não focados no joelho (non-knee-focused training, NKT)",
-      "descricao": "Programas com alvo principal proximal (quadril), lombopélvico/tronco ou distal (pé-tornozelo), ex.: fortalecimento de quadril, estabilização de quadril/tronco, glúteo/core, clam-shell. Dosagem varia entre estudos e não é detalhada no corpo do texto (tabelas suplementares).",
-      "grupo": "NKT",
+      "nome": "Treino não focado no joelho (non-knee-focused training, NKT)",
+      "descricao": "Programas cujo alvo regional principal fica fora do joelho: quadril/proximal, lombopélvico/tronco ou pé-tornozelo distal (nas tabelas, sobretudo fortalecimento de quadril e core). Dosagem varia entre os ECRs incluídos; detalhes por estudo estão no material suplementar, não disponível.",
+      "grupo": "Treino não focado no joelho (NKT)",
       "series": null,
       "repeticoes": null,
       "carga": null,
       "frequencia_semanal": null,
-      "duracao_semanas": "3 a 12 (variável entre os estudos)",
+      "duracao_semanas": "3 semanas a 3 meses (desfechos no fim do contraste, conforme o ECR)",
       "progressao": null,
       "supervisionado": null,
       "trechos": [
-        "Interventions varied in content, supervision, progression, home-exercise prescription, and therapist contact.",
-        "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months."
+        "Eligible interventions were classified as NKT when the defining regional treatment target of the randomized comparison was outside the knee, including proximal/hip, lumbopelvic/trunk, or distal foot–ankle regions.",
+        "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months.",
+        "Interventions varied in content, supervision, progression, home-exercise prescription, and therapist contact."
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "nao_atende",
-        "justificativa": "Meta-análise sem diferença entre grupos (dor MD 0,02 em 0-10; função g 0,04, abaixo de SMD 0,5); o paper não informa melhora intragrupo agrupada, então não atende.",
+        "justificativa": "Dor: MD 0,02 (IC95% -0,65 a 0,68; p = 0,960) e função: g 0,04 (IC95% -0,05 a 0,13), sem diferença vs treino focado no joelho e abaixo do MCID; sem melhora intragrupo agrupada. Certeza muito baixa (dor) e baixa (função).",
         "desfechos_base": [
           0,
           1,
@@ -54,23 +59,28 @@
       }
     },
     {
-      "nome": "Programa de exercícios focados no joelho (knee-focused training, KT)",
-      "descricao": "Programas com ênfase em fortalecimento de quadríceps ou outro exercício local do joelho (ex.: quadríceps, exercício padrão de joelho, arco curto de quadríceps). Dosagem varia entre estudos e não é detalhada no corpo do texto.",
-      "grupo": "KT",
+      "nome": "Treino focado no joelho (knee-focused training, KT)",
+      "descricao": "Programas com ênfase em fortalecimento de quadríceps ou outro exercício local do joelho, usados como comparador. Dosagem varia entre os ECRs incluídos; detalhes por estudo estão no material suplementar, não disponível.",
+      "grupo": "Treino focado no joelho (KT)",
       "series": null,
       "repeticoes": null,
       "carga": null,
       "frequencia_semanal": null,
-      "duracao_semanas": "3 a 12 (variável entre os estudos)",
+      "duracao_semanas": "3 semanas a 3 meses (desfechos no fim do contraste, conforme o ECR)",
       "progressao": null,
       "supervisionado": null,
       "trechos": [
-        "Knee-focused training (KT), in contrast, primarily emphasized quadriceps strengthening or other local knee-oriented exercise.",
-        "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months."
+        "Comparator: eligible comparators were knee-focused training (KT) programs characterized by an explicit therapeutic emphasis on quadriceps strengthening or other local knee-oriented exercise",
+        "Selected treatment-contrast endpoints ranged from 3 weeks to 3 months.",
+        "Interventions varied in content, supervision, progression, home-exercise prescription, and therapist contact."
       ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
       "classificacao_satisfacao": {
         "nivel": "nao_atende",
-        "justificativa": "Meta-análise sem diferença entre grupos (dor MD 0,02 em 0-10; função g 0,04, abaixo de SMD 0,5); o paper não informa melhora intragrupo agrupada, então não atende.",
+        "justificativa": "Sem diferença vs treino não focado no joelho (dor MD 0,02, IC95% -0,65 a 0,68; função g 0,04, IC95% -0,05 a 0,13), abaixo do MCID; sem dados intragrupo agrupados.",
         "desfechos_base": [
           0,
           1,
@@ -82,69 +92,97 @@
   ],
   "desfechos": [
     {
-      "instrumento": "Dor (VAS/NPRS, 0-10), geral",
+      "instrumento": "Dor, escala 0-10 (VAS/NPRS agrupados)",
       "dominio": "dor",
-      "primario": true,
-      "momento": "Ao término do contraste randomizado (3 semanas a 3 meses)",
-      "comparacao": "NKT vs KT (11 ECRs, n=821)",
-      "resultado": "MD 0,02 (IC95% -0,65 a 0,68); I2 83%; IC de predição -1,73 a 1,76",
+      "primario": null,
+      "momento": "ao término do contraste randomizado (3 semanas a 3 meses)",
+      "grupo": null,
+      "comparacao": "NKT vs KT, geral (11 ECRs)",
+      "resultado": "MD 0.02 (95% CI −0.65 to 0.68; P = 0.960)",
       "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": 0.02,
+      "ic95_inferior": -0.65,
+      "ic95_superior": 0.68,
+      "p_valor": 0.96,
+      "p_operador": "=",
+      "melhora_intragrupo": null,
       "mcid_referencia": 2,
-      "mcid_fonte": "config/criterios.yaml (NPRS 0-10)",
+      "mcid_fonte": "NPRS (0-10): 2, config/criterios.yaml",
       "atinge_mcid": false,
       "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "For overall pain, the pooled MD was 0.02 (95% CI −0.65 to 0.68; I2 = 83.0%), with a 95% prediction interval of −1.73 to 1.76."
+      "trecho": "The pooled MD was 0.02 points on the 0–10 scale (95% CI −0.65 to 0.68; P = 0.960), with substantial heterogeneity"
     },
     {
-      "instrumento": "Dor (VAS/NPRS, 0-10), apenas proximal",
+      "instrumento": "Dor, escala 0-10 (VAS/NPRS agrupados), análise proximal",
       "dominio": "dor",
-      "primario": true,
-      "momento": "Ao término do contraste randomizado (3 semanas a 3 meses)",
-      "comparacao": "NKT proximal vs KT (11 ECRs, n=809)",
-      "resultado": "MD -0,05 (IC95% -0,75 a 0,66); P = 0,887; I2 86%",
+      "primario": null,
+      "momento": "ao término do contraste randomizado (3 semanas a 3 meses)",
+      "grupo": null,
+      "comparacao": "NKT proximal vs KT (11 ECRs)",
+      "resultado": "MD −0.05 (95% CI −0.75 to 0.66; P = 0.887)",
       "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": -0.05,
+      "ic95_inferior": -0.75,
+      "ic95_superior": 0.66,
+      "p_valor": 0.887,
+      "p_operador": "=",
+      "melhora_intragrupo": null,
       "mcid_referencia": 2,
-      "mcid_fonte": "config/criterios.yaml (NPRS 0-10)",
+      "mcid_fonte": "NPRS (0-10): 2, config/criterios.yaml",
       "atinge_mcid": false,
       "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "The pooled MD was −0.05 (95% CI −0.75 to 0.66; P = 0.887), with τ2 = 0.671, I2 = 86.0%"
+      "trecho": "The pooled MD was −0.05 (95% CI −0.75 to 0.66; P = 0.887)"
     },
     {
-      "instrumento": "Função autorrelatada (AKPS, LEFS, Lysholm, WOMAC; Hedges g), geral",
+      "instrumento": "Função autorrelatada (AKPS, LEFS, Lysholm, WOMAC; Hedges' g)",
       "dominio": "funcao",
-      "primario": true,
-      "momento": "Ao término do contraste randomizado (3 semanas a 3 meses)",
-      "comparacao": "NKT vs KT (11 ECRs, n=821)",
-      "resultado": "g 0,04 (IC95% -0,05 a 0,13); P = 0,386; I2 0%",
+      "primario": null,
+      "momento": "ao término do contraste randomizado (3 semanas a 3 meses)",
+      "grupo": null,
+      "comparacao": "NKT vs KT, geral (11 ECRs)",
+      "resultado": "Hedges' g 0.04 (95% CI −0.05 to 0.13; P = 0.386)",
       "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": 0.04,
+      "ic95_inferior": -0.05,
+      "ic95_superior": 0.13,
+      "p_valor": 0.386,
+      "p_operador": "=",
+      "melhora_intragrupo": null,
       "mcid_referencia": 0.5,
-      "mcid_fonte": "config/criterios.yaml (SMD meta-análise)",
+      "mcid_fonte": "SMD (meta-analise): 0.5, config/criterios.yaml",
       "atinge_mcid": false,
       "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "The pooled Hedges' g was 0.04 (95% CI −0.05 to 0.13; P = 0.386), with τ2 = 0 and I2 = 0%"
+      "trecho": "The pooled Hedges' g was 0.04 (95% CI −0.05 to 0.13; P = 0.386)"
     },
     {
-      "instrumento": "Função autorrelatada (Hedges g), apenas proximal",
+      "instrumento": "Função autorrelatada (Hedges' g), análise proximal",
       "dominio": "funcao",
-      "primario": true,
-      "momento": "Ao término do contraste randomizado (3 semanas a 3 meses)",
-      "comparacao": "NKT proximal vs KT (11 ECRs, n=809)",
-      "resultado": "g 0,03 (IC95% -0,07 a 0,13); P = 0,525; I2 0%",
+      "primario": null,
+      "momento": "ao término do contraste randomizado (3 semanas a 3 meses)",
+      "grupo": null,
+      "comparacao": "NKT proximal vs KT (11 ECRs)",
+      "resultado": "Hedges' g 0.03 (95% CI −0.07 to 0.13; P = 0.525)",
       "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": 0.03,
+      "ic95_inferior": -0.07,
+      "ic95_superior": 0.13,
+      "p_valor": 0.525,
+      "p_operador": "=",
+      "melhora_intragrupo": null,
       "mcid_referencia": 0.5,
-      "mcid_fonte": "config/criterios.yaml (SMD meta-análise)",
+      "mcid_fonte": "SMD (meta-analise): 0.5, config/criterios.yaml",
       "atinge_mcid": false,
       "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "Hedges’ g was 0.03 (95% CI −0.07 to 0.13; P = 0.525), with τ2 = 0, I2 = 0%"
+      "trecho": "Hedges’ g was 0.03 (95% CI −0.07 to 0.13; P = 0.525)"
     }
   ],
   "eventos_adversos": {
-    "descricao": "Não informado",
+    "descricao": "Não informado.",
     "trecho": null
   },
   "financiamento_conflitos": {
-    "descricao": "Financiamento do Peking University Third Hospital Fund for Interdisciplinary Research; sem conflitos declarados.",
-    "trecho": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+    "descricao": "Financiado pelo Peking University Third Hospital Fund for Interdisciplinary Research; sem conflitos de interesse comerciais ou financeiros declarados.",
+    "trecho": "This research was supported by the Peking University Third Hospital Fund for Interdisciplinary Research (No. BYSYJC2026009)."
   },
-  "observacoes": "Comparação exercício vs exercício sem diferença; dosagem por estudo está em tabelas suplementares não disponíveis. Registro PROSPERO CRD420261373541. Certeza GRADE muito baixa (dor) e baixa (função)."
+  "observacoes": "Meta-análise sem dosagem por exercício no corpo do texto (Tabela 1 só traz duração/sessões por ECR; suplementos indisponíveis). Sem dados intragrupo agrupados. Certeza GRADE muito baixa (dor) e baixa (função); I2 83% na dor."
 }

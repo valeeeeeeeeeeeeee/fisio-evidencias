@@ -1,0 +1,56 @@
+{
+  "pmid": "35802374",
+  "quando": "2026-12-08T23:56:13+00:00",
+  "total": 9,
+  "exatos": 9,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Patients had to be between ages 45 and 70 years and have a symptomatic, degenerative, magnetic resonance imaging–confirmed meniscal tear.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "using a computerized randomization schedule with a 1:1 ratio and varying block sizes up to a maximum of 6",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "The groups had similar baseline characteristics.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "patients, clinicians, and research staff, with the exception of the radiologist in charge of examining the radiographic images, were not blinded to treatment allocation during data collection",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "patients, clinicians, and research staff, with the exception of the radiologist in charge of examining the radiographic images, were not blinded to treatment allocation during data collection",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "After 5 years, 278 participants (87.1%) completed the follow-up: 139 in each group",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "In the intention-to-treat analysis, patients were analyzed in 2 groups according to their randomly allocated treatment.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "The crude mixed-model analysis found a mean between-group difference in patient-reported knee function on the IKDC at the 5-year follow-up of 2.8 points",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "2.8 points (95% CI, −0.9 to 6.5 points; P < .001 for noninferiority)",
+      "resultado": "exato"
+    }
+  ]
+}

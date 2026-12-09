@@ -1,0 +1,45 @@
+{
+  "pmid": "38531745",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: 6 domínios críticos não relatados no texto disponível (2. protocolo, 7. lista de excluídos, 9. risco de viés, 11. métodos de meta-análise, 13. risco de viés na interpretação, 15. viés de publicação); 'nao_informado' conta como falha crítica",
+    "Extração baseada só no abstract (sem texto completo aberto)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "parcial", "justificativa": "População (DMT), intervenção (ET), comparador (APM) e desfechos (KOOS, progressão de OA) citados; critérios de inclusão não detalhados.", "trecho": "for studies on DMT that compared the clinical outcomes between APM and ET"},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Abstract não menciona PROSPERO nem protocolo prévio.", "trecho": null},
+      {"item": "3. Justificativa para os desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Inclui só ECR, sem justificativa no texto disponível.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Quatro bases até abril de 2023; sem menção a listas de referências, registros de ensaios ou literatura cinzenta.", "trecho": "PubMed, Cochrane Library, Embase, and Web of Science were last searched on 16 April 2023"},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "6. Extração de dados em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Só número de ensaios e participantes; sem descrição dos protocolos de exercício.", "trecho": "We identified 6 potentially eligible trials, including 1078 participants, from the literature search."},
+      {"item": "9. Técnica adequada de avaliação de risco de viés (crítico)", "atende": "nao_informado", "justificativa": "Nenhuma ferramenta de risco de viés citada.", "trecho": null},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "11. Métodos adequados de meta-análise (crítico)", "atende": "nao_informado", "justificativa": "Modelo (fixo/aleatório) e medida de efeito do KOOS não relatados; só RR para progressão de OA.", "trecho": null},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "nao_informado", "justificativa": "Conclusão categórica sem qualquer ponderação de risco de viés ou certeza.", "trecho": "Therefore, it is not recommended to use APM but rather recommended to use ET for treating APM."},
+      {"item": "14. Explicação da heterogeneidade", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "15. Investigação de viés de publicação (crítico)", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "nao_informado", "justificativa": "Não relatado no texto disponível.", "trecho": null}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Texto-fonte só abstract. checar_integridade: ok (MEDLINE, DOI 10.1016/j.asjsur.2024.03.091 confere no Crossref, sem retratação; sem registro de ECR aplicável). checar_citacoes: 3/3 exatos. checar_numeros: sem números sem suporte nem possíveis omissões. Fidelidade conferida no abstract: 6 ECRs/1078 participantes; KOOS (5 subescalas) sem diferença significativa ET vs APM, sem valores numéricos; progressão de OA RR 1,27 (IC95% 1,05-1,53) descrita pelos autores como menor risco com ET, corretamente tratada como desfecho de imagem; dosagem toda null, coerente com o abstract (não informado). Sem erros de extração. Nota: o abstract fala em '6 potentially eligible trials', ambíguo quanto ao número efetivamente incluído; e a última frase do abstract tem erro dos autores ('ET for treating APM'). AMSTAR 2: domínios críticos 2, 7, 9, 11, 13 e 15 nao_informado = 6 falhas críticas -> criticamente_baixa -> reprova (regra obrigatória); 4 parcial. Reprovação só por qualidade (integridade e citações ok). Certeza: parte de alta (revisão de ECRs), rebaixada por risco de viés (AMSTAR 2 criticamente baixa), base só no abstract e imprecisão (sem estimativas/IC para KOOS) -> muito_baixa. Concordo com 'nao_atende' (sem diferença entre grupos em dor/função; sem dados de melhora intragrupo) e com especificidade 'generico' (abstract não descreve os exercícios)."
+}

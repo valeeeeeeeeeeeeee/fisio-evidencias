@@ -1,0 +1,269 @@
+{
+  "pmid": "39625083",
+  "tipo_estudo": "revisao_sistematica",
+  "fonte_texto": "abstract",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Revisão Cochrane de exercício terrestre em OA de joelho; compara exercício vs controle e exercício adicionado vs co-intervenção; desfechos de dor e função. Texto completo indisponível (Europe PMC com erro 500; PMC só tem abstract)."
+  },
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Pessoas com osteoartrite de joelho; 139 ECRs, 12.468 participantes",
+    "n_total": 12468,
+    "n_estudos": 139,
+    "idade_media": null,
+    "trecho": "We included 139 trials (12,468 participants)"
+  },
+  "grupos": [
+    {
+      "nome": "Exercício vs controle de atenção/placebo",
+      "tipo": "exercicio",
+      "n": 3065
+    },
+    {
+      "nome": "Exercício vs nenhum tratamento/cuidado usual/educação limitada",
+      "tipo": "exercicio",
+      "n": 4834
+    },
+    {
+      "nome": "Exercício adicionado a co-intervenção vs co-intervenção isolada",
+      "tipo": "exercicio",
+      "n": 4569
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Exercício terrestre vs controle de atenção/placebo (land-based exercise)",
+      "descricao": "Exercício terrestre (land-based) de tipo e dosagem variáveis entre os estudos; o abstract não detalha os protocolos.",
+      "grupo": "Exercício vs controle de atenção/placebo",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": "2 a 104 (varia entre estudos)",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "30 (3065 participants) compared exercise to attention control or placebo",
+        "Interventions varied substantially in duration, ranging from 2 to 104 weeks."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Dor agrupada 8,70 (< MID 12) e função 11,27 (< MID 13) vs controle de atenção/placebo: significativas, mas abaixo do MID.",
+        "desfechos_base": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Exercício terrestre vs nenhum tratamento/cuidado usual (land-based exercise)",
+      "descricao": "Exercício terrestre (land-based) de tipo e dosagem variáveis entre os estudos; o abstract não detalha os protocolos.",
+      "grupo": "Exercício vs nenhum tratamento/cuidado usual/educação limitada",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": "2 a 104 (varia entre estudos)",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "60 (4834 participants) compared exercise with usual care, no intervention or limited education",
+        "Interventions varied substantially in duration, ranging from 2 to 104 weeks."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Dor agrupada 13,14 (IC95% 10,36-15,91), significativa e >= MID 12. Função 12,53 ficou abaixo do MID 13; os autores ressalvam que o IC inclui efeito clinicamente irrelevante.",
+        "desfechos_base": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "nome": "Exercício terrestre adicionado a co-intervenção (land-based exercise added)",
+      "descricao": "Exercício terrestre (land-based) de tipo e dosagem variáveis entre os estudos; o abstract não detalha os protocolos.",
+      "grupo": "Exercício adicionado a co-intervenção vs co-intervenção isolada",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": "2 a 104 (varia entre estudos)",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "49 (4569 participants) evaluated exercise added to another intervention (e.g. weight loss diet, physical therapy, detailed education) versus that intervention alone",
+        "Interventions varied substantially in duration, ranging from 2 to 104 weeks."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Dor agrupada 10,43 (< MID 12) e função 9,66 (< MID 13): significativas, mas abaixo do MID.",
+        "desfechos_base": [
+          4,
+          5
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor (escala 0-100, agrupado)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "imediatamente pós-intervenção",
+      "grupo": "Exercício vs controle de atenção/placebo",
+      "comparacao": "exercício vs controle de atenção/placebo",
+      "resultado": "MD 8,70 pontos melhor, IC95% 5,70 a 11,70 (28 estudos, 2873 participantes)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 8.7,
+      "ic95_inferior": 5.7,
+      "ic95_superior": 11.7,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 12,
+      "mcid_fonte": "MID declarado pelos autores da revisão (dor 12, função 13; escala 0-100)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "mean 8.70 points better (on a scale of 0 to 100), 95% confidence interval (CI) 5.70 to 11.70; 28 studies, 2873 participants"
+    },
+    {
+      "instrumento": "Função física (escala 0-100, agrupado)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "imediatamente pós-intervenção",
+      "grupo": "Exercício vs controle de atenção/placebo",
+      "comparacao": "exercício vs controle de atenção/placebo",
+      "resultado": "MD 11,27 pontos melhor, IC95% 7,64 a 15,09 (24 estudos, 2536 participantes)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 11.27,
+      "ic95_inferior": 7.64,
+      "ic95_superior": 15.09,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 13,
+      "mcid_fonte": "MID declarado pelos autores da revisão (dor 12, função 13; escala 0-100)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "mean 11.27 points better (on a scale of 0 to 100), 95% CI 7.64 to 15.09; 24 studies, 2536 participants"
+    },
+    {
+      "instrumento": "Dor (escala 0-100, agrupado)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "imediatamente pós-intervenção",
+      "grupo": "Exercício vs nenhum tratamento/cuidado usual/educação limitada",
+      "comparacao": "exercício vs nenhum tratamento/cuidado usual/educação limitada",
+      "resultado": "MD 13,14 pontos melhor, IC95% 10,36 a 15,91 (56 estudos, 4184 participantes)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 13.14,
+      "ic95_inferior": 10.36,
+      "ic95_superior": 15.91,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 12,
+      "mcid_fonte": "MID declarado pelos autores da revisão (dor 12, função 13; escala 0-100)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "mean 13.14 points better (on a scale of 0 to 100), 95% CI 10.36 to 15.91; 56 studies, 4184 participants"
+    },
+    {
+      "instrumento": "Função física (escala 0-100, agrupado)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "imediatamente pós-intervenção",
+      "grupo": "Exercício vs nenhum tratamento/cuidado usual/educação limitada",
+      "comparacao": "exercício vs nenhum tratamento/cuidado usual/educação limitada",
+      "resultado": "MD 12,53 pontos melhor, IC95% 9,74 a 15,31 (54 estudos, 4352 participantes)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 12.53,
+      "ic95_inferior": 9.74,
+      "ic95_superior": 15.31,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 13,
+      "mcid_fonte": "MID declarado pelos autores da revisão (dor 12, função 13; escala 0-100)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "mean 12.53 points better (on a scale of 0 to 100), 95% CI 9.74 to 15.31; 54 studies, 4352 participants"
+    },
+    {
+      "instrumento": "Dor (escala 0-100, agrupado)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "imediatamente pós-intervenção",
+      "grupo": "Exercício adicionado a co-intervenção vs co-intervenção isolada",
+      "comparacao": "exercício + co-intervenção vs co-intervenção isolada",
+      "resultado": "MD 10,43 pontos melhor, IC95% 8,06 a 12,79 (47 estudos, 4441 participantes)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 10.43,
+      "ic95_inferior": 8.06,
+      "ic95_superior": 12.79,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 12,
+      "mcid_fonte": "MID declarado pelos autores da revisão (dor 12, função 13; escala 0-100)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "mean 10.43 points better (on a scale of 0 to 100), 95% CI 8.06 to 12.79; 47 studies, 4441 participants"
+    },
+    {
+      "instrumento": "Função física (escala 0-100, agrupado)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "imediatamente pós-intervenção",
+      "grupo": "Exercício adicionado a co-intervenção vs co-intervenção isolada",
+      "comparacao": "exercício + co-intervenção vs co-intervenção isolada",
+      "resultado": "MD 9,66 pontos melhor, IC95% 7,48 a 11,97 (44 estudos, 4381 participantes)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 9.66,
+      "ic95_inferior": 7.48,
+      "ic95_superior": 11.97,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 13,
+      "mcid_fonte": "MID declarado pelos autores da revisão (dor 12, função 13; escala 0-100)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "mean 9.66 points better, 95% CI 7.48 to 11.97 (on a 0 to 100 scale); 44 studies, 4381 participants"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Vs nenhum tratamento/cuidado usual: RR 3,17 (IC95% 1,17-8,57), evidência de baixa certeza de aumento de eventos adversos; vs controle de atenção: sem aumento claro.",
+    "trecho": "There was low-certainty evidence that exercise may increase adverse events (RR 3.17, 95% CI 1.17 to 8.57; 18 studies, 1557 participants)."
+  },
+  "financiamento_conflitos": {
+    "descricao": "Não informado no abstract",
+    "trecho": null
+  },
+  "observacoes": "Só abstract: tipo de exercício e dosagem (séries, repetições, carga, frequência) não informados; os autores não encontraram diferença entre tipos de exercício. Os autores consideram os benefícios de importância clínica incerta (IC não alcança ou inclui o MID). Série de MID dos autores usada no lugar de criterios.yaml."
+}

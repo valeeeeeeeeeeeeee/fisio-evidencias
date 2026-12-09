@@ -1,0 +1,48 @@
+{
+  "pmid": "39780331",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: falhas críticas no item 7 (lista justificada de estudos excluídos não apresentada no texto) e no item 11 (modelo de efeitos fixos/aleatórios não declarado; heterogeneidade I2 de 94-95% em ROM e WOMAC e 47,1% de comparações inconsistentes na VAS sem investigação das causas; medida de efeito descrita como SMD no abstract e WMD nos resultados)",
+    "Reprovação só por qualidade metodológica; integridade (ok), citações (4/4 exatas) e extração sem erros relevantes",
+    "Mesmo se aprovado, o único exercício (NT) fica nao_atende: a escala da VAS não é declarada no texto completo, então o MCID não pode ser aplicado"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "PICOS explícito: pós-ATJ, medidas de reabilitação, comparadores ativos ou controle em branco, VAS/ROM/WOMAC, só ECR.", "trecho": "Population, Interventions, Comparisons, Outcomes, and Study design (PICOS) [17] as a framework to formulate eligibility criteria"},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "parcial", "justificativa": "Registro no PROSPERO citado, mas o texto não informa a data do registro em relação à busca (encerrada em 31/03/2024; número CRD42024546070 sugere registro em 2024) nem desvios do protocolo.", "trecho": "This study protocol was registered at PROSPERO under the number CRD42024546070."},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "sim", "justificativa": "Só ECR, justificado pela confiabilidade dos resultados na seção de limitações.", "trecho": "To ensure the reliability of the research results, only RCT studies were included."},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Cinco bases, ClinicalTrials.gov e ICTRP, listas de referências e contato com investigadores; porém restrição ao inglês sem justificativa real.", "trecho": "Besides, only studies published in the English language were included in this NMA [13]."},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "sim", "justificativa": "Dois investigadores, com kappa relatado.", "trecho": "the titles and abstracts were reviewed to determine their eligibility with two investigators"},
+      {"item": "6. Extração de dados em duplicata", "atende": "sim", "justificativa": "Dois investigadores independentes e checagem por um terceiro.", "trecho": "Two investigators independently adopted Microsoft Excel (Microsoft, Redmond, WA) to extract data from the included RCTs."},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "O texto só remete ao fluxograma (Figure 1); não há lista de excluídos com motivos.", "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Tabela 1 traz n, idade, IMC, momento e seguimento, mas não descreve as intervenções (dosagem, conteúdo do NT) nem os comparadores em detalhe.", "trecho": null},
+      {"item": "9. Técnica adequada para avaliar risco de viés (crítico)", "atende": "sim", "justificativa": "RoB 2 aplicado por dois avaliadores independentes.", "trecho": "The methodological quality of each RCT included in the study was independently assessed by two raters using the Cochrane Collaboration's risk of bias (ROB) tool (version 2.0) [21]."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "nao", "justificativa": "Modelo (fixo/aleatório) não declarado; heterogeneidade muito alta (I2 93,9-95,8% em ROM e WOMAC) e inconsistência em 47,1% das comparações da VAS sem investigação das causas; medida de efeito descrita como SMD no abstract e como WMD nos resultados, sem dizer como VAS em escalas possivelmente diferentes foram combinadas.", "trecho": "The Side test of all outcomes showed that there is only inconsistency in the VAS scores, specifically in the comparison between CPT, CPM, and NT, where the inconsistent comparisons reached 47.1% (Appendix S6)."},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "sim", "justificativa": "Análise de sensibilidade excluindo estudos de alto risco de viés.", "trecho": "Sensitivity analyses that excluded studies with a high overall risk of bias, confirmed the robustness of our previous study (Appendix S8)."},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "A análise de sensibilidade por risco de viés é usada para sustentar a robustez dos resultados.", "trecho": "Sensitivity analyses that excluded studies with a high overall risk of bias, confirmed the robustness of our previous study (Appendix S8)."},
+      {"item": "14. Explicação e discussão da heterogeneidade", "atende": "nao", "justificativa": "Heterogeneidade significativa reconhecida, mas não explicada nem discutida além de menção genérica a duração de tratamento nas limitações.", "trecho": "There is significant heterogeneity in terms of ROM, VAS, and WOMAC (Table 2)."},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "sim", "justificativa": "Funil e teste de Egger.", "trecho": "The funnel plots show no evidence of asymmetry, and the results of Egger's test showed that no small study effect was found (Figure 6)."},
+      {"item": "16. Conflitos de interesse da revisão declarados", "atende": "parcial", "justificativa": "Conflitos declarados como inexistentes; financiamento da revisão não informado.", "trecho": "The authors declare no conflicts of interest."}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Os trechos são linhas da Tabela 1 (seguimento de estudos de CPM e hidroterapia: 24 semanas, 6 meses, 3 meses); não são duração do NT, e seguimento não é dosagem. A meta-análise não informa duração do NT."}
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Texto completo lido. Escala da VAS: o texto completo não declara a escala (0-10 ou 0-100) do WMD -2,17; a única menção a mm (21 mm, 16 mm) refere-se a outra meta-análise citada na discussão. Não deduzi a escala; MCID null e nao_atende mantidos, conforme a regra. Além disso, o comparador do forest plot é 'the control group' sem dizer se é CPT ou BC. Dosagem, números (WMD -2,17; IC -3,94 a -0,23), direção (redução da dor favorece NT) e n (32 ECR, 2292 pacientes) conferem com o texto. Especificidade 'generico' correta (NT é categoria agrupada). Certeza: alta -> rebaixada por risco de viés (AMSTAR 2 criticamente baixa), inconsistência (I2 alto e 47,1% de inconsistência na VAS), evidência indireta (NT agrupa intervenções heterogêneas sem dosagem; comparador não especificado) e imprecisão (IC amplo, poucos estudos de NT) = muito_baixa."
+}

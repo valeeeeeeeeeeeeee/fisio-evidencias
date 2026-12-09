@@ -1,0 +1,15 @@
+# Network meta-analysis of the efficacy of different exercise therapies in patients with knee osteoarthritis
+
+## Abstract
+
+A systematic search was conducted in PubMed, Embase, Web of Science, Cochrane Library, and EBSCO databases for randomized controlled trials evaluating the efficacy of exercise therapy for KOA from January 2000 to 16 August 2025, followed by an updated search through 28 March 2026. No additional eligible studies were identified in the updated search. In total, 51 studies involving 3,045 participants (71.7% female; study-group mean ages ranged from 50.3 to 74.4 years) were included. The studies were conducted in 14 countries across Asia, Europe, North America, South America, and Oceania. A network meta-analysis was performed using Stata 16.0. This systematic review was registered with PROSPERO (CRD420251177632).
+
+## Methods
+
+### Statistical analysis
+
+To minimize the impact of baseline differences, this study used change scores—defined as the mean and standard deviation differences from pre- to post-intervention—to pool effect sizes. Because the measurement units of the outcomes varied across studies, standardized mean differences (SMD) were used as the summary effect measure. All statistical analyses were performed using STATA version 16.0. A network evidence plot was generated to illustrate the relationships among the exercise interventions, in which each node represented a specific intervention, with the node size reflecting the total sample size, and the connecting lines indicating the presence of direct comparisons; the thickness of each line corresponded to the number of studies available for that direct comparison (Shim et al., 2017). Inconsistency within each closed loop of evidence was assessed using loop inconsistency tests, while global inconsistency was evaluated using the design-by-treatment interaction model. Local inconsistency between direct and indirect comparisons was examined using the node-splitting method. To compare and rank the relative effectiveness of different exercise modalities, we calculated the surface under the cumulative ranking curve (SUCRA) values to identify the most effective intervention (Salanti, Ades & Ioannidis, 2011). Publication bias or small-study effects were examined by visually inspecting funnel plots.
+
+### Publication bias
+
+Publication bias was assessed using funnel plots for each outcome measure. The funnel plots showed good symmetry, suggesting minimal publication bias or small-study effects. The results are presented in Appendix S8.

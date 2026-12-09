@@ -1,0 +1,31 @@
+{
+  "pmid": "39934098",
+  "quando": "2026-12-08T23:47:28+00:00",
+  "total": 4,
+  "exatos": 4,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Six RCTs involving 241 patients (96.3% females) were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "This systematic review and meta-analysis compares the efficacy of hip and knee muscle strengthening (HKS) versus knee muscle strengthening alone (KS) in managing PFPS.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "HKS significantly improved pain (SMD = -1.29, 95% CI [-1.98, -0.59], p = 0.0003, I2 = 87%)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "functional activity (SMD = 0.99, 95% CI [0.22, 1.76], p = 0.01, I2 = 88%)",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "pmid": "36072023",
+  "quando": "2026-12-08T23:55:56+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "From 1032 identified articles, four reports (N = 130) met inclusion criteria, all of which examined the recovery after ACLR.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Both groups underwent 10 training sessions, two times per week for 5 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Plyometric and balance exercises included triple single-legged hops, tuck jumps and box drops, Nordic hamstring exercise and squats with hip abduction were completed in terms of strengthening exercises",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "Plyometric and balance exercises included triple single-legged hops, tuck jumps and box drops, Nordic hamstring exercise and squats with hip abduction were completed in terms of strengthening exercises",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "The program consisted of five phases of rehabilitation, starting with becoming independent with activities of daily living, and progressing to running, basic agility training, plyometrics, and rotational cutting and pivoting.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Two years after ACLR all athletes had returned to sport, 95% at their preinjury level and only one athlete had a second ACL injury.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "100% returned to sport, 87% to preinjury level",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "Results showed that at 2 years, 84% of athletes were able to return to their preinjury level of sports competition.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "Across these 2 years, nine ACL reinjuries were reported.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

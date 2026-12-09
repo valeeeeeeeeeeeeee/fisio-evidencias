@@ -1,0 +1,27 @@
+{
+  "pmid": "35395764",
+  "doi": "10.1186/s12891-022-05278-w",
+  "quando": "2026-12-08T18:12:45+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Efficacy of non-surgical management and functional outcomes of partial ACL tears. A systematic review of randomised trials",
+      "similaridade_titulo": 1.0,
+      "revista": "BMC Musculoskeletal Disorders",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42020179892"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

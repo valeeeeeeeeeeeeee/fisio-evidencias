@@ -1,0 +1,256 @@
+{
+ "pmid": "39636953",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Revisão sistemática com meta-análise em rede de ECRs de treino resistido em OA de joelho, com dor e função."
+ },
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Pacientes com osteoartrite de joelho (12 ECRs)",
+  "n_total": 753,
+  "n_estudos": 12,
+  "idade_media": null,
+  "trecho": "Twelve studies involving 753 patients with KOA were included in this work."
+ },
+ "grupos": [
+  {
+   "nome": "Fortalecimento isométrico (IMMS)",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Fortalecimento isocinético (IKMS)",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Fortalecimento isotônico (ITMS)",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Controle (fisioterapia convencional)",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Fortalecimento isométrico (isometric muscle strengthening, IMMS)",
+   "descricao": "Categoria agrupada de treino resistido isométrico; sem dosagem no texto.",
+   "grupo": "Fortalecimento isométrico (IMMS)",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": "3–8",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "The treatment groups included patients groups that received IMMS, IKMS and ITMS.",
+    "The treatment duration was 3–8 weeks, and the interventions included IMMS, IKMS, ITMS and standard KOA treatments."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Efeito agrupado significativo vs controle, mas VAS (MD < 2 na escala 0-10) abaixo do MCID e WOMAC total sem MCID definido; sem dados para afirmar MCID. Dosagem não informada (categoria agrupada).",
+    "desfechos_base": [
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "nome": "Fortalecimento isocinético (isokinetic muscle strengthening, IKMS)",
+   "descricao": "Categoria agrupada de treino resistido isocinético; sem dosagem no texto.",
+   "grupo": "Fortalecimento isocinético (IKMS)",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": "3–8",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "The treatment groups included patients groups that received IMMS, IKMS and ITMS.",
+    "The treatment duration was 3–8 weeks, and the interventions included IMMS, IKMS, ITMS and standard KOA treatments."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Efeito agrupado significativo vs controle, mas VAS (MD < 2 na escala 0-10) abaixo do MCID e WOMAC total sem MCID definido; sem dados para afirmar MCID. Dosagem não informada (categoria agrupada).",
+    "desfechos_base": [
+     1,
+     4
+    ]
+   }
+  },
+  {
+   "nome": "Fortalecimento isotônico (isotonic muscle strengthening, ITMS)",
+   "descricao": "Categoria agrupada de treino resistido isotônico; sem dosagem no texto.",
+   "grupo": "Fortalecimento isotônico (ITMS)",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": "3–8",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "The treatment groups included patients groups that received IMMS, IKMS and ITMS.",
+    "The treatment duration was 3–8 weeks, and the interventions included IMMS, IKMS, ITMS and standard KOA treatments."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Efeito agrupado significativo vs controle, mas VAS (MD < 2 na escala 0-10) abaixo do MCID e WOMAC total sem MCID definido; sem dados para afirmar MCID. Dosagem não informada (categoria agrupada).",
+    "desfechos_base": [
+     2,
+     5
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VAS dor",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "3-8 semanas (fim do tratamento, duração dos estudos incluídos)",
+   "comparacao": "IMMS vs controle",
+   "resultado": "MD = -0.74, IC95% -1.37 a -0.11",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -0.74,
+   "ic95_inferior": -1.37,
+   "ic95_superior": -0.11,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 2,
+   "mcid_fonte": "MCID NPRS 0-10 = 2 (config). Escala do VAS não informada no paper; MD < MCID também se for 0-100 (MCID 20).",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Compared with the CG, statistically significant differences were observed among IMMS (MD = -0.74, 95% CI: -1.37 to -0.11), IKMS (MD = -1.33, 95% CI: -1.83 to -0.83) and ITMS (MD = -1.31, 95% CI: -1.90 to -0.71)."
+  },
+  {
+   "instrumento": "VAS dor",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "3-8 semanas (fim do tratamento, duração dos estudos incluídos)",
+   "comparacao": "IKMS vs controle",
+   "resultado": "MD = -1.33, IC95% -1.83 a -0.83",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -1.33,
+   "ic95_inferior": -1.83,
+   "ic95_superior": -0.83,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 2,
+   "mcid_fonte": "MCID NPRS 0-10 = 2 (config). Escala do VAS não informada no paper; MD < MCID também se for 0-100 (MCID 20).",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Compared with the CG, statistically significant differences were observed among IMMS (MD = -0.74, 95% CI: -1.37 to -0.11), IKMS (MD = -1.33, 95% CI: -1.83 to -0.83) and ITMS (MD = -1.31, 95% CI: -1.90 to -0.71)."
+  },
+  {
+   "instrumento": "VAS dor",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "3-8 semanas (fim do tratamento, duração dos estudos incluídos)",
+   "comparacao": "ITMS vs controle",
+   "resultado": "MD = -1.31, IC95% -1.9 a -0.71",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -1.31,
+   "ic95_inferior": -1.9,
+   "ic95_superior": -0.71,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 2,
+   "mcid_fonte": "MCID NPRS 0-10 = 2 (config). Escala do VAS não informada no paper; MD < MCID também se for 0-100 (MCID 20).",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Compared with the CG, statistically significant differences were observed among IMMS (MD = -0.74, 95% CI: -1.37 to -0.11), IKMS (MD = -1.33, 95% CI: -1.83 to -0.83) and ITMS (MD = -1.31, 95% CI: -1.90 to -0.71)."
+  },
+  {
+   "instrumento": "WOMAC total",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "3-8 semanas (fim do tratamento, duração dos estudos incluídos)",
+   "comparacao": "IMMS vs controle",
+   "resultado": "MD = -10.81, IC95% -16.82 a -4.8",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -10.81,
+   "ic95_inferior": -16.82,
+   "ic95_superior": -4.8,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": null,
+   "mcid_fonte": "WOMAC total não tem MCID em config nem no paper (a lista só tem WOMAC função/dor); escala não informada.",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Compared with the CG, IMMS (MD = -10.81, 95% CI: -16.82 to -4.80), IKMS (MD = -12.24, 95% CI: -17.29 to -7.19) and ITMS (MD = -9.00, 95% CI: -15.55 to -2.45) exhibited statistically significant differences."
+  },
+  {
+   "instrumento": "WOMAC total",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "3-8 semanas (fim do tratamento, duração dos estudos incluídos)",
+   "comparacao": "IKMS vs controle",
+   "resultado": "MD = -12.24, IC95% -17.29 a -7.19",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -12.24,
+   "ic95_inferior": -17.29,
+   "ic95_superior": -7.19,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": null,
+   "mcid_fonte": "WOMAC total não tem MCID em config nem no paper (a lista só tem WOMAC função/dor); escala não informada.",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Compared with the CG, IMMS (MD = -10.81, 95% CI: -16.82 to -4.80), IKMS (MD = -12.24, 95% CI: -17.29 to -7.19) and ITMS (MD = -9.00, 95% CI: -15.55 to -2.45) exhibited statistically significant differences."
+  },
+  {
+   "instrumento": "WOMAC total",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "3-8 semanas (fim do tratamento, duração dos estudos incluídos)",
+   "comparacao": "ITMS vs controle",
+   "resultado": "MD = -9.0, IC95% -15.55 a -2.45",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -9.0,
+   "ic95_inferior": -15.55,
+   "ic95_superior": -2.45,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": null,
+   "mcid_fonte": "WOMAC total não tem MCID em config nem no paper (a lista só tem WOMAC função/dor); escala não informada.",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Compared with the CG, IMMS (MD = -10.81, 95% CI: -16.82 to -4.80), IKMS (MD = -12.24, 95% CI: -17.29 to -7.19) and ITMS (MD = -9.00, 95% CI: -15.55 to -2.45) exhibited statistically significant differences."
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Financiamento por fundações/hospital acadêmico; sem conflitos declarados.",
+  "trecho": "The authors declare no competing interests."
+ },
+ "observacoes": "Categorias agrupadas, sem dosagem (frequência/volume variam entre estudos, citado como limitação). VAS sem escala declarada; WOMAC total sem MCID na lista: verificador conferir. Efeito IKMS vs IMMS no VAS (MD -0.59) também significativo."
+}

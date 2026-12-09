@@ -1,0 +1,32 @@
+{
+ "pmid":"40567077","tipo_estudo":"ECR","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"Condição ativa (menisco); exercício neuromuscular supervisionado vs exercício domiciliar; desfechos de dor e função; ECR com resultados"},
+ "condicao":"menisco",
+ "populacao":{"descricao":"Pacientes de 20 a 65 anos com lesão meniscal degenerativa","n_total":50,"idade_media":null,"trecho":"Fifty patients (ages 20-65) with degenerative meniscal tears were randomly divided into two groups."},
+ "grupos":[
+  {"nome":"Grupo 1 (neuromuscular com fisioterapeuta)","tipo":"exercicio","n":null},
+  {"nome":"Grupo 2 (programa domiciliar)","tipo":"exercicio","n":null}],
+ "exercicios":[
+  {"nome":"Programa de exercício neuromuscular guiado por fisioterapeuta (physiotherapist-guided neuromuscular exercise program)",
+   "descricao":"Programa neuromuscular supervisionado por fisioterapeuta; os exercícios componentes não são listados no abstract.",
+   "grupo":"Grupo 1 (neuromuscular com fisioterapeuta)","series":null,"repeticoes":null,"carga":null,
+   "frequencia_semanal":"3x/semana","duracao_semanas":"6","progressao":null,"supervisionado":true,
+   "trechos":["Group 1 participated in a physiotherapist-guided neuromuscular exercise program, while Group 2 performed a home exercise program.","Both groups underwent treatment three times a week for six weeks."],
+   "especificidade":{"nivel":"generico","trecho":null},
+   "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"O abstract só relata p < 0,001 sem diferença entre grupos, IC95% nem valores basal/final; sem dados numéricos para comparar com o MCID.","desfechos_base":[0]}},
+  {"nome":"Programa de exercício domiciliar (home exercise program)",
+   "descricao":"Programa de exercícios realizado em casa; conteúdo não descrito no abstract.",
+   "grupo":"Grupo 2 (programa domiciliar)","series":null,"repeticoes":null,"carga":null,
+   "frequencia_semanal":"3x/semana","duracao_semanas":"6","progressao":null,"supervisionado":false,
+   "trechos":["Group 1 participated in a physiotherapist-guided neuromuscular exercise program, while Group 2 performed a home exercise program.","Both groups underwent treatment three times a week for six weeks."],
+   "especificidade":{"nivel":"generico","trecho":null},
+   "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"Sem dados numéricos suficientes para comparar com o MCID; o paper relata melhora significativa, mas inferior ao Grupo 1.","desfechos_base":[0]}}],
+ "desfechos":[
+  {"instrumento":"WOMET","dominio":"funcao","primario":null,"momento":"6 semanas","comparacao":"Grupo 1 vs Grupo 2","resultado":"Grupo 1 melhorou WOMET geral, dor noturna e KOOS-PS sintomas (p < 0,001); valores numéricos não informados no abstract",
+   "significativo_entre_grupos":null,"diferenca_entre_grupos":null,"ic95_inferior":null,"ic95_superior":null,"p_valor":null,"p_operador":null,
+   "melhora_intragrupo":null,"mcid_referencia":null,"atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"Group 1 improved WOMET General Calculation, Night Pain, and KOOS-PS Symptoms (p < 0.001)."}],
+ "eventos_adversos":{"descricao":"não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Extração só do abstract; dosagem, exercícios e valores numéricos não disponíveis. Não está claro se o p < 0,001 é entre grupos."
+}

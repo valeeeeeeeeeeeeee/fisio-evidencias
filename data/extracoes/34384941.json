@@ -1,0 +1,25 @@
+{
+ "pmid":"34384941","tipo_estudo":"ECR","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"ECR de dois protocolos de exercício (flywheel vs HSR) em tendinopatia patelar, VISA-P; só abstract disponível"},
+ "condicao":"tendinopatia_patelar",
+ "populacao":{"descricao":"Atletas com tendinopatia patelar de longa duração (>3 meses), 1 mulher e 41 homens","n_total":null,"idade_media":null,
+  "trecho":"Fourty two participants (1 woman, 41 men) with longstanding (>3 months) patellar tendinopathy were randomised into inertial flywheel resistance (N = 21) or heavy slow resistance (N = 21) group."},
+ "grupos":[{"nome":"Resistência inercial flywheel","tipo":"exercicio","n":21},{"nome":"Heavy slow resistance","tipo":"exercicio","n":21}],
+ "exercicios":[
+  {"nome":"Treino de resistência inercial com flywheel (inertial flywheel resistance)","descricao":"Sessões supervisionadas de exercício com resistência inercial flywheel em academia; exercícios específicos não descritos no abstract.","grupo":"Resistência inercial flywheel","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":"três sessões por semana","duracao_semanas":"12","progressao":null,"supervisionado":true,
+   "trechos":["Both programmes consisted of three supervised inertial flywheel or heavy slow resistance exercise sessions per week in a fitness center during 12 weeks."],
+   "especificidade":{"nivel":"generico","trecho":null},
+   "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"Sem diferença entre grupos (P = 0.506); abstract não traz valores de VISA-P nem diferença para comparar com o MCID.","desfechos_base":[0]}},
+  {"nome":"Treino de resistência lenta pesada (heavy slow resistance)","descricao":"Sessões supervisionadas de exercício de resistência lenta e pesada em academia; exercícios específicos não descritos no abstract.","grupo":"Heavy slow resistance","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":"três sessões por semana","duracao_semanas":"12","progressao":null,"supervisionado":true,
+   "trechos":["Both programmes consisted of three supervised inertial flywheel or heavy slow resistance exercise sessions per week in a fitness center during 12 weeks."],
+   "especificidade":{"nivel":"generico","trecho":null},
+   "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"Melhora intragrupo relatada só como significativa, sem valores para comparar com o MCID; sem diferença entre grupos.","desfechos_base":[0]}}
+ ],
+ "desfechos":[
+  {"instrumento":"VISA-P","dominio":"dor","primario":true,"momento":"12 semanas","comparacao":"flywheel vs heavy slow resistance","resultado":"Ambos os grupos melhoraram significativamente; diferença entre grupos não significativa (P = 0.506); valores não informados no abstract","significativo_entre_grupos":false,"diferenca_entre_grupos":null,"ic95_inferior":null,"ic95_superior":null,"p_valor":0.506,"p_operador":"=","melhora_intragrupo":null,"mcid_referencia":13,"mcid_fonte":"config/criterios.yaml (VISA-P)","atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"Both groups showed significant improvements in VISA-P scores from 0 to 12 weeks but there was not statistically significant between-group difference (P = 0.506)."}
+ ],
+ "eventos_adversos":{"descricao":"Nenhum evento adverso ou efeito colateral em nenhum grupo","trecho":"No adverse events or side effects occurred in any of the groups during the intervention period."},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Extração só do abstract: dosagem detalhada, exercícios e valores de VISA-P não disponíveis. Registro NCT03917849."
+}

@@ -2,46 +2,129 @@
   "pmid": "43060446",
   "veredito": "aprovado_com_ressalvas",
   "motivos": [
-    "AMSTAR 2 baixa: uma falha crítica (item 7, sem lista individual dos estudos excluídos com justificativa; só contagem por motivo no fluxograma PRISMA)",
+    "AMSTAR 2 baixa: uma falha crítica (item 7, sem lista individual dos 57 estudos excluídos com justificativa; só contagem por motivo no fluxograma PRISMA)",
     "Revista fora do MEDLINE (PubMed-not-MEDLINE; Frontiers in Physiology), apontado por checar_integridade.py",
-    "Certeza muito baixa para este estudo: viés (AMSTAR 2 baixa, nenhum ECR com baixo risco no RoB 2), inconsistência (I² 88,1% e 86,5%) e imprecisão (limite inferior do IC95% abaixo de SMD 0,5 em dor e função)",
-    "Significância da função sensível a um estudo (perde significância sem Kunduracilar 2018); efeito em dor cai de SMD 0,91 para 0,54 sem Taglietti 2018",
-    "Dosagem agrupada e heterogênea (3 a 16 semanas, 2-5x/semana, 40-60 min); séries, repetições, carga e progressão não informadas"
+    "Certeza muito baixa para este estudo: risco de viés (AMSTAR 2 baixa; RoB 2 sem nenhum ECR de baixo risco), inconsistência (I² 88,1% em dor e 86,5% em função; intervalos de predição cruzam o nulo) e imprecisão (limite inferior do IC95% em 0,21 e 0,20, abaixo do limiar SMD 0,5)",
+    "Recomendação frágil: a significância da função cai sem Kunduracilar 2018; a dor cai de SMD 0,91 para 0,54 sem Taglietti 2018; com Hartung-Knapp dor (IC 0,04-1,78) e função (IC 0,01-1,39) seguem significativas, o equilíbrio (IC -2,98 a 4,84) não",
+    "Dosagem só em faixas agrupadas (3 a 16 semanas, 2-5x/semana, 40-60 min); séries, repetições, carga, intensidade e progressão não informadas (limitação do paper, não erro de extração)"
   ],
   "qualidade": {
     "instrumento": "AMSTAR2",
     "nota": null,
     "classificacao": "baixa",
     "itens": [
-      {"item": "1. Pergunta e critérios incluem componentes PICO", "atende": "sim", "justificativa": "Critérios PICOS explícitos (população, intervenção, controle, desfechos, desenho).", "trecho": "Eligibility criteria were established according to the PICOS framework."},
-      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "parcial", "justificativa": "Protocolo registrado no PROSPERO; data de registro e eventuais desvios não discutidos no texto. Sim parcial, não conta como falha crítica.", "trecho": "The review protocol was registered in PROSPERO (registration number: CRD420261480443)."},
-      {"item": "3. Justificativa da seleção dos desenhos de estudo", "atende": "nao", "justificativa": "Inclui só ECR sem explicar a escolha.", "trecho": null},
-      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Cinco bases e estratégia completa em apêndice; sem busca em literatura cinzenta, registros de ensaios ou listas de referências, e restrição de idioma não declarada. Sim parcial, não conta como falha crítica.", "trecho": "PubMed, EBSCOhost, the Cochrane Library, Web of Science, and Embase were systematically searched from database inception to June 15, 2026."},
-      {"item": "5. Seleção em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes, terceiro em caso de desacordo.", "trecho": "Two reviewers (PX-D and H-Z) independently conducted the study-selection process."},
-      {"item": "6. Extração em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes com formulário padronizado.", "trecho": "Using a predesigned standardized form, two reviewers independently extracted the following information"},
-      {"item": "7. Lista de estudos excluídos com justificativa (crítico)", "atende": "nao", "justificativa": "Só o número de excluídos por motivo no fluxograma; não há lista individual dos 57 artigos excluídos na leitura completa. Falha crítica.", "trecho": "57 articles were excluded because of an ineligible study design (n = 18), an ineligible study population (n = 13), an ineligible intervention or control condition (n = 16), or the absence of relevant outcomes or extractable data (n = 10)."},
-      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Descreve população, tipo de exercício, duração e desfechos de forma agrupada; detalhes por estudo em material suplementar.", "trecho": "Intervention duration ranged from 3 to 16 weeks, with two to five sessions per week and 40 to 60 min per session."},
-      {"item": "9. Risco de viés avaliado com técnica adequada (crítico)", "atende": "sim", "justificativa": "RoB 2 em duplicata, com os cinco domínios.", "trecho": "Two reviewers independently assessed the risk of bias in the included randomized controlled trials using the Cochrane Risk of Bias 2 tool (RoB 2)"},
-      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relata o financiamento dos ECR incluídos.", "trecho": null},
-      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "Efeitos aleatórios com REML, SMD de Hedges, ajuste de Hartung-Knapp, controle de dupla contagem do grupo controle.", "trecho": "inverse-variance-weighted random-effects models were specified a priori"},
-      {"item": "12. Impacto do risco de viés na meta-análise", "atende": "parcial", "justificativa": "Sem análise de sensibilidade por risco de viés; considerado só via GRADE.", "trecho": null},
-      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "Rebaixamento por risco de viés no GRADE e discussão nas limitações.", "trecho": "none of the included studies was judged to be at low overall risk of bias"},
-      {"item": "14. Heterogeneidade explicada e discutida", "atende": "sim", "justificativa": "Subgrupos exploratórios, leave-one-out e discussão das fontes de heterogeneidade.", "trecho": "The substantial heterogeneity observed for pain, physical function, and walking ability may reflect differences in participant characteristics, intervention protocols, control conditions, and outcome measurements."},
-      {"item": "15. Viés de publicação investigado (crítico)", "atende": "sim", "justificativa": "Funil e teste de Egger, com discussão do baixo poder (< 10 estudos).", "trecho": "Egger’s regression test found no statistically significant evidence of small-study effects for pain (P = 0.151), physical function (P = 0.504), or walking ability (P = 0.618)."},
-      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Declara ausência de financiamento e de conflitos.", "trecho": "The author(s) declared that financial support was not received for this work and/or its publication."}
+      {
+        "item": "1. Pergunta e critérios incluem componentes PICO",
+        "atende": "sim",
+        "justificativa": "Critérios PICOS explícitos (população, intervenção, controle, desfechos, desenho).",
+        "trecho": "Eligibility criteria were established according to the PICOS framework."
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão (crítico)",
+        "atende": "parcial",
+        "justificativa": "Protocolo registrado no PROSPERO; data de registro e eventuais desvios não discutidos no texto. Sim parcial, não conta como falha crítica.",
+        "trecho": "The review protocol was registered in PROSPERO (registration number: CRD420261480443)."
+      },
+      {
+        "item": "3. Justificativa da seleção dos desenhos de estudo",
+        "atende": "nao",
+        "justificativa": "Inclui só ECR sem explicar a escolha.",
+        "trecho": null
+      },
+      {
+        "item": "4. Busca abrangente (crítico)",
+        "atende": "parcial",
+        "justificativa": "Cinco bases e estratégia completa em apêndice; sem busca em literatura cinzenta, registros de ensaios ou listas de referências, e restrição de idioma não declarada. Sim parcial, não conta como falha crítica.",
+        "trecho": "PubMed, EBSCOhost, the Cochrane Library, Web of Science, and Embase were systematically searched from database inception to June 15, 2026."
+      },
+      {
+        "item": "5. Seleção em duplicata",
+        "atende": "sim",
+        "justificativa": "Dois revisores independentes, terceiro em caso de desacordo.",
+        "trecho": "Two reviewers (PX-D and H-Z) independently conducted the study-selection process."
+      },
+      {
+        "item": "6. Extração em duplicata",
+        "atende": "sim",
+        "justificativa": "Dois revisores independentes com formulário padronizado.",
+        "trecho": "Using a predesigned standardized form, two reviewers independently extracted the following information"
+      },
+      {
+        "item": "7. Lista de estudos excluídos com justificativa (crítico)",
+        "atende": "nao",
+        "justificativa": "Só o número de excluídos por motivo no fluxograma; não há lista individual dos 57 artigos excluídos na leitura completa. Falha crítica.",
+        "trecho": "57 articles were excluded because of an ineligible study design (n = 18), an ineligible study population (n = 13), an ineligible intervention or control condition (n = 16), or the absence of relevant outcomes or extractable data (n = 10)."
+      },
+      {
+        "item": "8. Descrição adequada dos estudos incluídos",
+        "atende": "parcial",
+        "justificativa": "Descreve população, tipo de exercício, duração e desfechos de forma agrupada; detalhes por estudo em material suplementar.",
+        "trecho": "Intervention duration ranged from 3 to 16 weeks, with two to five sessions per week and 40 to 60 min per session."
+      },
+      {
+        "item": "9. Risco de viés avaliado com técnica adequada (crítico)",
+        "atende": "sim",
+        "justificativa": "RoB 2 em duplicata, com os cinco domínios.",
+        "trecho": "Two reviewers independently assessed the risk of bias in the included randomized controlled trials using the Cochrane Risk of Bias 2 tool (RoB 2)"
+      },
+      {
+        "item": "10. Fontes de financiamento dos estudos incluídos",
+        "atende": "nao",
+        "justificativa": "Não relata o financiamento dos ECR incluídos.",
+        "trecho": null
+      },
+      {
+        "item": "11. Métodos de meta-análise adequados (crítico)",
+        "atende": "sim",
+        "justificativa": "Efeitos aleatórios com REML, SMD de Hedges, ajuste de Hartung-Knapp, controle de dupla contagem do grupo controle.",
+        "trecho": "inverse-variance-weighted random-effects models were specified a priori"
+      },
+      {
+        "item": "12. Impacto do risco de viés na meta-análise",
+        "atende": "parcial",
+        "justificativa": "Sem análise de sensibilidade por risco de viés; considerado só via GRADE.",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação (crítico)",
+        "atende": "sim",
+        "justificativa": "Rebaixamento por risco de viés no GRADE e discussão nas limitações.",
+        "trecho": "none of the included studies was judged to be at low overall risk of bias"
+      },
+      {
+        "item": "14. Heterogeneidade explicada e discutida",
+        "atende": "sim",
+        "justificativa": "Subgrupos exploratórios, leave-one-out e discussão das fontes de heterogeneidade.",
+        "trecho": "The substantial heterogeneity observed for pain, physical function, and walking ability may reflect differences in participant characteristics, intervention protocols, control conditions, and outcome measurements."
+      },
+      {
+        "item": "15. Viés de publicação investigado (crítico)",
+        "atende": "sim",
+        "justificativa": "Funil e teste de Egger, com discussão do baixo poder (< 10 estudos).",
+        "trecho": "Egger’s regression test found no statistically significant evidence of small-study effects for pain (P = 0.151), physical function (P = 0.504), or walking ability (P = 0.618)."
+      },
+      {
+        "item": "16. Conflitos de interesse e financiamento da revisão",
+        "atende": "sim",
+        "justificativa": "Declara ausência de financiamento e de conflitos.",
+        "trecho": "The author(s) declared that financial support was not received for this work and/or its publication."
+      }
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ressalvas",
     "bloqueios": [],
-    "ressalvas": ["Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"]
+    "ressalvas": [
+      "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+    ]
   },
   "fidelidade": {
     "citacoes_aprovadas": true,
     "nao_encontrados": 0,
-    "erros_de_extracao": []
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
   },
   "concorda_classificacao": true,
-  "observacoes": "Checagens: integridade = ressalvas (fora do MEDLINE; sem retratação; DOI e título conferem; PROSPERO CRD420261480443); citações 8/8 exatas. Sem financiamento e sem conflito. Dados conferidos no texto, todos corretos: dor SMD 0,91 (IC95% 0,21-1,60; P = 0,011; I² 88,1%; 9 estudos, n = 499); função SMD 0,70 (IC95% 0,20-1,20; P = 0,006; I² 86,5%; 8 estudos, n = 468); dosagem 3-16 semanas, 2-5 sessões/semana, 40-60 min; marcha não significativa (SMD 0,44); equilíbrio SMD 0,93 com Hartung-Knapp cruzando o nulo. AMSTAR 2: uma falha crítica (item 7), então baixa (ressalva, não reprova). Os itens 2 e 4 ficaram em sim parcial. Certeza: começa alta (revisão de ECR); rebaixada por risco de viés (AMSTAR 2 baixa; RoB 2 com 8 estudos com algumas preocupações e 1 alto risco), por inconsistência (I² > 86% só em parte explicada; intervalo de predição cruza o nulo) e por imprecisão (IC95% inferior a 0,21/0,20, abaixo do limiar SMD 0,5 do projeto) = muito baixa. O GRADE dos autores é baixa, porque eles não rebaixaram por imprecisão. Classificação: concordo com 'recomendado' pela regra literal do projeto (efeito agrupado significativo, inclusive com Hartung-Knapp, e estimativa pontual >= 0,5). Mas o limite inferior do IC fica abaixo de 0,5, a função depende de um estudo (Kunduracilar 2018) e, sem Taglietti 2018, a dor cai para SMD 0,54. A recomendação é frágil e o resumo deve dizer isso."
+  "observacoes": "Checagens por código: integridade = ressalvas (fora do MEDLINE; sem retratação ou alerta; DOI e título conferem no Crossref; PROSPERO CRD420261480443); citações 9/9 exatas; checar_numeros aprovado, sem números sem suporte e sem possíveis omissões. Sem financiamento e sem conflito de interesse; editora Frontiers (não predatória). Fidelidade conferida no texto, todos corretos e na direção certa (SMD positivo = favorece o aquático, harmonizado pelos autores): dor SMD 0,91 (IC95% 0,21-1,60; P = 0,011; I² 88,1%; 9 estudos, n = 499); função SMD 0,70 (IC95% 0,20-1,20; P = 0,006; I² 86,5%; 8 estudos, n = 468); marcha SMD 0,44 (IC -0,75 a 1,62; ns); equilíbrio SMD 0,93 (IC 0,54-1,32; 2 estudos; com Hartung-Knapp cruza o nulo, corretamente anotado). Comparação certa (aquático vs controle sem exercício/baixa intensidade), momento pós-intervenção. Dosagem: as faixas 3-16 semanas, 2-5 sessões/semana, 40-60 min estão literais no texto; séries, repetições, carga, progressão e supervisão não são relatadas no texto principal (detalhe por estudo só no suplemento S6, não disponível), então os null estão corretos. AMSTAR 2: falha crítica só no item 7 => baixa (ressalva). Itens 2 (PROSPERO citado, sem data de registro nem desvios) e 4 (5 bases e estratégia em apêndice, sem literatura cinzenta, registros de ensaios ou listas de referências; exclusão de resumos de congresso sem justificativa) ficaram em parcial; um avaliador mais estrito poderia marcar o item 4 como 'nao', o que levaria a criticamente baixa e reprovação. Mantive parcial porque há >= 2 bases, estratégia completa e busca recente, e não há restrição de idioma declarada. Certeza: começa alta (revisão de ECR); -1 risco de viés, -1 inconsistência (heterogeneidade só em parte explicada por Taglietti 2018), -1 imprecisão (IC cruza o limiar SMD 0,5) = muito baixa. O GRADE dos autores é baixa porque não rebaixaram por imprecisão. Classificação: concordo com 'recomendado' pela regra literal de config/criterios.yaml (efeito agrupado significativo, robusto ao Hartung-Knapp, e estimativa pontual >= SMD 0,5 em dor e função). Os próprios autores dizem que não dá para saber se o efeito supera o MCID de cada instrumento; o resumo deve deixar claro que a recomendação é frágil (certeza muito baixa, função dependente de um estudo, prescrição ótima não identificada)."
 }

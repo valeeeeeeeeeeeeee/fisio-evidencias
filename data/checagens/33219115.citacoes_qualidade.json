@@ -1,0 +1,61 @@
+{
+  "pmid": "33219115",
+  "quando": "2026-12-08T23:55:54+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Inclusion criteria were: age 18–35 years old; history of knee pain localised in the region of the patellar tendon in association with training and competition",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "Centralised computer-based randomisation was performed in a 1:1 ratio to PTLE (interventional treatment) or EET (control treatment), using computer-generated block randomisation with a variable block size ranging from 4 to 10.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "The allocation sequence was concealed until patients were enrolled and assigned to interventions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "There were no between-group differences in baseline characteristics, except for a longer symptom duration in the intervention group (119 vs 78 weeks)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "blinding of the intervention was not possible for the study patients",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "The VISA-P questionnaire was self-administered without assistance at baseline, 12 weeks and 24 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Nine patients (12%) were lost to follow-up; 1 in the intervention group and 8 in the control group.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Statistical analyses following an intention-to-treat approach were performed by the main investigator (SJB) under supervision of a biomedical statistician (JZ).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "The adjusted mean between-group difference in VISA-P score was not significant at 12 weeks (1 (95% CI −6 to 8); p=0.69) and significant at 24 weeks (9 (95% CI 1 to 16); p=0.023), in favour of the PTLE group.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "The estimated mean VISA-P score improved significantly from 56 (95% CI 52 to 61) at baseline to 84 (95% CI 79 to 89); p<0.001 at 24 weeks in the PTLE group",
+      "resultado": "exato"
+    }
+  ]
+}

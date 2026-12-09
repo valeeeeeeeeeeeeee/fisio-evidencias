@@ -1,0 +1,41 @@
+{
+  "pmid": "38243408",
+  "quando": "2026-12-08T18:14:54+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "From 2103 studies, 10 randomized clinical trials comprising 1411 individuals were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Physical therapist interventions based on exercise programs demonstrate superior short-term outcomes in pain reduction and knee extensor strength compared to surgical treatment.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "In cases where surgery is deemed necessary, including postsurgical, physical therapist interventions are highly recommended to enhance muscle strength and alleviate pain.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "greater reductions in pain at rest (APM vs physical therapist interventions: 0.73 [95% CI = 0.20 to 1.26]",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "APM vs APM plus physical therapist interventions: 0.59 [95% CI = 0.15 to 1.03]",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "It offers comparable or superior short-term pain reduction and strength improvements, with a lower risk of side effects.",
+      "resultado": "exato"
+    }
+  ]
+}

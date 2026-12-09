@@ -1,0 +1,41 @@
+{
+  "pmid": "39927331",
+  "quando": "2026-12-08T23:47:08+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 11 randomized controlled trials (whole-body vibration training = 4, core-stability training = 2, strength training = 3, blood flow restriction training = 1, and aquatic training = 1) involving 552 anterior cruciate ligament surgery patients were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The treatment duration varied from 1 to 6 months.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "ET significantly lowered VAS scores compared to conventional rehabilitation (WMD = −0.53, 95% CI: −0.82 ‐ −0.24, and p < 0.001)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "ET significantly improved knee joint function (SMD = 2.06, 95% CI: 0.88 ‐ 3.24, and p = 0.001)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "the original studies did not provide relevant information on possible adverse events",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "This research was supported by the Jiangsu University blue project funding project.",
+      "resultado": "exato"
+    }
+  ]
+}

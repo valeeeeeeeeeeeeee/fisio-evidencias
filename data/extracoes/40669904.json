@@ -1,0 +1,20 @@
+{
+  "pmid": "40669904",
+  "tipo_estudo": "outro",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 4: overview de revisões sistemáticas sem síntese quantitativa (sem meta-análise); só contagem de revisões que concluíram 'efetivo', sem exercício dosável nem efeito por exercício"},
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "58 revisões sistemáticas de ECRs em pacientes com osteoartrite de joelho tratados conservadoramente com exercício",
+    "n_total": null,
+    "n_estudos": 58,
+    "idade_media": null,
+    "trecho": "58 systematic reviews were selected."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "Número de eventos adversos relacionados à intervenção foi pequeno.", "trecho": "The number of intervention-related adverse events was small."},
+  "financiamento_conflitos": {"descricao": "Financiado por bolsa da Japan Society for the Promotion of Science; financiador sem papel no estudo.", "trecho": "The funder played no role in the study design; collection, analysis and interpretation of data; writing of the report; and the decision to submit the article for publication."},
+  "observacoes": "Overview sem meta-análise e sem dosagem (os autores admitem relato inconsistente de parâmetros do exercício). Excluído na confirmação com texto completo."
+}

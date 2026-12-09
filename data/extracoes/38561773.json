@@ -1,0 +1,193 @@
+{
+ "pmid": "38561773",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "PFPS (condição ativa); SFE (exercício) difere entre os braços; dor e função; ECR com resultados"
+ },
+ "condicao": "patelofemoral",
+ "populacao": {
+  "descricao": "Adultos de 18-35 anos com dor patelofemoral e navicular drop > 10 mm; 21 homens e 7 mulheres",
+  "n_total": 28,
+  "n_estudos": null,
+  "idade_media": "21.3 (estudo) e 22.5 (controle) anos",
+  "trecho": "Twenty-eight male and female patients with patellofemoral pain syndrome with age ranged from 18 to 35 years old participated in this study."
+ },
+ "grupos": [
+  {
+   "nome": "Grupo estudo (SFE + exercícios de quadril e joelho)",
+   "tipo": "exercicio",
+   "n": 14
+  },
+  {
+   "nome": "Grupo controle (exercícios de quadril e joelho)",
+   "tipo": "exercicio",
+   "n": 14
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Exercício do pé curto (short foot exercise, SFE)",
+   "descricao": "Elevar o arco longitudinal medial, encurtando o pé no eixo anteroposterior e aproximando a cabeça do 1º metatarso do calcanhar sem flexão dos dedos; sustentação por cinco segundos. Progressão sentado, bipodal e unipodal. Associado ao programa de quadril e joelho.",
+   "grupo": "Grupo estudo (SFE + exercícios de quadril e joelho)",
+   "fase": null,
+   "series": "3",
+   "repeticoes": "15 (sustentação de five seconds)",
+   "carga": "peso corporal",
+   "frequencia_semanal": "two days per week",
+   "duracao_semanas": "6",
+   "progressao": "Sentado, depois apoio bipodal, depois apoio unipodal (a cada duas semanas)",
+   "supervisionado": null,
+   "trechos": [
+    "The elevated MLA position would be maintained for five seconds in each repetition.",
+    "Participants performed the SFE in 3 sets of 15 repetitions each day for two days per week for 6 weeks (with at least one day between each session)",
+    "The participants had to start the exercise in a sitting position (in the first and second weeks) and then progress to a double stance (in the third and fourth weeks), then a single-leg stance position (in the fifth and sixth weeks)"
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "To perform SFE, participants were A to elevate the MLA, shorten the foot in the anterior-posterior line, and approximate the first metatarsal head toward the heel without toe flexion."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "VAS: diferença entre grupos 2.6 cm (IC95% 1.8-3.4, p = 0.001) >= MCID de 2 cm, e melhora intragrupo de 5.1 cm. AKPS também significativo (-4, p = 0.010) mas < MCID de 10; n pequeno (28) e 6 semanas sem seguimento.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Programa de exercícios de quadril e joelho (hip and knee focused exercises)",
+   "descricao": "Quadril: abdução em decúbito lateral, rotação externa (clamshell) e extensão em prono. Joelho: elevação da perna estendida em supino, extensão terminal em supino (de 10° de flexão à extensão) e mini-agachamento a 45° com apoio na parede. Realizado nos dois braços; no controle é o único tratamento.",
+   "grupo": "Grupo controle (exercícios de quadril e joelho)",
+   "fase": null,
+   "series": "3",
+   "repeticoes": "10 a 20 (progressão de 3 sets of 10 repetitions to 3 sets of 20 repetitions)",
+   "carga": "Inicialmente sem carga adicional; depois weight cuff ou resistance tubing",
+   "frequencia_semanal": "two days per week",
+   "duracao_semanas": "6",
+   "progressao": "Aumento de repetições de 10 para 20 e depois resistência com caneleira ou tubo elástico",
+   "supervisionado": null,
+   "trechos": [
+    "For the hip and knee focused exercises: the number of repetitions is increased from 3 sets of 10 repetitions to a maximum of 3 sets of 20 repetitions.",
+    "Thereafter resistance is increased using a weight cuff or resistance tubing.",
+    "Participants received their interventions during 6 consecutive weeks (12 sessions)."
+   ],
+   "especificidade": {
+    "nivel": "programa",
+    "trecho": "The hip-focused exercises were based on previous studies and consisted of side-lying hip abduction, hip external rotation (clamshell), and prone hip extension... consisted of supine straight leg raises, supine terminal knee extensions (from 10° flexion to full extension), and a mini-squat (45° flexion) with the back supported against the wall"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Braço controle: melhora intragrupo VAS 2.9 cm (>= 2 cm) e AKPS 81 para 92.6 (>= 10); sem comparação contra não-exercício, portanto sem superioridade demonstrada.",
+    "desfechos_base": [
+     1,
+     3
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "primario": true,
+   "grupo": "Grupo estudo (SFE + exercícios de quadril e joelho)",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": 5.1,
+   "diferenca_entre_grupos": 2.6,
+   "ic95_inferior": 1.8,
+   "ic95_superior": 3.4,
+   "p_valor": 0.001,
+   "p_operador": "=",
+   "significativo_entre_grupos": true,
+   "mcid_referencia": 2,
+   "mcid_fonte": "config/criterios.yaml: 20 mm convertido para 2 cm (escala de 10 cm)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": true,
+   "instrumento": "VAS dor (0-10 cm)",
+   "dominio": "dor",
+   "momento": "6 semanas",
+   "comparacao": "SFE + quadril/joelho vs quadril/joelho",
+   "resultado": "Pós-tratamento 0.7 vs 3.3 cm; DM 2.6 (IC95% 1.8, 3.4), p = 0.001; melhora intragrupo estudo 5.1 cm",
+   "trecho": "Post-treatment | 3.3 ± 1.2 | 0.7 ± 0.6 | 0.001* | 2.6 (1.8, 3.4) | 0.64 ... MD (95% CI), (Baseline – post) | 2.9 (2, 3.7) | 5.1 (4.3, 5.9) |  |  |"
+  },
+  {
+   "primario": true,
+   "grupo": "Grupo controle (exercícios de quadril e joelho)",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": 2.9,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "significativo_entre_grupos": null,
+   "mcid_referencia": 2,
+   "mcid_fonte": "config/criterios.yaml: 20 mm convertido para 2 cm (escala de 10 cm)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "instrumento": "VAS dor (0-10 cm)",
+   "dominio": "dor",
+   "momento": "6 semanas",
+   "comparacao": "SFE + quadril/joelho vs quadril/joelho (braço controle)",
+   "resultado": "Melhora intragrupo controle 2.9 cm (IC95% 2, 3.7)",
+   "trecho": "MD (95% CI), (Baseline – post) | 2.9 (2, 3.7) | 5.1 (4.3, 5.9) |  |  |"
+  },
+  {
+   "primario": true,
+   "grupo": "Grupo estudo (SFE + exercícios de quadril e joelho)",
+   "basal_grupo": 79.6,
+   "final_grupo": 96.6,
+   "melhora_intragrupo": null,
+   "diferenca_entre_grupos": -4,
+   "ic95_inferior": -7,
+   "ic95_superior": -1,
+   "p_valor": 0.01,
+   "p_operador": "=",
+   "significativo_entre_grupos": true,
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": true,
+   "instrumento": "AKPS (Kujala, 0-100)",
+   "dominio": "funcao",
+   "momento": "6 semanas",
+   "comparacao": "SFE + quadril/joelho vs quadril/joelho",
+   "resultado": "Pós-tratamento 96.6 vs 92.6; DM -4 (IC95% -7, -1), p = 0.010; basal estudo 79.6",
+   "trecho": "Post-treatment | 92.6 ± 3.7 | 96.6 ± 3.9 | 0.010* | -4 (-7, -1) | 0.23 ... Pre-treatment | 81 ± 5.3 | 79.6 ± 4.9 | 0.419 | 1.6 (-2.4, 5.5) | 0.03"
+  },
+  {
+   "primario": true,
+   "grupo": "Grupo controle (exercícios de quadril e joelho)",
+   "basal_grupo": 81,
+   "final_grupo": 92.6,
+   "melhora_intragrupo": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "significativo_entre_grupos": null,
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "instrumento": "AKPS (Kujala, 0-100)",
+   "dominio": "funcao",
+   "momento": "6 semanas",
+   "comparacao": "braço controle, intragrupo",
+   "resultado": "Basal 81 para 92.6 pós-tratamento",
+   "trecho": "Post-treatment | 92.6 ± 3.7 | 96.6 ± 3.9 | 0.010* | -4 (-7, -1) | 0.23 ... Pre-treatment | 81 ± 5.3 | 79.6 ± 4.9 | 0.419 | 1.6 (-2.4, 5.5) | 0.03"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Autofinanciado; sem conflitos de interesse declarados",
+  "trecho": "This study was self-funded."
+ },
+ "observacoes": "Dosagem detalhada do programa de quadril/joelho está no apêndice (material suplementar), não disponível. Supervisão não informada. Controle é exercício ativo; SFE é o fator testado."
+}

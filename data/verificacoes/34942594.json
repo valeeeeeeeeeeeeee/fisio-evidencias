@@ -1,0 +1,44 @@
+{
+ "pmid": "34942594",
+ "veredito": "reprovado",
+ "motivos": [
+  "AMSTAR 2 criticamente baixa: falhas críticas nos itens 2 (protocolo não relatado), 7 (lista de excluídos não relatada) e 13 (conclusão 'has proven to be effective' sem ponderar o risco de viés moderado de todos os estudos)",
+  "Reprovação só por qualidade metodológica; integridade, citações e extração sem erros relevantes",
+  "Extração baseada só no abstract"
+ ],
+ "qualidade": {
+  "instrumento": "AMSTAR2",
+  "nota": null,
+  "classificacao": "criticamente_baixa",
+  "itens": [
+   {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "Critérios PICO explícitos (população, intervenção ativa, desfechos, desenho).", "trecho": "Based on the PICO strategy, the inclusion criteria were clinical trials published in English or Spanish; outcomes of function, pain, and strength; patients with patellar tendinopathy with no age or gender limitations; using an active intervention"},
+   {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Abstract não menciona PROSPERO nem protocolo prévio.", "trecho": null},
+   {"item": "3. Justificativa para os desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Inclui 'clinical trials' sem justificar o desenho.", "trecho": null},
+   {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Quatro bases e literatura cinzenta, mas restrição de idioma (inglês/espanhol); sem menção a referências ou registros de ensaios.", "trecho": "MEDLINE, WoS, Cochrane Plus, PEDro, and the gray literature were searched from inception to July 2021."},
+   {"item": "5. Seleção de estudos em duplicata", "atende": "parcial", "justificativa": "Dois revisores independentes analisaram os dados; não fica claro se a seleção foi em duplicata.", "trecho": "All data were analyzed by 2 independent reviewers (P.N.-M. and D.H.-G.)."},
+   {"item": "6. Extração de dados em duplicata", "atende": "parcial", "justificativa": "Mesma frase genérica sobre dois revisores independentes.", "trecho": "All data were analyzed by 2 independent reviewers (P.N.-M. and D.H.-G.)."},
+   {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+   {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Só o número de estudos incluídos.", "trecho": "A total of 136 articles were identified, of which 12 met the eligibility criteria."},
+   {"item": "9. Técnica adequada de avaliação de risco de viés (crítico)", "atende": "parcial", "justificativa": "Usou PEDro e Jadad; Jadad é ferramenta limitada para risco de viés, mas há avaliação formal.", "trecho": "The methodological quality and risk of bias assessment were performed with the PEDro and Jadad scale, respectively."},
+   {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+   {"item": "12. Impacto do risco de viés nos resultados (meta-análise)", "atende": "nao_informado", "justificativa": "Sem meta-análise (síntese descritiva); não relatado.", "trecho": null},
+   {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "nao", "justificativa": "Todos os estudos com risco de viés moderado, mas a conclusão afirma eficácia comprovada sem ressalva.", "trecho": "A treatment based on load monitoring and physical exercise has proven to be effective in rehabilitating patellar tendinopathy, with positive results in the short and medium term."},
+   {"item": "14. Explicação da heterogeneidade", "atende": "nao_informado", "justificativa": "Não discutida no abstract.", "trecho": null},
+   {"item": "16. Conflitos de interesse dos autores da revisão", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null}
+  ]
+ },
+ "integridade": {
+  "resultado_script": "ok",
+  "bloqueios": [],
+  "ressalvas": []
+ },
+ "fidelidade": {
+  "citacoes_aprovadas": true,
+  "nao_encontrados": 0,
+  "erros_de_extracao": [],
+  "erros_menores": [],
+  "omissoes_revisadas": []
+ },
+ "concorda_classificacao": true,
+ "observacoes": "Revisão sistemática com síntese qualitativa (sem meta-análise); itens 11 e 15 do AMSTAR 2 não aplicáveis e omitidos. Só abstract disponível. Sem dosagem no texto: todos os campos null estão corretos (checar_numeros sem possíveis omissões). Direção do efeito (melhora de função, dor e força) confere. Nível nao_atende e especificidade generico corretos: sem diferença entre grupos, IC95% ou tamanho de efeito, e sem exercício descrito. Certeza: alta → muito_baixa (risco de viés: AMSTAR 2 criticamente baixa e estudos com risco moderado; base só no abstract; sem dados de efeito/imprecisão). Integridade ok (MEDLINE, DOI confere, sem retratação). Reprovação só por qualidade, não por extração."
+}

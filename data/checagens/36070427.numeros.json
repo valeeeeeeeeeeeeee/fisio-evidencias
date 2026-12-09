@@ -1,0 +1,27 @@
+{
+  "pmid": "36070427",
+  "quando": "2026-12-08T13:19:01+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "# Six Treatments Have Positive Effects at 3 Months for People With Patellofemoral Pain: A Systematic Review Wi",
+        "We extracted homogenous pain and function data at short- (≤3 months), medium- (>3 to ≤12 months) and long-term (>12 months) fol",
+        "in and function data at short- (≤3 months), medium- (>3 to ≤12 months) and long-term (>12 months) follow-up. Interventions demons"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "# Six Treatments Have Positive Effects at 3 Months for People With Patellofemoral Pain: A Systematic Review Wi",
+        "We extracted homogenous pain and function data at short- (≤3 months), medium- (>3 to ≤12 months) and long-term (>12 months) fol",
+        "in and function data at short- (≤3 months), medium- (>3 to ≤12 months) and long-term (>12 months) follow-up. Interventions demons"
+      ]
+    }
+  ]
+}

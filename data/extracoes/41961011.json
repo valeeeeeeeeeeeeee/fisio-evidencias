@@ -1,0 +1,26 @@
+{
+"pmid":"41961011","tipo_estudo":"ECR","fonte_texto":"abstract",
+"triagem":{"incluido":true,"motivo":"4 perguntas ok: lesão meniscal degenerativa (ativa); exercício difere entre braços (OKC vs CKC); KOOS/VAS; ECR com resultados. Só abstract disponível."},
+"condicao":"menisco",
+"populacao":{"descricao":"Pacientes com lesão meniscal degenerativa, telerreabilitação de 8 semanas","n_total":56,"n_estudos":null,"idade_media":null,"trecho":"Fifty-six patients with DMT were randomized to an 8-week one-on-one synchronous telerehabilitation program."},
+"grupos":[{"nome":"OKC","tipo":"exercicio","n":null},{"nome":"CKC","tipo":"exercicio","n":null}],
+"exercicios":[
+{"nome":"Fortalecimento em cadeia cinética aberta (open kinetic chain exercises)","descricao":"Rehabilitação iniciada com exercícios de cadeia cinética aberta nas 2 primeiras semanas; das semanas 3 a 8, fortalecimento da mesma cadeia mais exercícios funcionais idênticos, em telerreabilitação individual síncrona. Exercícios específicos não listados no abstract.","grupo":"OKC","fase":null,"series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":"8","progressao":null,"supervisionado":true,
+"trechos":["Fifty-six patients with DMT were randomized to an 8-week one-on-one synchronous telerehabilitation program."],
+"especificidade":{"nivel":"generico","trecho":null},
+"classificacao_satisfacao":{"nivel":"recomendado","justificativa":"KOOS dor (primário): diferença entre grupos 12,01 (IC95% 0,71-18,71) a favor de OKC, significativa e >= MCID 8; KOOS QoL 17,60 (IC95% 4,84-30,36). Baseado só no abstract.","desfechos_base":[0,1]}},
+{"nome":"Fortalecimento em cadeia cinética fechada (closed kinetic chain exercises)","descricao":"Rehabilitação iniciada com exercícios de cadeia cinética fechada nas 2 primeiras semanas; das semanas 3 a 8, fortalecimento da mesma cadeia mais exercícios funcionais idênticos, em telerreabilitação individual síncrona. Exercícios específicos não listados no abstract.","grupo":"CKC","fase":null,"series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":"8","progressao":null,"supervisionado":true,
+"trechos":["Fifty-six patients with DMT were randomized to an 8-week one-on-one synchronous telerehabilitation program."],
+"especificidade":{"nivel":"generico","trecho":null},
+"classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"Inferior ao OKC em KOOS dor e QoL; abstract não traz valores numéricos da melhora intragrupo (só 'significant improvements'), sem dados suficientes.","desfechos_base":[0]}}
+],
+"desfechos":[
+{"instrumento":"KOOS Pain","dominio":"dor","primario":true,"momento":"8 semanas","grupo":"OKC","comparacao":"OKC vs CKC","resultado":"mean difference 12.01 (95% CI: 0.71-18.71)","significativo_entre_grupos":true,"diferenca_entre_grupos":12.01,"ic95_inferior":0.71,"ic95_superior":18.71,"p_valor":null,"p_operador":null,"basal_grupo":null,"final_grupo":null,"melhora_intragrupo":null,"mcid_referencia":8,"mcid_fonte":"config/criterios.yaml (KOOS subescala)","atinge_mcid":true,"melhora_intragrupo_atinge_mcid":null,
+"trecho":"the OKC group demonstrated greater improvements in KOOS Pain and Knee-related Quality of Life subscales, with mean differences of 12.01 (95% CI: 0.71-18.71) and 17.60 (95% CI: 4.84-30.36), respectively."},
+{"instrumento":"KOOS Knee-related Quality of Life","dominio":"funcao","primario":true,"momento":"8 semanas","grupo":"OKC","comparacao":"OKC vs CKC","resultado":"mean difference 17.60 (95% CI: 4.84-30.36)","significativo_entre_grupos":true,"diferenca_entre_grupos":17.6,"ic95_inferior":4.84,"ic95_superior":30.36,"p_valor":null,"p_operador":null,"basal_grupo":null,"final_grupo":null,"melhora_intragrupo":null,"mcid_referencia":8,"mcid_fonte":"config/criterios.yaml (KOOS subescala)","atinge_mcid":true,"melhora_intragrupo_atinge_mcid":null,
+"trecho":"the OKC group demonstrated greater improvements in KOOS Pain and Knee-related Quality of Life subscales, with mean differences of 12.01 (95% CI: 0.71-18.71) and 17.60 (95% CI: 4.84-30.36), respectively."}
+],
+"eventos_adversos":{"descricao":"não informado","trecho":null},
+"financiamento_conflitos":{"descricao":"não informado","trecho":null},
+"observacoes":"Extração só do abstract: dosagem e lista de exercícios não informadas. IC95% de KOOS dor (0,71-18,71) é assimétrico em torno de 12,01 como publicado; verificador deve olhar. Domínio da KOOS QoL classificado como funcao por aproximação."
+}

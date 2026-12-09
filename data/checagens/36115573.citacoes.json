@@ -1,0 +1,31 @@
+{
+  "pmid": "36115573",
+  "quando": "2026-12-08T18:12:21+00:00",
+  "total": 4,
+  "exatos": 4,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "resulting in 17 included studies",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "We found strong evidence for positive effects of exercise prehabilitation compared to no prehabilitation on pain at 6 months and on function at 12 months post-TKA (non-stratified studies).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "strong evidence for positive effects of exercise prehabilitation compared to no prehabilitation on pain at 6 months",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "on function at 12 months post-TKA (non-stratified studies)",
+      "resultado": "exato"
+    }
+  ]
+}

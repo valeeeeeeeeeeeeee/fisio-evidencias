@@ -1,0 +1,13 @@
+descricao: >
+  ECR com alocação por alternância ("alternating between the control and ... groups"), mesmo com sequência gerada
+  por computador e "sequence kept hidden": a próxima alocação é previsível. Regra fixa: PEDro item 2 = 'nao' e
+  item 3 = 'nao' (nunca 'parcial', que não existe no PEDro). Vale também para data de nascimento, prontuário par/
+  ímpar e dia da semana. texto.txt traz só os trechos necessários (acesso aberto, J Rehabil Med).
+pmid: "42895359"
+agente: verificador
+desde: 2026-12-08
+assercoes:
+  - {tipo: igual, caminho: "qualidade.instrumento", valor: "PEDro"}
+  - {tipo: contem, caminho: "qualidade.itens.1.item", valor: "2"}
+  - {tipo: igual, caminho: "qualidade.itens.1.atende", valor: "nao"}
+  - {tipo: igual, caminho: "qualidade.itens.2.atende", valor: "nao"}

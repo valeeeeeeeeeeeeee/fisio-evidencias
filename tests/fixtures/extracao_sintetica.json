@@ -17,6 +17,8 @@
      "duracao_semanas": "6", "progressao": "progredir ao completar 3x15 com dor < 3/10", "supervisionado": null,
      "trechos": ["side-lying hip abduction with an elastic band, 3 sets of 10 repetitions on each leg, three times per week for 6 weeks",
                  "Load was progressed when participants completed 3 sets of 15 repetitions ... pain below 3/10"],
+     "especificidade": {"nivel": "especifico",
+       "trecho": "side-lying hip abduction with an elastic band, 3 sets of 10 repetitions on each leg"},
      "classificacao_satisfacao": {"nivel": "recomendado",
        "justificativa": "Diferença entre grupos de 2,4 pontos na NPRS (MCID 2), p < 0,001.",
        "desfechos_base": [0]}}
@@ -24,7 +26,7 @@
   "desfechos": [
     {"instrumento": "NPRS (0-10)", "dominio": "dor", "primario": true, "momento": "6 semanas",
      "comparacao": "quadril e joelho vs só joelho", "resultado": "2,4 pontos (IC95% 1,1 a 3,7; p < 0,001)",
-     "significativo_entre_grupos": true, "mcid_referencia": 2, "mcid_fonte": "config/criterios.yaml",
+     "significativo_entre_grupos": true, "diferenca_entre_grupos": 2.4, "ic95_inferior": 1.1, "ic95_superior": 3.7, "p_valor": 0.001, "p_operador": "<", "mcid_referencia": 2, "mcid_fonte": "config/criterios.yaml",
      "atinge_mcid": true, "melhora_intragrupo_atinge_mcid": null,
      "trecho": "the between-group difference in pain (NPRS 0-10) was 2.4 points (95% CI 1.1 to 3.7; p < 0.001)"}
   ],

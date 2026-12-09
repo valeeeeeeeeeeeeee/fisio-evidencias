@@ -1,0 +1,22 @@
+{
+  "pmid": "35310174",
+  "doi": "10.1155/2022/4287555",
+  "quando": "2026-12-08T23:54:10+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "A Systematic Review and Meta-Analysis on Randomized Control Trials for Preoperative Rehabilitation in Patients Planning for Joint Replacement Surgery for Better Outcomes",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Healthcare Engineering",
+      "editora": "Wiley"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

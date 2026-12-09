@@ -1,0 +1,91 @@
+{
+ "pmid": "36072023",
+ "tipo_estudo": "revisao_sistematica",
+ "fonte_texto": "texto_completo",
+ "triagem": {"incluido": true, "motivo": "Revisão sistemática de programas de exercício após reconstrução do LCA, com taxa de retorno ao esporte como desfecho. Dúvida: sem comparação entre grupos nem síntese quantitativa (pergunta 4)."},
+ "condicao": "lca",
+ "populacao": {
+  "descricao": "Atletas após reconstrução do LCA; 4 estudos incluídos (2 ECR, 1 série de casos, 1 piloto)",
+  "n_total": 130,
+  "n_estudos": 4,
+  "idade_media": null,
+  "trecho": "From 1032 identified articles, four reports (N = 130) met inclusion criteria, all of which examined the recovery after ACLR."
+ },
+ "grupos": [
+  {"nome": "Exercício (ACL-SPORTS: SAP e SAP+PERT)", "tipo": "exercicio", "n": 79},
+  {"nome": "Reabilitação baseada em critérios (Joreitz)", "tipo": "exercicio", "n": 43}
+ ],
+ "exercicios": [
+  {
+   "nome": "Programa ACL-SPORTS de fortalecimento, agilidade e prevenção secundária (SAP)",
+   "descricao": "Programa pós-LCA em fase tardia (3-9 meses): exercícios pliométricos e de equilíbrio (saltos unipodais triplos, tuck jumps, box drops), fortalecimento (Nordic de isquiotibiais, agachamento com abdução do quadril) e treino de agilidade. O grupo SAP+PERT acrescenta perturbações em superfícies instáveis.",
+   "grupo": "Exercício (ACL-SPORTS: SAP e SAP+PERT)",
+   "fase": "3 a 9 meses de pós-operatório",
+   "series": null, "repeticoes": null, "carga": null,
+   "frequencia_semanal": "2x/semana",
+   "duracao_semanas": "5",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Both groups underwent 10 training sessions, two times per week for 5 weeks.",
+    "Plyometric and balance exercises included triple single-legged hops, tuck jumps and box drops, Nordic hamstring exercise and squats with hip abduction were completed in terms of strengthening exercises"
+   ],
+   "especificidade": {"nivel": "programa", "trecho": "Plyometric and balance exercises included triple single-legged hops, tuck jumps and box drops, Nordic hamstring exercise and squats with hip abduction were completed in terms of strengthening exercises"},
+   "classificacao_satisfacao": {"nivel": "nao_atende", "justificativa": "Só taxas descritivas de retorno ao esporte, sem comparação entre grupos, dor/função/satisfação nem MCID.", "desfechos_base": [0, 1]}
+  },
+  {
+   "nome": "Reabilitação baseada em critérios em 5 fases (criterion-based rehabilitation)",
+   "descricao": "Cinco fases: AVDs, ADM e fortalecimento de quadríceps, corrida na esteira, agilidade, saltos bipodais e saltos unipodais com cortes; fases finais individualizadas ao esporte.",
+   "grupo": "Reabilitação baseada em critérios (Joreitz)",
+   "fase": null,
+   "series": null, "repeticoes": null, "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": "Progressão por critérios, em 5 fases",
+   "supervisionado": null,
+   "trechos": [
+    "The program consisted of five phases of rehabilitation, starting with becoming independent with activities of daily living, and progressing to running, basic agility training, plyometrics, and rotational cutting and pivoting."
+   ],
+   "especificidade": {"nivel": "generico", "trecho": null},
+   "classificacao_satisfacao": {"nivel": "nao_atende", "justificativa": "Só taxa descritiva de retorno ao esporte em série de casos, sem comparação nem MCID.", "desfechos_base": [2]}
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Taxa de retorno ao esporte (Arundale 2018, homens)",
+   "dominio": "retorno_esporte", "primario": null, "momento": "2 anos",
+   "grupo": "Exercício (ACL-SPORTS: SAP e SAP+PERT)",
+   "comparacao": "sem comparação (descritivo)",
+   "resultado": "Aos 2 anos, todos retornaram ao esporte, 95% ao nível pré-lesão",
+   "significativo_entre_grupos": null, "diferenca_entre_grupos": null, "ic95_inferior": null, "ic95_superior": null,
+   "p_valor": null, "p_operador": null, "melhora_intragrupo": null,
+   "mcid_referencia": null, "atinge_mcid": null, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Two years after ACLR all athletes had returned to sport, 95% at their preinjury level and only one athlete had a second ACL injury."
+  },
+  {
+   "instrumento": "Taxa de retorno ao esporte (Capin 2019, mulheres)",
+   "dominio": "retorno_esporte", "primario": null, "momento": "2 anos",
+   "grupo": "Exercício (ACL-SPORTS: SAP e SAP+PERT)",
+   "comparacao": "sem comparação (descritivo)",
+   "resultado": "100% retornaram ao esporte, 87% ao nível pré-lesão",
+   "significativo_entre_grupos": null, "diferenca_entre_grupos": null, "ic95_inferior": null, "ic95_superior": null,
+   "p_valor": null, "p_operador": null, "melhora_intragrupo": null,
+   "mcid_referencia": null, "atinge_mcid": null, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "100% returned to sport, 87% to preinjury level"
+  },
+  {
+   "instrumento": "Taxa de retorno ao esporte (Joreitz 2020)",
+   "dominio": "retorno_esporte", "primario": null, "momento": "2 anos",
+   "grupo": "Reabilitação baseada em critérios (Joreitz)",
+   "comparacao": "sem comparação (descritivo)",
+   "resultado": "84% retornaram ao nível pré-lesão aos 2 anos",
+   "significativo_entre_grupos": null, "diferenca_entre_grupos": null, "ic95_inferior": null, "ic95_superior": null,
+   "p_valor": null, "p_operador": null, "melhora_intragrupo": null,
+   "mcid_referencia": null, "atinge_mcid": null, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Results showed that at 2 years, 84% of athletes were able to return to their preinjury level of sports competition."
+  }
+ ],
+ "eventos_adversos": {"descricao": "Reportado apenas reinjúria do LCA em alguns estudos; sem eventos adversos sistemáticos.", "trecho": "Across these 2 years, nine ACL reinjuries were reported."},
+ "financiamento_conflitos": {"descricao": "Agência eslovena de pesquisa (ARRS); sem conflitos declarados.", "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."},
+ "observacoes": "Revisão sem registro prévio; sem síntese quantitativa nem comparação entre grupos. O braço psicossocial (CBPT por telefone, Coronado 2020) não é exercício e não foi extraído. Revisor tem dúvida sobre a pergunta 4 da triagem."
+}

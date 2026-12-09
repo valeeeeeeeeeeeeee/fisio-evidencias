@@ -1,0 +1,27 @@
+{
+  "pmid": "36057031",
+  "quando": "2026-12-08T15:41:09+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "variability in length and frequency such as: “supervised 1–2 times a week plus home exercises, for 6 weeks”; “twice a week for 8 week",
+        "rvised 1–2 times a week plus home exercises, for 6 weeks”; “twice a week for 8 weeks”; “3 supervised weeks followed by 8 weeks of ho",
+        "eek 12”; “16 supervised sessions in 8 weeks”; “for 12 weeks twice a week at home or at the gym, instructed by the therapist but with"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "h as: “supervised 1–2 times a week plus home exercises, for 6 weeks”; “twice a week for 8 weeks”; “3 supervised weeks followed",
+        "a week plus home exercises, for 6 weeks”; “twice a week for 8 weeks”; “3 supervised weeks followed by 8 weeks of home exercise",
+        "“twice a week for 8 weeks”; “3 supervised weeks followed by 8 weeks of home exercise program”; “twice in week 1, once in week 2"
+      ]
+    }
+  ]
+}

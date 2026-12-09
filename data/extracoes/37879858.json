@@ -1,0 +1,61 @@
+{
+ "pmid": "37879858",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "abstract",
+ "triagem": {"incluido": true, "motivo": "ECR (análise secundária) de menisco: exercício e educação vs cirurgia precoce, desfecho KOOS4; exercício difere entre os braços"},
+ "condicao": "menisco",
+ "populacao": {
+  "descricao": "Adultos jovens (18-40 anos) com lesão meniscal confirmada por RM; 82 de 121 completaram 2 anos",
+  "n_total": 121,
+  "idade_media": null,
+  "trecho": "A secondary analysis of a multicentre randomised controlled trial including 121 patients (18-40 years) with an MRI-verified meniscal tear."
+ },
+ "grupos": [
+  {"nome": "Exercício e educação com cirurgia tardia opcional", "tipo": "exercicio", "n": 43},
+  {"nome": "Cirurgia precoce", "tipo": "controle", "n": 39}
+ ],
+ "exercicios": [
+  {
+   "nome": "Exercício e educação com cirurgia tardia opcional (exercise and education with optional delayed surgery)",
+   "descricao": "Programa de exercício e educação como estratégia de tratamento; a dosagem não é descrita no abstract.",
+   "grupo": "Exercício e educação com cirurgia tardia opcional",
+   "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": null,
+   "duracao_semanas": null, "progressao": null, "supervisionado": null,
+   "trechos": ["young adults randomised to early surgery or exercise and education with optional delayed surgery for a meniscal tear"],
+   "especificidade": {"nivel": "generico", "trecho": null},
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "KOOS4 sem diferença entre exercício e cirurgia (-1.4; IC95% -9.1 a 6.2); melhora intragrupo do exercício de 21.5 pontos, acima do MCID de 8 do KOOS.",
+    "desfechos_base": [0]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "KOOS4 (0-100)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "2 anos",
+   "grupo": "Exercício e educação com cirurgia tardia opcional",
+   "comparacao": "exercício e educação vs cirurgia precoce",
+   "resultado": "Diferença ajustada na mudança -1.4 (IC95% -9.1, 6.2); melhora no grupo exercício 21.5 (15.0, 28.0); cirurgia 16.4 (10.4, 22.4)",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": -1.4,
+   "ic95_inferior": -9.1,
+   "ic95_superior": 6.2,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": 21.5,
+   "mcid_referencia": 8,
+   "mcid_fonte": "config/criterios.yaml (KOOS, cada subescala, 0-100)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "The mean (95% CI) adjusted differences in change in KOOS4 between intervention groups from baseline to 2 years was -1.4 (-9.1, 6.2) points. The mean improvement in KOOS4 was 16.4 (10.4, 22.4) in the surgical group and 21.5 (15.0, 28.0) in the exercise group."
+  }
+ ],
+ "eventos_adversos": {"descricao": "não informado", "trecho": null},
+ "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+ "observacoes": "Só abstract disponível; dosagem do exercício não informada. Análise secundária com 68% de seguimento."
+}

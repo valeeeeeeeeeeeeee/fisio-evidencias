@@ -2,41 +2,53 @@
   "pmid": "42349518",
   "veredito": "reprovado",
   "motivos": [
-    "ECR com PEDro < 4 (1/10), avaliado pelo único texto disponível (abstract): só a alocação aleatória é relatada; demais itens não informados não pontuam",
+    "ECR com PEDro 1/10 (< 4), avaliado pelo único texto disponível (abstract): só a alocação aleatória é relatada; itens não informados não pontuam",
+    "extração com erros: refazer (duracao_semanas omitida nos dois exercícios: 9 semanas no fortalecimento e 3 semanas na fase de ADM estão no texto)",
     "Extração baseada só no abstract (sem texto completo)",
-    "ECR sem registro prospectivo identificado (script de integridade)",
-    "Resultados só como tamanhos de efeito intragrupo (d), sem p, IC95%, valores brutos nem comparação estatística entre grupos",
-    "Fator testado é o NMES; o programa de exercício é idêntico nos dois grupos, sem comparação do exercício contra controle"
+    "ECR sem registro identificado (script de integridade)",
+    "Resultados só como tamanhos de efeito d de cada grupo, sem pontos da escala, p, IC95% nem comparação estatística entre grupos",
+    "Fator testado é a NMES; o programa de exercício é idêntico nos dois braços (pergunta 2 da triar-elegibilidade: na minha leitura, inelegível)"
   ],
   "qualidade": {
     "instrumento": "PEDro",
     "nota": 1,
     "classificacao": "ruim",
     "itens": [
-      {"item": "1. Critérios de elegibilidade", "atende": "nao_informado", "justificativa": "Abstract só diz homens após reconstrução do LCA; critérios não especificados (item não pontua).", "trecho": "Twenty-four male participants were randomly allocated"},
-      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Relatada alocação aleatória.", "trecho": "Twenty-four male participants were randomly allocated to rehabilitation exercise alone or combined with neuromuscular electrical stimulation."},
+      {"item": "1. Critérios de elegibilidade especificados", "atende": "nao_informado", "justificativa": "Abstract só diz homens após reconstrução do LCA; critérios não especificados (item não pontua).", "trecho": "Twenty-four male participants were randomly allocated"},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Alocação aleatória relatada.", "trecho": "Twenty-four male participants were randomly allocated to rehabilitation exercise alone or combined with neuromuscular electrical stimulation."},
       {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Não relatada no abstract.", "trecho": null},
       {"item": "4. Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Sem dados de linha de base.", "trecho": null},
-      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Não relatado; improvável com NMES.", "trecho": null},
+      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Não relatado; improvável com NMES sem simulação.", "trecho": null},
       {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
-      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
-      {"item": "8. Seguimento > 85%", "atende": "nao_informado", "justificativa": "Perdas e n analisado não relatados.", "trecho": null},
+      {"item": "7. Avaliadores cegos para desfecho-chave", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "8. Desfecho-chave em > 85% dos alocados", "atende": "nao_informado", "justificativa": "Perdas e n analisado por grupo não relatados.", "trecho": null},
       {"item": "9. Intenção de tratar", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
-      {"item": "10. Comparação estatística entre grupos", "atende": "nao_informado", "justificativa": "Abstract só apresenta d intragrupo de cada grupo lado a lado; nenhum teste ou estimativa entre grupos.", "trecho": "Lysholm score (d=1.527 vs. 0.653)"},
-      {"item": "11. Medidas de efeito e variabilidade", "atende": "nao", "justificativa": "Há tamanhos de efeito (d), mas nenhuma medida de variabilidade (DP, IC).", "trecho": "International Knee Documentation Committee score were greater in resistance exercise+neuromuscular electrical stimulation (d=1.006 vs. 0.034)"}
+      {"item": "10. Comparação estatística entre grupos", "atende": "nao_informado", "justificativa": "Abstract só põe lado a lado os d intragrupo de cada grupo; nenhum teste ou estimativa entre grupos relatado.", "trecho": "Lysholm score (d=1.527 vs. 0.653)"},
+      {"item": "11. Medidas de efeito e de variabilidade", "atende": "nao", "justificativa": "Há tamanhos de efeito (d), mas nenhuma medida de variabilidade (DP ou IC).", "trecho": "International Knee Documentation Committee score were greater in resistance exercise+neuromuscular electrical stimulation (d=1.006 vs. 0.034)"}
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ressalvas",
     "bloqueios": [],
-    "ressalvas": ["ECR sem número de registro encontrado no texto disponível"]
+    "ressalvas": [
+      "ECR sem número de registro encontrado no texto disponível",
+      "Financiamento e conflitos de interesse não avaliáveis (só abstract)"
+    ]
   },
   "fidelidade": {
     "citacoes_aprovadas": true,
     "nao_encontrados": 0,
-    "erros_de_extracao": []
+    "erros_de_extracao": [
+      "exercicios[1] (fortalecimento progressivo de quadríceps): duracao_semanas = null, mas o texto informa 9 semanas para essa fase ('progressive quadriceps strengthening three times weekly for 9 weeks'). A própria observação do revisor reconhece que as 9 semanas são da fase de fortalecimento, que é exatamente este exercício; a coluna de duração da planilha sairia 'não informado' em vez de 9 semanas.",
+      "exercicios[0] (amplitude de movimento): duracao_semanas = null, mas o texto informa a fase 'during weeks 1 to 3' (3 semanas); a coluna de duração sairia 'não informado' embora a fase diga semanas 1-3."
+    ],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "frequencia_semanal", "conclusao": "outro_grupo_ou_contexto", "justificativa": "'three times weekly' refere-se ao fortalecimento de quadríceps (exercício 1), não à fase de ADM das semanas 1-3, cuja frequência não é informada."},
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "omissao", "justificativa": "O trecho apontado (9 weeks) é de outro contexto (fortalecimento), mas a duração da ADM está no texto: 'during weeks 1 to 3' = 3 semanas. O campo não deveria ser null."},
+      {"exercicio": 1, "campo": "duracao_semanas", "conclusao": "omissao", "justificativa": "'progressive quadriceps strengthening three times weekly for 9 weeks': 9 semanas é a duração literal deste exercício."}
+    ]
   },
   "concorda_classificacao": true,
-  "observacoes": "Script de citações: 4/4 exatas. Integridade: DOI ok, MEDLINE, sem retratação; ressalva de registro não encontrado. Fidelidade conferida no texto: n=24 homens; dosagem (ADM sem. 1-3, fortalecimento progressivo de quadríceps 3x/sem por 9 sem); Lysholm d=1.527 vs 0.653; IKDC d=1.006 vs 0.034; ausência de p/IC; tudo correto. Classificação nao_atende do exercício único confirmada: sem significância entre grupos nem dados para checar MCID, e o exercício é comum aos dois braços (fator testado é NMES). PEDro 1/10 pelo abstract; regra de reprovação PEDro < 4 aplicada. Certeza: alta -> rebaixada por risco de viés (PEDro <= 5), imprecisão (n=24), evidência indireta (exercício não é o fator comparado) e base só no abstract = muito_baixa. Se o texto completo for obtido, a nota PEDro pode subir e o paper pode ser reavaliado."
+  "observacoes": "Conferência no texto (só abstract): frequência 3x/semana atribuída corretamente ao fortalecimento; d de Lysholm (1.527 RE+NMES vs 0.653 RE) e IKDC (1.006 vs 0.034) conferem em valor, grupo e direção; Lysholm/IKDC corretamente não primários (primário = força de quadríceps). Níveis nao_atende corretos: sem pontos da escala, p, IC nem diferença entre grupos, MCID inverificável. Certeza muito_baixa: rebaixada por risco de viés (PEDro 1/10), imprecisão (n=24), evidência indireta (efeito do exercício não isolado; fator testado é NMES) e base só no abstract. ELEGIBILIDADE (opinião, status não alterado): pela skill triar-elegibilidade considero INELEGÍVEL pela pergunta 2. O exercício é idêntico nos dois braços e a NMES é o fator testado; a tabela de sinais de exclusão cita literalmente 'NMES/BFR adicionados ao mesmo programa' e o motivo-modelo 'pergunta 2: NMES é o fator testado; exercício igual nos dois braços'. A cláusula 'braço só de exercício com resultado próprio' não salva o paper: aqui esse braço é o controle de um ensaio de add-on e seu 'resultado próprio' é só uma mudança pré-pós (d), sem comparador sem exercício, logo o efeito não pode ser atribuído ao exercício. Mesmo que se refaça a extração com as durações, o paper continua reprovado por PEDro < 4."
 }

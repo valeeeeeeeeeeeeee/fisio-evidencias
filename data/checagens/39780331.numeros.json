@@ -1,0 +1,18 @@
+{
+  "pmid": "39780331",
+  "quando": "2026-12-08T18:16:17+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "GilGonzález et al. | 2022 | RCT | 105/115 | 74.2/73.3 | — | 1 week after operation | CPM | BC | — | 24 weeks Jakobsen et al. |",
+        "5 | 74.2/73.3 | — | 1 week after operation | CPM | BC | — | 24 weeks Jakobsen et al. | 2014 | RCT | 35/37 | 66/63 | 29.8/29.4 |",
+        "tonen et al. | 2010 | RCT | 26/24 | 66.2/65.7 | 31.5/29.1 | 12 weeks after operation | Hydrotherapy | CPT | — | 3 mouths Liao et"
+      ]
+    }
+  ]
+}

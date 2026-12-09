@@ -1,0 +1,46 @@
+{
+  "pmid": "36125444",
+  "quando": "2026-12-08T18:12:29+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Sixteen trials (968 participants) were included; 14 qualified for meta-analysis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The authors included peer-reviewed articles comparing preoperative, short-, mid- or long-term effects of exercise-based physical therapy before primary unilateral TKA with TKA without prehabilitation.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "exercise-based physical therapy before primary unilateral TKA",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Low to very low certainty of evidence favored prehabilitation over no intervention for improving knee functioning before (g = 1.23; 95% CI: 0.49, 1.97)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "short-term: 1 day to 1 month, g = 0.90; 95% CI: 0.18, 1.61",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "mid-term: 6 weeks to 3 months, g = 0.45; 95% CI: 0.06, 0.84",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "There were no significant between-group differences at long-term follow-up (6-12 months, g = 0.07; 95% CI: -0.17, 0.30)",
+      "resultado": "exato"
+    }
+  ]
+}

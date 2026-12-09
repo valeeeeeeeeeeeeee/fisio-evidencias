@@ -1,0 +1,27 @@
+{
+ "pmid":"41320898","tipo_estudo":"meta_analise","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"Meta-análise de treino de força de alta intensidade pré-operatório (prehab) em artroplastia total de joelho vs controle, com desfechos de função; condição artroplastia ativa. Texto completo indisponível; só abstract."},
+ "condicao":"artroplastia",
+ "populacao":{"descricao":"Pacientes agendados para artroplastia total de joelho (7 estudos, ECRs e coortes)","n_total":419,"n_estudos":7,"idade_media":null,"trecho":"Seven studies, comprising 419 patients in total, were included."},
+ "grupos":[{"nome":"Treino de força de alta intensidade pré-operatório","tipo":"exercicio","n":null},{"nome":"Controle","tipo":"controle","n":null}],
+ "exercicios":[{
+  "nome":"Treino de força de alta intensidade pré-operatório (preoperative high-intensity strength training)",
+  "descricao":"Programa de prehabilitação com treino de força de alta intensidade antes da artroplastia total de joelho; exercícios e dosagem não descritos no abstract.",
+  "grupo":"Treino de força de alta intensidade pré-operatório","fase":null,"series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":null,"progressao":null,"supervisionado":null,
+  "trechos":["Preoperative high-intensity strength training as the prehabilitation programs for patients scheduled for TKA lead to better postoperative recovery, enhanced physical function, and improved quality of life."],
+  "especificidade":{"nivel":"generico","trecho":null},
+  "classificacao_satisfacao":{"nivel":"recomendado","justificativa":"WOMAC pSMD = -0.78 (IC95% -1.22 a -0.34), significativo a favor da intervenção e |SMD| >= 0,5 (regra provisória de MCID para SMD). Dosagem não informada no abstract.","desfechos_base":[0]}
+ }],
+ "desfechos":[{
+  "instrumento":"WOMAC","dominio":"funcao","primario":null,"momento":"pós-operatório (não especificado no abstract)","grupo":null,
+  "comparacao":"treino de alta intensidade pré-operatório vs controle (efeito agrupado)",
+  "resultado":"pSMD = -0.78, 95% CI, -1.22 to -0.34",
+  "significativo_entre_grupos":true,"diferenca_entre_grupos":-0.78,"ic95_inferior":-1.22,"ic95_superior":-0.34,"p_valor":null,"p_operador":null,
+  "basal_grupo":null,"final_grupo":null,"melhora_intragrupo":null,
+  "mcid_referencia":0.5,"mcid_fonte":"SMD (meta-analise, sem unidade) em config/criterios.yaml","atinge_mcid":true,"melhora_intragrupo_atinge_mcid":null,
+  "trecho":"WOMAC (pSMD = -0.78, 95% CI, -1.22 to -0.34)"
+ }],
+ "eventos_adversos":{"descricao":"Não informado no abstract.","trecho":null},
+ "financiamento_conflitos":{"descricao":"Não informado no abstract.","trecho":null},
+ "observacoes":"Apenas abstract disponível (europepmc indisponível). Dosagem e exercícios não descritos. WOMAC é escala composta/função no abstract; sinal negativo = melhor."
+}

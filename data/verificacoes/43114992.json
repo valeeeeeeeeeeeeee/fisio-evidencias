@@ -26,7 +26,6 @@
       {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Médias, DP, DM e IC95% relatados.", "trecho": "Post II | 79.04 ± 9.62 | 86.96 ± 6.54 | -7.92 | -12.60: -3.24 | 0.001 | 0.195"}
     ]
   },
-  "certeza": "baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],

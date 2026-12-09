@@ -1,0 +1,26 @@
+{
+  "pmid": "37879858",
+  "quando": "2026-12-08T23:41:21+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A secondary analysis of a multicentre randomised controlled trial including 121 patients (18-40 years) with an MRI-verified meniscal tear.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "young adults randomised to early surgery or exercise and education with optional delayed surgery for a meniscal tear",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The mean (95% CI) adjusted differences in change in KOOS4 between intervention groups from baseline to 2 years was -1.4 (-9.1, 6.2) points. The mean improvement in KOOS4 was 16.4 (10.4, 22.4) in the surgical group and 21.5 (15.0, 28.0) in the exercise group.",
+      "resultado": "exato"
+    }
+  ]
+}

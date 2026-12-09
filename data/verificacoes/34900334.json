@@ -1,0 +1,52 @@
+{
+  "pmid": "34900334",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: domínios críticos 2 (sem protocolo/registro prévio relatado), 7 (sem lista justificada de excluídos) e 15 (viés de publicação não investigado) falham",
+    "Revista fora do MEDLINE (PubMed-not-MEDLINE)",
+    "Sobreposição de dados com o PMID 37553459 (mesmo grupo de Glasgow, Challoumas/Millar; revisão viva que expande esta): a meta-análise isométrico vs isotônico é a mesma (mesmos 3 ECRs, MD 1,03, IC -2,6 a 0,5, I2=70%, p=0,19); não contar como evidência independente"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "PICO explícito.", "trecho": "Our population, intervention, comparator and outcomes (PICO) were defined as follows:"},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Nenhuma menção a PROSPERO ou protocolo prévio (a revisão viva de 2023, PMID 37553459, é que foi registrada).", "trecho": null},
+      {"item": "3. Justificativa para os desenhos de estudo incluídos", "atende": "nao", "justificativa": "Restringe a ECR sem justificar a escolha.", "trecho": "Non-randomised comparative studies, observational studies, case reports, case series, literature reviews, published conference abstracts and studies published in languages other than English were excluded."},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Cinco bases, estratégia descrita, listas de referências, citações e registros de ensaios; restrição a inglês não justificada e sem literatura cinzenta/especialistas.", "trecho": "A literature search was conducted by DC and MB via Medline, EMBASE, Scopus, CENTRAL and CINAHL in May 2021"},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "nao_informado", "justificativa": "Não diz se a triagem foi feita por dois revisores independentes.", "trecho": null},
+      {"item": "6. Extração de dados em duplicata", "atende": "nao", "justificativa": "Extração feita só pelo primeiro autor.", "trecho": "The primary author (DC) extracted the key characteristics of each eligible article"},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Só fluxograma PRISMA no suplemento; nenhuma lista de excluídos com motivo.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "parcial", "justificativa": "Características em tabela suplementar não disponível; no texto só dados agregados, sem dosagem dos exercícios.", "trecho": "Online supplemental table 1 shows the characteristics of the included studies."},
+      {"item": "9. Técnica adequada de avaliação de risco de viés (crítico)", "atende": "sim", "justificativa": "Ferramenta Cochrane, dois avaliadores independentes e terceiro em desacordo.", "trecho": "assessed with the ‘Cochrane Collaboration’s tool for assessing the risk of bias in randomised trials’ separately by DC and MB"},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "11. Métodos adequados de meta-análise (crítico)", "atende": "sim", "justificativa": "Efeitos aleatórios, MD bruta com mesma escala, heterogeneidade por chi2/I2; imputações descritas (mediana como média é fraqueza, mas o método é declarado).", "trecho": "Expecting wide-range variability in studies’ settings, a random effects model was employed in all meta-analyses."},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao", "justificativa": "Sem análise de sensibilidade por risco de viés.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "Conclusões rebaixadas pelo GRADE devido ao alto risco de viés.", "trecho": "The NMA results should be interpreted with caution as they are based on studies with a high overall risk of bias"},
+      {"item": "14. Explicação da heterogeneidade", "atende": "parcial", "justificativa": "Abandonou pooling com I2=83%, mas manteve o de I2=70% (isométrico vs isotônico) sem explicar a heterogeneidade.", "trecho": "p=0.19, I2=70%"},
+      {"item": "15. Investigação de viés de publicação (crítico)", "atende": "nao", "justificativa": "Não investigado (justificam por <10 estudos por comparação, mas não houve nenhuma avaliação de pequenos estudos).", "trecho": "Potential publication bias was not assessed as no direct comparisons included more than 10 studies."},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Financiamento MRC UK e ausência de conflitos declarados.", "trecho": "Competing interests: None declared."}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": ["Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Desfecho 0: significativo_entre_grupos está null, mas o paper declara 'no statistically or clinically significant differences' (deveria ser false); não muda o nível (nao_atende)",
+      "Trecho dos exercícios ('Four studies compared...') cita 4 estudos, enquanto a descrição e o desfecho se referem ao pooling de 3; a descrição está correta"
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Os trechos são as categorias de seguimento da revisão (curto/médio/longo prazo) e os momentos de follow-up mais frequentes, não a duração do programa isométrico; a revisão não descreve dosagem."},
+      {"exercicio": 1, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Idem: definição de períodos de seguimento, não duração do exercício isotônico."}
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "checar_integridade: ressalvas (PubMed-not-MEDLINE; DOI confere no Crossref, BMJ; sem retratação). checar_citacoes: 5/5 exatos. checar_numeros: sem números sem suporte; 2 possíveis omissões (duracao_semanas) = nao_e_dosagem. Fidelidade: n=1332, 37 ECRs, idade 29,2 conferem; MD -1,03 (IC -2,6 a 0,5; p=0,19; I2=70%) é do pooling de 3 ECRs, momento imediatamente pós-intervenção, direção a favor do isométrico, não significativo; MCID 1,5 VAS declarado pelo paper. Dosagem toda null é limitação do paper (dados no suplemento), não erro. AMSTAR 2: falhas críticas nos domínios 2, 7 e 15 (4 parcial) -> criticamente_baixa -> reprova por regra; reprovação só por qualidade, não por extração. Certeza: alta (revisão de ECRs) rebaixada por risco de viés (AMSTAR 2 criticamente baixa e 3 de 4 ECRs com alto risco de viés), imprecisão (IC largo, 3 ECRs pequenos, desfecho imediato pós-sessão) e inconsistência (I2=70% sem explicação) -> muito_baixa. Concordo com nao_atende para os dois exercícios (sem diferença entre grupos, sem dado intragrupo) e com especificidade 'generico'. Relação com PMID 37553459: mesmo grupo (Challoumas, Millar, Universidade de Glasgow); a revisão viva de 2023 declara expandir 'our previous systematic review of patellar tendinopathy' e repete a mesma meta-análise isométrico vs isotônico (3 estudos, IC -2,57 a 0,5, I2=70%, P=0,19); lá o MD aparece como '1.03' sem sinal, aqui '-1.03 favouring isometric'. É a mesma análise: não somar os dois papers como evidência independente nem criar linhas duplicadas na planilha."
+}

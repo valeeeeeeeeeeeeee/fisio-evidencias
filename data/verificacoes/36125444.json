@@ -1,0 +1,47 @@
+{
+  "pmid": "36125444",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: só o abstract está disponível e os domínios críticos 2 (protocolo prévio), 7 (lista de excluídos) e 15 (viés de publicação) não são relatados, o que conta como falha",
+    "Extração baseada só no abstract (sem texto completo aberto): sem componentes nem dosagem da pré-habilitação"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "População (ATJ primária unilateral), intervenção (fisioterapia baseada em exercício pré-operatória), comparador (ATJ sem pré-habilitação) e desfecho (função do joelho) definidos.", "trecho": "The authors included peer-reviewed articles comparing preoperative, short-, mid- or long-term effects of exercise-based physical therapy before primary unilateral TKA with TKA without prehabilitation."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Abstract não menciona PROSPERO nem protocolo.", "trecho": null},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Inclui 'trials', sem justificativa no abstract.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Sete bases desde o início até março de 2022; sem informação sobre literatura cinzenta, listas de referências ou idioma.", "trecho": "The authors searched the MEDLINE/PubMED, EMBASE, CINAHL, Cochrane Library, Physiotherapy Evidence Database, Web of Science, and Scopus databases from their inception until March 2022."},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "6. Extração de dados em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Abstract não descreve os programas (componentes, dosagem) nem as populações dos estudos.", "trecho": null},
+      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "RoB 2.0 da Cochrane, além do i-CONTENT para validade terapêutica.", "trecho": "We assessed bias using the Cochrane Risk-of-Bias tool (ROB 2.0) and therapeutic validity using the i-CONTENT tool."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "parcial", "justificativa": "Hedges' g com IC95%, mas o abstract não informa o modelo (efeitos fixos/aleatórios) nem o tratamento da heterogeneidade.", "trecho": "Standardized mean differences (Hedges' g) and 95% confidence intervals (CIs) were calculated for knee functioning."},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao_informado", "justificativa": "Sem análise de sensibilidade por risco de viés relatada.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "GRADE aplicado e a conclusão é qualificada pela certeza baixa a muito baixa.", "trecho": "There was low to very low certainty of evidence that prehabilitation promotes superior knee functioning before and up to 3 months after TKA, compared to TKA alone."},
+      {"item": "14. Heterogeneidade explicada", "atende": "nao_informado", "justificativa": "Abstract não relata heterogeneidade (I²).", "trecho": null},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "16. Conflitos de interesse declarados", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "'6 weeks to 3 months' e '1 day to 1 month' são janelas de seguimento pós-ATJ da meta-análise, não duração do programa de pré-habilitação; o abstract não informa a duração."}
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Texto-fonte é só o abstract (JOSPT, MEDLINE; integridade ok, sem retratação). Dosagem toda null, coerente com o abstract. Os quatro SMD de função (pré-op g 1,23 [0,49-1,97]; curto prazo g 0,90 [0,18-1,61]; médio prazo g 0,45 [0,06-0,84]; longo prazo g 0,07 [-0,17-0,30]) conferem com o texto, nos momentos certos, comparação pré-habilitação vs sem pré-habilitação, direção a favor da pré-habilitação. Classificação 'recomendado' mantida pela regra provisória SMD >= 0,5 (efeito agrupado significativo, estimativa pontual >= 0,5 no pré-operatório e no curto prazo; desfechos_base [0,1] corretos). Ressalva clínica: vale só para pré-operatório e até 1 mês pós-ATJ; no médio prazo g 0,45 fica abaixo de 0,5 e no longo prazo não há efeito; os limites inferiores dos IC (0,49 e 0,18) ficam abaixo de 0,5, e os próprios autores graduam a certeza como baixa a muito baixa. Especificidade 'generico' correta (o abstract não descreve exercícios). Certeza: alta -> rebaixada por risco de viés (AMSTAR 2 criticamente baixa), imprecisão (IC que cruza o limiar de 0,5) e base só no abstract = muito_baixa. Reprovação apenas por qualidade (AMSTAR 2 pelo abstract), não por integridade, citações ou extração; com o texto completo o AMSTAR 2 pode subir."
+}

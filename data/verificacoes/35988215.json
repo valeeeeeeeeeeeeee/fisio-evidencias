@@ -1,0 +1,47 @@
+{
+  "pmid": "35988215",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: 4 domínios críticos não relatados no texto disponível (2. protocolo, 7. lista de excluídos, 13. risco de viés na interpretação, 15. viés de publicação); 'nao_informado' conta como falha",
+    "Extração baseada só no abstract (sem texto completo aberto)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "parcial", "justificativa": "Cita a ferramenta PICOS; população (PFP), intervenção (fortalecimento de quadril), comparador (quadríceps) e desfechos (dor, função) aparecem, mas critérios de inclusão não são detalhados.", "trecho": "Medline, EMBASE, CINAHL, PEDro and PubMed Central databases were searched between January 1994 and September 2019 using the PICOS tool."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "nao_informado", "justificativa": "Abstract não menciona PROSPERO nem protocolo prévio.", "trecho": null},
+      {"item": "3. Justificativa para os desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Inclui ECR e outros desenhos (14 estudos, nem todos ECR) sem justificativa no texto disponível.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Cinco bases, 1994 a setembro de 2019; sem informação sobre referências, registros de ensaios ou literatura cinzenta. Busca encerrada mais de 3 anos antes da publicação.", "trecho": "Medline, EMBASE, CINAHL, PEDro and PubMed Central databases were searched between January 1994 and September 2019 using the PICOS tool."},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "6. Extração de dados em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "parcial", "justificativa": "Diz que demografia, intervenções, duração e desfechos foram tabelados, mas nada disso aparece no abstract.", "trecho": "Data on patient population demographics, interventions, duration of intervention, and outcome measures were extracted and summarized in evidence tables and descriptive analysis."},
+      {"item": "9. Técnica adequada de avaliação de risco de viés (crítico)", "atende": "parcial", "justificativa": "Cochrane RoB para os ECR (adequado); McMaster Critical Review Form, ferramenta genérica de qualidade, para os demais estudos.", "trecho": "Supplemental quality appraisal of randomized controlled clinical trials performed using the Cochrane Collaboration's 'Risk of bias' quality criteria."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "11. Métodos adequados de meta-análise (crítico)", "atende": "parcial", "justificativa": "Modelos de efeito fixo e aleatório; sem informação sobre heterogeneidade nem critério para escolher o modelo, e nenhum efeito agrupado é relatado.", "trecho": "Meta-analyses under both fixed and random-effects models determined pooled effects size from appropriate RCTs."},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "nao_informado", "justificativa": "Resultados e conclusão são contagem de votos (\"all studies\", \"all RCTs, except one\") sem ponderar risco de viés.", "trecho": null},
+      {"item": "14. Explicação da heterogeneidade", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "15. Investigação de viés de publicação (crítico)", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "nao_informado", "justificativa": "Não relatado no texto disponível.", "trecho": null}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "desfechos[1] (função): comparacao = 'quadril vs quadríceps', mas o trecho citado ('All fourteen studies demonstrated that hip muscle strengthening improved pain and knee function') descreve melhora nos estudos, não comparação entre grupos; a superioridade em função vem da conclusão. Não muda o nível (nao_atende) nem a dosagem (toda null)."
+    ],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "checar_integridade: ok (DOI confere no Crossref, similaridade de título 1,0; MEDLINE; sem retratação). checar_citacoes: 4/4 exatos. checar_numeros: aprovado, sem possíveis omissões. fonte_texto: o campo estava ausente em data/papers.jsonl (PermissionError do OneDrive na primeira execução); obter_texto.py foi reexecutado (sem PMCID e sem UNPAYWALL_EMAIL, só abstract) e agora registra fonte_texto = abstract, coerente com a extração. Fidelidade conferida no abstract: dosagem toda null corretamente (abstract não descreve exercícios); 14 estudos confere; direção do efeito favorece o quadril, correto; o abstract não traz SMD, IC95% nem p, apesar de dizer que houve meta-análise. AMSTAR 2: domínios críticos 2, 7, 13 e 15 nao_informado = 4 falhas críticas -> criticamente_baixa -> reprova (regra obrigatória, reprovação só por qualidade, não por extração). Itens 4, 9 e 11 parciais. Certeza: parte de alta, rebaixada por risco de viés (AMSTAR 2 criticamente baixa), inconsistência/imprecisão não avaliáveis (sem efeito agrupado; resultado em contagem de votos, inclui não-ECR) e base só no abstract -> muito_baixa. Concordo com 'nao_atende': sem efeito agrupado, IC95% ou p, não há como confirmar significância nem MCID, e não há dosagem. Busca encerrada em set/2019 (publicação 2023): evidência possivelmente desatualizada."
+}

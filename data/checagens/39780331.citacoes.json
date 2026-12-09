@@ -1,0 +1,31 @@
+{
+  "pmid": "39780331",
+  "quando": "2026-12-08T18:16:17+00:00",
+  "total": 4,
+  "exatos": 4,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Finally, 32 trials involving 2292 patients were included, the mean age of the enrolled patients was ~69.10 years",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "NT refers to a variety of treatments including resistance training, balance training, and neuromuscular training.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Specifically, NT (WMD = −2.17, 95% CI: −3.94, −0.23) had a more significant effect, while CAM had less effect (Figure 4B).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare no conflicts of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

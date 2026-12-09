@@ -1,0 +1,26 @@
+{
+  "pmid": "37542832",
+  "quando": "2026-12-08T18:15:05+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "16 studies (579 patients) were included",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Changes in knee pain were inversely associated with weekly training frequency (β = 0.5 ± 0.2, P = 0.012).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "number of sets per session (β = 0.6 ± 0.2, P < 0.001)",
+      "resultado": "exato"
+    }
+  ]
+}

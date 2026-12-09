@@ -1,0 +1,26 @@
+{
+  "pmid": "34942594",
+  "quando": "2026-12-08T15:38:07+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 136 articles were identified, of which 12 met the eligibility criteria.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "A treatment based on load monitoring and physical exercise has proven to be effective in rehabilitating patellar tendinopathy, with positive results in the short and medium term.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Recovering patellar tendinopathy with therapeutic exercise seems to significantly improve function, pain, and strength after intervention and even lasted over time.",
+      "resultado": "exato"
+    }
+  ]
+}

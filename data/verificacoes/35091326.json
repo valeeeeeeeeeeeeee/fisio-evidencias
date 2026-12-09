@@ -1,0 +1,129 @@
+{
+ "pmid": "35091326",
+ "veredito": "reprovado",
+ "motivos": [
+  "AMSTAR 2 criticamente baixa: só o abstract está disponível e os domínios críticos 7 (lista de excluídos), 11 (métodos de meta-análise/heterogeneidade), 13 (risco de viés na interpretação) e 15 (viés de publicação) não são relatados, o que conta como falha",
+  "Extração baseada só no abstract (sem texto completo aberto): sem dosagem dos protocolos de alongamento",
+  "Reprovação só por qualidade; integridade ok, citações 5/5 exatas, sem erro relevante de extração"
+ ],
+ "qualidade": {
+  "instrumento": "AMSTAR2",
+  "nota": null,
+  "classificacao": "criticamente_baixa",
+  "itens": [
+   {
+    "item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO",
+    "atende": "parcial",
+    "justificativa": "População (KOA), intervenção (alongamento) e desfecho (dor) definidos; comparador não especificado no abstract.",
+    "trecho": "To evaluate the effectiveness of stretching exercises for pain relief in individuals with knee osteoarthritis (KOA)."
+   },
+   {
+    "item": "2. Protocolo registrado antes da revisão (crítico)",
+    "atende": "parcial",
+    "justificativa": "Há registro no Research Registry, mas o abstract não informa se foi prévio nem se houve desvios.",
+    "trecho": "Systematic review registration number Research Registry (No. reviewregistry813)."
+   },
+   {
+    "item": "3. Justificativa dos desenhos de estudo incluídos",
+    "atende": "nao_informado",
+    "justificativa": "Só ECRs, sem justificativa no abstract.",
+    "trecho": null
+   },
+   {
+    "item": "4. Busca abrangente (crítico)",
+    "atende": "parcial",
+    "justificativa": "Nove bases incluindo PEDro e bases chinesas; sem informação sobre literatura cinzenta, listas de referências ou restrição de idioma.",
+    "trecho": "Nine databases (PubMed, Embase, Cochrane Library, Web of Science, EBSCO, PEDro, CNKI, WanFang and CQVIP) were searched in December 2020."
+   },
+   {
+    "item": "5. Seleção de estudos em duplicata",
+    "atende": "nao_informado",
+    "justificativa": "Abstract só relata extração em duplicata, não a seleção.",
+    "trecho": null
+   },
+   {
+    "item": "6. Extração de dados em duplicata",
+    "atende": "sim",
+    "justificativa": "Dois avaliadores independentes com formulário padronizado.",
+    "trecho": "Data were extracted by two independent assessors using a standardised form."
+   },
+   {
+    "item": "7. Lista justificada de estudos excluídos (crítico)",
+    "atende": "nao_informado",
+    "justificativa": "Não relatado no abstract.",
+    "trecho": null
+   },
+   {
+    "item": "8. Descrição adequada dos estudos incluídos",
+    "atende": "nao_informado",
+    "justificativa": "Abstract não descreve protocolos, dosagens nem populações dos estudos.",
+    "trecho": null
+   },
+   {
+    "item": "9. Avaliação adequada do risco de viés (crítico)",
+    "atende": "sim",
+    "justificativa": "Ferramenta Cochrane de risco de viés e escala PEDro.",
+    "trecho": "Literature quality and risk of bias were assessed with the Physiotherapy Evidence Database scale and Cochrane Collaboration tool, respectively."
+   },
+   {
+    "item": "10. Fontes de financiamento dos estudos incluídos",
+    "atende": "nao_informado",
+    "justificativa": "Não relatado no abstract.",
+    "trecho": null
+   },
+   {
+    "item": "11. Métodos de meta-análise adequados (crítico)",
+    "atende": "nao_informado",
+    "justificativa": "Abstract cita só WMD com IC95%; modelo (fixo/aleatório) e tratamento da heterogeneidade não informados, embora os autores admitam heterogeneidade.",
+    "trecho": "some of the pooled studies were heterogeneous."
+   },
+   {
+    "item": "12. Impacto do risco de viés na meta-análise",
+    "atende": "nao_informado",
+    "justificativa": "Sem análise de sensibilidade relatada.",
+    "trecho": null
+   },
+   {
+    "item": "13. Risco de viés considerado na interpretação (crítico)",
+    "atende": "nao_informado",
+    "justificativa": "Conclusões não mencionam o risco de viés dos estudos.",
+    "trecho": null
+   },
+   {
+    "item": "14. Explicação da heterogeneidade",
+    "atende": "nao",
+    "justificativa": "Heterogeneidade reconhecida nas limitações, sem explicação.",
+    "trecho": "some of the pooled studies were heterogeneous."
+   },
+   {
+    "item": "15. Viés de publicação investigado (crítico)",
+    "atende": "nao_informado",
+    "justificativa": "Não relatado no abstract.",
+    "trecho": null
+   },
+   {
+    "item": "16. Conflitos de interesse da revisão",
+    "atende": "nao_informado",
+    "justificativa": "Não relatado no abstract.",
+    "trecho": null
+   }
+  ]
+ },
+ "integridade": {
+  "resultado_script": "ok",
+  "bloqueios": [],
+  "ressalvas": []
+ },
+ "fidelidade": {
+  "citacoes_aprovadas": true,
+  "nao_encontrados": 0,
+  "erros_de_extracao": [],
+  "erros_menores": [
+   "Escala da EVA registrada como fato no campo instrumento ('EVA/VAS dor (0-10)') e mcid_referencia 2 derivado dela, mas o abstract não informa a escala: é dado inferido (contra a regra 'não invente dados'), embora declarado em observacoes. Não muda a linha da planilha: com 0-10 (WMD 1,86 e 1,31 < MCID 2) ou 0-100 mm (diferenças triviais < 20) o nível é nao_atende nos dois exercícios; sem escala informada, também seria nao_atende por dados insuficientes. O correto seria 'EVA/VAS dor (escala não informada no abstract)'.",
+   "Comparação descrita como 'vs controle', mas o abstract não informa o comparador das meta-análises; deveria ser 'comparador não informado'."
+  ],
+  "omissoes_revisadas": []
+ },
+ "concorda_classificacao": true,
+ "observacoes": "Conferido contra o abstract (único texto disponível): números de WMD e IC95% dos dois subgrupos corretos, direção favorável ao alongamento (redução da dor), n=1250/19 ECRs correto, dosagem null correta (abstract não descreve protocolos), especificidade 'generico' correta. Sobre a escala da EVA: é inferência (plausível, pois 1,86 mm não seria 'clinically meaningful'), não dado do texto; classificada como erro menor porque não altera dosagem, resultado nem nível. Atenção: os autores chamam WMD 1,86 de clinicamente relevante, o que sugere MCID próprio < 2; se o texto completo declarar MCID (ex.: 1,5 cm) e escala 0-10, o exercício 0 poderia virar 'recomendado' pela regra 'use o MCID do paper'. Concordo com nao_atende com o que há disponível. AMSTAR 2: falhas críticas por não relato nos itens 7, 11, 13 e 15 (criticamente_baixa -> reprova por qualidade, não por extração). Certeza: alta -> muito_baixa (rebaixamentos: risco de viés/AMSTAR 2 criticamente baixa; inconsistência - heterogeneidade admitida e sem explicação; imprecisão - amostra pequena no subgrupo de alongamento isolado, admitida pelos autores; base só no abstract)."
+}

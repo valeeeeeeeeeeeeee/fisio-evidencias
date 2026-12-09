@@ -1,0 +1,8 @@
+{"pmid":"37982411","tipo_estudo":"meta_analise","fonte_texto":"texto_completo",
+"triagem":{"incluido":false,"motivo":"pergunta 2: o fator avaliado é a telerreabilitação (modo de entrega: apps, educação, apoio psicológico, acupontos), não um exercício dosável; os programas de exercício não são analisados nem descritos."},
+"condicao":"oa_joelho",
+"populacao":{"descricao":"Pacientes com osteoartrite de joelho em 6 ECRs","n_total":734,"n_estudos":6,"trecho":"We included 6 RCTs (n=734) incorporating 8 different telerehabilitation strategies."},
+"grupos":[],"exercicios":[],"desfechos":[],
+"eventos_adversos":{"descricao":"não informado","trecho":null},
+"financiamento_conflitos":{"descricao":"Apoio do Chongqing Beibei District Science and Technology Bureau; conflitos: nenhum declarado.","trecho":"Conflicts of Interest: None declared."},
+"observacoes":"Excluído na revisão: intervenção avaliada é telerreabilitação (estratégias de entrega), sem exercício específico para extrair."}

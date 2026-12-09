@@ -42,6 +42,36 @@ STATUS = [
     "aprovado_humano", "rejeitado_humano", "na_planilha",
 ]
 
+# De cada status, para quais o paper pode ir (fluxo do AGENTS.md). Qualquer outra mudança é recusada.
+TRANSICOES = {
+    "encontrado": {"triado", "excluido_triagem"},
+    "triado": {"extraido", "excluido_revisao"},
+    "excluido_triagem": set(),
+    "excluido_revisao": set(),
+    "extraido": {"verificado_ok", "verificado_ressalvas", "reprovado"},
+    "verificado_ok": {"sem_recomendacao", "resumido", "triado"},
+    "verificado_ressalvas": {"sem_recomendacao", "resumido", "triado"},
+    # reprovado: volta a 'triado' para refazer a extração; se elegível (só qualidade), segue para resumo
+    "reprovado": {"triado", "sem_recomendacao", "resumido"},
+    # sem_recomendacao: reaberto se o critério mudar (volta ao veredito do verificador)
+    "sem_recomendacao": {"verificado_ok", "verificado_ressalvas", "reprovado"},
+    "resumido": {"aprovado_humano", "rejeitado_humano"},
+    "aprovado_humano": {"na_planilha", "rejeitado_humano"},
+    "na_planilha": {"rejeitado_humano"},
+    "rejeitado_humano": set(),
+}
+# Status que só a decisão humana grava, pelo subcomando indicado de scripts/estado.py.
+SO_POR_COMANDO = {"aprovado_humano": "aprovar", "rejeitado_humano": "rejeitar"}
+# `estado.py reabrir` devolve um paper já processado a 'triado' para refazer a extração (ex.: regra nova).
+# Sai da planilha até ser reaprovado no /aprovar.
+REABRIVEIS = {"verificado_ok", "verificado_ressalvas", "reprovado", "sem_recomendacao", "resumido",
+              "aprovado_humano", "na_planilha"}
+
+# `estado.py sem-texto` tira do fluxo (→ excluido_revisao) um paper já processado que só tem o abstract,
+# quando config/criterios.yaml → texto_completo.obrigatorio. Sai da planilha.
+SEM_TEXTO_EXCLUIVEIS = {"triado", "extraido"} | REABRIVEIS
+MOTIVO_SEM_TEXTO = "sem texto completo de acesso aberto (só abstract)"
+
 USER_AGENT = "fisio-evidencias/0.1 (pipeline de pesquisa em fisioterapia)"
 
 
@@ -51,6 +81,10 @@ def agora() -> str:
 
 def carregar_criterios(caminho: Path = CRITERIOS) -> dict:
     return yaml.safe_load(caminho.read_text(encoding="utf-8"))
+
+
+def exige_texto_completo() -> bool:
+    return bool((carregar_criterios().get("texto_completo") or {}).get("obrigatorio"))
 
 
 # ---------------------------------------------------------------- estado
@@ -96,7 +130,15 @@ def _gravar(papers: dict[str, dict]) -> None:
     with tmp.open("w", encoding="utf-8") as f:
         for p in sorted(papers.values(), key=lambda p: int(p["pmid"])):
             f.write(json.dumps(p, ensure_ascii=False) + "\n")
-    tmp.replace(PAPERS)
+    # No Windows, o OneDrive (ou um antivírus) às vezes trava o arquivo por instantes: tenta de novo.
+    for tentativa in range(10):
+        try:
+            tmp.replace(PAPERS)
+            return
+        except PermissionError:
+            if tentativa == 9:
+                raise
+            time.sleep(0.5 * (tentativa + 1))
 
 
 def adicionar_papers(novos: list[dict]) -> list[str]:
@@ -115,14 +157,31 @@ def adicionar_papers(novos: list[dict]) -> list[str]:
     return adicionados
 
 
-def atualizar_paper(pmid: str, status: str | None = None, motivo: str | None = None, **campos) -> dict:
+def atualizar_paper(pmid: str, status: str | None = None, motivo: str | None = None,
+                    comando: str | None = None, **campos) -> dict:
+    """Atualiza um paper. Mudança de status só segue TRANSICOES; aprovar/rejeitar só pelo próprio comando."""
     if status is not None and status not in STATUS:
         raise ValueError(f"status inválido: {status}. Válidos: {', '.join(STATUS)}")
+    if status in SO_POR_COMANDO and comando != SO_POR_COMANDO[status]:
+        raise PermissionError(f"'{status}' é decisão do usuário: só `estado.py {SO_POR_COMANDO[status]}` grava esse status")
     with _trava():
         papers = ler_papers()
         if pmid not in papers:
             raise KeyError(f"PMID {pmid} não está em {PAPERS.name}")
         p = papers[pmid]
+        reabrindo = comando == "reabrir" and status == "triado" and p["status"] in REABRIVEIS
+        sem_texto = (comando == "sem-texto" and status == "excluido_revisao"
+                     and p["status"] in SEM_TEXTO_EXCLUIVEIS)
+        if sem_texto and p.get("fonte_texto") != "abstract":
+            raise ValueError(f"{pmid}: fonte_texto = {p.get('fonte_texto')!r}; `sem-texto` só exclui papers com "
+                             "fonte_texto 'abstract' (rode obter_texto.py antes)")
+        if status == "extraido" and exige_texto_completo() and p.get("fonte_texto") != "texto_completo":
+            raise ValueError(f"{pmid}: sem texto completo (fonte_texto = {p.get('fonte_texto')!r}); "
+                             "config/criterios.yaml → texto_completo.obrigatorio: marque excluido_revisao")
+        if status is not None and not (reabrindo or sem_texto) and status not in TRANSICOES[p["status"]]:
+            permitidos = ", ".join(sorted(TRANSICOES[p["status"]])) or "nenhum (status final)"
+            raise ValueError(f"{pmid}: transição '{p['status']}' → '{status}' não permitida. "
+                             f"De '{p['status']}' só pode ir para: {permitidos}")
         p.update(campos)
         if status is not None:
             p["status"] = status

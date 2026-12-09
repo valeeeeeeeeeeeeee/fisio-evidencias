@@ -1,0 +1,19 @@
+{
+  "pmid": "40957586",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "pergunta 1/4: meta-análise mistura artroplastia de joelho e de quadril sem resultado separado do joelho; sem dosagem de exercício disponível (só abstract)"},
+  "condicao": "artroplastia",
+  "populacao": {
+    "descricao": "Idosos submetidos a artroplastia total de quadril e de joelho (resultados agrupados)",
+    "n_total": null,
+    "n_estudos": 19,
+    "trecho": "Nineteen clinical trials with 579 individuals in the balance or proprioceptive training group and 556 individuals in the conventional training group were included in this meta-analysis."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Resultados agrupados de joelho e quadril; abstract não separa o joelho. Texto completo não disponível."
+}

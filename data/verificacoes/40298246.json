@@ -1,0 +1,49 @@
+{
+  "pmid": "40298246",
+  "veredito": "reprovado",
+  "motivos": [
+    "extração com erros: refazer",
+    "O único desfecho extraído (função autorrelatada) é resultado agrupado de THA e TKA, não resultado separado do joelho; pela régua de elegibilidade, revisão multi-articulação sem resultado separado do joelho não é elegível",
+    "AMSTAR 2 criticamente baixa: só o abstract disponível, com 5 domínios críticos não informados (2, 7, 11, 13, 15)",
+    "Extração baseada só no abstract; nenhuma dosagem extraível"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Pergunta e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "População (THA/TKA primária), intervenção (pré-habilitação com RT), controle (sem RT) e desfechos pós-operatórios descritos.", "trecho": "engaged in a structured prehabilitation program (exclusively resistance training [RT]-focused or multimodal with RT) or non-RT exercising controls"},
+      {"item": "2. Protocolo registrado antes da revisão", "atende": "nao_informado", "justificativa": "Abstract cita PRIOR, mas não registro de protocolo (PROSPERO/OSF).", "trecho": null},
+      {"item": "3. Justificativa dos desenhos incluídos", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "4. Busca abrangente", "atende": "parcial", "justificativa": "Quatro bases; sem informação sobre literatura cinzenta, listas de referências ou restrições.", "trecho": "a systematic search of MEDLINE, Embase, Web of Science, and Cochrane CENTRAL"},
+      {"item": "5. Seleção em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "6. Extração em duplicata", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Lista justificada de excluídos", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "8. Descrição detalhada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Apenas contagens no abstract.", "trecho": null},
+      {"item": "9. Avaliação de risco de viés/qualidade dos incluídos", "atende": "parcial", "justificativa": "O abstract gradua a qualidade das revisões incluídas, mas não informa o instrumento.", "trecho": "ranging from critically low- to moderate-quality evidence were included"},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "11. Métodos de síntese adequados", "atende": "nao_informado", "justificativa": "Overview narrativa; métodos de síntese não descritos no abstract.", "trecho": null},
+      {"item": "12. Impacto do risco de viés nos resultados", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação", "atende": "nao_informado", "justificativa": "Conclusão não pondera a qualidade criticamente baixa a moderada das revisões.", "trecho": null},
+      {"item": "14. Heterogeneidade discutida", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "15. Viés de publicação investigado", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "16. Conflitos de interesse relatados", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null}
+    ]
+  },
+  "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [
+      "Desfecho 0 (base da classificação do exercício 0) é resultado agrupado de THA e TKA ('in patients undergoing THA and TKA'), não resultado separado do joelho; a triagem/extração admitiu o paper com base na afirmação de análise separada, mas nenhum resultado específico de TKA foi extraído. Revisão multi-articulação sem resultado separado do joelho não é elegível: refazer (com texto completo e números só de TKA) ou excluir na revisão."
+    ],
+    "erros_menores": [
+      "observacoes da extração contém uma linha atribuída ao 'Verificador' escrita pelo revisor; e a descrição da população como '3362' pacientes de TKA está correta, mas o desfecho não é dessa população isolada."
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "'first 6 months' é o horizonte de seguimento em que os efeitos persistem, não a duração do programa de pré-habilitação."}
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Verificação feita só com o abstract (data/textos/40298246.txt tem só o abstract). Nível 'nao_atende' do exercício 0 está coerente (sem números nem MCID), e especificidade 'programa' correta. Certeza: começa alta (revisão de ECRs), rebaixada por risco de viés (AMSTAR 2 criticamente baixa; revisões incluídas de qualidade criticamente baixa a moderada), evidência indireta (resultado THA+TKA agrupado, intervenção pré-operatória) e base só no abstract → muito_baixa. Reprovação dupla: extração (resultado não separado do joelho) e qualidade."
+}

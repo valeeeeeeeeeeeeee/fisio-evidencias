@@ -1,0 +1,36 @@
+{
+  "pmid": "33715964",
+  "quando": "2026-12-08T15:37:03+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Fifteen of 704 studies which comprised 6 THAs and 8 TKAs, involving 1021 adult patients were eligible for inclusion in the meta-analysis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Progressive resistance training (PRT) is one of the most commonly used exercise methods after joint replacement, while its effectiveness and safety are still controversial.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "There were no significant differences between the two groups after TKA in the 6-min walk test (6-WMT) within 1 month (95% CI = -0.41, 1.53)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "timed up and go test in seconds (s) (TUG) within 1 month (95% CI = -1.75, 0.77)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "There was no difference in the incidence of adverse events (95% CI = -0.01, 0.10).",
+      "resultado": "exato"
+    }
+  ]
+}

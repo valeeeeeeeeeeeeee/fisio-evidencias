@@ -1,0 +1,13 @@
+# CLINICAL AND FUNCTIONAL OUTCOMES OF AQUATIC PLYOMETRICS IN ADOLESCENT PATELLOFEMORAL PAIN SYNDROME: A DUAL-ARM RANDOMIZED CONTROLLED TRIAL
+
+## Abstract
+
+A dual-arm randomized controlled trial.
+
+Adolescents were allocated to an experimental Aquatic-Plyo group or a control group performing conventional exercises. Both arms completed 45-min sessions twice weekly for 12 weeks. Pre- and post-treatment assessments included pain intensity, isokinetic knee (quadriceps and hamstrings) torque at 120°/s and 180°/s, functional disability, and health-related quality of life.
+
+## Methods
+
+### Randomization and group assignment
+
+To promote the balance of participants’ characteristics across the two groups (control and Aquatic-Plyo), a stratified randomization strategy was implemented. Participants were stratified into 4 age- and gender-specific subgroups: male and female adolescents aged 10–14 and > 14–18 (n = 16, 20, 8, and 12, respectively). The 14-year age threshold was selected to roughly distinguish early/mid-puberty from late puberty, ensuring that pubertal-related variations in muscle development and biomechanics were equally distributed. These strata were utilized exclusively to prevent accidental baseline imbalances between the 2 main treatment arms during allocation, rather than for subsequent statistical subgroup analyses. A randomization sequence was generated for each subgroup by an independent researcher using a web-based random generator (GraphPad®, QuikCalcs; https://www.graphpad.com/quickcalcs/randomN1/), with the sequence kept hidden from investigators to ensure blinding. Participants were assigned to the study groups according to these sequences, beginning with the first participant and alternating between the control and Aquatic-Plyo groups until all participants were assigned.

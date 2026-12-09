@@ -1,0 +1,31 @@
+{
+  "pmid": "36057031",
+  "quando": "2026-12-08T15:41:08+00:00",
+  "total": 4,
+  "exatos": 4,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 13 SRs were selected.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Exercise, which was either supervised or unsupervised, based on home exercises or performed at the gym, showed a great variability in length and frequency",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "However, at long-term follow-up there were no differences in functional outcomes and pain scores between arthroscopic surgery and exercise therapy.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "However, at long-term follow-up there were no differences in functional outcomes and pain scores between arthroscopic surgery and exercise therapy.",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "pmid": "39825450",
+  "quando": "2026-12-08T23:47:10+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Forty non-exercise-habituated college students aged between 18 and 30 years with PFPS were randomly assigned to either the SST group (n = 20) or the FST group (n = 20).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Both groups engaged in three sessions of training at the clinic each week for a duration of six weeks weeks (Fig. 2).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "An experienced physiotherapist guided the participants through the exercises during each session, providing individual supervision.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Both groups engaged in three sessions of training at the clinic each week for a duration of six weeks weeks (Fig. 2).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "The SST is derived from the Clinical Practice Guidelines of British Journal of Sports Medicine [24]and comprises both traditional weight-bearing and non-weight-bearing exercises, with a particular focus on muscle strengthening.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "with respect to pain (P = 0.026) ... FST5.27 ± 1.39 ... 1.74 ± 1.11†‡66.98↓<0.001",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "with respect to pain (P = 0.026) ... SST4.76 ± 0.65 ... 2.87 ± 1.03†39.71↓",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "and KPS scores (P = 0.006) ... FST61.80 ± 5.50 ... 85.34 ± 6.20†‡38.09↑",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "and KPS scores (P = 0.006) ... SST63.25 ± 6.19 ... 78.44 ± 7.54†24.02↑",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "Throughout the training process, no patients experienced any sports-related injuries, including falls or joint ligament strains.",
+      "resultado": "exato"
+    }
+  ]
+}

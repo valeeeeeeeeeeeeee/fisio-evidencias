@@ -1,0 +1,16 @@
+{
+  "pmid": "40603829",
+  "quando": "2026-12-08T13:22:02+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Eighteen articles, from 15 studies (including a total of 1637 participants, proportion of female participants ranging from 0% [30, 31] to 56% [32]), were eligible and included in this review.",
+      "resultado": "exato"
+    }
+  ]
+}

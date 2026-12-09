@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 description: Registra um erro de agente, encontra a causa, propõe a correção (script, validação ou skill) e cria um caso de teste.
 argument-hint: "<descrição do erro, ex.: o revisor errou a dosagem do PMID 123456>"
 ---

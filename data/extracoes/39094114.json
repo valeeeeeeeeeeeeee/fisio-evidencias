@@ -1,0 +1,110 @@
+{
+  "pmid": "39094114",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Meta-análise de ECRs em OA de joelho (ativa); programas de exercício/atividade física via telessaúde vs controle; dor e função como desfechos."
+  },
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Indivíduos com osteoartrite de joelho em 23 ECRs (20 na meta-análise)",
+    "n_total": 3824,
+    "n_estudos": 23,
+    "idade_media": null,
+    "trecho": "A total of 23 studies involving 3824 patients, of whom 2294 (60%) were female, were included in the systematic review."
+  },
+  "grupos": [
+    {
+      "nome": "Programas de exercício ou atividade física apoiados por telessaúde",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Controle (ativo ou inativo)",
+      "tipo": "controle",
+      "n": null
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Programas de exercício ou atividade física apoiados por telessaúde (telehealth-supported exercise or physical activity programs)",
+      "descricao": "Categoria agrupada de programas estruturados de exercício ou atividade física entregues por telefone, SMS, aplicativo, internet ou dispositivo vestível. Componentes e dosagem variam entre os estudos e não são detalhados no texto.",
+      "grupo": "Programas de exercício ou atividade física apoiados por telessaúde",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "A total of 13 (57%) studies provided telehealth-supported exercise programs, 4 (17%) provided physical activity programs, and 6 (26%) provided treatments in combination."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Dor (g = -0,39) e função (g = -0,51) significativas, mas os autores concluem que a melhora não é clinicamente relevante (MID relatado não atingido; certeza baixa). Para a função, o SMD de 0,51 mal passa o corte de 0,5, com IC95% chegando a -0,05; prevalece a conclusão do paper.",
+        "desfechos_base": [
+          0,
+          1
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor (WOMAC dor, EVA, KOOS dor, NPRS agrupados)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "fim da intervenção (4 a 96 semanas entre estudos)",
+      "comparacao": "programas por telessaúde vs controle",
+      "resultado": "g = -0.39; IC95% -0.67 a -0.11; P<.001",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.39,
+      "ic95_inferior": -0.67,
+      "ic95_superior": -0.11,
+      "p_valor": 0.001,
+      "p_operador": "<",
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml); o paper também conclui que o MID de 2.0 (WOMAC dor) não foi atingido",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "In 19 studies, a significant difference and a small effect size were observed (n=2512; g=–0.39; 95% CI –0.67 to –0.11; P<.001"
+    },
+    {
+      "instrumento": "Função física (WOMAC função, KOOS função, TUG agrupados)",
+      "dominio": "funcao",
+      "primario": true,
+      "momento": "fim da intervenção (4 a 96 semanas entre estudos)",
+      "comparacao": "programas por telessaúde vs controle",
+      "resultado": "g = -0.51; IC95% -0.98 a -0.05; P=.03",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.51,
+      "ic95_inferior": -0.98,
+      "ic95_superior": -0.05,
+      "p_valor": 0.03,
+      "p_operador": "=",
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "mcid_fonte": "MID relatado pelo paper em unidades do WOMAC função (10.1), não comparável ao SMD agrupado; os autores concluem que não atingiu relevância clínica",
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "The meta-analysis supported the telehealth-based intervention with a Hedges g effect size of –0.51 (n=2373; 95% CI –0.98 to –0.05; P=.03"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Não informado",
+    "trecho": null
+  },
+  "financiamento_conflitos": {
+    "descricao": "Financiamento por fundações públicas chinesas; os financiadores não tiveram papel no estudo; conflitos de interesse: nenhum declarado.",
+    "trecho": "The funders played no role in the design, conduct, or reporting of this study."
+  },
+  "observacoes": "Meta-análise de telessaúde: o fator avaliado é a entrega remota de exercício/atividade física; dosagem por exercício não está no texto (material suplementar, Multimedia Appendix 5, não disponível). Função: SMD -0,51 ficaria no limiar do SMD 0,5 do projeto; usei a conclusão do paper (não clinicamente significativo) e deixei MCID nulo. Verificador deve conferir."
+}

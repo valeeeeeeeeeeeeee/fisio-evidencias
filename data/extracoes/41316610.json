@@ -1,0 +1,27 @@
+{
+ "pmid":"41316610","tipo_estudo":"ECR","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"ECR em tendinopatia patelar; treino excêntrico com alongamento estático comparado a manipulação fascial; desfechos VISA-P e NPRS. Apenas abstract disponível."},
+ "condicao":"tendinopatia_patelar",
+ "populacao":{"descricao":"Pacientes com tendinopatia patelar atendidos em ambulatório de fisioterapia","n_total":88,"n_estudos":null,"idade_media":null,"trecho":"A total of 88 patients with patellar tendinopathy were recruited and randomly allocated"},
+ "grupos":[{"nome":"Treino excêntrico com alongamento estático","tipo":"exercicio","n":null},{"nome":"Manipulação fascial","tipo":"outro","n":null}],
+ "exercicios":[{
+  "nome":"Treino excêntrico com alongamento estático (eccentric training with static stretching)",
+  "descricao":"Programa de 4 semanas de treino excêntrico com alongamento estático; exercícios específicos, séries, repetições e carga não informados no abstract.",
+  "grupo":"Treino excêntrico com alongamento estático","fase":null,"series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":"4","progressao":null,"supervisionado":null,
+  "trechos":["a 4-week ET program with static stretching"],
+  "especificidade":{"nivel":"generico","trecho":null},
+  "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"Abstract sem diferença entre grupos, IC95% ou valores de VISA-P/NPRS; ambos os grupos melhoraram (p < .001) mas sem números para comparar ao MCID, e o abstract conclui melhora semelhante entre grupos.","desfechos_base":[0]}
+ }],
+ "desfechos":[{
+  "instrumento":"VISA-P-K","dominio":"funcao","primario":true,"momento":"4 semanas","grupo":"Treino excêntrico com alongamento estático",
+  "comparacao":"treino excêntrico vs manipulação fascial",
+  "resultado":"Melhora significativa (p < .001) em ambos os grupos; melhoras semelhantes entre grupos; valores numéricos não informados no abstract.",
+  "significativo_entre_grupos":null,"diferenca_entre_grupos":null,"ic95_inferior":null,"ic95_superior":null,"p_valor":null,"p_operador":null,
+  "basal_grupo":null,"final_grupo":null,"melhora_intragrupo":null,
+  "mcid_referencia":13,"mcid_fonte":"config/criterios.yaml (VISA-P)","atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+  "trecho":"The mean scores for VISA-P, NPRS, and PPT showed significant improvement (p < .001) in both groups at 4 weeks"
+ }],
+ "eventos_adversos":{"descricao":"não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Apenas abstract; dosagem do treino excêntrico não disponível. O p < .001 do abstract é intragrupo; sem comparação numérica entre grupos."
+}

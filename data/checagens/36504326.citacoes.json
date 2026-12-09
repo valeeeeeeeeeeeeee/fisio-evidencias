@@ -1,0 +1,41 @@
+{
+  "pmid": "36504326",
+  "quando": "2026-12-08T18:13:29+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Of 14 included studies, 907 people with PFP were included (Additional file 5).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Balance exercises were defined as activities which induce difficulties in controlling an adequate alignment between the centre of gravity and the base of support with the aim of improving postural control",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "low-level evidence indicated that balance interventions were largely effective to improve pain compared to non-balance interventions (SMD 0.82, 95% CI 0.30–1.33, Fig. 15 and Table 3)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "moderate level evidence indicated that balance interventions have a small effect in improving function compared to non-balance interventions (SMD 0.45, 95% CI 0.13–0.78, Fig. 16 and Table 3)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "very low level evidence indicated that balance interventions have a moderate and non-significant effect in improving function compared to non-balance interventions (SMD 0.67, 95% CI − 0.04–1.38, Fig. 17 and Table 3)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors would like to thank the Federal University of Santa Maria and the Rio Grande do Sul Research Foundation (FAPERGS) for the financial support.",
+      "resultado": "exato"
+    }
+  ]
+}

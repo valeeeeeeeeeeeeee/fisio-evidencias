@@ -1,0 +1,21 @@
+{
+  "pmid": "37982411",
+  "quando": "2026-12-08T23:43:03+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "We included 6 RCTs (n=734) incorporating 8 different telerehabilitation strategies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Conflicts of Interest: None declared.",
+      "resultado": "exato"
+    }
+  ]
+}

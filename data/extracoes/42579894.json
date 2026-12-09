@@ -2,86 +2,19 @@
  "pmid": "42579894",
  "tipo_estudo": "meta_analise",
  "fonte_texto": "abstract",
- "triagem": {"incluido": true, "motivo": "Revisão sistemática com meta-análise de ECRs em dor patelofemoral/OA patelofemoral; o braço de exercício é o comparador da educação, com desfechos de dor e função. Só abstract disponível."},
+ "triagem": {"incluido": false, "motivo": "pergunta 2: a intervenção avaliada é educação; exercício é só comparador, sem programa de exercício descrito ou dosável (só abstract disponível)"},
  "condicao": "patelofemoral",
  "populacao": {
   "descricao": "Pessoas com dor patelofemoral (19 ECRs) ou osteoartrite patelofemoral (1 ECR)",
   "n_total": null,
   "n_estudos": 20,
   "idade_media": null,
-  "trecho": "Twenty randomized controlled trials were included (19 PFP, 1 PFOA), with 11 trials contributing to 6 meta-analyses."
+  "trecho": "Twenty randomized controlled trials were included (19 PFP, 1 PFOA)"
  },
- "grupos": [
-  {"nome": "Educação (qualquer modalidade)", "tipo": "outro", "n": null},
-  {"nome": "Exercício (comparador)", "tipo": "exercicio", "n": null},
-  {"nome": "Fisioterapia multimodal (comparador)", "tipo": "outro", "n": null}
- ],
- "exercicios": [
-  {
-   "nome": "Exercício terapêutico genérico como comparador da educação (exercise)",
-   "descricao": "Exercício terapêutico não especificado nos ECRs agrupados; o abstract não descreve tipo, componentes nem dosagem. Serve de comparador à educação.",
-   "grupo": "Exercício (comparador)",
-   "fase": null,
-   "series": null,
-   "repeticoes": null,
-   "carga": null,
-   "frequencia_semanal": null,
-   "duracao_semanas": null,
-   "progressao": null,
-   "supervisionado": null,
-   "trechos": ["Overall, education resulted in worse short-term pain and function compared to exercise"],
-   "classificacao_satisfacao": {
-    "nivel": "recomendado",
-    "justificativa": "Função em curto prazo: SMD -0,87 (IC95% -1,57 a -0,17) a favor do exercício sobre educação, significativo e >= 0,5 (regra de SMD do projeto). Dor: MD 1,46 (IC95% 0,6 a 2,56), significativo, mas escala não informada, sem MCID aplicável. Exercício sem tipo nem dosagem no abstract; certeza baixa a muito baixa.",
-    "desfechos_base": [1]
-   }
-  }
- ],
- "desfechos": [
-  {
-   "instrumento": "Dor autorrelatada (escala não especificada no abstract)",
-   "dominio": "dor",
-   "primario": null,
-   "momento": "curto prazo",
-   "comparacao": "educação vs exercício",
-   "resultado": "MD 1,46; IC95% 0,6 a 2,56 (pior com educação)",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": null,
-   "mcid_fonte": "Escala da dor não informada no abstract; MCID não aplicável",
-   "atinge_mcid": null,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "education resulted in worse short-term pain and function compared to exercise (mean difference [MD]: 1.46; 95% confidence interval [CI], 0.6 to 2.56"
-  },
-  {
-   "instrumento": "Função autorrelatada (SMD)",
-   "dominio": "funcao",
-   "primario": null,
-   "momento": "curto prazo",
-   "comparacao": "educação vs exercício",
-   "resultado": "SMD -0,87; IC95% -1,57 a -0,17 (pior com educação)",
-   "significativo_entre_grupos": true,
-   "mcid_referencia": 0.5,
-   "mcid_fonte": "Regra provisória do projeto para meta-análises (SMD >= 0,5), config/criterios.yaml",
-   "atinge_mcid": true,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "standardized MD [SMD]: -0.87; 95% CI, -1.57 to -0.17, respectively"
-  },
-  {
-   "instrumento": "Dor autorrelatada (escala não especificada no abstract)",
-   "dominio": "dor",
-   "primario": null,
-   "momento": "curto prazo",
-   "comparacao": "educação por profissional de saúde vs exercício",
-   "resultado": "MD 0,80; IC95% -0,19 a 1,78 (sem diferença)",
-   "significativo_entre_grupos": false,
-   "mcid_referencia": null,
-   "mcid_fonte": "Escala da dor não informada no abstract; MCID não aplicável",
-   "atinge_mcid": null,
-   "melhora_intragrupo_atinge_mcid": null,
-   "trecho": "education delivered by a health professional showed no differences compared with exercise (pain MD: 0.80; 95% CI, -0.19 to 1.78"
-  }
- ],
- "eventos_adversos": {"descricao": "Não informado no abstract.", "trecho": null},
- "financiamento_conflitos": {"descricao": "Não informado no abstract.", "trecho": null},
- "observacoes": "Extração só com abstract. O exercício é apenas o comparador da educação; tipo, componentes e dosagem não informados. Nível 'recomendado' vem estritamente do SMD de função (regra provisória SMD >= 0,5) em comparação indireta com educação; o verificador deve avaliar se isso sustenta uma entrada útil na planilha. Certeza das comparações: baixa a muito baixa. Registro PROSPERO CRD420250651206."
+ "grupos": [],
+ "exercicios": [],
+ "desfechos": [],
+ "eventos_adversos": {"descricao": "não informado", "trecho": null},
+ "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+ "observacoes": "Excluído na revisão: educação é a intervenção testada; exercício aparece apenas como comparador, sem dosagem."
 }

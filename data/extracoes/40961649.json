@@ -1,0 +1,206 @@
+{
+  "pmid": "40961649",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "abstract",
+  "triagem": {
+    "incluido": true,
+    "motivo": "RS/MA de exercício no LCA vs nenhum tratamento, vs outros exercícios e vs cirurgia; desfechos de dor e função (apenas abstract disponível)"
+  },
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "Pessoas com lesão do LCA (18 ECRs)",
+    "n_total": 1433,
+    "n_estudos": 18,
+    "idade_media": null,
+    "trecho": "We included 18 trials (n = 1433); four compared exercises with no treatment, eight compared various exercises, and six trials compared exercise to surgery."
+  },
+  "grupos": [
+    {
+      "nome": "Exercício",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Sem tratamento",
+      "tipo": "controle",
+      "n": null
+    },
+    {
+      "nome": "Cirurgia",
+      "tipo": "outro",
+      "n": null
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Programas de exercício agrupados (pooled exercise programs)",
+      "descricao": "Programas de exercício diversos para lesão do LCA agrupados na meta-análise; dosagem não informada no abstract.",
+      "grupo": "Exercício",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "the pooled evidence showed no differences on function (MD = -2.2; 95 %CI -6.5 to 2.1)"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Efeito agrupado vs nenhum tratamento na função (MD -2,2; IC95% -6,5 a 2,1) não significativo; sem superioridade entre exercícios (SMD -0,07).",
+        "desfechos_base": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Tai Chi",
+      "descricao": "Tai Chi vs nenhum tratamento em estudo único; dosagem não informada no abstract.",
+      "grupo": "Exercício",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Single studies showed (very uncertain) benefit of Tai Chi and Pilates on pain or recovery compared to no treatment"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Benefício de estudo único, muito incerto, sem números no abstract.",
+        "desfechos_base": []
+      }
+    },
+    {
+      "nome": "Pilates",
+      "descricao": "Pilates vs nenhum tratamento em estudo único; dosagem não informada no abstract.",
+      "grupo": "Exercício",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Single studies showed (very uncertain) benefit of Tai Chi and Pilates on pain or recovery compared to no treatment"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Benefício de estudo único, muito incerto, sem números no abstract.",
+        "desfechos_base": []
+      }
+    },
+    {
+      "nome": "Treino de perturbação adicional (additional perturbation training)",
+      "descricao": "Treino de perturbação como acréscimo, estudo único; dosagem não informada no abstract.",
+      "grupo": "Exercício",
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Only one single study showed benefit of additional perturbation training on recovery (very uncertain)"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Estudo único, muito incerto, sem números; é um acréscimo ao exercício.",
+        "desfechos_base": []
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Função (escala não especificada, pooled)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "não informado",
+      "comparacao": "Exercício vs nenhum tratamento",
+      "resultado": "MD = -2.2; 95 %CI -6.5 to 2.1",
+      "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": -2.2,
+      "ic95_inferior": -6.5,
+      "ic95_superior": 2.1,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "mcid_fonte": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "the pooled evidence showed no differences on function (MD = -2.2; 95 %CI -6.5 to 2.1)"
+    },
+    {
+      "instrumento": "Função (pooled)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "não informado",
+      "comparacao": "Exercício vs outros exercícios",
+      "resultado": "SMD = -0.07; 95 %CI -0.4 to 0.3",
+      "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": -0.07,
+      "ic95_inferior": -0.4,
+      "ic95_superior": 0.3,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "SMD de config/criterios.yaml",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Pooled evidence shows no differences (moderate certainty) between various exercises in function (SMD = -0.07; 95 %CI -0.4 to 0.3)"
+    },
+    {
+      "instrumento": "Dor (pooled)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "não informado",
+      "comparacao": "Exercício vs cirurgia",
+      "resultado": "MD = -3.5; 95 %CI -7.9 to 1.0",
+      "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": -3.5,
+      "ic95_inferior": -7.9,
+      "ic95_superior": 1.0,
+      "p_valor": null,
+      "p_operador": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "mcid_fonte": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "We found moderate certainty for no differences between exercise and surgery on pain (MD = -3.5; 95 %CI -7.9 to 1.0)"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "não informado",
+    "trecho": null
+  },
+  "financiamento_conflitos": {
+    "descricao": "não informado",
+    "trecho": null
+  },
+  "observacoes": "Extração só do abstract; dosagem dos exercícios não informada. Escalas dos desfechos agrupados não especificadas (MCID null)."
+}

@@ -1,0 +1,15 @@
+# Effects of cycling-based exercise on KOOS domains in adults with KOA: a systematic review and meta-analysis
+
+## Abstract
+
+Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020 guidelines, four databases were searched through 6 August 2026 (PROSPERO CRD420251267069). Eligible randomized or minimization-based trials compared cycling-based exercise with non-cycling controls. Mean differences (MDs) and 95% confidence intervals (CIs) were pooled using restricted maximum likelihood random-effects models with modified Knapp–Hartung inference. RoB 2 and GRADE were applied.
+
+## Methods
+
+### Data synthesis
+
+Study-level MDs and standard errors were synthesized by leveraging generic inverse-variance random-effects meta-analysis because clinical heterogeneity was anticipated across cycling modalities, prescriptions, and comparator conditions. Each independent trial contributed one effect to the primary synthesis of each outcome. Between-trial variance was estimated with restricted maximum likelihood. Given the small number of trials, 95% CIs and p values were calculated using the modified Knapp–Hartung (mKH) method.
+
+### Certainty of evidence and publication bias
+
+With only four to six trials per outcome, funnel plots, Egger's tests, and trim-and-fill analyses were not considered reliable (32). In the absence of a specific missing-result signal, publication bias was not downgraded solely because few trials were available.

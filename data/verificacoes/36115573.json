@@ -1,0 +1,48 @@
+{
+  "pmid": "36115573",
+  "veredito": "reprovado",
+  "motivos": [
+    "Revisão sistemática com AMSTAR 2 criticamente baixa (avaliada só pelo abstract): falhas críticas nos itens 7, 11, 13 e 15 por não relato; mesmo desconsiderando 11 e 15 (aparentemente não houve meta-análise), 7 e 13 bastam para 'criticamente baixa'",
+    "Extração baseada só no abstract: sem dosagem nem descrição dos exercícios; efeito relatado só qualitativamente ('strong evidence')",
+    "Reprovação só por qualidade: integridade ok, citações 4/4 exatas, sem erros de extração"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Pergunta e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "P, I, O e S explícitos nos métodos.", "trecho": "\"total knee arthroplasty\" (P), \"preoperative conservative interventions\" (I), \"pain, function, quality of life and/or satisfaction\" (O)"},
+      {"item": "2. Protocolo registrado antes da revisão", "atende": "sim", "justificativa": "PROSPERO registrado prospectivamente em 22/03/2021; busca até 19/04/2021.", "trecho": "This systematic review was prospectively registered at PROSPERO on March 22, 2021 (no. CRD42021221098)."},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "nao_informado", "justificativa": "Inclui ECR e coortes prospectivas sem justificativa no abstract.", "trecho": null},
+      {"item": "4. Busca abrangente", "atende": "parcial", "justificativa": "Quatro bases (PubMed, Web of Science, Scopus, Embase) e palavras-chave; sem menção a listas de referências, literatura cinzenta ou registros de ensaios.", "trecho": "A systematic literature search of PubMed, Web of Science, Scopus and Embase was performed."},
+      {"item": "5. Seleção em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "6. Extração em duplicata", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "7. Lista justificada de estudos excluídos", "atende": "nao_informado", "justificativa": "Só a exclusão de um estudo por alto risco de viés é citada; sem lista justificada dos excluídos na leitura completa.", "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "nao_informado", "justificativa": "Abstract não descreve populações, intervenções nem dosagens dos estudos.", "trecho": null},
+      {"item": "9. Avaliação adequada do risco de viés", "atende": "parcial", "justificativa": "Risco de viés avaliado e relatado por estudo, mas a ferramenta não é nomeada.", "trecho": "18 studies were assessed for risk of bias. Twelve studies had low, 2 moderate, 3 serious, and one high risk of bias."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "11. Métodos adequados de síntese/meta-análise", "atende": "nao_informado", "justificativa": "Abstract não descreve o método de síntese; os resultados ('weak'/'strong evidence') sugerem síntese qualitativa por níveis de evidência, sem meta-análise relatada. Não é possível confirmar adequação.", "trecho": null},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao_informado", "justificativa": "Sem meta-análise relatada; não descrito.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação", "atende": "nao_informado", "justificativa": "Excluiu o estudo de alto risco, mas manteve 3 de risco sério e o abstract não diz como o risco de viés pesou na graduação 'strong'/'weak evidence'.", "trecho": null},
+      {"item": "14. Heterogeneidade explicada", "atende": "nao_informado", "justificativa": "Não discutida no abstract.", "trecho": null},
+      {"item": "15. Viés de publicação investigado", "atende": "nao_informado", "justificativa": "Não relatado; provavelmente não aplicável se não houve meta-análise.", "trecho": null},
+      {"item": "16. Conflitos de interesse da revisão", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "'6 months' e '12 months post-TKA' são momentos de seguimento após a cirurgia, não a duração da pré-habilitação, que o abstract não informa."}
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferido no abstract: comparação (exercício vs sem pré-habilitação), momentos (dor 6 meses, função 12 meses pós-ATJ, estudos não estratificados) e direção (favorece exercício) estão corretos; dosagem toda null corretamente (não informada). Nível 'nao_atende' correto: sem efeito numérico, IC ou SMD para comparar com o MCID. Especificidade 'generico' correta (categoria agrupada). Condição: 'artroplastia' é a mais adequada, não 'oa_joelho': a intervenção é pré-operatória mas todos os desfechos são medidos após a ATJ e a pergunta clínica é o resultado da artroplastia; classificar como oa_joelho levaria a planilha a sugerir efeito no manejo conservador da OA, o que o estudo não avalia. O nome da condição no config ('Reabilitação pós-artroplastia') não cobre explicitamente a pré-habilitação; sugere-se indicar 'pré-habilitação' na descrição do exercício/fase se o paper for reaproveitado. Certeza GRADE: alta → muito_baixa (risco de viés: AMSTAR 2 criticamente baixa; imprecisão: sem estimativas numéricas nem n total; base só no abstract). Revisão em MEDLINE, PROSPERO prospectivo, sem alertas de retratação."
+}

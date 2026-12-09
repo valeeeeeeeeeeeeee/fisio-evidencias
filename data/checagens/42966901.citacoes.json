@@ -1,8 +1,8 @@
 {
   "pmid": "42966901",
-  "quando": "2026-12-08T04:01:12+00:00",
-  "total": 8,
-  "exatos": 8,
+  "quando": "2026-12-08T14:45:00+00:00",
+  "total": 7,
+  "exatos": 7,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -14,17 +14,12 @@
     },
     {
       "caminho": "exercicios[0].trechos[0]",
-      "trecho": "followed by long-term aerobic exercise (SMD = -0.540, very low certainty)",
+      "trecho": "For pain, short-term combined aerobic and resistance exercise had the largest effect among the interventions (standardized mean difference [SMD] = -0.937, low certainty).",
       "resultado": "exato"
     },
     {
       "caminho": "exercicios[1].trechos[0]",
-      "trecho": "Aerobic and resistance exercise, alone or in combination, and delivered over the short- or long-term, improved pain, function, and QoL for patients with knee OA.",
-      "resultado": "exato"
-    },
-    {
-      "caminho": "exercicios[2].trechos[0]",
-      "trecho": "short-term combined aerobic and resistance exercise had the largest effect among the interventions (standardized mean difference [SMD] = -0.937, low certainty)",
+      "trecho": "For function, short-term combined aerobic and resistance exercise had the largest effect estimates (SMD = -0.590, low certainty), followed by long-term aerobic exercise (SMD = -0.540, very low certainty).",
       "resultado": "exato"
     },
     {
@@ -34,12 +29,12 @@
     },
     {
       "caminho": "desfechos[1].trecho",
-      "trecho": "For function, short-term combined aerobic and resistance exercise had the largest effect estimates (SMD = -0.590, low certainty)",
+      "trecho": "For function, short-term combined aerobic and resistance exercise had the largest effect estimates (SMD = -0.590, low certainty), followed by long-term aerobic exercise (SMD = -0.540, very low certainty).",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[2].trecho",
-      "trecho": "followed by long-term aerobic exercise (SMD = -0.540, very low certainty)",
+      "trecho": "For function, short-term combined aerobic and resistance exercise had the largest effect estimates (SMD = -0.590, low certainty), followed by long-term aerobic exercise (SMD = -0.540, very low certainty).",
       "resultado": "exato"
     },
     {

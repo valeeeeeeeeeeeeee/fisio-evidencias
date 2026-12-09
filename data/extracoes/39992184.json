@@ -1,0 +1,22 @@
+{
+  "pmid": "39992184",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "pergunta 4: análise secundária de modificadores de efeito (MRI) do DREAM; não traz resultado por braço nem descreve o exercício; só o abstract está disponível"},
+  "condicao": "menisco",
+  "populacao": {
+    "descricao": "Pacientes jovens com lesão meniscal (60 no grupo cirurgia precoce, 61 no grupo exercício e educação)",
+    "n_total": null,
+    "idade_media": null,
+    "trecho": "Data from all participants (60 in the surgery group and 61 in the exercise group) were analyzed."
+  },
+  "grupos": [
+    {"nome": "Cirurgia precoce", "tipo": "controle", "n": 60},
+    {"nome": "Exercício e educação", "tipo": "exercicio", "n": 61}
+  ],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Excluído na revisão: análise de modificador de efeito; sem dosagem do exercício nem resultados por braço no abstract."
+}
