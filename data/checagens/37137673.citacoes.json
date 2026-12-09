@@ -1,8 +1,8 @@
 {
   "pmid": "37137673",
-  "quando": "2026-12-08T23:41:49+00:00",
-  "total": 31,
-  "exatos": 31,
+  "quando": "2026-12-09T07:14:44+00:00",
+  "total": 49,
+  "exatos": 49,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -24,6 +24,21 @@
     },
     {
       "caminho": "exercicios[0].trechos[2]",
+      "trecho": "Elastic bands, free weights, and body weight were used to provide resistance. The participants were informed to perform 8-12 repetitions in each set. The last repetitions should be difficult to perform while still allowing the participant to maintain high quality of movement",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[3]",
+      "trecho": "To reflect normal clinical practice, the exercise programs included monthly clinical supervision visits.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[4]",
+      "trecho": "Both groups were instructed to warm up by performing 20 repetitions of exercise QE-1 (for QE) or HE-1 (for HE) without external load.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[5]",
       "trecho": "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set.",
       "resultado": "exato"
     },
@@ -44,6 +59,21 @@
     },
     {
       "caminho": "exercicios[1].trechos[2]",
+      "trecho": "Elastic bands, free weights, and body weight were used to provide resistance. The participants were informed to perform 8-12 repetitions in each set. The last repetitions should be difficult to perform while still allowing the participant to maintain high quality of movement",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[3]",
+      "trecho": "To reflect normal clinical practice, the exercise programs included monthly clinical supervision visits.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[4]",
+      "trecho": "Both groups were instructed to warm up by performing 20 repetitions of exercise QE-1 (for QE) or HE-1 (for HE) without external load.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[5]",
       "trecho": "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set.",
       "resultado": "exato"
     },
@@ -64,6 +94,21 @@
     },
     {
       "caminho": "exercicios[2].trechos[2]",
+      "trecho": "Elastic bands, free weights, and body weight were used to provide resistance. The participants were informed to perform 8-12 repetitions in each set. The last repetitions should be difficult to perform while still allowing the participant to maintain high quality of movement",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[3]",
+      "trecho": "To reflect normal clinical practice, the exercise programs included monthly clinical supervision visits.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[4]",
+      "trecho": "Both groups were instructed to warm up by performing 20 repetitions of exercise QE-1 (for QE) or HE-1 (for HE) without external load.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[5]",
       "trecho": "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set.",
       "resultado": "exato"
     },
@@ -84,6 +129,21 @@
     },
     {
       "caminho": "exercicios[3].trechos[2]",
+      "trecho": "Elastic bands, free weights, and body weight were used to provide resistance. The participants were informed to perform 8-12 repetitions in each set. The last repetitions should be difficult to perform while still allowing the participant to maintain high quality of movement",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[3]",
+      "trecho": "To reflect normal clinical practice, the exercise programs included monthly clinical supervision visits.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[4]",
+      "trecho": "Both groups were instructed to warm up by performing 20 repetitions of exercise QE-1 (for QE) or HE-1 (for HE) without external load.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[5]",
       "trecho": "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set.",
       "resultado": "exato"
     },
@@ -104,6 +164,21 @@
     },
     {
       "caminho": "exercicios[4].trechos[2]",
+      "trecho": "Elastic bands, free weights, and body weight were used to provide resistance. The participants were informed to perform 8-12 repetitions in each set. The last repetitions should be difficult to perform while still allowing the participant to maintain high quality of movement",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[3]",
+      "trecho": "To reflect normal clinical practice, the exercise programs included monthly clinical supervision visits.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[4]",
+      "trecho": "Both groups were instructed to warm up by performing 20 repetitions of exercise QE-1 (for QE) or HE-1 (for HE) without external load.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[5]",
       "trecho": "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set.",
       "resultado": "exato"
     },
@@ -124,6 +199,21 @@
     },
     {
       "caminho": "exercicios[5].trechos[2]",
+      "trecho": "Elastic bands, free weights, and body weight were used to provide resistance. The participants were informed to perform 8-12 repetitions in each set. The last repetitions should be difficult to perform while still allowing the participant to maintain high quality of movement",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[3]",
+      "trecho": "To reflect normal clinical practice, the exercise programs included monthly clinical supervision visits.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[4]",
+      "trecho": "Both groups were instructed to warm up by performing 20 repetitions of exercise QE-1 (for QE) or HE-1 (for HE) without external load.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[5]",
       "trecho": "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set.",
       "resultado": "exato"
     },

@@ -1,0 +1,28 @@
+{
+  "pmid": "35958675",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 2: fator testado é taping patelar + biofeedback EMG; o grupo controle recebeu os mesmos exercícios (Métodos 2.4.3); a comparação entre ângulos (30/60/90) só tem desfecho de força, sem dor/função"},
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "Atletas masculinos adultos com dor patelofemoral (PFPS)",
+    "n_total": 60,
+    "idade_media": "26.9 ± 1.4 anos",
+    "trecho": "Sixty adult male athletes with PFPS (age: 26.9 ± 1.4 years) were randomly divided into two groups."
+  },
+  "grupos": [
+    {"nome": "EMG-BF", "tipo": "exercicio", "n": 30},
+    {"nome": "Controle", "tipo": "controle", "n": 30}
+  ],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {
+    "descricao": "Sem eventos adversos graves; 4 participantes do controle sentiram pouca dor no teste SLTH.",
+    "trecho": "There were no major adverse events recorded in this experiment."
+  },
+  "financiamento_conflitos": {
+    "descricao": "Financiado pelo Ministério da Educação da Arábia Saudita; sem conflitos de interesse declarados.",
+    "trecho": "The authors of this paper claim that there were no conflicts of interest in connection with the research that was carried out and detailed in this publication."
+  },
+  "observacoes": "Abstract e Métodos 2.4.3 divergem sobre o controle fazer ou não exercício; o texto do Métodos diz que o controle fez a mesma série de exercícios."
+}

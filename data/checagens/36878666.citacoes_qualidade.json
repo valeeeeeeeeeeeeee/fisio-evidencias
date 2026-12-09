@@ -1,0 +1,36 @@
+{
+  "pmid": "36878666",
+  "quando": "2026-12-09T07:12:21+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "121 patients aged 18-40 years with a MRI-verified meniscal tear",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "were randomised to surgery or 12-week supervised exercise and education",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "In total, 55/63 patients completed the 12-month follow-up.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "The risk difference and relative risk at any time point was 28.7% (95% CI 8.6% to 48.8%)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "28.7% (95% CI 8.6% to 48.8%) and 1.83 (95% CI 0.98 to 2.70)",
+      "resultado": "exato"
+    }
+  ]
+}

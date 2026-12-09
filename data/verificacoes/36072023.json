@@ -1,0 +1,53 @@
+{
+  "pmid": "36072023",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "Revisão sistemática com AMSTAR 2 criticamente baixa (falhas críticas nos itens 2, 7 e 9): reprovação por qualidade",
+    "Revista fora do MEDLINE (PubMed-not-MEDLINE)",
+    "Sem meta-análise nem comparação entre grupos: só taxas descritivas de retorno ao esporte (nenhum exercício atende aos critérios de satisfação)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Pergunta e critérios de inclusão com componentes PICO", "atende": "nao", "justificativa": "Os critérios citam população, intervenção e desfecho, mas não definem comparador.", "trecho": null},
+      {"item": "2. Protocolo registrado antes da revisão", "atende": "nao", "justificativa": "Os autores declaram que a revisão não foi registrada; nenhum protocolo prévio citado.", "trecho": null},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "nao", "justificativa": "Excluem estudos não intervencionais, mas não explicam a escolha dos desenhos (ECR e não randomizados misturados).", "trecho": null},
+      {"item": "4. Busca abrangente", "atende": "parcial", "justificativa": "Seis bases, palavras-chave informadas, sem restrição de ano/idioma e listas de referências checadas; sem registros de ensaios, especialistas ou literatura cinzenta além das 100 primeiras do Google Scholar.", "trecho": "No restriction on the year of publication or language were used."},
+      {"item": "5. Seleção dos estudos em duplicata", "atende": "sim", "justificativa": "Um autor selecionou e o segundo revisou todos os dados de forma independente; texto completo avaliado pelos dois.", "trecho": "Then, all of the data were independently reviewed by the other author (AP)."},
+      {"item": "6. Extração de dados em duplicata", "atende": "sim", "justificativa": "Extração por um autor, com revisão independente de todos os dados pelo segundo.", "trecho": "The initial literature search along with study identification, screening, quality assessment and data extraction were all completed by one researcher (KD). Then, all of the data were independently reviewed by the other author (AP)."},
+      {"item": "7. Lista justificada de estudos excluídos", "atende": "nao", "justificativa": "Só motivos agregados para os 47 textos completos excluídos; nenhuma lista dos estudos excluídos.", "trecho": null},
+      {"item": "8. Descrição dos estudos incluídos com detalhe adequado", "atende": "parcial", "justificativa": "Tabela 1 traz desenho, população, intervenção, duração e achados; comparadores e dosagem não descritos em detalhe.", "trecho": "The extracted data from the studies (Table 1) included: study design, injury, population (including patient age and sex), exercise/psychosocial intervention (including rehabilitation stage and duration) and main findings."},
+      {"item": "9. Avaliação de risco de viés adequada", "atende": "nao", "justificativa": "Usou só MINORS (instrumento para estudos não randomizados) também nos ECR; não avaliou sigilo de alocação nem cegamento dos ECR.", "trecho": null},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relatadas.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados", "atende": "nao_aplicavel", "justificativa": "Não houve meta-análise (síntese narrativa).", "trecho": null},
+      {"item": "12. Impacto do risco de viés na meta-análise", "atende": "nao_aplicavel", "justificativa": "Não houve meta-análise.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação", "atende": "sim", "justificativa": "Discutem que a ausência de grupo controle impede atribuir as taxas de retorno à intervenção.", "trecho": "It is therefore unclear whether the RTS rate was an effect of the intervention per se, or the natural result of time having passed since injury."},
+      {"item": "14. Explicação da heterogeneidade", "atende": "sim", "justificativa": "Discutem as diferenças nas taxas de retorno (sexo, critérios de inclusão, idade).", "trecho": "The inconsistencies observed in the RTS rates could be due to various reasons."},
+      {"item": "15. Viés de publicação investigado", "atende": "nao_aplicavel", "justificativa": "Não houve meta-análise.", "trecho": null},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Declaram ausência de conflito e o financiamento (ARRS).", "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": ["Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Financiamento: a ARRS financiou apenas a publicação em acesso aberto, não a pesquisa ('The open access publishing of this article was supported by...'); descrição imprecisa, não muda a planilha."
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 1, "campo": "frequencia_semanal", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Os trechos '2x/week' e 'two times per week' são do ACL-SPORTS (Arundale/Capin); para Joreitz a Tabela 1 traz só 'All stages + 2-year follow up', sem frequência."},
+      {"exercicio": 1, "campo": "duracao_semanas", "conclusao": "outro_grupo_ou_contexto", "justificativa": "'5 weeks' é do ACL-SPORTS e '6 weeks' é do estudo de Maddison (introdução); a duração do programa de Joreitz não é informada."}
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Dosagem do ACL-SPORTS (10 sessões, 2x/semana, 5 semanas, 3-9 meses pós-op) e taxas de retorno (95%, 87%, 84% ao nível pré-lesão aos 2 anos) conferem com o texto e com os grupos certos. Ambos os exercícios 'nao_atende' estão corretos: só taxas descritivas, sem comparação entre grupos nem desfecho de dor/função com MCID. Especificidade (programa / genérico) adequada. Reprovação exclusivamente por qualidade (AMSTAR 2 criticamente baixa), não por erro de extração."
+}

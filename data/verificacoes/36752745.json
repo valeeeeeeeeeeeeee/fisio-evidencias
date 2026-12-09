@@ -1,0 +1,46 @@
+{
+  "pmid": "36752745",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "sem texto completo: extração e checagens feitas só pelo abstract (fonte_texto = abstract), erro de fluxo pela regra texto_completo",
+    "PEDro 2 < 4 avaliado pelo único texto disponível (abstract)",
+    "ressalva de integridade: ECR sem número de registro identificado"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 2,
+    "classificacao": "ruim",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade especificados", "atende": "nao_informado", "justificativa": "Abstract só descreve a amostra (jogadores jovens com TP), sem critérios de inclusão/exclusão.", "trecho": null},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Randomização declarada.", "trecho": "were randomly assigned to a CON ( n = 18) or ALT ( n = 16) program"},
+      {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "4. Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Sem dados basais no abstract.", "trecho": null},
+      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "8. Desfecho-chave em > 85% dos alocados", "atende": "nao_informado", "justificativa": "Perdas não relatadas.", "trecho": null},
+      {"item": "9. Intenção de tratar", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "10. Comparação estatística entre grupos", "atende": "nao_informado", "justificativa": "Abstract afirma diferenças qualitativas sem teste estatístico ou p relatado.", "trecho": null},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Médias ± DP por grupo da duração do programa.", "trecho": "ALT: 47.1 ± 15.6 days, CON: 58.2 ± 24.6 days"}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": ["ECR sem número de registro encontrado no texto disponível"]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "6, 16 e 20 semanas são momentos de avaliação após o programa; a duração do programa foi até ausência de dor (47,1 ± 15,6 dias em média), não fixa."},
+      {"exercicio": 1, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "6, 16 e 20 semanas são momentos de avaliação após o programa; a duração do programa foi até ausência de dor (58,2 ± 24,6 dias em média), não fixa."}
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Só há abstract (data/textos/36752745.txt com 2,3 kB; fonte_texto = abstract no paper e na extração). Pela regra texto_completo e pela skill checar-integridade, paper só com abstract não deveria ter chegado a extraido: erro de fluxo. Os trechos e a dosagem conferem com o abstract; níveis nao_atende estão corretos (sem dados numéricos de dor/função). A extração não tem erro a refazer: o problema é a falta de texto completo, que leva a excluido_revisao se o texto não puder ser obtido."
+}

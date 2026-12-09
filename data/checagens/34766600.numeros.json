@@ -1,0 +1,58 @@
+{
+  "pmid": "34766600",
+  "quando": "2026-12-09T07:14:01+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "damage and changes in the joint chamber, which will affect daily work and life.[2] Surgical reconstruction is the fundamenta"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "bearing exercises, allowing complete weight-bearing only at 4 weeks, starting lower limb strength training at 8 weeks, and grad",
+        "g only at 4 weeks, starting lower limb strength training at 8 weeks, and gradually taking part in sports activities such as jog",
+        "lly restored the range of motion of the whole joint at 2 to 4 weeks, began intensive training at 5 weeks, and fully resumed nor"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "damage and changes in the joint chamber, which will affect daily work and life.[2] Surgical reconstruction is the fundamenta"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "bearing exercises, allowing complete weight-bearing only at 4 weeks, starting lower limb strength training at 8 weeks, and grad",
+        "g only at 4 weeks, starting lower limb strength training at 8 weeks, and gradually taking part in sports activities such as jog",
+        "lly restored the range of motion of the whole joint at 2 to 4 weeks, began intensive training at 5 weeks, and fully resumed nor"
+      ]
+    },
+    {
+      "exercicio": 2,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "damage and changes in the joint chamber, which will affect daily work and life.[2] Surgical reconstruction is the fundamenta"
+      ]
+    },
+    {
+      "exercicio": 2,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "bearing exercises, allowing complete weight-bearing only at 4 weeks, starting lower limb strength training at 8 weeks, and grad",
+        "g only at 4 weeks, starting lower limb strength training at 8 weeks, and gradually taking part in sports activities such as jog",
+        "lly restored the range of motion of the whole joint at 2 to 4 weeks, began intensive training at 5 weeks, and fully resumed nor"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

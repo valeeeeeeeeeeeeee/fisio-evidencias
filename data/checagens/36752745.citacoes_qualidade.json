@@ -1,0 +1,21 @@
+{
+  "pmid": "36752745",
+  "quando": "2026-12-09T07:11:45+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "were randomly assigned to a CON ( n = 18) or ALT ( n = 16) program",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "ALT: 47.1 ± 15.6 days, CON: 58.2 ± 24.6 days",
+      "resultado": "exato"
+    }
+  ]
+}

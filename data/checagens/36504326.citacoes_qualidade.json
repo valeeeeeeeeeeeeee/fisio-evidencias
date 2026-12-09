@@ -1,0 +1,51 @@
+{
+  "pmid": "36504326",
+  "quando": "2026-12-09T07:11:28+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "investigated the effect of balance exercises or programmes which include balance exercises targeting people with PFP; (iii) compared the experimental intervention to any intervention without balance exercises; (iv) evaluated intervention effects on pain and/or physical function",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "a priori registered at PROSPERO (CRD42018091717)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "The selection was performed by two independent reviewers by titles, then by abstracts and lastly by full text",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Data extraction was performed by two independent reviewers, and disagreements were resolved by consensus.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "using random-effects modes estimated via the DerSimonian and Laird method",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "included > 25% of studies with high RoB (1 level) or only studies with high RoB (2 levels)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "explored possible sources of heterogeneity by performing subgroup and meta-regression analyses for the meta-analyses including more than 10 studies",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "The test proposed by Egger [45, 77] was used to evaluate the presence of publication bias for the meta-analyses including more than 10 studies [45].",
+      "resultado": "exato"
+    }
+  ]
+}

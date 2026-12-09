@@ -1,8 +1,9 @@
 {
   "pmid": "36504326",
-  "quando": "2026-12-08T18:13:29+00:00",
+  "quando": "2026-12-09T07:10:18+00:00",
   "aprovado": true,
   "numeros_sem_suporte": [],
   "texto_disponivel": true,
-  "possiveis_omissoes": []
+  "possiveis_omissoes": [],
+  "divergencias_p_ic": []
 }

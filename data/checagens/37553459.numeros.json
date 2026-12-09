@@ -1,6 +1,6 @@
 {
   "pmid": "37553459",
-  "quando": "2026-12-08T18:13:55+00:00",
+  "quando": "2026-12-09T07:12:13+00:00",
   "aprovado": true,
   "numeros_sem_suporte": [],
   "texto_disponivel": true,
@@ -69,5 +69,6 @@
         "s were divided into three distinct intervals, short-term (≤ 12 weeks), mid-term (> 12 weeks to < 12 months) and long-term (≥ 12"
       ]
     }
-  ]
+  ],
+  "divergencias_p_ic": []
 }

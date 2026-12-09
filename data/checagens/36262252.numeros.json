@@ -1,0 +1,96 @@
+{
+  "pmid": "36262252",
+  "quando": "2026-12-09T07:15:30+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "series",
+      "trechos_no_texto": [
+        "ons needed to induce muscle fatigue but not exhaustion in 2–4 sets | 10–30 s. 2–4 reps or 60 s total stretching time | 20–90 m"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "ight discomfort | 55–90% of maximal heart rate Duration | 8–12 repetitions or the number of repetitions needed to induce muscle fatigu",
+        "muscle fatigue but not exhaustion in 2–4 sets | 10–30 s. 2–4 reps or 60 s total stretching time | 20–90 min Frequency | 2–3 d",
+        "ly used program is a comprehensive lower limb training of 8–12 repetitions per set, 3 days a week, with interventions ranging from 4 w"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "wan, China | 34 | 30 | 8 weeks of high-resistance exercise (60% of 1RM) vs. control | WOMAC pain subscale | WOMAC function subscal",
+        "ty | Duration | Frequency | (Percent) | Contain or not | 60–80% of 1RM with 8–12 reps or the number of reps needed to induce muscl",
+        "0–90 min | 3–5/d·wk | Braghin et al. (2018) | Contain | 30%–70% 1RM, advance gradually, 10 reps | 3 | 2 | Contain | NR | NR | 5"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "eps or 60 s total stretching time | 20–90 min Frequency | 2–3 days per week | ≥2–3 days per week | 3–5 days per week The purpose of thi",
+        "etching time | 20–90 min Frequency | 2–3 days per week | ≥2–3 days per week | 3–5 days per week The purpose of this review was to inves",
+        "min Frequency | 2–3 days per week | ≥2–3 days per week | 3–5 days per week The purpose of this review was to investigate the impact of"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ons per set, 3 days a week, with interventions ranging from 4 weeks to 18 months. In the meta-analysis, the impact of the recom",
+        "espiratory Braghin et al. (2018)Brazil | Brazil | 15 | 16 | 8 weeks of physical exercises, 2 days a week vs. control (did not p",
+        "| 31.10 ± 6.96 NR | NR Braghin, (2019) | Brazil | 15 | 15 | 8 weeks of physical exercises 2 days a week vs. control (low-level"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "series",
+      "trechos_no_texto": [
+        "ons needed to induce muscle fatigue but not exhaustion in 2–4 sets | 10–30 s. 2–4 reps or 60 s total stretching time | 20–90 m"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "ight discomfort | 55–90% of maximal heart rate Duration | 8–12 repetitions or the number of repetitions needed to induce muscle fatigu",
+        "muscle fatigue but not exhaustion in 2–4 sets | 10–30 s. 2–4 reps or 60 s total stretching time | 20–90 min Frequency | 2–3 d",
+        "ly used program is a comprehensive lower limb training of 8–12 repetitions per set, 3 days a week, with interventions ranging from 4 w"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "wan, China | 34 | 30 | 8 weeks of high-resistance exercise (60% of 1RM) vs. control | WOMAC pain subscale | WOMAC function subscal",
+        "ty | Duration | Frequency | (Percent) | Contain or not | 60–80% of 1RM with 8–12 reps or the number of reps needed to induce muscl",
+        "0–90 min | 3–5/d·wk | Braghin et al. (2018) | Contain | 30%–70% 1RM, advance gradually, 10 reps | 3 | 2 | Contain | NR | NR | 5"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "eps or 60 s total stretching time | 20–90 min Frequency | 2–3 days per week | ≥2–3 days per week | 3–5 days per week The purpose of thi",
+        "etching time | 20–90 min Frequency | 2–3 days per week | ≥2–3 days per week | 3–5 days per week The purpose of this review was to inves",
+        "min Frequency | 2–3 days per week | ≥2–3 days per week | 3–5 days per week The purpose of this review was to investigate the impact of"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ons per set, 3 days a week, with interventions ranging from 4 weeks to 18 months. In the meta-analysis, the impact of the recom",
+        "espiratory Braghin et al. (2018)Brazil | Brazil | 15 | 16 | 8 weeks of physical exercises, 2 days a week vs. control (did not p",
+        "| 31.10 ± 6.96 NR | NR Braghin, (2019) | Brazil | 15 | 15 | 8 weeks of physical exercises 2 days a week vs. control (low-level"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

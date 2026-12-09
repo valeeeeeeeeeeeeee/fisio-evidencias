@@ -1,6 +1,6 @@
 {
   "pmid": "36752745",
-  "quando": "2026-12-08T23:56:49+00:00",
+  "quando": "2026-12-09T07:11:22+00:00",
   "aprovado": true,
   "numeros_sem_suporte": [],
   "texto_disponivel": true,
@@ -23,5 +23,6 @@
         "rrelates were performed immediately, 6 weeks, 16 weeks, and 20 weeks after the respective therapy program. Players in the ALT gr"
       ]
     }
-  ]
+  ],
+  "divergencias_p_ic": []
 }

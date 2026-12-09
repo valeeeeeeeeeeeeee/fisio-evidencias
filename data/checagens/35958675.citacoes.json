@@ -1,0 +1,26 @@
+{
+  "pmid": "35958675",
+  "quando": "2026-12-09T07:12:47+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Sixty adult male athletes with PFPS (age: 26.9 ± 1.4 years) were randomly divided into two groups.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "There were no major adverse events recorded in this experiment.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors of this paper claim that there were no conflicts of interest in connection with the research that was carried out and detailed in this publication.",
+      "resultado": "exato"
+    }
+  ]
+}

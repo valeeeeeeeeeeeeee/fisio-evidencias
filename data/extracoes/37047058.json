@@ -1,0 +1,20 @@
+{
+  "pmid": "37047058",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 2: fator testado é a injeção intra-articular; PT (exercício, agentes físicos e atividade física agrupados) é comparador/cointervenção, sem análise separada de exercício"},
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Pacientes com osteoartrite de joelho em 80 ECRs de injeção intra-articular com ou sem fisioterapia",
+    "n_total": 6934,
+    "n_estudos": 80,
+    "idade_media": "59,6 anos",
+    "trecho": "We included 80 RCTs (6934 patients) for analyses."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não aplicável (estudo não elegível)", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Sem conflitos declarados; financiamento institucional (Taipei Medical University).", "trecho": "The authors declare that they have no conflicts of interest regarding the publication of this article."},
+  "observacoes": "Excluído: NMA de injeções intra-articulares + PT. O tipo de exercício não é analisado separadamente (limitação declarada)."
+}

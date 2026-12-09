@@ -1,0 +1,51 @@
+{
+  "pmid": "38319181",
+  "quando": "2026-12-09T07:09:43+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Exclusion criteria were prior surgery of the affected knee",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "Patients were randomly assigned (1:1) to surgery (partial",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "Allocation numbers were concealed in opaque sealed envelopes by the central study coordinator",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Although it was accounted for in the analysis, there was baseline imbalance in some of the outcomes.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "total, 107 participants (88%) completed the 12-month follow-up",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Primary and secondary outcomes were analyzed according to the intention-to-treat principle",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "between-group difference of 6.0 (0.4 to 11.7)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "The surgical group improved by 19.2 (95% CI, 14.4 to 24.0), while the exercise group improved by 16.4 (95% CI, 11.9 to 21.0",
+      "resultado": "exato"
+    }
+  ]
+}

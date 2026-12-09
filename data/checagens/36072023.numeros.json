@@ -1,6 +1,6 @@
 {
   "pmid": "36072023",
-  "quando": "2026-12-08T23:55:57+00:00",
+  "quando": "2026-12-09T07:09:24+00:00",
   "aprovado": true,
   "numeros_sem_suporte": [],
   "texto_disponivel": true,
@@ -23,5 +23,6 @@
         "17.2 ± 2.6 | ACL | Late: 3–9 months post-op | ACL-SPORTS | 5 weeks, 2x/week + 2-year follow-up | Examine the effect of ACL-SPO"
       ]
     }
-  ]
+  ],
+  "divergencias_p_ic": []
 }

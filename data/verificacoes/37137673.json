@@ -1,0 +1,100 @@
+{
+  "pmid": "37137673",
+  "versao_regras": 1,
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "Extração refeita corrige a carga e a justificativa do grupo quadril; restam só erros menores que não mudam a planilha (MCID do AKPS do config em vez da faixa 8-10 do paper; descrição de HE-3 sem a variante em prono)."
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 7,
+    "classificacao": "boa",
+    "itens": [
+      {
+        "item": "1. Critérios de elegibilidade especificados",
+        "atende": "sim",
+        "justificativa": "Critérios de inclusão e exclusão descritos.",
+        "trecho": "Inclusion criteria were a clinical diagnosis of PFP in at least one knee confirmed by an"
+      },
+      {
+        "item": "2. Alocação aleatória",
+        "atende": "sim",
+        "justificativa": "Lista de números aleatórios gerada por computador, em blocos permutados.",
+        "trecho": "according to a computer-generated list of random numbers, to one of the two groups (QE or HE)."
+      },
+      {
+        "item": "3. Alocação sigilosa",
+        "atende": "sim",
+        "justificativa": "Envelopes opacos lacrados, guardados sem acesso de investigadores ou avaliador.",
+        "trecho": "Individual allocations were concealed in sealed opaque envelopes, stored in a locked cupboard"
+      },
+      {
+        "item": "4. Grupos semelhantes no início",
+        "atende": "sim",
+        "justificativa": "Tabela 2 mostra características basais semelhantes, incluindo AKPS e KOOS.",
+        "trecho": "Baseline characteristics were similar in the two groups (table"
+      },
+      {
+        "item": "5. Participantes cegos",
+        "atende": "nao",
+        "justificativa": "Participantes não cegados.",
+        "trecho": "were not blinded to treatment allocation."
+      },
+      {
+        "item": "6. Terapeutas cegos",
+        "atende": "nao",
+        "justificativa": "Fisioterapeutas que aplicaram as intervenções não cegados.",
+        "trecho": "The physiotherapists delivering the interventions and participants"
+      },
+      {
+        "item": "7. Avaliadores cegos",
+        "atende": "sim",
+        "justificativa": "Investigadores e avaliador de desfecho cegos à alocação.",
+        "trecho": "The investigators and the outcome assessor were blinded"
+      },
+      {
+        "item": "8. Desfecho-chave medido em > 85% dos alocados",
+        "atende": "nao_informado",
+        "justificativa": "O número de participantes com AKPS em 12 semanas só aparece no fluxograma (figura 1), ausente do texto; o texto não informa a taxa de seguimento.",
+        "trecho": null
+      },
+      {
+        "item": "9. Análise por intenção de tratar",
+        "atende": "sim",
+        "justificativa": "Análise primária ITT, participantes analisados nos grupos randomizados.",
+        "trecho": "The primary analysis was performed using the intention-to-treat population; patients were assessed"
+      },
+      {
+        "item": "10. Comparação estatística entre grupos",
+        "atende": "sim",
+        "justificativa": "Diferença entre grupos no AKPS com teste de equivalência e superioridade.",
+        "trecho": "group difference: 0.6 points, 95% CI −2.0 to 3.2; p=0.636 for test of superiority"
+      },
+      {
+        "item": "11. Medidas de efeito e de variabilidade",
+        "atende": "sim",
+        "justificativa": "Médias de mudança por grupo com IC95%.",
+        "trecho": "were 7.6 (95%CI 5.8 to 9.5) in the QE group and 7.0 (95%CI 5.2 to 8.9) in the HE group"
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "mcid_fonte do AKPS usa 10 do config, mas o paper declara MCIC de 8-10 pontos ('The minimal clinically important change is established at 8-10 points'); em 12 semanas nenhum grupo atinge nem 8 (7.6 e 7.0), então o nível não muda.",
+      "exercicios[5]: o nome cita 'standing/prone hip extension' (métodos), mas a descrição diz só 'Extensão do quadril em pé' (tabela 1); a dosagem é a mesma.",
+      "supervisionado = null: o programa é domiciliar com visitas mensais de supervisão clínica; a descrição já registra isso, então a planilha não muda."
+    ],
+    "omissoes_revisadas": [],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Reverificação após nova extração. Integridade ok (MEDLINE, DOI confere; NCT03069547 com primeiro envio em 22/02/2017, antes do recrutamento iniciado em 10/04/2017: prospectivo; sem financiamento externo). PEDro 7/10 (boa), itens reavaliados no texto: item 8 segue nao_informado porque o seguimento em 12 semanas só aparece no fluxograma (figura 1), ausente do texto. Dosagem conferida contra métodos e tabela 1 para os 6 exercícios: 3 séries de 8-12 repetições, 3x/semana, 12 semanas, tempo sob tensão 2-4 s, descanso 1 min 30 s a 2 min, carga agora preenchida com o meio de resistência de cada exercício (faixas elásticas no tornozelo/acima dos joelhos/pé-joelho; peso corporal + mochila ou halteres) e a intensidade (últimas repetições difíceis, mantendo a qualidade), progressão ao atingir 14 repetições: correta e do grupo certo. Desfechos conferidos na tabela 3 (12 semanas, ITT): AKPS 7.6 (QE) e 7.0 (HE), diferença QE-HE 0.6 (IC95% -2.0 a 3.2; p=0.636 superioridade); KOOS dor 9.3 e 6.4, diferença 2.9 (IC95% -0.6 a 6.5); sinal e direção corretos. Concordo com nao_atende nos 6: desfecho primário (AKPS, momento do cálculo amostral) sem diferença entre grupos e sem melhora intragrupo >= MCID em nenhum braço (nem pelo limite de 8 do paper); o KOOS dor do QE (9.3 >= 8) é secundário e a skill manda preferir o primário; justificativa do HE agora cita o KOOS dor do HE (6.4). Especificidade 'programa' correta (execução só no suplemento)."
+}

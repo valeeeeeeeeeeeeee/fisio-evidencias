@@ -1,0 +1,22 @@
+{
+  "pmid": "34766600",
+  "doi": "10.1097/MD.0000000000027835",
+  "quando": "2026-12-09T07:13:54+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "The efficacy of 5 rehabilitation treatments after anterior cruciate ligament reconstruction",
+      "similaridade_titulo": 0.89,
+      "revista": "Medicine",
+      "editora": "Ovid Technologies (Wolters Kluwer Health)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

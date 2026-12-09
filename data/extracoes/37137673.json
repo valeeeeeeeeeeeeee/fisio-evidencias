@@ -29,19 +29,22 @@
  "exercicios": [
   {
    "nome": "Extensão de joelho sentado (sitting leg extension)",
-   "descricao": "Extensão de joelho sentado (sitting leg extension). Programa domiciliar de fortalecimento focado no quadríceps.",
+   "descricao": "Extensão de joelho sentado. Programa de fortalecimento focado no quadríceps, domiciliar com visitas clínicas mensais de supervisão; tempo sob tensão de 2-4 s por repetição, descanso de 1 min 30 s a 2 min entre séries; aquecimento de 20 repetições do primeiro exercício do programa sem carga externa.",
    "grupo": "Exercício focado no quadríceps (QE)",
    "fase": null,
    "series": "3",
    "repeticoes": "8-12",
-   "carga": null,
+   "carga": "Faixas elásticas nos tornozelos; 8-12 repetições por série, as últimas difíceis, mantendo a qualidade do movimento",
    "frequencia_semanal": "3x/semana",
    "duracao_semanas": "12",
    "progressao": "Adicionar faixas elásticas nos tornozelos; aumentar a resistência quando conseguir 14 repetições na série",
-   "supervisionado": false,
+   "supervisionado": null,
    "trechos": [
     "QE-1: Sitting leg\nextension\n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands on ankles 3/week",
     "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+    "Elastic bands, free weights, and body weight were used to provide resistance. The participants were informed to perform 8-12 repetitions in each set. The last repetitions should be difficult to perform while still allowing the participant to maintain high quality of movement",
+    "To reflect normal clinical practice, the exercise programs included monthly clinical supervision visits.",
+    "Both groups were instructed to warm up by performing 20 repetitions of exercise QE-1 (for QE) or HE-1 (for HE) without external load.",
     "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set."
    ],
    "especificidade": {
@@ -59,19 +62,22 @@
   },
   {
    "nome": "Agachamento (squat)",
-   "descricao": "Agachamento (squat). Programa domiciliar de fortalecimento focado no quadríceps.",
+   "descricao": "Agachamento. Programa de fortalecimento focado no quadríceps, domiciliar com visitas clínicas mensais de supervisão; tempo sob tensão de 2-4 s por repetição, descanso de 1 min 30 s a 2 min entre séries; aquecimento de 20 repetições do primeiro exercício do programa sem carga externa.",
    "grupo": "Exercício focado no quadríceps (QE)",
    "fase": null,
    "series": "3",
    "repeticoes": "8-12",
-   "carga": null,
+   "carga": "Peso corporal, com peso adicional em mochila ou halteres; 8-12 repetições por série, as últimas difíceis, mantendo a qualidade do movimento",
    "frequencia_semanal": "3x/semana",
    "duracao_semanas": "12",
    "progressao": "Adicionar peso em mochila ou halteres nas mãos; aumentar a resistência quando conseguir 14 repetições na série",
-   "supervisionado": false,
+   "supervisionado": null,
    "trechos": [
     "QE-2: Squat 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding weight in a backpack\n(e.g. sand, flour, bottles of water)\nor by holding dumbbells in the\nhands. \n3/week",
     "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+    "Elastic bands, free weights, and body weight were used to provide resistance. The participants were informed to perform 8-12 repetitions in each set. The last repetitions should be difficult to perform while still allowing the participant to maintain high quality of movement",
+    "To reflect normal clinical practice, the exercise programs included monthly clinical supervision visits.",
+    "Both groups were instructed to warm up by performing 20 repetitions of exercise QE-1 (for QE) or HE-1 (for HE) without external load.",
     "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set."
    ],
    "especificidade": {
@@ -89,19 +95,22 @@
   },
   {
    "nome": "Avanço (forward lunge)",
-   "descricao": "Avanço (forward lunge). Programa domiciliar de fortalecimento focado no quadríceps.",
+   "descricao": "Avanço. Programa de fortalecimento focado no quadríceps, domiciliar com visitas clínicas mensais de supervisão; tempo sob tensão de 2-4 s por repetição, descanso de 1 min 30 s a 2 min entre séries; aquecimento de 20 repetições do primeiro exercício do programa sem carga externa.",
    "grupo": "Exercício focado no quadríceps (QE)",
    "fase": null,
    "series": "3",
    "repeticoes": "8-12",
-   "carga": null,
+   "carga": "Peso corporal, com peso adicional em mochila ou halteres (como no agachamento); 8-12 repetições por série, as últimas difíceis, mantendo a qualidade do movimento",
    "frequencia_semanal": "3x/semana",
    "duracao_semanas": "12",
    "progressao": "Como no agachamento: peso em mochila ou halteres; aumentar a resistência quando conseguir 14 repetições na série",
-   "supervisionado": false,
+   "supervisionado": null,
    "trechos": [
     "QE-3: Lunge 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAs above 3/week",
     "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+    "Elastic bands, free weights, and body weight were used to provide resistance. The participants were informed to perform 8-12 repetitions in each set. The last repetitions should be difficult to perform while still allowing the participant to maintain high quality of movement",
+    "To reflect normal clinical practice, the exercise programs included monthly clinical supervision visits.",
+    "Both groups were instructed to warm up by performing 20 repetitions of exercise QE-1 (for QE) or HE-1 (for HE) without external load.",
     "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set."
    ],
    "especificidade": {
@@ -119,19 +128,22 @@
   },
   {
    "nome": "Rotação externa do quadril em concha (clam shell)",
-   "descricao": "Rotação externa do quadril em concha (clam shell). Programa domiciliar de fortalecimento focado no quadril.",
+   "descricao": "Rotação externa do quadril em concha. Programa de fortalecimento focado no quadril, domiciliar com visitas clínicas mensais de supervisão; tempo sob tensão de 2-4 s por repetição, descanso de 1 min 30 s a 2 min entre séries; aquecimento de 20 repetições do primeiro exercício do programa sem carga externa.",
    "grupo": "Exercício focado no quadril (HE)",
    "fase": null,
    "series": "3",
    "repeticoes": "8-12",
-   "carga": null,
+   "carga": "Faixas elásticas logo acima dos joelhos; 8-12 repetições por série, as últimas difíceis, mantendo a qualidade do movimento",
    "frequencia_semanal": "3x/semana",
    "duracao_semanas": "12",
    "progressao": "Adicionar faixas elásticas logo acima dos joelhos; aumentar a resistência quando conseguir 14 repetições na série",
-   "supervisionado": false,
+   "supervisionado": null,
    "trechos": [
     "HE-1: Clam-shell 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands just above\nboth knees \n3/week",
     "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+    "Elastic bands, free weights, and body weight were used to provide resistance. The participants were informed to perform 8-12 repetitions in each set. The last repetitions should be difficult to perform while still allowing the participant to maintain high quality of movement",
+    "To reflect normal clinical practice, the exercise programs included monthly clinical supervision visits.",
+    "Both groups were instructed to warm up by performing 20 repetitions of exercise QE-1 (for QE) or HE-1 (for HE) without external load.",
     "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set."
    ],
    "especificidade": {
@@ -140,7 +152,7 @@
    },
    "classificacao_satisfacao": {
     "nivel": "nao_atende",
-    "justificativa": "Desfecho primário AKPS: sem diferença entre grupos (0.6; IC95% -2.0 a 3.2) e melhora intragrupo de 7.0 < MCID 10. KOOS dor do QE (9.3) passou do MCID 8 como desfecho secundário, mas não é o primário.",
+    "justificativa": "Desfecho primário AKPS: sem diferença entre grupos (0.6; IC95% -2.0 a 3.2) e melhora intragrupo de 7.0 < MCID 10. KOOS dor do HE (6.4) ficou abaixo do MCID 8 (desfecho secundário).",
     "desfechos_base": [
      1,
      3
@@ -149,19 +161,22 @@
   },
   {
    "nome": "Abdução do quadril em decúbito lateral/em pé (side-lying/standing hip abduction)",
-   "descricao": "Abdução do quadril em decúbito lateral/em pé (side-lying/standing hip abduction). Programa domiciliar de fortalecimento focado no quadril.",
+   "descricao": "Abdução do quadril em decúbito lateral/em pé. Programa de fortalecimento focado no quadril, domiciliar com visitas clínicas mensais de supervisão; tempo sob tensão de 2-4 s por repetição, descanso de 1 min 30 s a 2 min entre séries; aquecimento de 20 repetições do primeiro exercício do programa sem carga externa.",
    "grupo": "Exercício focado no quadril (HE)",
    "fase": null,
    "series": "3",
    "repeticoes": "8-12",
-   "carga": null,
+   "carga": "Faixas elásticas logo acima dos joelhos (como na concha); 8-12 repetições por série, as últimas difíceis, mantendo a qualidade do movimento",
    "frequencia_semanal": "3x/semana",
    "duracao_semanas": "12",
    "progressao": "Como na concha: faixas elásticas logo acima dos joelhos; aumentar a resistência quando conseguir 14 repetições na série",
-   "supervisionado": false,
+   "supervisionado": null,
    "trechos": [
     "HE-2: Side-\nlying/standing hip\nabduction \n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAs above \n3/week",
     "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+    "Elastic bands, free weights, and body weight were used to provide resistance. The participants were informed to perform 8-12 repetitions in each set. The last repetitions should be difficult to perform while still allowing the participant to maintain high quality of movement",
+    "To reflect normal clinical practice, the exercise programs included monthly clinical supervision visits.",
+    "Both groups were instructed to warm up by performing 20 repetitions of exercise QE-1 (for QE) or HE-1 (for HE) without external load.",
     "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set."
    ],
    "especificidade": {
@@ -170,7 +185,7 @@
    },
    "classificacao_satisfacao": {
     "nivel": "nao_atende",
-    "justificativa": "Desfecho primário AKPS: sem diferença entre grupos (0.6; IC95% -2.0 a 3.2) e melhora intragrupo de 7.0 < MCID 10. KOOS dor do QE (9.3) passou do MCID 8 como desfecho secundário, mas não é o primário.",
+    "justificativa": "Desfecho primário AKPS: sem diferença entre grupos (0.6; IC95% -2.0 a 3.2) e melhora intragrupo de 7.0 < MCID 10. KOOS dor do HE (6.4) ficou abaixo do MCID 8 (desfecho secundário).",
     "desfechos_base": [
      1,
      3
@@ -178,20 +193,23 @@
    }
   },
   {
-   "nome": "Extensão do quadril em pé (standing hip extension)",
-   "descricao": "Extensão do quadril em pé (standing hip extension). Programa domiciliar de fortalecimento focado no quadril.",
+   "nome": "Extensão do quadril em pé ou em prono (standing/prone hip extension)",
+   "descricao": "Extensão do quadril em pé. Programa de fortalecimento focado no quadril, domiciliar com visitas clínicas mensais de supervisão; tempo sob tensão de 2-4 s por repetição, descanso de 1 min 30 s a 2 min entre séries; aquecimento de 20 repetições do primeiro exercício do programa sem carga externa.",
    "grupo": "Exercício focado no quadril (HE)",
    "fase": null,
    "series": "3",
    "repeticoes": "8-12",
-   "carga": null,
+   "carga": "Faixa elástica do pé até o joelho do membro que se move; 8-12 repetições por série, as últimas difíceis, mantendo a qualidade do movimento",
    "frequencia_semanal": "3x/semana",
    "duracao_semanas": "12",
    "progressao": "Adicionar faixa elástica do pé até o joelho do membro que se move; aumentar a resistência quando conseguir 14 repetições na série",
-   "supervisionado": false,
+   "supervisionado": null,
    "trechos": [
     "HE-3: Standing\nhip extension \n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands from\nunderneath the foot to the knee of\nthe moving limb \n3/week",
     "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+    "Elastic bands, free weights, and body weight were used to provide resistance. The participants were informed to perform 8-12 repetitions in each set. The last repetitions should be difficult to perform while still allowing the participant to maintain high quality of movement",
+    "To reflect normal clinical practice, the exercise programs included monthly clinical supervision visits.",
+    "Both groups were instructed to warm up by performing 20 repetitions of exercise QE-1 (for QE) or HE-1 (for HE) without external load.",
     "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set."
    ],
    "especificidade": {
@@ -200,7 +218,7 @@
    },
    "classificacao_satisfacao": {
     "nivel": "nao_atende",
-    "justificativa": "Desfecho primário AKPS: sem diferença entre grupos (0.6; IC95% -2.0 a 3.2) e melhora intragrupo de 7.0 < MCID 10. KOOS dor do QE (9.3) passou do MCID 8 como desfecho secundário, mas não é o primário.",
+    "justificativa": "Desfecho primário AKPS: sem diferença entre grupos (0.6; IC95% -2.0 a 3.2) e melhora intragrupo de 7.0 < MCID 10. KOOS dor do HE (6.4) ficou abaixo do MCID 8 (desfecho secundário).",
     "desfechos_base": [
      1,
      3
@@ -228,7 +246,9 @@
    "mcid_fonte": "MCID de config/criterios.yaml (Kujala/AKPS 10); o paper cita 8-10",
    "atinge_mcid": false,
    "melhora_intragrupo_atinge_mcid": false,
-   "trecho": "The mean changes in AKPS questionnaire score from baseline to week 12 were 7.6 (95%CI 5.8 to 9.5) in the QE group and 7.0 (95%CI 5.2 to 8.9) in the HE group (group difference: 0.6 points, 95% CI −2.0 to 3.2; p=0.636 for test of superiority)."
+   "trecho": "The mean changes in AKPS questionnaire score from baseline to week 12 were 7.6 (95%CI 5.8 to 9.5) in the QE group and 7.0 (95%CI 5.2 to 8.9) in the HE group (group difference: 0.6 points, 95% CI −2.0 to 3.2; p=0.636 for test of superiority).",
+   "mcid_chave": "Kujala / AKPS (0-100)",
+   "medida": "diferenca"
   },
   {
    "instrumento": "AKPS (0-100)",
@@ -249,7 +269,9 @@
    "mcid_fonte": "MCID de config/criterios.yaml (Kujala/AKPS 10); o paper cita 8-10",
    "atinge_mcid": false,
    "melhora_intragrupo_atinge_mcid": false,
-   "trecho": "The mean changes in AKPS questionnaire score from baseline to week 12 were 7.6 (95%CI 5.8 to 9.5) in the QE group and 7.0 (95%CI 5.2 to 8.9) in the HE group (group difference: 0.6 points, 95% CI −2.0 to 3.2; p=0.636 for test of superiority)."
+   "trecho": "The mean changes in AKPS questionnaire score from baseline to week 12 were 7.6 (95%CI 5.8 to 9.5) in the QE group and 7.0 (95%CI 5.2 to 8.9) in the HE group (group difference: 0.6 points, 95% CI −2.0 to 3.2; p=0.636 for test of superiority).",
+   "mcid_chave": "Kujala / AKPS (0-100)",
+   "medida": "diferenca"
   },
   {
    "instrumento": "KOOS dor (0-100)",
@@ -270,7 +292,9 @@
    "mcid_fonte": "MCID de config/criterios.yaml (KOOS 8)",
    "atinge_mcid": false,
    "melhora_intragrupo_atinge_mcid": true,
-   "trecho": "Change in KOOS Pain – score (0-100) 9.3 (6.8 to 11.8) 6.4 (3.8 to 8.9) 2.9 (-0.6 to 6.5)"
+   "trecho": "Change in KOOS Pain – score (0-100) 9.3 (6.8 to 11.8) 6.4 (3.8 to 8.9) 2.9 (-0.6 to 6.5)",
+   "mcid_chave": "KOOS (cada subescala, 0-100)",
+   "medida": "diferenca"
   },
   {
    "instrumento": "KOOS dor (0-100)",
@@ -291,7 +315,9 @@
    "mcid_fonte": "MCID de config/criterios.yaml (KOOS 8)",
    "atinge_mcid": false,
    "melhora_intragrupo_atinge_mcid": false,
-   "trecho": "Change in KOOS Pain – score (0-100) 9.3 (6.8 to 11.8) 6.4 (3.8 to 8.9) 2.9 (-0.6 to 6.5)"
+   "trecho": "Change in KOOS Pain – score (0-100) 9.3 (6.8 to 11.8) 6.4 (3.8 to 8.9) 2.9 (-0.6 to 6.5)",
+   "mcid_chave": "KOOS (cada subescala, 0-100)",
+   "medida": "diferenca"
   }
  ],
  "eventos_adversos": {

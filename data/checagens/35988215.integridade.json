@@ -1,7 +1,7 @@
 {
   "pmid": "35988215",
   "doi": "10.3233/BMR-220017",
-  "quando": "2026-12-08T13:18:49+00:00",
+  "quando": "2026-12-09T07:08:09+00:00",
   "bloqueios": [],
   "ressalvas": [],
   "checagens": {
@@ -16,7 +16,7 @@
     "crossref_atualizacoes": [],
     "status_medline": "MEDLINE",
     "registros": [],
-    "texto_usado": "abstract"
+    "texto_usado": "texto_completo"
   },
   "resultado": "ok"
 }
