@@ -22,6 +22,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
 from comum import DADOS, EXTRACOES, VERIFICACOES, atualizar_paper, carregar_criterios, ler_papers
+import metricas
 
 SAIDA = DADOS / "planilha_treinamento.xlsx"
 ORDEM_NIVEL = {"recomendado": 0, "promissor": 1, "nao_atende": 2}
@@ -37,10 +38,12 @@ COLUNAS_EX = [
     ("Séries", 10), ("Repetições", 14), ("Carga/intensidade", 22), ("Frequência/semana", 13),
     ("Duração (semanas)", 12), ("Progressão", 35), ("Supervisionado", 12), ("Efeito observado", 50),
     ("Qualidade", 16), ("Verificação", 18), ("Motivos/ressalvas", 60), ("Base do dado", 14),
-    ("Referência", 40), ("DOI", 28), ("PMID", 11),
+    ("Referência", 40), ("DOI", 28), ("PMID", 11), ("Citações", 11),
 ]
 COLUNAS_REF = [("PMID", 11), ("Referência", 45), ("Título", 60), ("Tipo de estudo", 18), ("Qualidade", 16),
-               ("Veredito", 22), ("Motivos/ressalvas", 60), ("Base do dado", 14), ("DOI", 30)]
+               ("Veredito", 22), ("Motivos/ressalvas", 60), ("Base do dado", 14), ("DOI", 30),
+               ("Citações", 11)]
+COLUNA_JIF = ("Impact factor (JIF)", 13)   # só entra se config/impact_factor.yaml tiver valores
 
 AVISO = ("Material de apoio para fisioterapeuta habilitado. Não substitui avaliação clínica individual "
          "nem constitui prescrição para pacientes. Verifique contraindicações e adapte a dosagem a cada caso.")
@@ -78,7 +81,10 @@ def motivo_exclusao(ver: dict) -> str | None:
 
 
 def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list], list[str]]:
+    """Linhas das abas. Citações e JIF ficam no fim de cada linha (JIF só se houver algum cadastrado)."""
     linhas_ex, linhas_ref, incluidos = [], [], []
+    citacoes = metricas.carregar_citacoes()
+    jifs = metricas.carregar_impact_factor()
     for pmid, p in papers.items():
         if p["status"] not in ("aprovado_humano", "na_planilha"):
             continue
@@ -103,6 +109,10 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list
         motivos = "; ".join(ver["motivos"] + ver["integridade"]["ressalvas"]) or "nenhuma"
         base = "texto completo" if ext["fonte_texto"] == "texto_completo" else "só abstract"
         condicao = nomes_cond.get(ext["condicao"], ext["condicao"])
+        cit = (citacoes.get(pmid) or {}).get("citacoes")
+        extras = [cit if isinstance(cit, int) else None]
+        if jifs:
+            extras.append((jifs.get(str(p.get("issn") or "").upper()) or {}).get("jif"))
 
         n_ex = 0
         for i, ex in enumerate(ext["exercicios"]):
@@ -119,19 +129,23 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list
                 condicao, nivel, ROTULO_ESPEC.get(espec, "não classificado"), ex["nome"], ex["descricao"], _nd(ex.get("fase")),
                 _nd(ex["series"]), _nd(ex["repeticoes"]), _nd(ex["carga"]), _nd(ex["frequencia_semanal"]),
                 _nd(ex["duracao_semanas"]), _nd(ex["progressao"]), sup, "\n".join(efeitos),
-                qualidade, verif, motivos, base, ref, doi, pmid,
+                qualidade, verif, motivos, base, ref, doi, pmid, *extras,
             ])
             n_ex += 1
         if n_ex:
             incluidos.append(pmid)
             linhas_ref.append([pmid, ref, p["titulo"], ext["tipo_estudo"], qualidade,
-                               verif, motivos, base, doi])
+                               verif, motivos, base, doi, *extras])
     linhas_ex.sort(key=lambda r: (ORDEM_NIVEL[r[1]], ORDEM_VERIF[r[15]], r[0], r[3]))
     return linhas_ex, linhas_ref, incluidos
 
 
-def _aba_exercicios(ws, linhas: list[list]) -> None:
-    _cabecalho(ws, COLUNAS_EX)
+def _colunas(base: list, com_jif: bool) -> list:
+    return base + [COLUNA_JIF] if com_jif else base
+
+
+def _aba_exercicios(ws, linhas: list[list], com_jif: bool) -> None:
+    _cabecalho(ws, _colunas(COLUNAS_EX, com_jif))
     for linha in linhas:
         ws.append(linha)
     ws.auto_filter.ref = ws.dimensions
@@ -148,6 +162,8 @@ def gerar(marcar: bool = False) -> dict:
     nomes_cond = {c["id"]: c["nome"] for c in crit["escopo"]["condicoes"]}
     papers = ler_papers()
     linhas_ex, linhas_ref, incluidos = montar_linhas(papers, nomes_cond)
+    com_jif = bool(metricas.carregar_impact_factor())
+    consulta = sorted({c.get("consultado_em", "") for c in metricas.carregar_citacoes().values()})
 
     wb = Workbook()
     wb.remove(wb.active)
@@ -155,10 +171,10 @@ def gerar(marcar: bool = False) -> dict:
         outros = {r for _, r in ABAS_ESPEC} - {rotulo}
         linhas = [l for l in linhas_ex
                   if l[2] == rotulo or (rotulo == "modalidade" and l[2] not in outros)]
-        _aba_exercicios(wb.create_sheet(aba), linhas)
+        _aba_exercicios(wb.create_sheet(aba), linhas, com_jif)
 
     wr = wb.create_sheet("Referências")
-    _cabecalho(wr, COLUNAS_REF)
+    _cabecalho(wr, _colunas(COLUNAS_REF, com_jif))
     for linha in linhas_ref:
         wr.append(linha)
     for row in wr.iter_rows(min_row=2):
@@ -185,6 +201,12 @@ def gerar(marcar: bool = False) -> dict:
         "ou com erro de extração apontado pelo verificador.",
         "Base do dado: 'só abstract' quando o texto completo não era de acesso aberto (confiança menor).",
         "'não informado' = o paper não relata o dado; nada foi deduzido.", "",
+        "Citações: número de citações do estudo no OpenAlex"
+        + (f" (consultado em {consulta[-1]})" if consulta else "") + ". Célula vazia = sem DOI ou não encontrado.",
+        ("Impact factor (JIF): Journal Impact Factor do Journal Citation Reports (Clarivate), da edição indicada em "
+         "config/impact_factor.yaml. Célula vazia = revista sem valor conferido."
+         if com_jif else
+         "Impact factor: não incluído; o JIF oficial (Clarivate) não pôde ser obtido de fonte verificável."), "",
         f"{len(linhas_ex)} exercícios de {len(incluidos)} papers.",
     ]:
         wl.append([texto])

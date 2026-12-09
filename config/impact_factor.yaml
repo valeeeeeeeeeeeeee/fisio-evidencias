@@ -1,0 +1,14 @@
+# Journal Impact Factor (Clarivate JCR) das revistas da planilha.
+# O JIF não tem API aberta: só entra aqui valor conferido no JCR (ex.: Web of Science pelo Portal de Periódicos CAPES)
+# ou na página oficial da revista que diga o ano. Sem valor confiável, não cadastre: a célula fica vazia.
+# A coluna "Impact factor (JIF)" só aparece na planilha quando houver pelo menos uma revista aqui.
+#
+# Formato (chave = ISSN que está em data/papers.jsonl, campo "issn"):
+#   1473-0480:
+#     revista: British journal of sports medicine
+#     jif: 0.0            # número
+#     ano_jcr: 2026       # edição do JCR (a de 2026 traz o JIF de 2025)
+#     fonte: <URL ou "JCR via CAPES">
+#     consultado_em: AAAA-MM-DD
+#     outros_issn: [0306-3674]   # opcional
+revistas: {}

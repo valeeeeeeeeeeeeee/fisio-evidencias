@@ -18,6 +18,7 @@ import checar_integridade  # noqa: E402
 import comparar_caso  # noqa: E402
 import comum  # noqa: E402
 import gerar_planilha  # noqa: E402
+import metricas  # noqa: E402
 import obter_texto  # noqa: E402
 import pubmed_search  # noqa: E402
 import validar  # noqa: E402
@@ -39,6 +40,8 @@ def dados_tmp(tmp_path, monkeypatch):
                 monkeypatch.setattr(mod, nome, pasta)
     monkeypatch.setattr(comum, "PAPERS", tmp_path / "papers.jsonl")
     monkeypatch.setattr(gerar_planilha, "SAIDA", tmp_path / "planilha.xlsx")
+    monkeypatch.setattr(metricas, "METRICAS", tmp_path / "metricas.json")
+    monkeypatch.setattr(metricas, "IMPACT_FACTOR", tmp_path / "impact_factor.yaml")
     return tmp_path
 
 
@@ -852,3 +855,24 @@ def test_prospero_encontrado_impede_item_2_nao_informado(dados_tmp):
     ver = _ver_amstar({2: "parcial", 7: "nao"}, "baixa")
     ver["veredito"] = "aprovado_com_ressalvas"
     assert _validar_ver(ver, tipos=["Systematic Review"], registros=prospero) == []
+
+
+def test_planilha_traz_citacoes_e_so_mostra_jif_cadastrado(dados_tmp):
+    from openpyxl import load_workbook
+    comum.adicionar_papers([{**_paper(status="aprovado_humano"), "issn": "1234-5678"}])
+    _gravar_extracao(dados_tmp, EXTRACAO)
+    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
+    wb = load_workbook(gerar_planilha.gerar()["arquivo"])
+    cab =[c.value for c in wb["Específicos"][1]]
+    assert cab[-1] == "Citações" and "Impact factor (JIF)" not in cab   # sem JIF conferido, sem coluna
+    assert wb["Específicos"][2][len(cab) - 1].value is None             # sem citação: célula vazia
+
+    metricas.METRICAS.write_text(json.dumps({"99999999": {"citacoes": 12, "fonte": "OpenAlex"}}))
+    metricas.IMPACT_FACTOR.write_text(
+        "revistas:\n  '1234-5678': {jif: 4.5, ano_jcr: 2026, fonte: teste}\n  '1111-1111': {jif: 2.0}\n")
+    assert set(metricas.carregar_impact_factor()) == {"1234-5678"}      # sem fonte não conta
+    wb = load_workbook(gerar_planilha.gerar()["arquivo"])
+    linha = [c.value for c in wb["Específicos"][2]]
+    assert [c.value for c in wb["Específicos"][1]][-2:] == ["Citações", "Impact factor (JIF)"]
+    assert linha[-2:] == [12, 4.5]
+    assert [c.value for c in wb["Referências"][2]][-2:] == [12, 4.5]

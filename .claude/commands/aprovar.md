@@ -18,7 +18,10 @@ título, qualidade, verificação, exercícios por nível (recomendado → promi
   Se o motivo apontar erro de agente (ex.: "a dosagem está errada"), sugira `/registrar-erro`.
 
 ## 3. Gerar a planilha
-`python3 scripts/gerar_planilha.py --marcar` → `data/planilha_treinamento.xlsx`.
+1. `python3 scripts/metricas.py`: atualiza as citações (OpenAlex) em `data/metricas.json`. Se falhar por rede,
+   siga assim mesmo (fica o valor anterior; sem valor, a célula fica vazia).
+2. `python3 scripts/gerar_planilha.py --marcar` → `data/planilha_treinamento.xlsx`. O impact factor (JIF) vem só de
+   `config/impact_factor.yaml` (valores conferidos, com fonte); nunca preencha esse arquivo com valor de agregador.
 
 ## 4. Enviar ao Google Sheets (conector do Google Drive)
 1. Leia `config/google.yaml`. Se não houver `pasta_id`, crie a pasta "Fisio Evidências" com a ferramenta

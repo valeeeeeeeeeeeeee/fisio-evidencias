@@ -103,7 +103,7 @@ As sessões na nuvem são temporárias. Ao fim de `/pipeline` e `/aprovar`, faç
 ## Scripts (Python 3, `pip install -r requirements.txt`)
 
 `pubmed_search.py` · `obter_texto.py` · `checar_integridade.py` · `checar_citacoes.py` · `checar_numeros.py` ·
-`validar.py` · `estado.py` · `gerar_planilha.py` · `comparar_caso.py` · `painel.py` · `hook_validar.py`. Testes: `python3 -m pytest tests`.
+`validar.py` · `estado.py` · `metricas.py` · `gerar_planilha.py` · `comparar_caso.py` · `painel.py` · `hook_validar.py`. Testes: `python3 -m pytest tests`.
 
 `hook_validar.py` roda sozinho (hook em `.claude/settings.json`) sempre que um agente grava uma extração,
 verificação ou resumo. Para o `obter_texto.py` buscar PDFs no Unpaywall, defina `UNPAYWALL_EMAIL`.
