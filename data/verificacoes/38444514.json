@@ -1,0 +1,149 @@
+{
+  "pmid": "38444514",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa (falhas críticas nos itens 7, 11, 13 e 15)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {
+        "item": "1. Pergunta e critérios de inclusão com componentes PICO",
+        "atende": "sim",
+        "justificativa": "População (OA de joelho, >= 40 anos), intervenção (equilíbrio), comparador (exercício convencional ou nada) e desfechos funcionais definidos.",
+        "trecho": "Randomized controlled trials (RCTs) comparing balance exercises to conventional exercises or no therapy and examining functional results in participants with knee OA were examined."
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão",
+        "atende": "parcial",
+        "justificativa": "Registro PROSPERO em 7/10/2021, antes da busca (jan/2022), e protocolo no OSF; desvios do protocolo não declarados.",
+        "trecho": "Registration: The current systematic review was registered in PROSPERO on 7th October 2021 (registration number CRD42021276674)."
+      },
+      {
+        "item": "3. Justificativa da escolha dos desenhos de estudo",
+        "atende": "nao",
+        "justificativa": "Inclui só ECR, sem justificar a escolha.",
+        "trecho": null
+      },
+      {
+        "item": "4. Estratégia de busca abrangente",
+        "atende": "nao",
+        "justificativa": "Cinco bases e palavras-chave no material estendido, mas restrição a inglês e a acesso aberto ('All full text published in english language – Open access') sem justificativa, e sem busca em referências, literatura cinzenta ou especialistas: não cumpre o 'sim parcial'.",
+        "trecho": null
+      },
+      {
+        "item": "5. Seleção dos estudos em duplicata",
+        "atende": "sim",
+        "justificativa": "Dois revisores independentes, terceiro para conflitos.",
+        "trecho": "Two independent reviewers screened the articles to check if they met the inclusion criteria, conflicts between the reviewers was resolved by an intervening third reviewer."
+      },
+      {
+        "item": "6. Extração de dados em duplicata",
+        "atende": "sim",
+        "justificativa": "Extração por um revisor conferida por um segundo.",
+        "trecho": "The first reviewer obtained data from the included articles, which was then substantiated by a second reviewer"
+      },
+      {
+        "item": "7. Lista justificada de estudos excluídos",
+        "atende": "nao",
+        "justificativa": "Não há lista de estudos excluídos com motivos no texto nem entre os arquivos listados no material estendido (só tabela de dados, palavras-chave, protocolo e folha de rosto).",
+        "trecho": null
+      },
+      {
+        "item": "8. Descrição adequada dos estudos incluídos",
+        "atende": "parcial",
+        "justificativa": "Tabela 2 traz n, desfechos e resultados; população e intervenções descritas de forma resumida, sem dosagem por estudo.",
+        "trecho": "The effects of interventions are explained in Table 2."
+      },
+      {
+        "item": "9. Técnica adequada de avaliação de risco de viés (ECR)",
+        "atende": "parcial",
+        "justificativa": "Escala PEDro cobre sigilo de alocação e cegamento, mas não relato seletivo de desfechos.",
+        "trecho": "The included articles were RCTs, therefore the risk of bias was done using the PEDro score."
+      },
+      {
+        "item": "10. Fontes de financiamento dos estudos incluídos",
+        "atende": "nao",
+        "justificativa": "Não relatadas.",
+        "trecho": null
+      },
+      {
+        "item": "11. Métodos adequados de meta-análise",
+        "atende": "nao",
+        "justificativa": "Modelo descrito apenas como 'effects model'; combina intervenções heterogêneas (inclui Kinesio taping, Cho et al.) e escalas diferentes sem justificar; I2 de 81-96% sem investigação da heterogeneidade; texto chama de mean difference o que as tabelas mostram como SMD.",
+        "trecho": null
+      },
+      {
+        "item": "12. Impacto do risco de viés na meta-análise avaliado",
+        "atende": "nao",
+        "justificativa": "Sem análise de sensibilidade ou subgrupo por qualidade.",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação",
+        "atende": "nao",
+        "justificativa": "Conclusões afirmam 'compelling evidence' e citam 'small confidence interval range' sem considerar o risco de viés; a única menção ('certainty low to moderate') não é incorporada à conclusão.",
+        "trecho": null
+      },
+      {
+        "item": "14. Explicação e discussão da heterogeneidade",
+        "atende": "nao",
+        "justificativa": "Heterogeneidade alta só relatada; a discussão a ignora e chega a dizer que os desfechos eram homogêneos.",
+        "trecho": null
+      },
+      {
+        "item": "15. Viés de publicação investigado",
+        "atende": "nao",
+        "justificativa": "Houve meta-análise e não há funil nem teste de Egger (D1).",
+        "trecho": null
+      },
+      {
+        "item": "16. Conflitos de interesse da revisão declarados",
+        "atende": "nao_informado",
+        "justificativa": "Só há declaração de financiamento (sem bolsas); declaração de conflitos de interesse dos autores da revisão não aparece no texto obtido.",
+        "trecho": null
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "I2 do TUG gravado como 95% (texto) quando a Tabela 5 traz 96%; não muda a planilha.",
+      "n_estudos na meta-análise: o texto diz ora 17, ora 15; a descrição da população diz 17 (registrado nas observações)."
+    ],
+    "omissoes_revisadas": [
+      {
+        "exercicio": 0,
+        "campo": "frequencia_semanal",
+        "conclusao": "nao_e_dosagem",
+        "justificativa": "O trecho fala da frequência de desafios de equilíbrio no dia a dia de idosos, não de dosagem."
+      },
+      {
+        "exercicio": 0,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "As oito semanas são de estudos individuais (Rogers, Lin, Braghin), não dosagem agregada da categoria de treinamento de equilíbrio."
+      }
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": false,
+  "observacoes": "Reverificação após a reextração. A extração corrigiu a medida (SMD, mcid_chave SMD, sinal invertido para positivo = a favor do equilíbrio) e está fiel ao texto: sem erros de extração. Veredito reprovado só por qualidade (AMSTAR 2 criticamente baixa). Corrigi o nível do exercício de recomendado para nao_atende: o TUG significativo é artefato provável de DP implausível em Jahanjoo 2019 (e Gomiero 2017); sem Jahanjoo, a meta-análise perde a significância. Abstract informa p<0,0001 para WOMAC e p<0,05 para VAS, contrariando as tabelas (p = 0,91 e 0,05); vale a tabela. A meta-análise de VAS inclui Kinesio taping (Cho et al.).",
+  "classificacao_corrigida": [
+    {
+      "exercicio": 0,
+      "nivel": "nao_atende",
+      "motivo": "A extração agora está fiel (SMD das Tabelas 3-5, sinal invertido corretamente: TUG +1,71, IC 0,33 a 3,09, p = 0,02). Mas a significância do TUG depende de dados implausíveis: Jahanjoo 2019 tem DP de 0,3 s nos dois grupos (SMD -6,35) e Gomiero DP de 0,21/0,51 s, compatíveis com erro-padrão lançado como DP. Recalculando o modelo aleatório (DerSimonian-Laird) só sem Jahanjoo, a SMD vai a cerca de 0,68 com IC de -0,16 a 1,52 (não significativo). Com I2 de 96%, AMSTAR 2 criticamente baixa e categoria genérica (inclui taping na análise de dor), o efeito agrupado não é confiável para sustentar 'recomendado'; dor e WOMAC não são significativos. Rigor maior que o mínimo, por decisão do verificador."
+    }
+  ]
+}

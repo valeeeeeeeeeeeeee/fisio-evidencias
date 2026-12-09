@@ -1,0 +1,90 @@
+{
+  "pmid": "40452037",
+  "quando": "2026-12-09T14:24:56+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ing exercise training and placebo; (5) Outcome measures (at 8 weeks post-treatment): ① Western Ontario and McMaster Universitie",
+        "8] reported measurable biomechanical improvements through a 12-week Pilates program, including a 5.1 cm reduction in dynamic kn"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ing exercise training and placebo; (5) Outcome measures (at 8 weeks post-treatment): ① Western Ontario and McMaster Universitie",
+        "8] reported measurable biomechanical improvements through a 12-week Pilates program, including a 5.1 cm reduction in dynamic kn"
+      ]
+    },
+    {
+      "exercicio": 2,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ing exercise training and placebo; (5) Outcome measures (at 8 weeks post-treatment): ① Western Ontario and McMaster Universitie",
+        "8] reported measurable biomechanical improvements through a 12-week Pilates program, including a 5.1 cm reduction in dynamic kn"
+      ]
+    },
+    {
+      "exercicio": 3,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ing exercise training and placebo; (5) Outcome measures (at 8 weeks post-treatment): ① Western Ontario and McMaster Universitie",
+        "8] reported measurable biomechanical improvements through a 12-week Pilates program, including a 5.1 cm reduction in dynamic kn"
+      ]
+    },
+    {
+      "exercicio": 4,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ing exercise training and placebo; (5) Outcome measures (at 8 weeks post-treatment): ① Western Ontario and McMaster Universitie",
+        "8] reported measurable biomechanical improvements through a 12-week Pilates program, including a 5.1 cm reduction in dynamic kn"
+      ]
+    },
+    {
+      "exercicio": 5,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ing exercise training and placebo; (5) Outcome measures (at 8 weeks post-treatment): ① Western Ontario and McMaster Universitie",
+        "8] reported measurable biomechanical improvements through a 12-week Pilates program, including a 5.1 cm reduction in dynamic kn"
+      ]
+    },
+    {
+      "exercicio": 6,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ing exercise training and placebo; (5) Outcome measures (at 8 weeks post-treatment): ① Western Ontario and McMaster Universitie",
+        "8] reported measurable biomechanical improvements through a 12-week Pilates program, including a 5.1 cm reduction in dynamic kn"
+      ]
+    },
+    {
+      "exercicio": 7,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ing exercise training and placebo; (5) Outcome measures (at 8 weeks post-treatment): ① Western Ontario and McMaster Universitie",
+        "8] reported measurable biomechanical improvements through a 12-week Pilates program, including a 5.1 cm reduction in dynamic kn"
+      ]
+    },
+    {
+      "exercicio": 8,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ing exercise training and placebo; (5) Outcome measures (at 8 weeks post-treatment): ① Western Ontario and McMaster Universitie",
+        "8] reported measurable biomechanical improvements through a 12-week Pilates program, including a 5.1 cm reduction in dynamic kn"
+      ]
+    },
+    {
+      "exercicio": 9,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ing exercise training and placebo; (5) Outcome measures (at 8 weeks post-treatment): ① Western Ontario and McMaster Universitie",
+        "8] reported measurable biomechanical improvements through a 12-week Pilates program, including a 5.1 cm reduction in dynamic kn"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

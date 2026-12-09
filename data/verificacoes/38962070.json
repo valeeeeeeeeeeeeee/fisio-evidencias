@@ -1,0 +1,150 @@
+{
+  "pmid": "38962070",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "Revisão sistemática com AMSTAR 2 criticamente baixa (falhas críticas nos itens 7, 13 e 15)",
+    "Revista fora do MEDLINE (PubMed-not-MEDLINE)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {
+        "item": "1. Pergunta e critérios de inclusão com componentes PICO",
+        "atende": "sim",
+        "justificativa": "Critérios PICOS explícitos (participantes, intervenção, comparador, desfechos, desenho).",
+        "trecho": "(1) Participants: patients with a confirmed diagnosis of KOA, irrespective of age and gender; (2) Interventions: VR exercise therapy used or VR exercise therapy combined with conventional rehabilitation; (3) Comparison groups: received conventional rehabilitation"
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão",
+        "atende": "parcial",
+        "justificativa": "Declara registro prospectivo no PROSPERO, mas cita dois números diferentes (CRD42023471180 nos métodos e CRD42024540061 no resumo) e não informa desvios do protocolo; não dá para confirmar o protocolo completo.",
+        "trecho": "This systematic review and meta-analysis is prospectively registered with PROSPERO under registration number CRD42023471180."
+      },
+      {
+        "item": "3. Justificativa dos desenhos de estudo incluídos",
+        "atende": "nao",
+        "justificativa": "Inclui só ECRs sem explicar a escolha.",
+        "trecho": null
+      },
+      {
+        "item": "4. Busca abrangente",
+        "atende": "parcial",
+        "justificativa": "Seis bases, palavras-chave, estratégia no suplemento, listas de referências e Google Scholar, sem restrição de idioma; não buscou registros de ensaios nem consultou especialistas/literatura cinzenta de forma sistemática.",
+        "trecho": "including PubMed, the Cochrane Library, Embase, Web of Science, Scopus, and PEDro, to identify potentially relevant studies"
+      },
+      {
+        "item": "5. Seleção em duplicata",
+        "atende": "sim",
+        "justificativa": "Dois revisores independentes na seleção.",
+        "trecho": "Two reviewers (Z.L. and Q.J.) independently screened articles for eligibility"
+      },
+      {
+        "item": "6. Extração em duplicata",
+        "atende": "sim",
+        "justificativa": "Extração independente por dois pesquisadores.",
+        "trecho": "Data extraction was performed independently using a pre-designed standardised data extraction sheet in Microsoft Excel."
+      },
+      {
+        "item": "7. Lista justificada de estudos excluídos",
+        "atende": "nao_informado",
+        "justificativa": "O texto não traz lista dos estudos excluídos na leitura completa com motivos (só o fluxograma); pode estar no suplemento, que não foi aberto (D2).",
+        "trecho": null
+      },
+      {
+        "item": "8. Descrição detalhada dos estudos incluídos",
+        "atende": "parcial",
+        "justificativa": "Tabela 1 descreve população, equipamento de VR, duração, frequência, tempo de sessão e desfechos; o comparador (reabilitação convencional) e o cenário não são descritos por estudo.",
+        "trecho": "Table 1 provides a comprehensive summary of the nine RCTs included in this systematic review and meta-analysis."
+      },
+      {
+        "item": "9. Avaliação adequada do risco de viés",
+        "atende": "sim",
+        "justificativa": "RoB 2.0 para ECRs, cobrindo randomização, desvios, dados faltantes, medição e relato seletivo.",
+        "trecho": "We assessed the bias risk of each eligible study using the Cochrane RoB 2.0 tool (Sterne et al., 2019), which evaluates risk of bias in five key areas"
+      },
+      {
+        "item": "10. Fontes de financiamento dos estudos incluídos",
+        "atende": "nao",
+        "justificativa": "Não relata o financiamento dos ECRs incluídos.",
+        "trecho": null
+      },
+      {
+        "item": "11. Métodos de meta-análise adequados",
+        "atende": "sim",
+        "justificativa": "MD/SMD com IC95%, modelo fixo ou aleatório conforme heterogeneidade, análises de subgrupo e sensibilidade.",
+        "trecho": "Where I2 > 50% and p ≤ 0.1 indicated a high degree of heterogeneity, meta-analyses were performed using a random effects model."
+      },
+      {
+        "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+        "atende": "nao",
+        "justificativa": "Sensibilidade só por exclusão de estudo a estudo, sem análise por risco de viés, apesar de 6 dos 9 ECRs com algumas preocupações ou alto risco.",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação",
+        "atende": "nao",
+        "justificativa": "A discussão e as limitações não tratam do risco de viés dos ECRs; no GRADE, a dor (desfecho que sustenta o nível) foi rebaixada só por inconsistência, apesar de só 3 de 9 estudos terem baixo risco. O risco de viés só aparece no rebaixamento da força muscular.",
+        "trecho": null
+      },
+      {
+        "item": "14. Explicação da heterogeneidade",
+        "atende": "sim",
+        "justificativa": "Análises de subgrupo (imersão, duração, frequência, tempo de sessão) e discussão da heterogeneidade nas limitações.",
+        "trecho": "we conducted subgroup analyses based on the immersion level of VR, treatment duration, treatment frequency, and intensity of VR exercise"
+      },
+      {
+        "item": "15. Viés de publicação investigado",
+        "atende": "nao",
+        "justificativa": "Houve meta-análise e não houve teste de viés de publicação por haver menos de 10 estudos (decisão D1).",
+        "trecho": null
+      },
+      {
+        "item": "16. Conflitos de interesse e financiamento da revisão",
+        "atende": "sim",
+        "justificativa": "Declara financiamento e ausência de conflitos.",
+        "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": [
+      "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+    ]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "desfechos[2] e [3] (WOMAC dor e função): mcid_chave aponta para as escalas 0-100 do config, mas os MD do paper (-0.93 e -0.35) estão em escala menor (provável Likert); a referência usada é a do paper (4.2 e 10.1). Não muda o nível nem a planilha (atinge_mcid false de qualquer forma; nenhum dos dois sustenta o nível)."
+    ],
+    "omissoes_revisadas": [
+      {
+        "exercicio": 0,
+        "campo": "frequencia_semanal",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Frequência de 2, 3 ou 5 sessões/semana é por estudo incluído; não há dosagem única do exercício agrupado. A variação está registrada em observacoes."
+      },
+      {
+        "exercicio": 0,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Duração de 3 a 12 semanas varia por estudo incluído; não há valor único para o exercício agrupado. A variação está registrada em observacoes e no momento dos desfechos."
+      }
+    ],
+    "divergencias_p_ic_revisadas": [
+      {
+        "desfecho": 3,
+        "conclusao": "vale_p",
+        "justificativa": "O paper relata IC -0.79 a -0.09 com p = 0.12, e no resumo, nos resultados, na discussão e na conclusão afirma que a função física não melhorou significativamente; o IC é inconsistente (provável sinal trocado no limite superior). Vale o p, que também é o mais conservador. A extração refeita registra significativo_entre_grupos = false, coerente."
+      }
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Reverificação após a extração refeita: o erro anterior (WOMAC função com significativo_entre_grupos null) foi corrigido para false. Conferidos no texto: SMD de dor -1.53 (IC -2.50 a -0.55; p = 0.002; 6 ECRs, 333 participantes, I2 = 93%) a favor de VR; a inversão para +1.53 segue a convenção do projeto para SMD. WOMAC total, dor e função com números corretos; n 229/227 corretos. Dosagem toda null corretamente (varia por estudo incluído). Especificidade genérica correta. Nível recomendado correto pelo config (SMD >= 0,5), mas o efeito em dor some na análise de sensibilidade (SMD -0.31; p = 0.11). Reprovação só por qualidade (AMSTAR 2 criticamente baixa: itens 7, 13 e 15), não por extração; o paper cita dois registros PROSPERO diferentes."
+}

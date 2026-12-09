@@ -1,0 +1,171 @@
+{
+ "pmid": "39856723",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Meta-análise de ECRs de treino isocinético vs controles em OA de joelho, com desfechos de dor e função"
+ },
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Adultos com osteoartrite de joelho (não avançada), de ECRs de planícies; meta-análise de 33 artigos (46 comparações)",
+  "n_total": 2860,
+  "n_estudos": 33,
+  "idade_media": null,
+  "trecho": "33 articles (26 Chinese and 7 English) were included in the study, encompassing 2860 participants (1429 in the experimental group and 1431 in the control group)"
+ },
+ "grupos": [
+  {
+   "nome": "Treino muscular isocinético (IMST)",
+   "tipo": "exercicio",
+   "n": 1429
+  },
+  {
+   "nome": "Controle (sem tratamento ou outro tratamento)",
+   "tipo": "controle",
+   "n": 1431
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Treino de fortalecimento muscular isocinético (isokinetic muscle strengthening training, IMST)",
+   "descricao": "Treino concêntrico, excêntrico ou concêntrico-excêntrico em dinamômetro isocinético para flexores e extensores do joelho, isolado ou somado ao tratamento do controle; dosagem varia entre os estudos e não é agrupada.",
+   "grupo": "Treino muscular isocinético (IMST)",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "isokinetic muscle strengthening training (IMST), recognized as a safe and non-invasive therapeutic approach, is widely employed to rehabilitate KOA muscles and enhance muscle strength"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Efeito agrupado significativo em VAS (-0,70) e Lysholm (7,90), mas abaixo do MCID do config (VAS 2 cm; Lysholm 10); o MCID do paper (0,5 DP do controle) não foi usado. WOMAC total e Lequesne sem chave de MCID no config.",
+    "desfechos_base": [
+     0,
+     2
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VAS dor (0-10 cm)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "pós-tratamento (duração variável entre estudos)",
+   "grupo": "Treino muscular isocinético (IMST)",
+   "comparacao": "IMST vs controle",
+   "resultado": "MD -0,70 (IC95% -0,92 a -0,49), P < 0,00001",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -0.7,
+   "ic95_inferior": -0.92,
+   "ic95_superior": -0.49,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "EVA/VAS dor (0-100 mm)",
+   "mcid_referencia": 2,
+   "mcid_fonte": "MCID do config (20 mm) convertido para 2 cm, pois o paper usa escala em que a média é 2,54 (provavelmente 0-10); o paper declara MCID próprio de 0,43 (0,5 DP do controle), não adotado",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "IMST reduced the VAS scores in patients with KOA (MD = −0.70, 95% CI = − 0.92 to − 0.49, Z = 6.44, P < 0.00001)"
+  },
+  {
+   "instrumento": "WOMAC (total)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "pós-tratamento (duração variável entre estudos)",
+   "grupo": "Treino muscular isocinético (IMST)",
+   "comparacao": "IMST vs controle",
+   "resultado": "MD -6,05 (IC95% -10,37 a -1,73), P = 0,006",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -6.05,
+   "ic95_inferior": -10.37,
+   "ic95_superior": -1.73,
+   "p_valor": 0.006,
+   "p_operador": "=",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "mcid_fonte": "WOMAC total sem chave no config",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "IMST group exhibited a lower WOMAC score, indicating the superior efficacy of this therapy in alleviating symptoms (MD = − 6.05, 95% CI = − 10.37 to − 1.73, Z = 2.74, P = 0.006)"
+  },
+  {
+   "instrumento": "Lysholm Knee Scoring Scale (LKSS)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "pós-tratamento (duração variável entre estudos)",
+   "grupo": "Treino muscular isocinético (IMST)",
+   "comparacao": "IMST vs controle",
+   "resultado": "MD 7,90 (IC95% 5,91 a 9,89), P < 0,00001",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 7.9,
+   "ic95_inferior": 5.91,
+   "ic95_superior": 9.89,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "Lysholm (0-100)",
+   "mcid_referencia": 10,
+   "mcid_fonte": "MCID do config; o paper declara 4,56 (0,5 DP do controle), não adotado",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "IMST training had a more substantial improvement effect on LKSS scores in patients with KOA than other treatment methods (MD = 7.90, 95% CI = 5.91 to 9.89, Z = 7.79, P < 0.00001)"
+  },
+  {
+   "instrumento": "Lequesne index (LI)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "pós-tratamento (duração variável entre estudos)",
+   "grupo": "Treino muscular isocinético (IMST)",
+   "comparacao": "IMST vs controle",
+   "resultado": "MD -1,24 (IC95% -1,65 a -0,83), P < 0,00001",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -1.24,
+   "ic95_inferior": -1.65,
+   "ic95_superior": -0.83,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "mcid_fonte": "Lequesne sem chave no config",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "IMST significantly decreased the LI scores in patients with KOA (MD = − 1.24, 95% CI = − 1.65 to − 0.83, Z = 5.95, P < 0.00001)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "não informado no texto disponível",
+  "trecho": null
+ },
+ "observacoes": "Controles heterogêneos (sem tratamento, outros exercícios, acupuntura, injeção, massagem) e muitos ECRs testam IMST somado ao tratamento do controle. Abstract rotula MDs como SMD; o texto do corpo diz MD. Dosagem por estudo está na Tabela 1 (ex.: 8 semanas, 3x/semana), mas não é agrupada. Paper declara MCID = 0,5*DP do controle (Tabela 3), o que tornaria VAS/WOMAC/Lysholm clinicamente relevantes; adotei o MCID do config (conservador). Verificador: conferir essa escolha. p < 0.00001 mantido só em 'resultado' (p_valor null: o validador não reconhece 1e-05 no trecho)."
+}

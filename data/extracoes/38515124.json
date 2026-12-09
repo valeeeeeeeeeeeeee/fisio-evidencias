@@ -39,19 +39,24 @@
  "exercicios": [
   {
    "nome": "Tai chi (tai chi)",
-   "descricao": "Tai chi como modalidade; 10 estudos; movimentos não descritos na revisão.",
+   "descricao": "Tai chi como modalidade; 10 estudos; movimentos não descritos na revisão. Sessões de 20 a 60 min (Tabela 2, por estudo).",
    "grupo": "Tai chi",
    "fase": null,
    "fase_reabilitacao": null,
    "series": null,
    "repeticoes": null,
    "carga": null,
-   "frequencia_semanal": "2-5x/semana (faixa dos estudos incluídos)",
-   "duracao_semanas": "8 a 24 (faixa dos estudos incluídos)",
+   "frequencia_semanal": "2-5x/semana (faixa dos estudos de tai chi)",
+   "duracao_semanas": "8 a 24 (faixa dos estudos de tai chi)",
    "progressao": null,
    "supervisionado": null,
    "trechos": [
-    "The duration of the mind–body exercises ranged from 8 to 24 weeks, with 2–5 exercise sessions per week."
+    "The duration of the mind–body exercises ranged from 8 to 24 weeks, with 2–5 exercise sessions per week.",
+    "Lee H J et al., 2009 [27] | Tai Chi | 60 min | 2 | / | / | / | 8 weeks |  | No adverse event",
+    "Hu X Y et al., 2020 [25] | Tai Chi | 60 min | 3 | Healthy education | / | / | 24 weeks |  | /",
+    "Tsai P-F et al., 2013 [29] | Tai Chi | 20/40 min | 3 | Healthy education | / | / | 20 weeks |  | No adverse event",
+    "Liu J et al., 2019A [18] | Tai Chi | 60 min | 5 | Healthy education | 60 min | 1 | 12 weeks |  | No adverse event",
+    "Jingya L et al., 2019 [28] | Tai Chi | 60 min | 4 | / | / | / | 16 weeks |  | /"
    ],
    "especificidade": {
     "nivel": "generico",
@@ -68,19 +73,22 @@
   },
   {
    "nome": "Ioga (yoga)",
-   "descricao": "Ioga como modalidade; 4 estudos; posturas não descritas na revisão.",
+   "descricao": "Ioga como modalidade; 4 estudos; posturas não descritas na revisão. Sessões de 30 a 60 min (Tabela 2, por estudo).",
    "grupo": "Ioga",
    "fase": null,
    "fase_reabilitacao": null,
    "series": null,
    "repeticoes": null,
    "carga": null,
-   "frequencia_semanal": "2-5x/semana (faixa dos estudos incluídos)",
-   "duracao_semanas": "8 a 24 (faixa dos estudos incluídos)",
+   "frequencia_semanal": "3-5x/semana (faixa dos estudos de ioga)",
+   "duracao_semanas": "8 a 12 (faixa dos estudos de ioga)",
    "progressao": null,
    "supervisionado": null,
    "trechos": [
-    "The duration of the mind–body exercises ranged from 8 to 24 weeks, with 2–5 exercise sessions per week."
+    "Bennell K L et al., 2022 [21] | Yoga | 30nin | 3 | Healthy education | / | / | 12 weeks |  | No adverse event",
+    "Cheung C et al., 2014 [23] | Yoga | 30/60 min | 5 | / | / | / | 8 weeks |  | No adverse event",
+    "Cheung C et al., 2017 [24] | Yoga | 30/45 min | 5 | Healthy education | / | / | 8 weeks |  | No adverse event",
+    "Kuntz A B et al., 2018 [26] | Yoga | 60 min | 3 | Meditation | 60 min | 3 | 12 weeks |  | No adverse event"
    ],
    "especificidade": {
     "nivel": "generico",
@@ -97,19 +105,22 @@
   },
   {
    "nome": "Baduanjin (baduanjin)",
-   "descricao": "Baduanjin como modalidade; 4 estudos; movimentos não descritos na revisão.",
+   "descricao": "Baduanjin como modalidade; 4 estudos; movimentos não descritos na revisão. Sessões de 30 a 60 min (Tabela 2, por estudo).",
    "grupo": "Baduanjin",
    "fase": null,
    "fase_reabilitacao": null,
    "series": null,
    "repeticoes": null,
    "carga": null,
-   "frequencia_semanal": "2-5x/semana (faixa dos estudos incluídos)",
-   "duracao_semanas": "8 a 24 (faixa dos estudos incluídos)",
+   "frequencia_semanal": "3-5x/semana (faixa dos estudos de baduanjin)",
+   "duracao_semanas": "8 a 12 (faixa dos estudos de baduanjin)",
    "progressao": null,
    "supervisionado": null,
    "trechos": [
-    "The duration of the mind–body exercises ranged from 8 to 24 weeks, with 2–5 exercise sessions per week."
+    "An B et al., 2008 [19] | Baduanjin | 30 min | 5 | / | / | / | 8 weeks |  | No adverse event",
+    "Liu J et al., 2019B [18] | Baduanjin | 60 min | 5 | Healthy education | 60 min | 1 | 12 weeks |  | No adverse event",
+    "Ye J et al., 2019 [32] | Baduanjin | 40 min | 3 | / | / | / | 12 weeks |  | No adverse event",
+    "Ye J et al., 2020 [33] | Baduanjin | 40 min | 3 | / | / | / | 12 weeks |  | No adverse event"
    ],
    "especificidade": {
     "nivel": "generico",
@@ -307,8 +318,8 @@
   "trecho": "There were almost no reports of adverse events related to mind–body exercises."
  },
  "financiamento_conflitos": {
-  "descricao": "Sem financiamento; sem conflitos de interesse.",
-  "trecho": "The authors declare no competing interests."
+  "descricao": "Financiamento: não se aplica (\"Not applicable\"); sem conflitos de interesse.",
+  "trecho": "Funding\nNot applicable."
  },
- "observacoes": "Dosagem só como faixa geral dos estudos incluídos (Tabela 2 é por estudo). Grupos n do subgrupo de dor (Tabela 3 participantes); SMD com sinal invertido (paper: negativo = a favor do exercício). Controles: educação em saúde, fisioterapia, controle de atenção ou nada."
+ "observacoes": "Dosagem como faixa dos estudos de cada modalidade (Tabela 2, por estudo). Grupos n do subgrupo de dor (Tabela 3 participantes); SMD com sinal invertido (paper: negativo = a favor do exercício). Controles: educação em saúde, fisioterapia, controle de atenção ou nada."
 }

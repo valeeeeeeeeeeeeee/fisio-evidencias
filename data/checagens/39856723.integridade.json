@@ -1,0 +1,27 @@
+{
+  "pmid": "39856723",
+  "doi": "10.1186/s13018-025-05495-8",
+  "quando": "2026-12-09T14:25:57+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "A meta-analysis of randomized controlled trials: evaluating the efficacy of isokinetic muscle strengthening training in improving knee osteoarthritis outcomes",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Orthopaedic Surgery and Research",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42024607528"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

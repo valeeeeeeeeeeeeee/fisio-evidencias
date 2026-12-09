@@ -1,0 +1,27 @@
+{
+  "pmid": "40462002",
+  "doi": "10.1186/s12891-025-08746-1",
+  "quando": "2026-12-09T14:26:16+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effect of aerobic exercise on cardiopulmonary fitness among people with knee osteoarthritis: a systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "BMC Musculoskeletal Disorders",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42022340966"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

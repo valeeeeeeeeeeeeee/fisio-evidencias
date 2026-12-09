@@ -1,0 +1,61 @@
+{
+  "pmid": "38962070",
+  "quando": "2026-12-09T14:24:51+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "(1) Participants: patients with a confirmed diagnosis of KOA, irrespective of age and gender; (2) Interventions: VR exercise therapy used or VR exercise therapy combined with conventional rehabilitation; (3) Comparison groups: received conventional rehabilitation",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "This systematic review and meta-analysis is prospectively registered with PROSPERO under registration number CRD42023471180.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "including PubMed, the Cochrane Library, Embase, Web of Science, Scopus, and PEDro, to identify potentially relevant studies",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two reviewers (Z.L. and Q.J.) independently screened articles for eligibility",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Data extraction was performed independently using a pre-designed standardised data extraction sheet in Microsoft Excel.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Table 1 provides a comprehensive summary of the nine RCTs included in this systematic review and meta-analysis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "We assessed the bias risk of each eligible study using the Cochrane RoB 2.0 tool (Sterne et al., 2019), which evaluates risk of bias in five key areas",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "Where I2 > 50% and p ≤ 0.1 indicated a high degree of heterogeneity, meta-analyses were performed using a random effects model.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "we conducted subgroup analyses based on the immersion level of VR, treatment duration, treatment frequency, and intensity of VR exercise",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "pmid": "38515124",
+  "quando": "2026-12-09T14:25:35+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The interventions conducted in the experimental group included tai chi, yoga, or baduanjin, and the intervention duration was at least 8 weeks. The control group interventions involved health education, physical therapy, attentional control, or no intervention.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "This review was registered in the Prospective Register of Systematic Reviews (PROSPERO, ID: CRD42022367434).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "information extraction was completed independently by two authors",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "The basic characteristics of the included studies are shown in Table 1 and 2.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The assessed items included random sequence generation, allocation sequence concealment, blinding of subjects and investigators, blinding of outcome measurers, outcome data incompleteness, selective reporting, and other potential sources of bias.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "some studies lacked allocation concealment, which may have affected the study results",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "Because of the high heterogeneity, subgroup analyses based on exercise type, duration, frequency, sex, and region were conducted.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

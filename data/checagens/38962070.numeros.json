@@ -1,0 +1,42 @@
+{
+  "pmid": "38962070",
+  "quando": "2026-12-09T14:24:08+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "Lin et al., 2022; Oliveira et al., 2024) had a frequency of two sessions per week, four studies (Lin et al., 2007; Abdelazeem et al., 2016; K",
+        "016; Kim et al., 2017; Lin et al., 2020) had a frequency of three sessions per week, and two studies (Mete and Sari, 2022; Ozlu et al., 2023) h",
+        "(Mete and Sari, 2022; Ozlu et al., 2023) had a frequency of five sessions per week. [Tabela] TABLE 1 Characteristics of included studies. Stud"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "al., 2020; Nambi et al., 2020) had a treatment duration of 4 weeks, four studies (Lin et al., 2007; Abdelazeem et al., 2016; K",
+        "Kim et al., 2017; Oliveira et al., 2024) had a duration of 8 weeks, one study (Lin et al., 2022) had a duration of 12 weeks, a",
+        "of 8 weeks, one study (Lin et al., 2022) had a duration of 12 weeks, and two studies had durations of 3 weeks (Ozlu et al., 202"
+      ]
+    }
+  ],
+  "divergencias_p_ic": [
+    {
+      "desfecho": 3,
+      "instrumento": "WOMAC função (physical function)",
+      "medida": "diferenca",
+      "p_valor": 0.12,
+      "p_operador": "=",
+      "ic95": [
+        -0.79,
+        -0.09
+      ],
+      "significativo_pelo_p": false,
+      "significativo_pelo_ic": true
+    }
+  ]
+}

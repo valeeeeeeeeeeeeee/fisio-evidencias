@@ -1,0 +1,13 @@
+{
+  "pmid": "40531843",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 2: meta-análise em rede de 12 opções terapêuticas (laser, TENS, órtese etc.) em que 'exercício' é um nó genérico, sem programa de exercício descrito nem dosagem extraível"},
+  "condicao": "oa_joelho",
+  "populacao": {"descricao": "Pacientes com osteoartrite de joelho em 139 ECRs", "n_total": 9644, "n_estudos": 139, "idade_media": null, "trecho": "A total of 139 RCTs encompassing 9644 KOA patients and involving 12 therapeutic options were included."},
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null}
+}

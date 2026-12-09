@@ -1,0 +1,41 @@
+{
+  "pmid": "38444514",
+  "quando": "2026-12-09T14:25:47+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Randomized controlled trials (RCTs) comparing balance exercises to conventional exercises or no therapy and examining functional results in participants with knee OA were examined.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "Registration: The current systematic review was registered in PROSPERO on 7th October 2021 (registration number CRD42021276674).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two independent reviewers screened the articles to check if they met the inclusion criteria, conflicts between the reviewers was resolved by an intervening third reviewer.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "The first reviewer obtained data from the included articles, which was then substantiated by a second reviewer",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "The effects of interventions are explained in Table 2.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The included articles were RCTs, therefore the risk of bias was done using the PEDro score.",
+      "resultado": "exato"
+    }
+  ]
+}

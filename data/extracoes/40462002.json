@@ -1,0 +1,165 @@
+{
+ "pmid": "40462002",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Meta-análise de ECRs com exercício aeróbico em osteoartrite de joelho; desfechos secundários de dor e incapacidade."
+ },
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Pessoas com osteoartrite de joelho em 5 ECRs",
+  "n_total": 459,
+  "n_estudos": 5,
+  "idade_media": null,
+  "trecho": "Out of 988 studies, 5 RCTs with 459 people with knee OA were included in the analysis."
+ },
+ "grupos": [
+  {
+   "nome": "Exercício aeróbico",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Controle",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Exercício aeróbico (aerobic exercise)",
+   "descricao": "Categoria agrupada: caminhada, ciclismo, salto em step, hidroginástica aeróbica e combinações; sessões de 25 a 60 min; intensidade moderada a vigorosa (um estudo vigorosa, quatro moderada a vigorosa). Controles: educação, cuidado usual, ciclismo leve.",
+   "grupo": "Exercício aeróbico",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": "intensidade moderada a vigorosa",
+   "frequencia_semanal": "3 sessões por semana",
+   "duracao_semanas": "10 semanas a 18 meses",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "The aerobic exercise interventions included aerobic walking, cycling, step-aerobic jumping, aquatic aerobics, and combined aerobic exercises (e.g., walking, cycling, aquatic aerobics).",
+    "The duration of the interventions across all studies ranged from 10 weeks to 18 months, with a consistent frequency of 3 sessions per week, and session durations of 25 to 60 min.",
+    "One study used vigorous intensity [30], and four moderate to vigorous intensity [28, 29, 31, 32]."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Dor (MD 5,59) e incapacidade (MD 3,03) agrupadas, em escala 0-100 transformada, significativas mas sem MCID aplicável/atingido (MCID típico de dor 20 em 0-100); desfecho primário da revisão (VO2 max) também ficou abaixo do MCID.",
+    "desfechos_base": [
+     2,
+     3
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VO2 max (ml/kg/min)",
+   "dominio": "outro",
+   "primario": true,
+   "momento": "pós-intervenção (10 semanas a 18 meses)",
+   "grupo": "Exercício aeróbico",
+   "comparacao": "exercício aeróbico vs controle",
+   "resultado": "MD 0,90 (IC95% 0,43 a 1,38) ml/kg/min; abaixo do MCID citado pelos autores",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.9,
+   "ic95_inferior": 0.43,
+   "ic95_superior": 1.38,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "The pooled effect showed an improvement in VO2 max with a MD of 0.90 (95% CI 0.43 to 1.38)."
+  },
+  {
+   "instrumento": "6MWD (m)",
+   "dominio": "outro",
+   "primario": false,
+   "momento": "pós-intervenção",
+   "grupo": "Exercício aeróbico",
+   "comparacao": "exercício aeróbico vs controle",
+   "resultado": "MD 46,97 m (IC95% 33,71 a 60,23); abaixo do MCID citado pelos autores",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 46.97,
+   "ic95_inferior": 33.71,
+   "ic95_superior": 60.23,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "The pooled effect showed an improvement in cardiopulmonary fitness with a MD of 46.97 (95% CI 33.71 to 60.23)."
+  },
+  {
+   "instrumento": "Dor (escala transformada 0-100, 100 = sem dor)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "pós-intervenção",
+   "grupo": "Exercício aeróbico",
+   "comparacao": "exercício aeróbico vs controle",
+   "resultado": "MD 5,59 (IC95% 2,93 a 8,25); heterogeneidade substancial; evidência de baixa qualidade (GRADE)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 5.59,
+   "ic95_inferior": 2.93,
+   "ic95_superior": 8.25,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Pooled results of these five studies demonstrated a statistically significant effect on pain reduction with MD of 5.59 (95% CI 2.93 to 8.25)."
+  },
+  {
+   "instrumento": "Incapacidade (escala transformada 0-100, 100 = sem incapacidade)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "pós-intervenção",
+   "grupo": "Exercício aeróbico",
+   "comparacao": "exercício aeróbico vs controle",
+   "resultado": "MD 3,03 (IC95% 1,05 a 5,01); evidência de qualidade moderada (GRADE)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 3.03,
+   "ic95_inferior": 1.05,
+   "ic95_superior": 5.01,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Pooled results in the fixed-effect model of three studies demonstrated significant improvement with a MD of 3.03 (95% CI 1.05 to 5.01)."
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Três estudos relataram eventos adversos no grupo experimental (quedas, lesão por pedal, dor musculoesquelética), sem desfechos graves, exceto uma fratura de rádio distal.",
+  "trecho": "Three studies reported adverse events data in the experimental group, including falls, contact injuries with the pedal, and musculoskeletal pain [28–30]."
+ },
+ "financiamento_conflitos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "observacoes": "Meta-análise agrupa modalidades aeróbicas (categoria genérica); sem dosagem por exercício. Dor/incapacidade transformadas em escala 0-100 (100 = sem sintoma); sem chave MCID aplicável (polaridade invertida), por isso mcid null."
+}

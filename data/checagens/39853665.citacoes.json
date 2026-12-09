@@ -1,0 +1,46 @@
+{
+  "pmid": "39853665",
+  "quando": "2026-12-09T14:25:24+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Across the 23 trials, 2282 patients underwent TKA",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Hip strengthening exercise | Outpatient Home‐based | Outpatient: 3 sessions per week (one session was at home) for 4 weeks Home‐based: Home exercises from week 5 to week 12",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Quadricep strengthening exercise | Outpatient Home‐based | Outpatient: 3 sessions per week (one session was at home) for 4 weeks Home‐based: Home exercises from week 5 to week 12",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "Tai Chi Chuan (TCC) exercises | Outpatient | 45 min, 5 days per week for 12 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "Combined kinematic chain exercise | Inpatient | Combined kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times a week for 30 min (20 times) for 4 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Two studies found a significant difference (An, Son, and Lee 2023; Do and Yim 2020), while four found no differences",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare no conflicts of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

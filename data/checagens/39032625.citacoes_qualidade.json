@@ -1,0 +1,56 @@
+{
+  "pmid": "39032625",
+  "quando": "2026-12-09T14:23:01+00:00",
+  "total": 9,
+  "exatos": 9,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Control: No exercise control group (including usual care, waiting",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "protocol for the presented analyses was not publicly registered.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "was re-run in multiple databases from the date of the previous search",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "dependently selected citations based on titles and abstracts. The two",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Summary of RCTs that shared IPD.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Collaboration’s tool (version 1.0), from the previously published IPD",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "general low risk of bias, enabled us to be the first to study the effects of",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "therapy intervention characteristics may hamper study interpretation.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "KB receives royalties from Wolters Kluwer for UpToDate knee",
+      "resultado": "exato"
+    }
+  ]
+}

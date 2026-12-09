@@ -1,0 +1,16 @@
+{
+  "pmid": "40462014",
+  "quando": "2026-12-09T14:26:19+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "P: Population: individual with unilateral ACL_R: This includes both male and female individual who have undergone surgery for ACL injuries.",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "pmid": "39032625",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "Revisão sistemática com AMSTAR 2 criticamente baixa (falhas críticas nos itens 2, 7, 11 e 15): reprovação só por qualidade",
+    "Nível 'recomendado' corrigido para 'nao_atende': o efeito agrupado (dor curto prazo MD -8,24; função -6,98) é significativo mas < MCID; o -10,20 é de subgrupo (sintomas <=1 ano, 12,8% da amostra) e não do efeito agrupado exigido para meta-análise"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "População, intervenção, controle e desfecho especificados nos critérios de seleção.", "trecho": "Control: No exercise control group (including usual care, waiting"},
+      {"item": "2. Protocolo registrado antes da revisão", "atende": "nao", "justificativa": "Os autores declaram que o protocolo destas análises não foi registrado publicamente.", "trecho": "protocol for the presented analyses was not publicly registered."},
+      {"item": "3. Justificativa da seleção dos desenhos de estudo", "atende": "nao", "justificativa": "Só ECRs, sem explicar a escolha do desenho.", "trecho": null},
+      {"item": "4. Busca abrangente na literatura", "atende": "parcial", "justificativa": "Busca em múltiplas bases com estratégia publicada e atualização até 2021, mas restrita aos ECRs que compartilharam IPD; sem busca em literatura cinzenta/registros nem justificativa de restrições.", "trecho": "was re-run in multiple databases from the date of the previous search"},
+      {"item": "5. Seleção dos estudos em duplicata", "atende": "sim", "justificativa": "Dois autores selecionaram de forma independente.", "trecho": "dependently selected citations based on titles and abstracts. The two"},
+      {"item": "6. Extração de dados em duplicata", "atende": "nao_informado", "justificativa": "A seção de extração não informa extração por dois revisores (só a checagem de elegibilidade).", "trecho": null},
+      {"item": "7. Lista justificada de estudos excluídos", "atende": "nao", "justificativa": "Só contagens de exclusão por motivo, sem lista dos estudos excluídos.", "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Tabela I descreve população, intervenção, controle, desfecho e seguimento, mas sem dosagem das intervenções.", "trecho": "Summary of RCTs that shared IPD."},
+      {"item": "9. Avaliação adequada do risco de viés", "atende": "parcial", "justificativa": "RoB 1.0 da Cochrane (sequência, sigilo, cegamento do avaliador, relato seletivo), sem avaliar cegamento de participantes.", "trecho": "Collaboration’s tool (version 1.0), from the previously published IPD"},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relatadas.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados", "atende": "nao", "justificativa": "Modelo de uma etapa só com intercepto aleatório por estudo (efeito do tratamento fixo entre ECRs); heterogeneidade entre estudos não avaliada nem relatada; instrumentos de dor diferentes padronizados a 0-100 sem justificar a combinação.", "trecho": null},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao", "justificativa": "Sem análise de sensibilidade por risco de viés.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação", "atende": "sim", "justificativa": "A discussão considera o risco de viés geralmente baixo dos ECRs incluídos.", "trecho": "general low risk of bias, enabled us to be the first to study the effects of"},
+      {"item": "14. Heterogeneidade explicada e discutida", "atende": "sim", "justificativa": "Discute que diferenças nas intervenções de exercício podem dificultar a interpretação.", "trecho": "therapy intervention characteristics may hamper study interpretation."},
+      {"item": "15. Viés de publicação investigado", "atende": "nao", "justificativa": "Houve meta-análise e não houve investigação de viés de publicação.", "trecho": null},
+      {"item": "16. Conflitos de interesse da revisão declarados", "atende": "sim", "justificativa": "Seções de financiamento e conflito de interesse presentes.", "trecho": "KB receives royalties from Wolters Kluwer for UpToDate knee"}
+    ]
+  },
+  "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Instrumento de dor rotulado 'WOMAC/KOOS pain', mas o desfecho de dor combina WOMAC/KOOS, NRS e VAS padronizados a 0-100 (hierarquia de Juhl); não muda número nem nível."
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "outro_grupo_ou_contexto", "justificativa": "'12-week study' refere-se ao controle do ECR de Wallis e '12 weeks'/'3 months' ao momento do desfecho de curto prazo; a duração das intervenções é heterogênea e não é informada no paper."}
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": false,
+  "classificacao_corrigida": [
+    {"exercicio": 0, "nivel": "nao_atende", "motivo": "Em meta-análise o critério é o efeito agrupado significativo e >= MCID: dor curto prazo MD -8,24 e longo -5,20 (< 10), função -6,98 e -4,88 (< 9). O -10,20 é de um subgrupo (sintomas <=1 ano, 205 participantes), limítrofe ao MCID e com IC até -4,86; não representa o exercício na população de OA de joelho em geral."}
+  ],
+  "observacoes": "IPD meta-análise (10 ECRs, OA Trial Bank) focada na interação duração dos sintomas x exercício. Dosagem não informada (intervenções heterogêneas); especificidade 'generico' correta. Números dos desfechos conferem com o texto e a Appendix 2. n 1769 no texto e 1767 no abstract/Tabela II (inconsistência do próprio paper). AMSTAR 2 criticamente baixa: protocolo não registrado, sem lista de excluídos, heterogeneidade não avaliada, sem viés de publicação."
+}

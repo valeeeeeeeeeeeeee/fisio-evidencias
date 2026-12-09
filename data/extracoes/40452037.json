@@ -1,0 +1,384 @@
+{
+  "pmid": "40452037",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Meta-análise em rede de ECRs de exercício aeróbico/mente-corpo em OA de joelho, com WOMAC e VAS"
+  },
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Pacientes com osteoartrite de joelho em 67 ECRs",
+    "n_total": 4944,
+    "n_estudos": 67,
+    "idade_media": null,
+    "trecho": "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT)."
+  },
+  "grupos": [
+    {
+      "nome": "Caminhada (walking)",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Caminhada com descarga de peso corporal (weight-loss walking)",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Caminhada retrógrada (retro walking)",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Ciclismo (cycling)",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Treino aquático (aquatic training)",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Ioga (yoga)",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Tai Chi",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Baduanjin",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Wuqinxi",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Pilates",
+      "tipo": "exercicio",
+      "n": null
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Caminhada (walking)",
+      "descricao": "Modalidade aeróbica agrupada na meta-análise em rede; protocolo não detalhado.",
+      "grupo": "Caminhada (walking)",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT)."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Só consta 'significativamente superior (P < 0,05)' sem diferença, IC95% ou MCID no texto (valores só em figuras): dados insuficientes.",
+        "desfechos_base": []
+      }
+    },
+    {
+      "nome": "Caminhada com descarga de peso corporal (weight-loss walking)",
+      "descricao": "Modalidade aeróbica agrupada na meta-análise em rede; protocolo não detalhado.",
+      "grupo": "Caminhada com descarga de peso corporal (weight-loss walking)",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT)."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Só consta 'significativamente superior (P < 0,05)' sem diferença, IC95% ou MCID no texto (valores só em figuras): dados insuficientes.",
+        "desfechos_base": []
+      }
+    },
+    {
+      "nome": "Caminhada retrógrada (retro walking)",
+      "descricao": "Modalidade aeróbica agrupada na meta-análise em rede; protocolo não detalhado.",
+      "grupo": "Caminhada retrógrada (retro walking)",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT)."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Só consta 'significativamente superior (P < 0,05)' sem diferença, IC95% ou MCID no texto (valores só em figuras): dados insuficientes.",
+        "desfechos_base": []
+      }
+    },
+    {
+      "nome": "Ciclismo (cycling)",
+      "descricao": "Modalidade aeróbica agrupada na meta-análise em rede; protocolo não detalhado.",
+      "grupo": "Ciclismo (cycling)",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT)."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Só consta 'significativamente superior (P < 0,05)' sem diferença, IC95% ou MCID no texto (valores só em figuras): dados insuficientes.",
+        "desfechos_base": []
+      }
+    },
+    {
+      "nome": "Treino aquático (aquatic training)",
+      "descricao": "Modalidade aeróbica agrupada na meta-análise em rede; protocolo não detalhado.",
+      "grupo": "Treino aquático (aquatic training)",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT)."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Só consta 'significativamente superior (P < 0,05)' sem diferença, IC95% ou MCID no texto (valores só em figuras): dados insuficientes.",
+        "desfechos_base": []
+      }
+    },
+    {
+      "nome": "Ioga (yoga)",
+      "descricao": "Modalidade aeróbica agrupada na meta-análise em rede; protocolo não detalhado.",
+      "grupo": "Ioga (yoga)",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT)."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Só consta 'significativamente superior (P < 0,05)' sem diferença, IC95% ou MCID no texto (valores só em figuras): dados insuficientes.",
+        "desfechos_base": []
+      }
+    },
+    {
+      "nome": "Tai Chi",
+      "descricao": "Modalidade aeróbica agrupada na meta-análise em rede; protocolo não detalhado.",
+      "grupo": "Tai Chi",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT)."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Só consta 'significativamente superior (P < 0,05)' sem diferença, IC95% ou MCID no texto (valores só em figuras): dados insuficientes.",
+        "desfechos_base": []
+      }
+    },
+    {
+      "nome": "Baduanjin",
+      "descricao": "Modalidade aeróbica agrupada na meta-análise em rede; protocolo não detalhado.",
+      "grupo": "Baduanjin",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT)."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Só consta 'significativamente superior (P < 0,05)' sem diferença, IC95% ou MCID no texto (valores só em figuras): dados insuficientes.",
+        "desfechos_base": []
+      }
+    },
+    {
+      "nome": "Wuqinxi",
+      "descricao": "Modalidade aeróbica agrupada na meta-análise em rede; protocolo não detalhado.",
+      "grupo": "Wuqinxi",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT)."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Só consta 'significativamente superior (P < 0,05)' sem diferença, IC95% ou MCID no texto (valores só em figuras): dados insuficientes.",
+        "desfechos_base": []
+      }
+    },
+    {
+      "nome": "Pilates",
+      "descricao": "Modalidade aeróbica agrupada na meta-análise em rede; protocolo não detalhado.",
+      "grupo": "Pilates",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT)."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Só consta 'significativamente superior (P < 0,05)' sem diferença, IC95% ou MCID no texto (valores só em figuras): dados insuficientes.",
+        "desfechos_base": []
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "WOMAC dor (WOMAC pain score)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "8 semanas (pós-tratamento)",
+      "comparacao": "Pilates vs controle (PB)",
+      "resultado": "Pilates significativamente superior ao controle (P < 0,05); estimativa, IC95% e MCID não relatados no texto (só em figuras).",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": 0.05,
+      "p_operador": "<",
+      "mcid_chave": "WOMAC dor (0-100)",
+      "mcid_referencia": 10,
+      "mcid_fonte": "config/criterios.yaml",
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "WOMAC Pain Score: PT was significantly more effective than PB, RW, LK, WQ, CY (P < 0.05)."
+    },
+    {
+      "instrumento": "VAS dor (visual analog scale)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "8 semanas (pós-tratamento)",
+      "comparacao": "Tai Chi vs controle (PB)",
+      "resultado": "Tai Chi significativamente superior ao controle e à caminhada retrógrada; valores numéricos não relatados no texto.",
+      "medida": "diferenca",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "mcid_chave": "EVA/VAS dor (0-100 mm)",
+      "mcid_referencia": 20,
+      "mcid_fonte": "config/criterios.yaml",
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "VAS Score: TC was significantly more effective than RW, PB."
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "não informado",
+    "trecho": null
+  },
+  "financiamento_conflitos": {
+    "descricao": "Sem financiamento; sem conflitos de interesse declarados.",
+    "trecho": "The authors declare no competing interests."
+  },
+  "observacoes": "Meta-análise em rede: estimativas, ICs e MCID estão só em figuras (Fig. 5); o texto traz SUCRA e 'significativamente superior (P < 0.05)'. Todos os exercícios são categorias genéricas sem dosagem; controle (PB) inclui placebo e ET (exercício) agrupados."
+}

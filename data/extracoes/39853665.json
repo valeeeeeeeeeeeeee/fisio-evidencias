@@ -1,0 +1,175 @@
+{
+ "pmid": "39853665",
+ "tipo_estudo": "revisao_sistematica",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Revisão sistemática de ECRs de reabilitação (incluindo programas de exercício) após artroplastia total de joelho (condição ativa), com desfechos de dor, função e QV."
+ },
+ "condicao": "artroplastia",
+ "populacao": {
+  "descricao": "Adultos com artroplastia total de joelho por OA e risco de piores desfechos (23 ECRs)",
+  "n_total": 2282,
+  "n_estudos": 23,
+  "idade_media": null,
+  "trecho": "Across the 23 trials, 2282 patients underwent TKA"
+ },
+ "grupos": [
+  {
+   "nome": "Exercício pós-ATJ",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Comparador (outra reabilitação, cuidado usual ou nada)",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Fortalecimento de quadril (hip strengthening exercise) pós-ATJ",
+   "descricao": "Fortalecimento de quadril ambulatorial por 4 semanas e domiciliar da semana 5 à 12, em pacientes com dor elevada após artroplastia total de joelho; exercícios específicos não descritos na revisão.",
+   "grupo": "Exercício pós-ATJ",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "3x/semana (1 sessão em casa)",
+   "duracao_semanas": "12",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Hip strengthening exercise | Outpatient Home‐based | Outpatient: 3 sessions per week (one session was at home) for 4 weeks Home‐based: Home exercises from week 5 to week 12"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Revisão narrativa sem meta-análise: sem diferença entre grupos com IC95% ou MCID por exercício; só valores de p/qualitativo. Sem dados numéricos suficientes.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Fortalecimento de quadríceps (quadriceps strengthening exercise) pós-ATJ",
+   "descricao": "Fortalecimento de quadríceps ambulatorial por 4 semanas e domiciliar da semana 5 à 12; exercícios específicos não descritos.",
+   "grupo": "Exercício pós-ATJ",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "3x/semana (1 sessão em casa)",
+   "duracao_semanas": "12",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Quadricep strengthening exercise | Outpatient Home‐based | Outpatient: 3 sessions per week (one session was at home) for 4 weeks Home‐based: Home exercises from week 5 to week 12"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Revisão narrativa sem meta-análise: sem diferença entre grupos com IC95% ou MCID por exercício; só valores de p/qualitativo. Sem dados numéricos suficientes.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Tai Chi Chuan (Tai Chi Chuan) pós-ATJ",
+   "descricao": "Tai Chi ambulatorial iniciado 2 semanas após a cirurgia, em pacientes idosos.",
+   "grupo": "Exercício pós-ATJ",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "5x/semana",
+   "duracao_semanas": "12",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Tai Chi Chuan (TCC) exercises | Outpatient | 45 min, 5 days per week for 12 weeks"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Revisão narrativa sem meta-análise: sem diferença entre grupos com IC95% ou MCID por exercício; só valores de p/qualitativo. Sem dados numéricos suficientes.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Exercício combinado de cadeia cinética aberta e fechada (combined kinematic chain exercise) pós-ATJ",
+   "descricao": "Exercício combinado de cadeia cinética, internado, iniciado 3 dias após a cirurgia, por 4 semanas.",
+   "grupo": "Exercício pós-ATJ",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": "2",
+   "repeticoes": "10",
+   "carga": "não informado",
+   "frequencia_semanal": "5x/semana, 30 min",
+   "duracao_semanas": "4",
+   "progressao": null,
+   "supervisionado": true,
+   "trechos": [
+    "Combined kinematic chain exercise | Inpatient | Combined kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times a week for 30 min (20 times) for 4 weeks"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Revisão narrativa sem meta-análise: sem diferença entre grupos com IC95% ou MCID por exercício; só valores de p/qualitativo. Sem dados numéricos suficientes.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Dor (instrumentos não especificados)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "2 a 52 semanas",
+   "grupo": null,
+   "comparacao": "exercício vs comparador",
+   "resultado": "Pain: dois de seis estudos mostraram diferença significativa (An 2023; Do e Yim 2020), quatro sem diferença; sem diferença, IC95% ou MCID.",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_referencia": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Two studies found a significant difference (An, Son, and Lee 2023; Do and Yim 2020), while four found no differences",
+   "mcid_chave": null,
+   "medida": "diferenca"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Sem conflitos de interesse declarados",
+  "trecho": "The authors declare no conflicts of interest."
+ },
+ "observacoes": "Revisão narrativa (sem meta-análise); dosagem tirada da Tabela 2 para exercícios com dados; muitos itens sem séries/carga. Apêndices D/E não disponíveis."
+}
