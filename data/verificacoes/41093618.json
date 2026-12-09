@@ -31,7 +31,6 @@
       {"item": "16. Conflitos de interesse da revisão", "atende": "sim", "justificativa": "Financiamento público declarado, financiadores sem papel, sem conflitos.", "trecho": "The funders had no role in considering the study design or in the collection, analyses, interpretation of data, writing of the report, or decision to submit the article for publication."}
     ]
   },
-  "certeza": "moderada",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],

@@ -108,7 +108,6 @@
       }
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],

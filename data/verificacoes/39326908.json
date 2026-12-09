@@ -23,7 +23,6 @@
       {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Estimativa pontual com IC95% no desfecho primário.", "trecho": "The adjusted mean difference in change in the OARSI sum score was 0.39 (95% CI -0.19 to 0.97), with more progression in the APM group."}
     ]
   },
-  "certeza": "baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],

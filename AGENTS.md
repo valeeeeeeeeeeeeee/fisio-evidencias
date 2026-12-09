@@ -17,7 +17,7 @@ para paciente sem avaliação. Toda saída final deve carregar esse aviso.
 - **Leitor:** fisioterapeuta formado. Use linguagem técnica sem explicar termos como MCID, PEDro,
   ECR, IC 95% ou SMD.
 - **Resumos curtos** (meia página, para ler no celular): conclusão em até 2 linhas, tabela de exercícios
-  com dosagem, qualidade/certeza e ressalvas. Sem seção de método nem discussão longa.
+  com dosagem, qualidade e ressalvas. Sem seção de método nem discussão longa.
 - **Sem prioridade clínica:** trate todos os perfis de paciente e tipos de exercício igualmente; a ordem
   da planilha segue o nível do exercício (recomendado → promissor → não atende), não o tipo de paciente.
 

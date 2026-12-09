@@ -3,7 +3,7 @@
   "title": "Verificação de um paper (agente verificador)",
   "type": "object",
   "additionalProperties": false,
-  "required": ["pmid", "veredito", "motivos", "qualidade", "certeza", "integridade", "fidelidade",
+  "required": ["pmid", "veredito", "motivos", "qualidade", "integridade", "fidelidade",
                "concorda_classificacao", "observacoes"],
   "properties": {
     "pmid": {"type": "string", "pattern": "^[0-9]+$"},
@@ -32,20 +32,6 @@
                          "description": "literal do texto-fonte; obrigatório com sim/parcial (checar_citacoes.py --verificacao)"}
             }
           }
-        }
-      }
-    },
-    "certeza": {"enum": ["alta", "moderada", "baixa", "muito_baixa"],
-                "description": "certeza da evidência no estilo GRADE, para este estudo isolado"},
-    "rebaixamentos": {
-      "type": "array",
-      "description": "domínios GRADE rebaixados (um nível por domínio, a partir de alta); a certeza não pode ficar acima do teto",
-      "items": {
-        "type": "object", "additionalProperties": false,
-        "required": ["dominio", "motivo"],
-        "properties": {
-          "dominio": {"enum": ["risco_de_vies", "imprecisao", "evidencia_indireta", "inconsistencia", "so_abstract"]},
-          "motivo": {"type": "string", "minLength": 1}
         }
       }
     },

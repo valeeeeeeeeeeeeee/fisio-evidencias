@@ -29,7 +29,6 @@
       {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Financiamento MRC e ausência de conflitos declarados.", "trecho": "There are no competing interests for any author."}
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ressalvas",
     "bloqueios": [],

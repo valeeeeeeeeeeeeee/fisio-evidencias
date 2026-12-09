@@ -32,7 +32,6 @@
       {"item": "16. Conflitos de interesse da revisão", "atende": "sim", "justificativa": "Sem financiamento e sem conflitos declarados.", "trecho": "Funding: The author(s) declared that financial support was not received for this work and/or its publication."}
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ressalvas",
     "bloqueios": [],

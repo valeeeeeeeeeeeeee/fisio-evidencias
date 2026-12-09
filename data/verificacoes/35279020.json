@@ -20,7 +20,6 @@
 {"item":"15. Viés de publicação investigado","atende":"nao_informado","justificativa":"Não relatado no abstract (falha crítica); com 5 estudos, teste formal seria limitado.","trecho":null},
 {"item":"16. Conflitos de interesse da revisão","atende":"nao_informado","justificativa":"Não relatado no abstract.","trecho":null}
 ]},
-"certeza":"muito_baixa",
 "integridade":{"resultado_script":"ok","bloqueios":[],"ressalvas":["Extração baseada só no abstract: registro, financiamento e conflitos não puderam ser conferidos no texto completo"]},
 "fidelidade":{"citacoes_aprovadas":true,"nao_encontrados":0,"erros_de_extracao":[],"erros_menores":[],
 "omissoes_revisadas":[{"exercicio":0,"campo":"duracao_semanas","conclusao":"nao_e_dosagem","justificativa":"'8 to 12 weeks' e '8, 24, and 26 weeks' são momentos de avaliação dos desfechos, não a duração do programa de treino; o abstract não informa a duração da intervenção."}]},

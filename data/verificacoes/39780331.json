@@ -29,7 +29,6 @@
       {"item": "16. Conflitos de interesse da revisão declarados", "atende": "parcial", "justificativa": "Conflitos declarados como inexistentes; financiamento da revisão não informado.", "trecho": "The authors declare no conflicts of interest."}
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],

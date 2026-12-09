@@ -26,7 +26,6 @@
       {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Dor em mediana (IQR); PFDI, SF-36 e torque em média (DP) com Hedges g e IC95%.", "trecho": "The median (IQR) NPRS scores for the control and Aquatic-Plyo group pre-intervention were 7 (6–9) and 6 (6–8), respectively."}
     ]
   },
-  "certeza": "baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],

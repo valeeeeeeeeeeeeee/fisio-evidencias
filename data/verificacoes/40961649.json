@@ -29,7 +29,6 @@
       {"item": "16. Conflitos de interesse da revisão", "atende": "nao_informado", "justificativa": "Não informado no abstract.", "trecho": null}
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],

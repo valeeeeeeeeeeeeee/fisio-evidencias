@@ -32,7 +32,6 @@ PEDRO_VALORES = {"sim", "nao", "nao_informado"}
 FALHA = {"nao", "nao_informado"}  # item não relatado conta como não atendido (PEDro e AMSTAR 2)
 TIPOS_REVISAO = {"Systematic Review", "Meta-Analysis", "Network Meta-Analysis"}
 TIPOS_META = {"Meta-Analysis", "Network Meta-Analysis"}
-ORDEM_CERTEZA = ["muito_baixa", "baixa", "moderada", "alta"]
 MOTIVO_TRECHO_QUALIDADE = "avaliação de qualidade com trecho inexistente: refazer"
 
 
@@ -233,28 +232,6 @@ def regras_qualidade(q: dict, tipos_publicacao: list[str] | None = None,
     return erros
 
 
-def teto_certeza(d: dict, so_abstract: bool) -> tuple[str, list[str]]:
-    """Melhor certeza permitida: 'alta' menos um nível por domínio em `rebaixamentos`, com teto 'moderada'
-    se PEDro <= 5, AMSTAR 2 baixa (ou pior) ou fonte só abstract. Devolve (teto, razões)."""
-    q = d["qualidade"]
-    dominios = sorted({r["dominio"] for r in d.get("rebaixamentos") or []})
-    nivel = max(0, 3 - len(dominios))
-    razoes = [f"rebaixamentos: {', '.join(dominios)}"] if dominios else []
-    cls = classificar_qualidade(q) or _norm(q["classificacao"])
-    if q["instrumento"] == "PEDro":
-        nota = nota_pedro(q) if _itens_por_numero(q) else q["nota"]
-        if nota is not None and nota <= 5:
-            razoes.append(f"PEDro {nota} <= 5")
-            nivel = min(nivel, 2)
-    if q["instrumento"] == "AMSTAR2" and cls in ("baixa", "criticamente_baixa"):
-        razoes.append(f"AMSTAR 2 {cls}")
-        nivel = min(nivel, 2)
-    if so_abstract:
-        razoes.append("fonte só abstract")
-        nivel = min(nivel, 2)
-    return ORDEM_CERTEZA[nivel], razoes
-
-
 def regras_verificacao(d: dict) -> list[str]:
     integ, fid, q = d["integridade"], d["fidelidade"], d["qualidade"]
     pmid = d["pmid"]
@@ -345,10 +322,6 @@ def regras_verificacao(d: dict) -> list[str]:
         ressalvas.append("ressalvas de integridade (registro, MEDLINE, conflito de interesse)")
     if ressalvas and d["veredito"] == "aprovado":
         erros.append(f"veredito deveria ser 'aprovado_com_ressalvas' ({'; '.join(ressalvas)})")
-    # Certeza (GRADE): não pode ser melhor que o teto calculado.
-    teto, razoes = teto_certeza(d, so_abstract)
-    if ORDEM_CERTEZA.index(d["certeza"]) > ORDEM_CERTEZA.index(teto):
-        erros.append(f"certeza '{d['certeza']}' acima do teto '{teto}' ({'; '.join(razoes)})")
     # A correção do verificador segue as mesmas regras de nível que o revisor.
     if ext:
         for c in d.get("classificacao_corrigida") or []:

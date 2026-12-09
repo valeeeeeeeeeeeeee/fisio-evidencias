@@ -28,7 +28,6 @@
       {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Financiamento declarado (fundação estadual e hospital) e ausência de conflitos.", "trecho": "The authors declare no competing interests."}
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],

@@ -22,7 +22,7 @@ O nível final de cada exercício é o do verificador quando houver `classificac
 # <Título traduzido>
 *<Autores> (<ano>). <Revista>.* DOI: <doi>, PMID <pmid>
 
-**Tipo:** ECR / revisão sistemática · **Participantes:** … · **Qualidade:** PEDro x/10 (ou AMSTAR 2: …) · **Certeza:** … · **Verificação:** aprovado / com ressalvas / reprovado
+**Tipo:** ECR / revisão sistemática · **Participantes:** … · **Qualidade:** PEDro x/10 (ou AMSTAR 2: …) · **Verificação:** aprovado / com ressalvas / reprovado
 **Base:** texto completo / só abstract
 
 ## Em uma frase
@@ -47,7 +47,7 @@ O nível final de cada exercício é o do verificador quando houver `classificac
 ## Regras
 - **Curto:** no máximo meia página; "Em uma frase" com até 2 linhas; leitor é fisioterapeuta formado (não explique termos técnicos).
 - Dado `null` aparece como "não informado". Não complete dosagem.
-- Não aumente a força da evidência: se a certeza é baixa, diga que é baixa.
+- Não aumente a força da evidência: se a qualidade é baixa ou o efeito é incerto, diga isso.
 - Se a extração não tiver nenhum exercício, não escreva o resumo; responda "sem exercício" para o orquestrador. Exercícios `nao_atende` entram no resumo, na seção própria.
 - Todo número do resumo precisa existir na extração, na verificação ou no registro do paper (pode arredondar).
   Antes de marcar, rode `python3 scripts/validar.py resumo <PMID>` e corrija até passar (o hook também roda).

@@ -27,7 +27,6 @@
       {"item": "11. Medidas de efeito e de variabilidade", "atende": "nao", "justificativa": "Há tamanhos de efeito (d), mas nenhuma medida de variabilidade (DP ou IC).", "trecho": "International Knee Documentation Committee score were greater in resistance exercise+neuromuscular electrical stimulation (d=1.006 vs. 0.034)"}
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ressalvas",
     "bloqueios": [],

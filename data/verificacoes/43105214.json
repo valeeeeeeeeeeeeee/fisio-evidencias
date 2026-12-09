@@ -30,7 +30,6 @@
       {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Financiamento institucional e ausência de conflitos declarados.", "trecho": "This research was supported by the Peking University Third Hospital Fund for Interdisciplinary Research (No. BYSYJC2026009)."}
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ressalvas",
     "bloqueios": [],

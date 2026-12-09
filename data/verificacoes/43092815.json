@@ -25,7 +25,6 @@
       {"item": "11 Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Médias ± DP relatadas para desfechos-chave hemodinâmicos e de força (JPS com DP só na Tabela 2, ausente).", "trecho": "Continuous LMV produced greater increases in muscle HbO2 than intermittent LMV (5.53 ± 6.02 versus 2.32 ± 2.98 μM; p = 0.003)."}
     ]
   },
-  "certeza": "baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],

@@ -31,7 +31,6 @@
       {"item": "16. Conflitos de interesse da revisão", "atende": "sim", "justificativa": "Financiamento e ausência de conflitos declarados.", "trecho": "Funding: This work was supported by the Sichuan Provincial Administration of Traditional Chinese Medicine (grant numbers 2022CP0992)."}
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],

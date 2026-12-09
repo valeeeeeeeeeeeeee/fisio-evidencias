@@ -1,6 +1,6 @@
 ---
 name: avaliar-qualidade
-description: Como avaliar a qualidade metodológica (escala PEDro para ECR, AMSTAR 2 para revisões sistemáticas) e a certeza da evidência no estilo GRADE. Usada pelo agente verificador.
+description: Como avaliar a qualidade metodológica (escala PEDro para ECR, AMSTAR 2 para revisões sistemáticas). Usada pelo agente verificador.
 ---
 # Avaliar qualidade metodológica
 
@@ -82,22 +82,6 @@ Se `checar_integridade.py` achou um registro PROSPERO (CRD…) no texto, o item 
 ## Veredito mínimo
 Qualquer motivo de `ressalvas_se` impede o `aprovado`: PEDro 4-5, AMSTAR 2 baixa, extração só pelo abstract,
 integridade com ressalvas (registro retrospectivo, fora do MEDLINE, conflito de interesse). `validar.py` confere.
-
-## Certeza (estilo GRADE, para o estudo isolado)
-Comece em **alta** (ECR ou revisão de ECRs) e rebaixe um nível por domínio com problema sério. Registre cada
-rebaixamento em `rebaixamentos` (`dominio` + `motivo`):
-
-| `dominio` | Quando |
-|---|---|
-| `risco_de_vies` | PEDro <= 5, ou AMSTAR 2 baixa/criticamente baixa, ou falha de método que afete o desfecho |
-| `imprecisao` | amostra pequena (< 100 no total, como regra prática) ou IC que cruza o MCID |
-| `evidencia_indireta` | população, intervenção ou desfecho diferente do uso clínico pretendido |
-| `inconsistencia` | (meta-análise) heterogeneidade alta e sem explicação |
-| `so_abstract` | avaliação só pelo abstract |
-
-Teto calculado por `validar.py`: alta menos um nível por domínio presente (o mesmo domínio duas vezes conta uma) e,
-além disso, no máximo **moderada** se PEDro <= 5, AMSTAR 2 baixa (ou pior) ou fonte só abstract. A `certeza` pode
-ficar abaixo do teto, nunca acima. Termine em alta, moderada, baixa ou muito_baixa.
 
 ## Armadilhas conhecidas
 <!-- Formato: ### lição geral / Erro / Certo / Caso de teste / Desde -->

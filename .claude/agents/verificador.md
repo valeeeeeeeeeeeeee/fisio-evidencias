@@ -25,7 +25,6 @@ Leia: `AGENTS.md`, a seção `verificacao` de `config/criterios.yaml`, `schemas/
    PEDro (itens 1 a 11) se `tipos_publicacao` tiver "Randomized Controlled Trial"; AMSTAR 2 (itens 1 a 16) se tiver
    "Systematic Review", "Meta-Analysis" ou "Network Meta-Analysis" (com os dois tipos, AMSTAR 2). Respeite os valores
    permitidos por item, ponha trecho literal em todo `sim`/`parcial` e escreva a classificação calculada pelos itens.
-   Certeza: registre cada rebaixamento GRADE em `rebaixamentos` (`dominio` + `motivo`).
 3. Fidelidade além das citações (skill `conferir-fidelidade`): confira no texto **toda** a dosagem, os números dos
    desfechos que sustentam cada nível e a direção do efeito. Erro relevante (muda a planilha) vai para
    `fidelidade.erros_de_extracao` e reprova; erro menor vai para `fidelidade.erros_menores` (no máximo "com ressalvas").
@@ -48,12 +47,10 @@ Leia: `AGENTS.md`, a seção `verificacao` de `config/criterios.yaml`, `schemas/
 - Qualquer item em `erros_de_extracao` exige veredito `reprovado`, e qualquer motivo de `ressalvas_se`
   (PEDro 4-5, AMSTAR 2 baixa, só abstract, ressalva de integridade como registro retrospectivo) impede o `aprovado`:
   `validar.py` confere.
-- A `certeza` não pode passar do teto que `validar.py` calcula a partir de `rebaixamentos` e da qualidade
-  (no máximo moderada com PEDro <= 5, AMSTAR 2 baixa ou só abstract).
 - `classificacao_corrigida` segue as mesmas regras de nível do revisor (`validar.py` confere).
 - Se houver erros de extração relevantes (dosagem ou resultado errado), o veredito é `reprovado`, com motivo
   "extração com erros: refazer", para o orquestrador devolver ao revisor.
 - Nunca altere critérios, skills ou scripts. Se achar que uma regra está errada, diga isso na resposta final.
 
 ## Resposta final (curta)
-PMID, veredito, instrumento e nota, certeza, principais motivos/ressalvas e se corrigiu algum nível de satisfação.
+PMID, veredito, instrumento e nota, principais motivos/ressalvas e se corrigiu algum nível de satisfação.

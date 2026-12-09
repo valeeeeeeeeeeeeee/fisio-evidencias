@@ -28,7 +28,6 @@
       {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "nao_informado", "justificativa": "Declarações de financiamento/conflito não constam no texto disponível.", "trecho": null}
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],

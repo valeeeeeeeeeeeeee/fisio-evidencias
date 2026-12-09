@@ -24,7 +24,6 @@
       {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Estimativa pontual com IC95%.", "trecho": "adjusted mean difference, 5.4 [95% confidence interval, −0.7 to 11.4]"}
     ]
   },
-  "certeza": "muito_baixa",
   "integridade": {
     "resultado_script": "ok",
     "bloqueios": [],

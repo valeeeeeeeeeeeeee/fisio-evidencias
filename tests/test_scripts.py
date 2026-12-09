@@ -144,7 +144,6 @@ def _verificacao(veredito="aprovado", nota=7):
         "pmid": "99999999", "veredito": veredito, "motivos": [],
         "qualidade": {"instrumento": "PEDro", "nota": nota, "classificacao": _classe_pedro(nota),
                       "itens": _itens_pedro(nota)},
-        "certeza": "moderada",
         "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
         "fidelidade": {"citacoes_aprovadas": True, "nao_encontrados": 0, "erros_de_extracao": []},
         "concorda_classificacao": True, "observacoes": "",
@@ -853,25 +852,3 @@ def test_prospero_encontrado_impede_item_2_nao_informado(dados_tmp):
     ver = _ver_amstar({2: "parcial", 7: "nao"}, "baixa")
     ver["veredito"] = "aprovado_com_ressalvas"
     assert _validar_ver(ver, tipos=["Systematic Review"], registros=prospero) == []
-
-
-def test_certeza_nao_pode_passar_do_teto(dados_tmp):
-    ver = _verificacao(nota=8)
-    ver["certeza"] = "alta"
-    assert _validar_ver(ver) == []                    # sem rebaixamentos e sem teto: alta é possível
-    ver["rebaixamentos"] = [{"dominio": "imprecisao", "motivo": "n = 60"},
-                            {"dominio": "evidencia_indireta", "motivo": "população jovem"},
-                            {"dominio": "imprecisao", "motivo": "IC cruza o MCID"}]   # domínio repetido conta 1
-    assert any("acima do teto 'baixa'" in e for e in _validar_ver(ver))
-    ver["certeza"] = "baixa"
-    assert _validar_ver(ver) == []
-    # arquivos antigos (sem rebaixamentos): só o teto 'moderada'
-    ver = _verificacao(nota=5)
-    ver.update(certeza="alta", veredito="aprovado_com_ressalvas")
-    assert any("acima do teto 'moderada'" in e and "PEDro 5 <= 5" in e for e in _validar_ver(ver))
-    ver = _verificacao(nota=8)
-    ver.update(certeza="alta", veredito="aprovado_com_ressalvas")
-    assert any("acima do teto 'moderada'" in e for e in _validar_ver(ver, fonte_texto="abstract"))
-    with pytest.raises(AssertionError):
-        assert not validar.erros_schema(dict(ver, rebaixamentos=[{"dominio": "outro", "motivo": "x"}]),
-                                        "verificacao.schema.json")
