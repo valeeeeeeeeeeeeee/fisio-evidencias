@@ -44,11 +44,11 @@ COLUNAS_EX = [
     ("Fase da reabilitação", 14),
     ("Séries", 10), ("Repetições", 14), ("Carga/intensidade", 22), ("Frequência/semana", 13),
     ("Duração (semanas)", 12), ("Progressão", 35), ("Supervisionado", 12), ("Efeito observado", 50),
-    ("Qualidade", 16), ("Motivos/ressalvas", 60), ("Base do dado", 14),
+    ("Qualidade", 16), ("Motivos/ressalvas", 60),
     ("Referência", 40), ("DOI", 28), ("PMID", 11), ("Citações", 11),
 ]
 COLUNAS_REF = [("PMID", 11), ("Referência", 45), ("Título", 60), ("Tipo de estudo", 18), ("Qualidade", 16),
-               ("Veredito", 22), ("Motivos/ressalvas", 60), ("Base do dado", 14), ("DOI", 30),
+               ("Veredito", 22), ("Motivos/ressalvas", 60), ("DOI", 30),
                ("Citações", 11)]
 COL_QUAL = [c for c, _ in COLUNAS_EX].index("Qualidade")
 COLUNA_JIF = ("Impact factor (JIF)", 13)   # só entra se config/impact_factor.yaml tiver valores
@@ -132,7 +132,6 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[str]
         doi = f"https://doi.org/{p['doi']}" if p.get("doi") else ""
         verif = ROTULO_VERIF[ver["veredito"]]
         motivos = "; ".join(ver["motivos"] + ver["integridade"]["ressalvas"]) or "nenhuma"
-        base = "texto completo" if ext["fonte_texto"] == "texto_completo" else "só abstract"
         condicao = nomes_cond.get(ext["condicao"], ext["condicao"])
         cit = (citacoes.get(pmid) or {}).get("citacoes")
         extras = [cit if isinstance(cit, int) else None]
@@ -155,13 +154,13 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[str]
                 ROTULO_FASE.get((ex.get("fase_reabilitacao") or {}).get("nivel"), "não informado"),
                 _nd(ex["series"]), _nd(ex["repeticoes"]), _nd(ex["carga"]), _nd(ex["frequencia_semanal"]),
                 _nd(ex["duracao_semanas"]), _nd(ex["progressao"]), sup, "\n".join(efeitos),
-                qualidade, motivos, base, ref, doi, pmid, *extras,
+                qualidade, motivos, ref, doi, pmid, *extras,
             ]))
             n_ex += 1
         if n_ex:
             incluidos.append(pmid)
             linhas_ref.append([pmid, ref, p["titulo"], ext["tipo_estudo"], qualidade,
-                               verif, motivos, base, doi, *extras])
+                               verif, motivos, doi, *extras])
     pares.sort(key=lambda p: (ORDEM_NIVEL[p[1][1]], FAIXA_QUALIDADE[faixa_qualidade(p[1][COL_QUAL])][0], p[1][0], p[1][2]))
     return [r for _, r in pares], [a for a, _ in pares], linhas_ref, incluidos
 
