@@ -1,0 +1,26 @@
+{
+  "pmid": "38753745",
+  "quando": "2026-12-09T09:34:01+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "ecially after excluding a study that involved training only once a week, which led to a significant reduction in heterogeneity. The"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "of the trials. We selected the results that were closest to 8 weeks for our analysis. All the measured values were continuous v",
+        "udies into two subgroups: interventions with a duration of ≤8 weeks [33–35, 38] and interventions with a duration of >8 weeks [",
+        "≤8 weeks [33–35, 38] and interventions with a duration of >8 weeks [32, 39]. The subgroup analysis showed that in the four stu"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

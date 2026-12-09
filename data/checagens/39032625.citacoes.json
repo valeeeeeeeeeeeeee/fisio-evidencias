@@ -1,0 +1,62 @@
+{
+  "pmid": "39032625",
+  "quando": "2026-12-09T09:34:59+00:00",
+  "total": 10,
+  "exatos": 9,
+  "aproximados": 1,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "The mean age of the 1769 participants was 65.1 (SD 9.0) years, with more women (66.0%) than men included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Any land-based or water-based therapeutic exercise intervention regardless of content, duration, frequency or intensity",
+      "resultado": "aproximado",
+      "similaridade": 0.996
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Most exercise interventions were land-based and included strengthening exercises, either individual or group based.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "One-stage IPD meta-analyses of the 10 included RCTs showed an overall effect in favour of exercise therapy compared to non-exercise controls on short- and long-term pain of MD −8.24 (95%CI −9.93 to −6.55) and MD −5.20 (95%CI −7.51 to −2.89), respectively and MD −6.98 (95%CI −8.43 to −5.53) and MD −4.88 (95%CI −6.90 to −2.87) for short- and long-term function on standardised 0–100 scales.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "One-stage IPD meta-analyses of the 10 included RCTs showed an overall effect in favour of exercise therapy compared to non-exercise controls on short- and long-term pain of MD −8.24 (95%CI −9.93 to −6.55) and MD −5.20 (95%CI −7.51 to −2.89), respectively and MD −6.98 (95%CI −8.43 to −5.53) and MD −4.88 (95%CI −6.90 to −2.87) for short- and long-term function on standardised 0–100 scales.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "One-stage IPD meta-analyses of the 10 included RCTs showed an overall effect in favour of exercise therapy compared to non-exercise controls on short- and long-term pain of MD −8.24 (95%CI −9.93 to −6.55) and MD −5.20 (95%CI −7.51 to −2.89), respectively and MD −6.98 (95%CI −8.43 to −5.53) and MD −4.88 (95%CI −6.90 to −2.87) for short- and long-term function on standardised 0–100 scales.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "One-stage IPD meta-analyses of the 10 included RCTs showed an overall effect in favour of exercise therapy compared to non-exercise controls on short- and long-term pain of MD −8.24 (95%CI −9.93 to −6.55) and MD −5.20 (95%CI −7.51 to −2.89), respectively and MD −6.98 (95%CI −8.43 to −5.53) and MD −4.88 (95%CI −6.90 to −2.87) for short- and long-term function on standardised 0–100 scales.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "24.08(19.2) 33.0 (25.6) −10.20 (−15.54;−4.86)a",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[5].trecho",
+      "trecho": "21.4 (21.2) 30.9 (24.3) −9.40 (−16.59;−2.22)a",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "KB receives royalties from Wolters Kluwer for UpToDate knee osteoarthritis clinical guidelines.",
+      "resultado": "exato"
+    }
+  ]
+}

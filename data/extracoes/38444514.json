@@ -1,0 +1,135 @@
+{
+ "pmid": "38444514",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Revisão sistemática com meta-análise de ECRs: treinamento de equilíbrio vs reabilitação convencional/sem terapia em OA de joelho; desfechos dor (VAS) e função (WOMAC, TUG)."
+ },
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Adultos com osteoartrite de joelho (>= 40 anos), todos os graus de Kellgren-Lawrence; 22 ECRs, 17 na meta-análise",
+  "n_total": 1456,
+  "n_estudos": 22,
+  "idade_media": null,
+  "trecho": "A total of 1456 people were involved in the included studies."
+ },
+ "grupos": [
+  {
+   "nome": "Treinamento de equilíbrio",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Reabilitação convencional / sem terapia",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Treinamento de equilíbrio (balance training)",
+   "descricao": "Categoria agrupada de treinamento de equilíbrio/propriocepção (isolado ou combinado a outros exercícios; inclui agilidade, Qigong Wuqinxi, realidade virtual) vs reabilitação de rotina e fortalecimento. Dosagem não informada de forma agregada.",
+   "grupo": "Treinamento de equilíbrio",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "The intervention group in eight of the 22 trials received isolated balance training programs with no other form of exercise."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Dor (VAS): diferença agrupada -0,79 com IC95% -1,59 a 0,01 (p = 0,05), não significativa; WOMAC -0,02 (IC -0,44 a 0,40, p = 0,91), sem diferença. TUG significativo (-1,71, IC -3,09 a -0,33), mas sem MCID definido no projeto e com I2 elevado.",
+    "desfechos_base": [
+     0,
+     1,
+     2
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VAS dor",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "pós-intervenção (meta-análise)",
+   "comparacao": "Treinamento de equilíbrio vs controle",
+   "resultado": "Diferença média -0,79 (IC95% -1,59 a 0,01); I2 = 92%. Sem MCID aplicável (escala heterogênea).",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": -0.79,
+   "ic95_inferior": -1.59,
+   "ic95_superior": 0.01,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Heterogeneity [ I 2] was 92% (p < 0.05). The mean difference was -0.79 with (95% CI, -1.59 to 0.01) for the intervention versus the control group ( Table 3)."
+  },
+  {
+   "instrumento": "WOMAC",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "pós-intervenção (meta-análise)",
+   "comparacao": "Treinamento de equilíbrio vs controle",
+   "resultado": "Diferença média -0,02 (IC95% -0,44 a 0,40); I2 = 81%. Sem diferença.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": -0.02,
+   "ic95_inferior": -0.44,
+   "ic95_superior": 0.4,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "heterogeneity [ I 2] was 81% (p < 0.0001). The mean difference was -0.02 (95% CI, -0.44 to 0.40) for the intervention against the control group ( Table 4)."
+  },
+  {
+   "instrumento": "Timed Up and Go (TUG)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "pós-intervenção (meta-análise)",
+   "comparacao": "Treinamento de equilíbrio vs controle",
+   "resultado": "Diferença média -1,71 (IC95% -3,09 a -0,33); I2 = 95%. Instrumento sem MCID no config.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -1.71,
+   "ic95_inferior": -3.09,
+   "ic95_superior": -0.33,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "the heterogeneity [ I 2] was 95% (p < 0.0001). The mean difference was -1.71 (95% CI, -3.09 to -0.33) for the intervention against the control group ( Table 5)."
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Sem financiamento declarado.",
+  "trecho": "Funding: The author(s) declared that no grants were involved in supporting this work."
+ },
+ "observacoes": "Meta-análise com categoria genérica de treinamento de equilíbrio; sem dosagem agregada. Tabelas rotulam a medida como Std. Mean Difference, mas o texto diz mean difference; escalas heterogêneas, por isso sem MCID. P global (tabelas): VAS 0,05; WOMAC 0,91; TUG 0,02 (não gravado em p_valor por não constar do trecho de resultado). O abstract diz p<0.05 para VAS."
+}

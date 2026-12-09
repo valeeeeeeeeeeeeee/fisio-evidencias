@@ -1,0 +1,139 @@
+{
+  "pmid": "38753745",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: 4 falhas críticas (item 4 busca com restrição de idioma não justificada; item 7 lista de excluídos só no suplemento não aberto; item 13 risco de viés não considerado na interpretação; item 15 viés de publicação não investigado)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {
+        "item": "1. Pergunta e critérios de inclusão com componentes PICO",
+        "atende": "sim",
+        "justificativa": "Critérios definem população (OA de joelho por ACR/KL), intervenção (ioga), comparador (controle com as mesmas terapias adjuntas) e desfechos.",
+        "trecho": "At least one of the following outcome measures was required: pain, stiffness, physical function, activity of daily living (ADL) or QOL."
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão",
+        "atende": "parcial",
+        "justificativa": "Registro PROSPERO CRD42024500240 (de 2024, praticamente simultâneo à busca até jan/2024); desvio declarado (3 desfechos secundários acrescentados) sem justificativa.",
+        "trecho": "The complete protocol of this meta-analysis was uploaded and registered on the PROSPERO platform with the registration number: CRD42024500240."
+      },
+      {
+        "item": "3. Justificativa do desenho dos estudos incluídos",
+        "atende": "sim",
+        "justificativa": "A introdução justifica a restrição a ECR pela falta de revisões focadas em ECR de ioga na OA de joelho.",
+        "trecho": "There has been a persistent lack of systematic reviews and meta-analyses specifically examining randomized controlled trials (RCTs) on the use of yoga for treating patients with KOA."
+      },
+      {
+        "item": "4. Busca abrangente",
+        "atende": "nao",
+        "justificativa": "5 bases e estratégia no suplemento, mas estudos em língua não inglesa foram excluídos sem justificativa (contradiz 'no language restrictions' na busca); sem busca em registros, literatura cinzenta ou listas de referências. Não cumpre nem o 'sim parcial'.",
+        "trecho": null
+      },
+      {
+        "item": "5. Seleção em duplicata",
+        "atende": "sim",
+        "justificativa": "Dois revisores triaram os registros, com terceiro revisor nas discordâncias.",
+        "trecho": "All the retrieved records were screened by researchers (Lu and Kang) simultaneously during the same time period."
+      },
+      {
+        "item": "6. Extração em duplicata",
+        "atende": "sim",
+        "justificativa": "Extração independente por dois revisores com conferência cruzada.",
+        "trecho": "This process was independently conducted by researchers (Lu and Kang), who created a table for data extraction."
+      },
+      {
+        "item": "7. Lista justificada de estudos excluídos",
+        "atende": "nao_informado",
+        "justificativa": "A lista dos excluídos após leitura do texto completo está só no S3 File, que não foi aberto (decisão D2); pode estar no suplemento.",
+        "trecho": null
+      },
+      {
+        "item": "8. Descrição adequada dos estudos incluídos",
+        "atende": "parcial",
+        "justificativa": "Tabela 1 traz país, n, idade, intervenção, controle, tipo de ioga, dose (min/sessões/semanas) e desfechos; população pouco detalhada (gravidade/KL) e comparadores descritos de forma sumária.",
+        "trecho": "Table 1 shows the baseline characteristics of patients included in the 8 randomized controlled trials."
+      },
+      {
+        "item": "9. Técnica adequada de avaliação do risco de viés",
+        "atende": "sim",
+        "justificativa": "Ferramenta Cochrane (RoB) com geração da sequência, sigilo da alocação, cegamento, dados incompletos e relato seletivo.",
+        "trecho": "The assessment included the following domains: selection bias (random sequence generation, allocation concealment), performance bias (blinding of participants and personnel), detection bias (blinding of outcome assessment), attrition bias (incomplete outcome data), and reporting bias (selective reporting)."
+      },
+      {
+        "item": "10. Fontes de financiamento dos estudos incluídos",
+        "atende": "nao",
+        "justificativa": "Não relata o financiamento dos ECR incluídos.",
+        "trecho": null
+      },
+      {
+        "item": "11. Métodos adequados de meta-análise",
+        "atende": "sim",
+        "justificativa": "SMD com modelo de efeitos aleatórios quando I2 > 50%, investigação da heterogeneidade por subgrupo e sensibilidade.",
+        "trecho": "Otherwise, if the Q test results were significant (P<0.05 or I2>50%), a random-effect model would be used in the meta-analysis [31]."
+      },
+      {
+        "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+        "atende": "nao",
+        "justificativa": "Nenhuma análise de sensibilidade por risco de viés.",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação",
+        "atende": "nao",
+        "justificativa": "Discussão e conclusões não mencionam o risco de viés dos estudos (ex.: ausência de cegamento, sigilo da alocação não informado em 2 estudos).",
+        "trecho": null
+      },
+      {
+        "item": "14. Explicação da heterogeneidade",
+        "atende": "sim",
+        "justificativa": "Heterogeneidade explorada por subgrupo (duração) e sensibilidade, e discutida (supervisão, adesão, tipo de ioga).",
+        "trecho": "To explore the sources of heterogeneity, we conducted a subgroup analysis based on the duration of pain intervention."
+      },
+      {
+        "item": "15. Viés de publicação investigado",
+        "atende": "nao",
+        "justificativa": "Houve meta-análise e o viés de publicação não foi testado por haver poucos estudos (decisão D1).",
+        "trecho": null
+      },
+      {
+        "item": "16. Conflitos de interesse dos autores da revisão",
+        "atende": "nao_informado",
+        "justificativa": "O texto traz a fonte de financiamento, mas não há declaração de conflitos de interesse no texto disponível.",
+        "trecho": null
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {
+        "exercicio": 0,
+        "campo": "frequencia_semanal",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'once a week' refere-se a um único estudo excluído na análise de sensibilidade; a frequência varia de 1 a 7x/semana entre os 8 ECR (Tabela 1), sem valor único para a categoria agrupada."
+      },
+      {
+        "exercicio": 0,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'closest to 8 weeks' é o momento de análise escolhido pelos autores e '≤8/>8 weeks' define subgrupos; a duração das intervenções varia de 4 a 12 semanas, sem valor único."
+      }
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Dosagem nula conferida: varia entre os estudos (30-110 min, 1-7x/semana, 4-12 semanas), como registrado em observações. Desfechos de dor (SMD -0,92; IC -1,64 a -0,20; p = 0,01) e função (SMD -0,53; IC -0,89 a -0,17; p = 0,004) conferem com o texto; sinal invertido para a convenção (positivo = a favor da ioga) está correto, pois dor e WOMAC função são 'menor é melhor'. Nível 'recomendado' e especificidade 'generico' corretos pelas regras. Rigidez e QV não foram extraídas, sem efeito no nível. Inconsistências internas do paper: 6 estudos com sigilo da alocação vs. 'risk of selection bias deemed unclear (100%)'; busca 'sem restrição de idioma' vs. exclusão de não ingleses; subgrupo >8 semanas não significativo para dor. Reprovação apenas por qualidade (AMSTAR 2 criticamente baixa); integridade, citações e extração sem falhas."
+}

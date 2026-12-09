@@ -1,0 +1,41 @@
+{
+  "pmid": "38444514",
+  "quando": "2026-12-09T09:34:22+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 1456 people were involved in the included studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The intervention group in eight of the 22 trials received isolated balance training programs with no other form of exercise.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Heterogeneity [ I 2] was 92% (p < 0.05). The mean difference was -0.79 with (95% CI, -1.59 to 0.01) for the intervention versus the control group ( Table 3).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "heterogeneity [ I 2] was 81% (p < 0.0001). The mean difference was -0.02 (95% CI, -0.44 to 0.40) for the intervention against the control group ( Table 4).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "the heterogeneity [ I 2] was 95% (p < 0.0001). The mean difference was -1.71 (95% CI, -3.09 to -0.33) for the intervention against the control group ( Table 5).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Funding: The author(s) declared that no grants were involved in supporting this work.",
+      "resultado": "exato"
+    }
+  ]
+}
