@@ -10,8 +10,9 @@
 4. erros_mcid(extracao, tabela): 'atinge_mcid' e 'melhora_intragrupo_atinge_mcid' são calculados
    pelo número extraído com sinal e pela polaridade do instrumento (config: mcid → melhor): a diferença
    precisa ser a favor E >= MCID. A mcid_chave tem de corresponder ao instrumento e o valor, à chave.
-5. erros_significancia(extracao): 'significativo_entre_grupos' é calculado pelo p (< 0,05) ou pelo
-   IC95% (não contém 0) extraídos como números.
+5. erros_significancia(extracao): 'significativo_entre_grupos' é calculado pelo p (< 0,05) e pelo
+   IC95% (não contém o valor nulo da 'medida': 0 para diferença, 1 para razão). Se p e IC divergem,
+   o desfecho vai para 'divergencias_p_ic' e o verificador tem de decidir (revisão obrigatória).
 
 As regras 1 e 4 rodam dentro de validar.py (extração); a 2 em `validar.py resumo`; a 3 grava
 data/checagens/<PMID>.numeros.json e validar.py exige que o verificador responda a cada item.
@@ -318,28 +319,68 @@ def erros_mcid(ext: dict, tabela_mcid: dict, legado: bool = False) -> list[str]:
 ALFA = 0.05
 
 
-def significancia(de: dict) -> bool | None:
-    """True/False pelo p ou pelo IC95% (efeito de diferença: valor nulo = 0); None sem número."""
-    sinais = []
+MEDIDAS = {"diferenca": 0.0, "razao": 1.0}   # medida do efeito entre grupos → valor nulo (sem efeito)
+
+
+def medida(de: dict) -> str:
+    """'diferenca' (MD, SMD; nulo 0) ou 'razao' (OR, RR, HR; nulo 1). Extração legada sem o campo = diferença."""
+    return de.get("medida") or "diferenca"
+
+
+def significancia_p(de: dict) -> bool | None:
     p, op = de.get("p_valor"), de.get("p_operador") or "="
-    if p is not None:
-        sinais.append(p < ALFA or (op in ("<", "<=") and p <= ALFA))
+    return None if p is None else (p < ALFA or (op in ("<", "<=") and p <= ALFA))
+
+
+def significancia_ic(de: dict) -> bool | None:
+    """O IC95% exclui o valor nulo da medida (0 para diferença, 1 para razão)?"""
     lo, hi = de.get("ic95_inferior"), de.get("ic95_superior")
-    if lo is not None and hi is not None:
-        sinais.append(lo > 0 or hi < 0)
-    return any(sinais) if sinais else None
+    if lo is None or hi is None:
+        return None
+    nulo = MEDIDAS[medida(de)]
+    return lo > nulo or hi < nulo
 
 
-def erros_significancia(ext: dict) -> list[str]:
+def divergencia_p_ic(de: dict) -> bool:
+    """p e IC95% extraídos dão significâncias opostas: exige revisão do verificador."""
+    sp, si = significancia_p(de), significancia_ic(de)
+    return sp is not None and si is not None and sp != si
+
+
+def significancia(de: dict) -> bool | None:
+    """True/False pelo p e/ou pelo IC95%; None sem número ou com p e IC divergentes (decide o verificador)."""
+    sinais = {s for s in (significancia_p(de), significancia_ic(de)) if s is not None}
+    return sinais.pop() if len(sinais) == 1 else None
+
+
+def divergencias_p_ic(ext: dict) -> list[dict]:
+    """Desfechos com p e IC95% inconsistentes (lista gravada em data/checagens/<PMID>.numeros.json)."""
+    return [{"desfecho": i, "instrumento": de["instrumento"], "medida": medida(de), "p_valor": de.get("p_valor"),
+             "p_operador": de.get("p_operador"), "ic95": [de.get("ic95_inferior"), de.get("ic95_superior")],
+             "significativo_pelo_p": significancia_p(de), "significativo_pelo_ic": significancia_ic(de)}
+            for i, de in enumerate(ext["desfechos"]) if divergencia_p_ic(de)]
+
+
+def erros_significancia(ext: dict, legado: bool = False) -> list[str]:
     erros = []
     for i, de in enumerate(ext["desfechos"]):
+        rot = f"desfechos[{i}] ({de['instrumento']})"
+        if "medida" not in de and not legado:
+            erros.append(f"{rot}: falta medida ('diferenca' para MD/SMD, 'razao' para OR/RR/HR)")
+        if medida(de) == "razao":
+            lo = de.get("ic95_inferior")
+            if lo is not None and lo <= 0:
+                erros.append(f"{rot}: medida 'razao' com IC95% <= 0 (razão é sempre positiva; é uma diferença?)")
+            mcid_campos = [c for c in ("mcid_chave", "mcid_referencia", "atinge_mcid") if de.get(c) is not None]
+            if mcid_campos:
+                erros.append(f"{rot}: medida 'razao' não tem MCID; deixe {', '.join(mcid_campos)} null")
         lo, hi = de.get("ic95_inferior"), de.get("ic95_superior")
         if (lo is None) != (hi is None):
             erros.append(f"desfechos[{i}] ({de['instrumento']}): IC95% com só um dos limites")
         elif lo is not None and lo > hi:
             erros.append(f"desfechos[{i}] ({de['instrumento']}): ic95_inferior maior que ic95_superior")
         declarado, calculado = de["significativo_entre_grupos"], significancia(de)
-        if declarado is None:
+        if declarado is None or divergencia_p_ic(de):   # divergência: o verificador decide (divergencias_p_ic_revisadas)
             continue
         if calculado is None:
             erros.append(f"desfechos[{i}] ({de['instrumento']}): significativo_entre_grupos preenchido sem p_valor "
@@ -358,7 +399,8 @@ def checar(pmid: str) -> dict:
     texto = arq_t.read_text(encoding="utf-8") if arq_t.exists() else ""
     sem_suporte = numeros_sem_suporte(ext)
     return {"pmid": pmid, "quando": agora(), "aprovado": not sem_suporte, "numeros_sem_suporte": sem_suporte,
-            "texto_disponivel": bool(texto), "possiveis_omissoes": possiveis_omissoes(ext, texto) if texto else []}
+            "texto_disponivel": bool(texto), "possiveis_omissoes": possiveis_omissoes(ext, texto) if texto else [],
+            "divergencias_p_ic": divergencias_p_ic(ext)}
 
 
 def main() -> int:

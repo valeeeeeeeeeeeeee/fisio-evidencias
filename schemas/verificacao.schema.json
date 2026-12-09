@@ -67,6 +67,19 @@
               "justificativa": {"type": "string"}
             }
           }
+        },
+        "divergencias_p_ic_revisadas": {
+          "type": "array",
+          "description": "resposta obrigatória a cada desfecho em que p e IC95% extraídos dão significâncias opostas",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["desfecho", "conclusao", "justificativa"],
+            "properties": {
+              "desfecho": {"type": "integer", "minimum": 0},
+              "conclusao": {"enum": ["vale_p", "vale_ic", "erro_extracao"]},
+              "justificativa": {"type": "string", "description": "o que o texto mostra (ex.: p de outra análise, IC arredondado)"}
+            }
+          }
         }
       }
     },

@@ -616,6 +616,65 @@ def test_significancia_e_calculada_pelo_p_e_ic():
     assert any("sem p_valor" in e for e in checar_numeros.erros_significancia(ext))
 
 
+def test_razao_usa_valor_nulo_1():
+    ext = copy.deepcopy(EXTRACAO)
+    de = ext["desfechos"][0]
+    de.update(medida="razao", diferenca_entre_grupos=2.1, ic95_inferior=1.2, ic95_superior=3.6, p_valor=0.01,
+              p_operador="=", mcid_chave=None, mcid_referencia=None, atinge_mcid=None)
+    assert checar_numeros.significancia(de) is True
+    assert checar_numeros.erros_significancia(ext) == []
+    de.update(ic95_inferior=0.8, p_valor=0.3, significativo_entre_grupos=False)   # IC contém 1 (mas não 0)
+    assert checar_numeros.significancia(de) is False
+    assert checar_numeros.erros_significancia(ext) == []
+    de.update(mcid_referencia=2)
+    assert any("não tem MCID" in e for e in checar_numeros.erros_significancia(ext))
+    de.update(mcid_referencia=None, ic95_inferior=-0.2)
+    assert any("razão é sempre positiva" in e for e in checar_numeros.erros_significancia(ext))
+
+
+def test_medida_obrigatoria_fora_do_legado():
+    ext = copy.deepcopy(EXTRACAO)
+    del ext["desfechos"][0]["medida"]
+    assert any("falta medida" in e for e in checar_numeros.erros_significancia(ext))
+    assert checar_numeros.erros_significancia(ext, legado=True) == []
+
+
+def _divergente(ext):
+    """p < 0,001 mas IC95% contém o 0: p e IC divergem."""
+    ext["desfechos"][0].update(ic95_inferior=-3.7, ic95_superior=0.4)
+    return ext
+
+
+def test_divergencia_p_ic_nao_e_decidida_na_extracao():
+    ext = _divergente(copy.deepcopy(EXTRACAO))
+    de = ext["desfechos"][0]
+    assert checar_numeros.divergencia_p_ic(de) and checar_numeros.significancia(de) is None
+    assert checar_numeros.erros_significancia(ext) == []
+    assert [d["desfecho"] for d in checar_numeros.divergencias_p_ic(ext)] == [0]
+
+
+def test_divergencia_p_ic_exige_revisao_do_verificador(dados_tmp):
+    ext = _divergente(copy.deepcopy(EXTRACAO))
+    _gravar_extracao(dados_tmp, ext)
+    ver = _verificacao()
+    assert any("divergem" in e for e in _validar_ver(ver))
+    ver["fidelidade"]["divergencias_p_ic_revisadas"] = [
+        {"desfecho": 0, "conclusao": "vale_p", "justificativa": "teste"}]
+    assert not any("p × IC" in e or "divergem" in e for e in _validar_ver(ver))
+    ver["fidelidade"]["divergencias_p_ic_revisadas"][0]["conclusao"] = "vale_ic"   # extração diz true; IC dá false
+    assert any("é erro_extracao" in e for e in _validar_ver(ver))
+    ver["fidelidade"]["divergencias_p_ic_revisadas"][0]["conclusao"] = "erro_extracao"
+    assert any("erros_de_extracao" in e and "p × IC" in e for e in _validar_ver(ver))
+
+
+def test_divergencia_p_ic_revisada_sem_divergencia_e_recusada(dados_tmp):
+    _gravar_extracao(dados_tmp, EXTRACAO)
+    ver = _verificacao()
+    ver["fidelidade"]["divergencias_p_ic_revisadas"] = [
+        {"desfecho": 0, "conclusao": "vale_p", "justificativa": "teste"}]
+    assert any("não tem divergência" in e for e in _validar_ver(ver))
+
+
 def test_verificacao_exige_ressalvas_e_reprova_erro_de_extracao(dados_tmp):
     _gravar_extracao(dados_tmp, EXTRACAO)
     erros = _validar_ver(_verificacao(nota=5))

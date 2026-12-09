@@ -18,9 +18,16 @@ Leia no texto-fonte, não na extração:
    (1º grupo de `comparacao` − 2º), de `melhora_intragrupo` (final − basal) e da polaridade da `mcid_chave`. Confira no
    texto que o sinal segue essa ordem (o trecho pode trazer o número na ordem inversa) e, em SMD, que positivo é o lado
    "favours" do 1º grupo. Sinal invertido = direção do efeito invertida (erro relevante).
-4. **Possíveis omissões** de `data/checagens/<PMID>.numeros.json`: responda cada uma em `omissoes_revisadas`.
-5. **Grupo e população:** exercício no braço certo; condição e n coerentes com o texto.
-6. **Especificidade** (regra na skill `extrair-dosagem`): o trecho descreve mesmo a execução ou lista os exercícios
+   **Medida:** `razao` (OR, RR, HR) ou `diferenca`? Medida trocada muda o valor nulo (1 × 0) e a significância.
+4. **Divergência p × IC** (revisão obrigatória): para cada desfecho em `divergencias_p_ic` de
+   `data/checagens/<PMID>.numeros.json`, leia o texto e responda em `fidelidade.divergencias_p_ic_revisadas`:
+   `vale_p` / `vale_ic` (o texto mostra qual reflete a comparação certa; ex.: o p é de outra análise, ou o IC é de
+   outro momento) ou `erro_extracao` (número copiado errado; vai também para `erros_de_extracao`). Se o que vale
+   contradiz o `significativo_entre_grupos` da extração, é `erro_extracao`. Na dúvida real (o próprio paper é
+   inconsistente), escolha o mais conservador (não significativo) e diga isso na justificativa.
+5. **Possíveis omissões** de `data/checagens/<PMID>.numeros.json`: responda cada uma em `omissoes_revisadas`.
+6. **Grupo e população:** exercício no braço certo; condição e n coerentes com o texto.
+7. **Especificidade** (regra na skill `extrair-dosagem`): o trecho descreve mesmo a execução ou lista os exercícios
    **daquele item**? Se o nível estiver errado, preencha `especificidade_corrigida`; não é motivo de reprovação.
    Descrição de execução que o paper não traz é erro relevante.
 

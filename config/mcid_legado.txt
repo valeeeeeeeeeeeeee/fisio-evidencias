@@ -1,5 +1,6 @@
-# Extrações gravadas antes da convenção de sinal do MCID (2026-12-09). Desfechos sem mcid_chave destes PMIDs
-# não passam pela checagem de MCID (scripts/checar_numeros.py). Ao refazer a extração, preencha mcid_chave.
+# Extrações gravadas antes da convenção de sinal do MCID e do campo medida (2026-12-09). Desfechos destes PMIDs
+# sem mcid_chave não passam pela checagem de MCID, e sem medida contam como diferença (scripts/checar_numeros.py).
+# Ao refazer a extração, preencha mcid_chave e medida.
 # Não acrescente PMIDs aqui: lista congelada.
 31313607
 32790575

@@ -21,6 +21,8 @@ Leia: `AGENTS.md`, a seção `verificacao` de `config/criterios.yaml`, `schemas/
    - `python3 scripts/checar_numeros.py <PMID>`: lista `possiveis_omissoes` (campo de dosagem `null` cujo dado
      parece estar no texto). Responda **cada uma** em `fidelidade.omissoes_revisadas` com `omissao`,
      `outro_grupo_ou_contexto` ou `nao_e_dosagem`. Omissão confirmada vai também para `erros_de_extracao`.
+     Lista também `divergencias_p_ic` (desfecho cujo p e IC95% dão significâncias opostas): responda **cada um** em
+     `fidelidade.divergencias_p_ic_revisadas` com `vale_p`, `vale_ic` ou `erro_extracao` (skill `conferir-fidelidade`).
 2. Qualidade metodológica, lendo o texto-fonte (não a extração), com a skill `avaliar-qualidade`:
    PEDro (itens 1 a 11) se `tipos_publicacao` tiver "Randomized Controlled Trial"; AMSTAR 2 (itens 1 a 16) se tiver
    "Systematic Review", "Meta-Analysis" ou "Network Meta-Analysis" (com os dois tipos, AMSTAR 2). Respeite os valores

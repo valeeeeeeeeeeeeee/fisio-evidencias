@@ -20,7 +20,12 @@ O critério oficial está em `config/criterios.yaml` (seções `satisfacao` e `m
    instrumento; o IC95% na mesma ordem. Se o paper relata na ordem inversa (controle − exercício), troque o sinal da
    diferença e do IC (o trecho continua com o número do paper; o script compara o valor absoluto).
    **SMD:** convenção fixa, positivo = a favor do 1º grupo (o lado "favours" do forest plot), qualquer que seja a escala.
-   `significativo_entre_grupos` = p < 0,05 ou IC95% sem o 0 (calculado por `checar_numeros.py`; só diferenças, não razões).
+   **Medida:** `medida` = `diferenca` (MD, SMD; valor nulo 0) ou `razao` (OR, RR, HR; valor nulo 1). Em razão,
+   `diferenca_entre_grupos` guarda a razão (1º/2º) e o IC dela; razão não tem MCID (`mcid_chave`, `mcid_referencia` e
+   `atinge_mcid` null), então sozinha não sustenta "recomendado".
+   `significativo_entre_grupos` = p < 0,05 e/ou IC95% sem o valor nulo da medida (calculado por `checar_numeros.py`).
+   Se p e IC dão respostas opostas, o script não decide: o desfecho vai para revisão obrigatória do verificador.
+   Grave o que o texto sustenta e explique a divergência em `resultado`; nunca "ajuste" o p ou o IC para concordarem.
    `atinge_mcid` = a diferença é **a favor do 1º grupo** (pelo sinal e pela polaridade) **e** >= MCID: calculado pelo
    script. Ex.: NPRS −2,4 com MCID 2 → true; NPRS +2,4 → false (o 1º grupo ficou com mais dor).
 4. **Veja a melhora intragrupo:** `melhora_intragrupo` = **final − basal**, com sinal (dor que cai de 6,5 para 3,0 = −3,5).

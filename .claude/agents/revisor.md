@@ -25,7 +25,8 @@ Leia: `AGENTS.md`, `config/criterios.yaml`, `schemas/extracao.schema.json` e as 
    - cada exercício com dosagem completa e `especificidade` (específico / programa / genérico, skill `extrair-dosagem`);
    - cada desfecho de dor/função/satisfação com resultado e, **como números do paper**, `diferenca_entre_grupos`,
      `ic95_inferior`/`ic95_superior`, `p_valor`/`p_operador` e `melhora_intragrupo` (o que não for relatado = `null`),
-     **com sinal** (1º grupo de `comparacao` − 2º; final − basal) e a `mcid_chave` do instrumento (skill `classificar-satisfacao`).
+     **com sinal** (1º grupo de `comparacao` − 2º; final − basal), a `medida` (`diferenca` ou `razao`) e a `mcid_chave`
+     do instrumento (skill `classificar-satisfacao`).
      `significativo_entre_grupos`, `atinge_mcid` e `melhora_intragrupo_atinge_mcid` são calculados por
      `validar.py` a partir desses números: preencha coerente com eles, ou `null` se o número não existir;
    - o nível de satisfação de cada exercício (skill `classificar-satisfacao`);
