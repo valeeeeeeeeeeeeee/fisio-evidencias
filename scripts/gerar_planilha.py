@@ -27,7 +27,12 @@ import metricas
 SAIDA = DADOS / "planilha_treinamento.xlsx"
 ORDEM_NIVEL = {"recomendado": 0, "promissor": 1, "nao_atende": 2}
 COR_NIVEL = {"recomendado": "E3F2E1", "promissor": "FFF6D6", "nao_atende": "EEEEEE"}
-ORDEM_VERIF = {"aprovado": 0, "com ressalvas": 1, "reprovado": 2}
+# Faixa de qualidade → (ordem dentro do nível, cor da célula Qualidade).
+FAIXA_QUALIDADE = {
+    "excelente": (0, "63BE7B"), "bom": (1, "C6EFCE"), "regular": (2, "FFEB9C"),
+    "baixa": (3, "FFC78E"), "ruim": (4, "F4A6A6"), None: (5, None),
+}
+FAIXA_AMSTAR2 = {"alta": "bom", "moderada": "regular", "baixa": "baixa", "criticamente_baixa": "ruim"}
 ROTULO_ESPEC = {"especifico": "específico", "programa": "programa descrito", "generico": "modalidade"}
 # Uma aba por especificidade; o que não for específico nem programa cai em Modalidades.
 ABAS_ESPEC = [("Específicos", "específico"), ("Programas", "programa descrito"), ("Modalidades", "modalidade")]
@@ -35,21 +40,36 @@ ROTULO_FASE = {"aguda": "aguda", "subaguda": "subaguda", "cronica": "crônica"}
 ROTULO_VERIF = {"aprovado": "aprovado", "aprovado_com_ressalvas": "com ressalvas", "reprovado": "reprovado"}
 
 COLUNAS_EX = [
-    ("Condição", 22), ("Nível", 13), ("Especificidade", 18), ("Exercício", 30), ("Descrição", 45), ("Fase/objetivo", 18),
+    ("Condição", 22), ("Nível", 13), ("Exercício", 30), ("Descrição", 45), ("Fase/objetivo", 18),
     ("Fase da reabilitação", 14),
     ("Séries", 10), ("Repetições", 14), ("Carga/intensidade", 22), ("Frequência/semana", 13),
     ("Duração (semanas)", 12), ("Progressão", 35), ("Supervisionado", 12), ("Efeito observado", 50),
-    ("Qualidade", 16), ("Verificação", 18), ("Motivos/ressalvas", 60), ("Base do dado", 14),
+    ("Qualidade", 16), ("Motivos/ressalvas", 60), ("Base do dado", 14),
     ("Referência", 40), ("DOI", 28), ("PMID", 11), ("Citações", 11),
 ]
 COLUNAS_REF = [("PMID", 11), ("Referência", 45), ("Título", 60), ("Tipo de estudo", 18), ("Qualidade", 16),
                ("Veredito", 22), ("Motivos/ressalvas", 60), ("Base do dado", 14), ("DOI", 30),
                ("Citações", 11)]
-COL_VERIF = [c for c, _ in COLUNAS_EX].index("Verificação")
+COL_QUAL = [c for c, _ in COLUNAS_EX].index("Qualidade")
 COLUNA_JIF = ("Impact factor (JIF)", 13)   # só entra se config/impact_factor.yaml tiver valores
 
 AVISO = ("Material de apoio para fisioterapeuta habilitado. Não substitui avaliação clínica individual "
          "nem constitui prescrição para pacientes. Verifique contraindicações e adapte a dosagem a cada caso.")
+
+
+def faixa_qualidade(texto: str | None) -> str | None:
+    """Faixa da célula Qualidade ("PEDro 7/10" ou "AMSTAR2: alta"): PEDro 0-3 ruim, 4-5 regular, 6-8 bom,
+    9-10 excelente; AMSTAR 2 alta = bom, moderada = regular, baixa = baixa, criticamente baixa = ruim."""
+    texto = texto or ""
+    if texto.startswith("PEDro "):
+        try:
+            nota = float(texto[6:].split("/")[0])
+        except ValueError:
+            return None
+        return "ruim" if nota < 4 else "regular" if nota < 6 else "bom" if nota < 9 else "excelente"
+    if texto.startswith("AMSTAR2: "):
+        return FAIXA_AMSTAR2.get(texto[9:].strip())
+    return None
 
 
 def _nd(v) -> str:
@@ -83,9 +103,11 @@ def motivo_exclusao(ver: dict) -> str | None:
     return None
 
 
-def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list], list[str]]:
-    """Linhas das abas. Citações e JIF ficam no fim de cada linha (JIF só se houver algum cadastrado)."""
-    linhas_ex, linhas_ref, incluidos = [], [], []
+def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[str], list[list], list[str]]:
+    """Linhas das abas e, em paralelo a linhas_ex, a especificidade de cada uma (decide a aba; não vira coluna).
+
+    Citações e JIF ficam no fim de cada linha (JIF só se houver algum cadastrado)."""
+    pares, linhas_ref, incluidos = [], [], []
     citacoes = metricas.carregar_citacoes()
     jifs = metricas.carregar_impact_factor()
     for pmid, p in papers.items():
@@ -128,20 +150,20 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[list
                        for k in ex["classificacao_satisfacao"]["desfechos_base"] if k < len(ext["desfechos"])]
             sup = {True: "sim", False: "não", None: "não informado"}[ex["supervisionado"]]
             espec = corr_espec.get(i, (ex.get("especificidade") or {}).get("nivel"))
-            linhas_ex.append([
-                condicao, nivel, ROTULO_ESPEC.get(espec, "não classificado"), ex["nome"], ex["descricao"], _nd(ex.get("fase")),
+            pares.append((ROTULO_ESPEC.get(espec, "não classificado"), [
+                condicao, nivel, ex["nome"], ex["descricao"], _nd(ex.get("fase")),
                 ROTULO_FASE.get((ex.get("fase_reabilitacao") or {}).get("nivel"), "não informado"),
                 _nd(ex["series"]), _nd(ex["repeticoes"]), _nd(ex["carga"]), _nd(ex["frequencia_semanal"]),
                 _nd(ex["duracao_semanas"]), _nd(ex["progressao"]), sup, "\n".join(efeitos),
-                qualidade, verif, motivos, base, ref, doi, pmid, *extras,
-            ])
+                qualidade, motivos, base, ref, doi, pmid, *extras,
+            ]))
             n_ex += 1
         if n_ex:
             incluidos.append(pmid)
             linhas_ref.append([pmid, ref, p["titulo"], ext["tipo_estudo"], qualidade,
                                verif, motivos, base, doi, *extras])
-    linhas_ex.sort(key=lambda r: (ORDEM_NIVEL[r[1]], ORDEM_VERIF[r[COL_VERIF]], r[0], r[3]))
-    return linhas_ex, linhas_ref, incluidos
+    pares.sort(key=lambda p: (ORDEM_NIVEL[p[1][1]], FAIXA_QUALIDADE[faixa_qualidade(p[1][COL_QUAL])][0], p[1][0], p[1][2]))
+    return [r for _, r in pares], [a for a, _ in pares], linhas_ref, incluidos
 
 
 def _colunas(base: list, com_jif: bool) -> list:
@@ -157,15 +179,16 @@ def _aba_exercicios(ws, linhas: list[list], com_jif: bool) -> None:
         for c in row:
             c.alignment = Alignment(wrap_text=True, vertical="top")
         row[1].fill = PatternFill("solid", fgColor=COR_NIVEL[row[1].value])
-        cor_v = {"aprovado": "E3F2E1", "com ressalvas": "FFF6D6", "reprovado": "F8D7DA"}[row[COL_VERIF].value]
-        row[COL_VERIF].fill = PatternFill("solid", fgColor=cor_v)
+        cor_q = FAIXA_QUALIDADE[faixa_qualidade(row[COL_QUAL].value)][1]
+        if cor_q:
+            row[COL_QUAL].fill = PatternFill("solid", fgColor=cor_q)
 
 
 def gerar(marcar: bool = False) -> dict:
     crit = carregar_criterios()
     nomes_cond = {c["id"]: c["nome"] for c in crit["escopo"]["condicoes"]}
     papers = ler_papers()
-    linhas_ex, linhas_ref, incluidos = montar_linhas(papers, nomes_cond)
+    linhas_ex, abas_ex, linhas_ref, incluidos = montar_linhas(papers, nomes_cond)
     com_jif = bool(metricas.carregar_impact_factor())
     consulta = sorted({c.get("consultado_em", "") for c in metricas.carregar_citacoes().values()})
 
@@ -173,8 +196,8 @@ def gerar(marcar: bool = False) -> dict:
     wb.remove(wb.active)
     for aba, rotulo in ABAS_ESPEC:
         outros = {r for _, r in ABAS_ESPEC} - {rotulo}
-        linhas = [l for l in linhas_ex
-                  if l[2] == rotulo or (rotulo == "modalidade" and l[2] not in outros)]
+        linhas = [l for l, a in zip(linhas_ex, abas_ex)
+                  if a == rotulo or (rotulo == "modalidade" and a not in outros)]
         _aba_exercicios(wb.create_sheet(aba), linhas, com_jif)
 
     wr = wb.create_sheet("Referências")
@@ -193,14 +216,15 @@ def gerar(marcar: bool = False) -> dict:
         "Nível 'recomendado': " + crit["satisfacao"]["recomendado"],
         "Nível 'promissor': " + crit["satisfacao"]["promissor"],
         "Nível 'nao_atende': " + crit["satisfacao"]["nao_atende"],
-        "Ordem: recomendado → promissor → nao_atende; dentro de cada nível, verificação (aprovado → reprovado).", "",
+        "Ordem: recomendado → promissor → nao_atende; dentro de cada nível, qualidade (melhor → pior).", "",
         "Abas por especificidade: 'Específicos' = um movimento nomeado com a execução descrita; "
         "'Programas' = conjunto cujos exercícios o paper lista; 'Modalidades' = só modalidade, categoria ou "
         "grupo muscular. A aba não muda o nível; a ordem abaixo vale dentro de cada aba.", "",
-        "Qualidade: escala PEDro (0-10) para ensaios clínicos; AMSTAR 2 para revisões sistemáticas.",
-        "Verificação: 'aprovado', 'com ressalvas' ou 'reprovado' pelo agente verificador. Estudos reprovados "
-        "por qualidade (PEDro < 4 ou AMSTAR 2 criticamente baixa) aparecem por último dentro de cada nível; "
-        "a coluna Motivos/ressalvas diz por quê. Use-os com cautela.",
+        "Qualidade: escala PEDro (0-10) para ensaios clínicos; AMSTAR 2 para revisões sistemáticas. Cor da célula: "
+        "PEDro 9-10 verde escuro (excelente), 6-8 verde (bom), 4-5 amarelo (regular), 0-3 vermelho (ruim); "
+        "AMSTAR 2 alta verde, moderada amarelo, baixa laranja, criticamente baixa vermelho. Estudos de qualidade "
+        "ruim (PEDro < 4 ou AMSTAR 2 criticamente baixa) aparecem por último dentro de cada nível; a coluna "
+        "Motivos/ressalvas diz por quê. Use-os com cautela. O veredito do verificador fica na aba Referências.",
         "Ficam fora: papers retratados ou com DOI inválido, com trecho citado que não existe no texto, "
         "ou com erro de extração apontado pelo verificador.",
         "Fase da reabilitação: aguda (< 6 semanas), subaguda (6 a 12 semanas) ou crônica (> 12 semanas), pelo termo "

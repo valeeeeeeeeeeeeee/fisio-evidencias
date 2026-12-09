@@ -343,8 +343,8 @@ def test_gerar_planilha(dados_tmp):
     assert wb.sheetnames == ["Leia-me", "Específicos", "Programas", "Modalidades", "Referências"]
     assert wb["Programas"].max_row == 1 and wb["Modalidades"].max_row == 1
     linha = [c.value for c in wb["Específicos"][2]]
-    assert linha[1] == "recomendado" and linha[8] == "10 por perna" and linha[13] == "não informado"
-    assert linha[6] == "não informado"   # fase da reabilitação
+    assert linha[1] == "recomendado" and linha[7] == "10 por perna" and linha[12] == "não informado"
+    assert linha[5] == "não informado"   # fase da reabilitação
     assert comum.ler_papers()["99999999"]["status"] == "na_planilha"
 
 
@@ -355,7 +355,7 @@ def test_planilha_aplica_correcao_do_verificador(dados_tmp):
     ver["concorda_classificacao"] = False
     ver["classificacao_corrigida"] = [{"exercicio": 0, "nivel": "nao_atende", "motivo": "teste"}]
     (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
-    linhas_ex, _, _ = gerar_planilha.montar_linhas(comum.ler_papers(), {})
+    linhas_ex, *_ = gerar_planilha.montar_linhas(comum.ler_papers(), {})
     assert [l[1] for l in linhas_ex] == ["nao_atende"]
 
 
@@ -368,7 +368,7 @@ def test_planilha_ordena_por_nivel(dados_tmp):
         ex["classificacao_satisfacao"]["nivel"] = nivel
     _gravar_extracao(dados_tmp, ext)
     (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
-    linhas_ex, _, _ = gerar_planilha.montar_linhas(comum.ler_papers(), {})
+    linhas_ex, *_ = gerar_planilha.montar_linhas(comum.ler_papers(), {})
     assert [l[1] for l in linhas_ex] == ["recomendado", "promissor", "nao_atende"]
 
 
@@ -384,7 +384,19 @@ def test_planilha_inclui_reprovado_por_qualidade_com_motivo(dados_tmp):
     ws = load_workbook(res["arquivo"])["Específicos"]
     cab = [c.value for c in ws[1]]
     linha = dict(zip(cab, [c.value for c in ws[2]]))
-    assert linha["Verificação"] == "reprovado" and "PEDro 2/10" in linha["Motivos/ressalvas"]
+    assert "Verificação" not in cab and "PEDro 2/10" in linha["Motivos/ressalvas"]
+    assert ws.cell(row=2, column=cab.index("Qualidade") + 1).fill.fgColor.rgb.endswith(
+        gerar_planilha.FAIXA_QUALIDADE["ruim"][1])
+
+
+@pytest.mark.parametrize("texto,faixa", [
+    ("PEDro 0/10", "ruim"), ("PEDro 3/10", "ruim"), ("PEDro 4/10", "regular"), ("PEDro 5/10", "regular"),
+    ("PEDro 6/10", "bom"), ("PEDro 8/10", "bom"), ("PEDro 9/10", "excelente"), ("PEDro 10/10", "excelente"),
+    ("AMSTAR2: alta", "bom"), ("AMSTAR2: moderada", "regular"), ("AMSTAR2: baixa", "baixa"),
+    ("AMSTAR2: criticamente_baixa", "ruim"), ("PEDro: None", None),
+])
+def test_faixa_qualidade(texto, faixa):
+    assert gerar_planilha.faixa_qualidade(texto) == faixa
 
 
 @pytest.mark.parametrize("mudar", [
@@ -412,15 +424,15 @@ def test_especificidade_exige_trecho(dados_tmp):
     assert not any("especificidade" in e for e in validar.validar("extracao", "99999999"))
 
 
-def test_planilha_mostra_especificidade_e_correcao_do_verificador(dados_tmp):
+def test_planilha_separa_abas_por_especificidade_e_correcao_do_verificador(dados_tmp):
     comum.adicionar_papers([_paper(status="aprovado_humano")])
     _gravar_extracao(dados_tmp, EXTRACAO)
     ver = _verificacao()
     (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
-    assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[0][0][2] == "específico"
+    assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[1][0] == "específico"
     ver["especificidade_corrigida"] = [{"exercicio": 0, "nivel": "generico", "motivo": "teste"}]
     (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
-    assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[0][0][2] == "modalidade"
+    assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[1][0] == "modalidade"
 
 
 # ------------------------------------------------------------ casos de regressão
@@ -918,4 +930,4 @@ def test_planilha_mostra_fase_da_reabilitacao(dados_tmp):
     comum.adicionar_papers([_paper(status="aprovado_humano")])
     _gravar_extracao(dados_tmp, ext)
     (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
-    assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[0][0][6] == "crônica"
+    assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[0][0][5] == "crônica"
