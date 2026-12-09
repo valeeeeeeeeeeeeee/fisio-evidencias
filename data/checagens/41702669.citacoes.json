@@ -1,0 +1,36 @@
+{
+  "pmid": "41702669",
+  "quando": "2026-12-09T14:31:46+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "When compared with no intervention, exercise therapy may result in a small effect in pain (MD −12.4, 95% CI −15.6 to −9.2, 95% PI −34.5 to 9.7, n=4184, κ=56; very-low certainty)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "When compared with no intervention, exercise therapy may result in a small effect in pain (MD −12.4, 95% CI −15.6 to −9.2, 95% PI −34.5 to 9.7, n=4184, κ=56; very-low certainty)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "When compared with no intervention, exercise therapy may result in a small effect in pain (MD −12.4, 95% CI −15.6 to −9.2, 95% PI −34.5 to 9.7, n=4184, κ=56; very-low certainty)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "physical function (MD −10.0, 95% CI −12.8 to −7.2, 95% PI −29.0 to 9.0, n=4245, κ=54; very-low certainty)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Funding: The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.",
+      "resultado": "exato"
+    }
+  ]
+}

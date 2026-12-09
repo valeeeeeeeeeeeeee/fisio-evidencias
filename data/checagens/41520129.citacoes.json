@@ -1,0 +1,21 @@
+{
+  "pmid": "41520129",
+  "quando": "2026-12-09T14:29:07+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "This review included 14 studies encompassing 1,019 patients who underwent ACLR.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

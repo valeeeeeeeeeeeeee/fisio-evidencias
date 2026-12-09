@@ -1,0 +1,88 @@
+{
+  "pmid": "42609295",
+  "quando": "2026-12-09T14:40:12+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "or PT. Across studies, training frequency ranged from 2 to 6 sessions per week, with intervention durations varying from 4 to 24 weeks. Ti"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ons per week, with intervention durations varying from 4 to 24 weeks. Timing relative to surgery was heterogeneous, spanning dif",
+        "ld not be obtained after contacting authors four times over six weeks; (e) the study design was non-randomized, quasi-experimenta",
+        "equested from corresponding authors up to four times within six weeks. All extracted data were cross-checked for accuracy and rec"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "or PT. Across studies, training frequency ranged from 2 to 6 sessions per week, with intervention durations varying from 4 to 24 weeks. Ti"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ons per week, with intervention durations varying from 4 to 24 weeks. Timing relative to surgery was heterogeneous, spanning dif",
+        "ld not be obtained after contacting authors four times over six weeks; (e) the study design was non-randomized, quasi-experimenta",
+        "equested from corresponding authors up to four times within six weeks. All extracted data were cross-checked for accuracy and rec"
+      ]
+    },
+    {
+      "exercicio": 2,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "or PT. Across studies, training frequency ranged from 2 to 6 sessions per week, with intervention durations varying from 4 to 24 weeks. Ti"
+      ]
+    },
+    {
+      "exercicio": 2,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ons per week, with intervention durations varying from 4 to 24 weeks. Timing relative to surgery was heterogeneous, spanning dif",
+        "ld not be obtained after contacting authors four times over six weeks; (e) the study design was non-randomized, quasi-experimenta",
+        "equested from corresponding authors up to four times within six weeks. All extracted data were cross-checked for accuracy and rec"
+      ]
+    },
+    {
+      "exercicio": 3,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "or PT. Across studies, training frequency ranged from 2 to 6 sessions per week, with intervention durations varying from 4 to 24 weeks. Ti"
+      ]
+    },
+    {
+      "exercicio": 3,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ons per week, with intervention durations varying from 4 to 24 weeks. Timing relative to surgery was heterogeneous, spanning dif",
+        "ld not be obtained after contacting authors four times over six weeks; (e) the study design was non-randomized, quasi-experimenta",
+        "equested from corresponding authors up to four times within six weeks. All extracted data were cross-checked for accuracy and rec"
+      ]
+    }
+  ],
+  "divergencias_p_ic": [
+    {
+      "desfecho": 5,
+      "instrumento": "Qualidade de vida (SMD)",
+      "medida": "diferenca",
+      "p_valor": 0.05,
+      "p_operador": "=",
+      "ic95": [
+        0.01,
+        2.63
+      ],
+      "significativo_pelo_p": false,
+      "significativo_pelo_ic": true
+    }
+  ]
+}

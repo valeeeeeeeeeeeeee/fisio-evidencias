@@ -1,0 +1,61 @@
+{
+  "pmid": "42958196",
+  "quando": "2026-12-09T14:39:51+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "for RCTs comparing exercise-based rehabilitation with control interventions in adults undergoing primary TKA",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "registered with PROSPERO (registration number CRD420261461385)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "two researchers (H.W., T.Z.) independently read the titles and abstracts of the literatures",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Data were independently extracted by two researchers and cross-checked.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Study characteristics are summarized in Table 1.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Quality assessment was conducted using the revised Cochrane risk-of-bias tool for randomized trials (RoB 2)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "A random-effects model was used as the primary analysis to account for anticipated clinical diversity",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "lack of participant and personnel blinding (only three studies reported assessor blinding) likely inflated effect sizes for subjective outcomes",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "Regarding the pervasive heterogeneity, we attribute it largely to the marked variability in intervention dosage",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Funnel plots for kinesiophobia and knee joint function appeared broadly symmetric",
+      "resultado": "exato"
+    }
+  ]
+}

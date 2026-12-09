@@ -1,0 +1,127 @@
+{
+  "pmid": "41064996",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: duas falhas críticas (item 7, sem lista justificada de estudos excluídos; item 15, viés de publicação não investigado apesar de haver meta-análise, por haver < 10 estudos, decisão D1)",
+    "Reprovação só por qualidade: integridade ok, citações e extração conferidas sem erros"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {
+        "item": "1. Pergunta e critérios de inclusão com componentes PICO",
+        "atende": "sim",
+        "justificativa": "População (OA de joelho, >= 18 anos), intervenção (Pilates), comparador (outros exercícios ou sem exercício) e desfechos (dor primário; função, QV, ADM, equilíbrio, EA) definidos.",
+        "trecho": "Randomized controlled trials were included that compared the effects of Pilates exercise with other exercise methods, or no exercise, including conventional treatments for KOA."
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão",
+        "atende": "parcial",
+        "justificativa": "Registro PROSPERO CRD42024532727 com desvio justificado (ampliação dos critérios diagnósticos), mas a data declarada do registro (dezembro de 2024) é posterior à busca (novembro de 2024); não há como confirmar o registro prévio do plano completo. Parcial, conservador.",
+        "trecho": "This systematic review was prospectively registered with the international prospective register of systematic reviews (PROSPERO) (Registration number: CRD42024532727, December 2024)."
+      },
+      {
+        "item": "3. Justificativa do desenho dos estudos incluídos",
+        "atende": "sim",
+        "justificativa": "Explicam a inclusão só de ECRs (reduzir vieses de desenhos não randomizados).",
+        "trecho": "The inclusion in the study of exclusively randomized clinical trials enhances the quality of evidence and reduces potential biases associated with other study designs, for example, non‐randomized studies."
+      },
+      {
+        "item": "4. Busca abrangente na literatura",
+        "atende": "parcial",
+        "justificativa": "Sete bases, estratégia no suplemento, sem restrição de data/idioma e lista de referências; mas não buscaram registros de ensaios, literatura cinzenta nem especialistas (exigidos para 'sim').",
+        "trecho": "The search was carried out in November 2024 using the following databases: PubMed/MEDLINE, Embase, CINAHL, CENTRAL, Scopus, Web of Science, and SPORTDiscus."
+      },
+      {
+        "item": "5. Seleção dos estudos em duplicata",
+        "atende": "sim",
+        "justificativa": "Dois autores triaram títulos/resumos de forma independente, com terceiro revisor.",
+        "trecho": "Subsequently, these two authors independently screened the titles and abstracts to assess the potential eligibility of the studies."
+      },
+      {
+        "item": "6. Extração de dados em duplicata",
+        "atende": "sim",
+        "justificativa": "Extração por dois revisores com resolução de discrepâncias por consenso ou terceiro revisor.",
+        "trecho": "Any discrepancies between reviewers were resolved through consensus or arbitration by a third reviewer (C.M.)."
+      },
+      {
+        "item": "7. Lista justificada de estudos excluídos",
+        "atende": "nao_informado",
+        "justificativa": "Texto só remete ao fluxograma PRISMA (Figura 1); nenhuma lista de estudos excluídos com motivos no texto, e os suplementos descritos (S1 busca, S2 intervenções, S3 forest plot, S4 GRADE) não indicam conter essa lista (D2). Falha crítica.",
+        "trecho": null
+      },
+      {
+        "item": "8. Descrição adequada dos estudos incluídos",
+        "atende": "parcial",
+        "justificativa": "Tabela 1 descreve população, intervenção (duração/frequência), comparador, país/cenário e desfechos; faltam intensidade/dose detalhada e tempos de seguimento por estudo.",
+        "trecho": "TABLE 1 Characteristics of the included studies."
+      },
+      {
+        "item": "9. Técnica adequada de avaliação de risco de viés",
+        "atende": "sim",
+        "justificativa": "RoB 2 para ECRs, cobrindo randomização, desvios, dados faltantes, mensuração e relato seletivo.",
+        "trecho": "The methodological quality of studies was assessed using the Cochrane Risk of Bias 2 (RoB 2) tool for randomized clinical trials."
+      },
+      {
+        "item": "10. Fontes de financiamento dos estudos incluídos",
+        "atende": "nao",
+        "justificativa": "Não relatam o financiamento dos ECRs incluídos.",
+        "trecho": null
+      },
+      {
+        "item": "11. Métodos adequados de meta-análise",
+        "atende": "sim",
+        "justificativa": "Modelo de efeitos aleatórios, SMD com IC95%, I2 e correção de dupla contagem do controle (amostra dividida).",
+        "trecho": "A random‐effects meta‐analysis was performed. Continuous outcomes were presented as standardized mean differences (SMD) with 95% confidence intervals (95% CI)."
+      },
+      {
+        "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+        "atende": "nao",
+        "justificativa": "Sem análise de sensibilidade por risco de viés nem restrição a estudos de baixo risco; o RoB só entra no rebaixamento GRADE (item 13).",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação",
+        "atende": "sim",
+        "justificativa": "Rebaixam a certeza pelo alto risco de viés e pedem cautela na interpretação.",
+        "trecho": "Most studies exhibited a high risk of bias, leading to a reduction in confidence in the results."
+      },
+      {
+        "item": "14. Explicação e discussão da heterogeneidade",
+        "atende": "sim",
+        "justificativa": "Heterogeneidade quantificada (I2), análise leave-one-out planejada e discussão da variabilidade de protocolos e desfechos.",
+        "trecho": "However, due to the heterogeneity of intervention protocols and variability in outcomes, healthcare professionals are encouraged to customize the prescription of Pilates"
+      },
+      {
+        "item": "15. Investigação do viés de publicação",
+        "atende": "nao",
+        "justificativa": "Houve meta-análise, mas funil/Egger só com >= 10 estudos; nenhuma análise teve 10 estudos, logo o viés de publicação não foi investigado (decisão D1). Falha crítica.",
+        "trecho": null
+      },
+      {
+        "item": "16. Conflitos de interesse e financiamento da revisão",
+        "atende": "sim",
+        "justificativa": "Declaram ausência de conflitos e financiamento pela CAPES.",
+        "trecho": "The authors declare no conflicts of interest."
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferido no texto: dosagem (6-10 semanas, 2-3x/semana; séries, repetições e carga não informados no texto, detalhes só no suplemento S2), números dos 4 desfechos e direção dos sinais (SMD de dor e WOMAC invertidos corretamente para a convenção positivo = a favor do Pilates; ADM já positivo). Nível 'recomendado' coerente com a regra (dor vs nenhuma intervenção SMD 1,09, IC sem o nulo, >= 0,5); especificidade 'generico' correta. Atenção clínica: entre os 3 estudos da comparação com 'nenhuma intervenção' está um ECR de três braços em que o Pilates foi associado a TENS e o controle era cuidado usual com educação e TENS (Akodu 2017, ref. 14), e o n = 17 de Rêgo 2023 na Tabela 1 difere dos 41 citados na seção de qualidade de vida (inconsistência do próprio paper). Reprovação apenas por qualidade metodológica (AMSTAR 2 criticamente baixa)."
+}

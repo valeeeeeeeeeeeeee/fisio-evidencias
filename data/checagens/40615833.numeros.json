@@ -1,0 +1,36 @@
+{
+  "pmid": "40615833",
+  "quando": "2026-12-09T14:30:32+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [],
+  "divergencias_p_ic": [
+    {
+      "desfecho": 4,
+      "instrumento": "Força de isquiotibiais (Hamstring strength, SMD)",
+      "medida": "diferenca",
+      "p_valor": 0.04,
+      "p_operador": "=",
+      "ic95": [
+        -0.21,
+        3.64
+      ],
+      "significativo_pelo_p": true,
+      "significativo_pelo_ic": false
+    },
+    {
+      "desfecho": 6,
+      "instrumento": "Função do joelho (Knee joint function, SMD; rotulado 'knee strength' no texto)",
+      "medida": "diferenca",
+      "p_valor": 0.05,
+      "p_operador": "<",
+      "ic95": [
+        -0.65,
+        4.65
+      ],
+      "significativo_pelo_p": true,
+      "significativo_pelo_ic": false
+    }
+  ]
+}

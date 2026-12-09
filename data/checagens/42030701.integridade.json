@@ -1,0 +1,27 @@
+{
+  "pmid": "42030701",
+  "doi": "10.1016/j.rehab.2026.102122",
+  "quando": "2026-12-09T14:34:21+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Efficacy and safety of resistance training for knee osteoarthritis and subsequent knee replacement: A systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Annals of Physical and Rehabilitation Medicine",
+      "editora": "Elsevier BV"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42024513524"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "pmid": "41520129",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 2: o fator testado é a entrega digital (apps/WeChat) da orientação domiciliar; o exercício convencional é igual nos dois braços e não é dosável"},
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "Pacientes após reconstrução do LCA (14 ECRs)",
+    "n_total": 1019,
+    "n_estudos": 14,
+    "trecho": "This review included 14 studies encompassing 1,019 patients who underwent ACLR."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Financiamento acadêmico (Yanbian University); sem conflitos declarados", "trecho": "The authors declare no competing interests."},
+  "observacoes": "Excluído: o grupo intervenção recebe o mesmo exercício convencional que o controle, acrescido de orientação por internet; exercícios não descritos nem dosados."
+}

@@ -1,0 +1,161 @@
+{
+ "pmid": "41064996",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Meta-análise de ECRs de Pilates em OA de joelho, com dor/função e comparação com sem exercício e exercício convencional."
+ },
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Adultos com osteoartrite de joelho; 11 ECRs (7 na meta-análise), 476 participantes",
+  "n_total": 476,
+  "n_estudos": 11,
+  "idade_media": null,
+  "trecho": "A total of 476 participants were included in the studies, with ages ranging from 43 to 68 years."
+ },
+ "grupos": [
+  {
+   "nome": "Pilates",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Sem intervenção",
+   "tipo": "controle",
+   "n": null
+  },
+  {
+   "nome": "Exercício convencional",
+   "tipo": "exercicio",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Pilates (mat e/ou aparelhos) para osteoartrite de joelho (Pilates exercise)",
+   "descricao": "Categoria agrupada de Pilates nos ECRs incluídos; movimentos comuns: the hundred, single leg stretch, double leg stretch, clam, shoulder bridge. Protocolos variam entre estudos.",
+   "grupo": "Pilates",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "2-3x/semana",
+   "duracao_semanas": "6-10",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "The intervention period and frequency were substantially consistent across most studies, ranging from 6 to 10 weeks (short‐term) with sessions conducted 2–3 times per week."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Meta-análise: Pilates vs nenhuma intervenção reduz dor (SMD -1,09; IC95% -2,04 a -0,14; p = 0,02), >= 0,5 (regra do projeto). Vs exercício convencional sem diferença (p = 0,49); evidência de baixa qualidade e I2 = 66%.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Dor (SMD)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "curto prazo (<= 12 semanas)",
+   "comparacao": "Pilates vs nenhuma intervenção",
+   "resultado": "SMD -1,09 (IC95% -2,04 a -0,14); p = 0,02; 3 estudos, n = 66; evidência de baixa qualidade. Sinal invertido no registro (negativo no paper = a favor do Pilates).",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 1.09,
+   "ic95_inferior": 0.14,
+   "ic95_superior": 2.04,
+   "p_valor": 0.02,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra do projeto (SMD >= 0,5)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Based on 3 studies [11, 14, 32], Pilates exercises reduced pain compared with no intervention in the short‐term (SMD −1.09; 95% CI −2.04 to −0.14; I 2 = 66%; p = 0.02; 3 studies; n = 66; low‐quality evidence) (Figure 2)"
+  },
+  {
+   "instrumento": "Dor (SMD)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "curto prazo (<= 12 semanas)",
+   "comparacao": "Pilates vs exercícios convencionais",
+   "resultado": "SMD -0,28 (IC95% -1,06 a 0,50); p = 0,49; 5 estudos, n = 210; evidência de qualidade muito baixa.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.28,
+   "ic95_inferior": -0.5,
+   "ic95_superior": 1.06,
+   "p_valor": 0.49,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra do projeto (SMD >= 0,5)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Based on 5 studies [11, 14, 25, 28, 29], Pilates exercises did not reduce pain compared with conventional exercises in the short‐term (SMD −0.28; 95% CI −1.06 to 0.50; I 2 = 86%; p = 0.49; 5 studies; n = 210; very low‐quality evidence) (Figure 3)"
+  },
+  {
+   "instrumento": "WOMAC total (SMD)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "curto prazo (<= 12 semanas)",
+   "comparacao": "Pilates vs exercícios convencionais",
+   "resultado": "SMD -0,14 (IC95% -1,12 a 0,85); p = 0,78; 4 estudos, n = 202; qualidade muito baixa.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.14,
+   "ic95_inferior": -0.85,
+   "ic95_superior": 1.12,
+   "p_valor": 0.78,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra do projeto (SMD >= 0,5)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Based on 4 studies [25, 28, 29, 33], Pilates exercises did not increase knee health assessed with the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) compared with conventional exercises in the short‐term (SMD −0.14; 95% CI −1.12 to 0.85; I 2 = 91%; p = 0.78; 4 studies; n = 202; very low‐quality evidence) (Figure 4)"
+  },
+  {
+   "instrumento": "Amplitude de movimento do joelho (SMD)",
+   "dominio": "outro",
+   "primario": null,
+   "momento": "curto prazo (<= 12 semanas)",
+   "comparacao": "Pilates vs exercícios convencionais",
+   "resultado": "SMD 1,07 (IC95% 0,56 a 1,57); p = 0,0001; 2 estudos, n = 70; qualidade baixa.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 1.07,
+   "ic95_inferior": 0.56,
+   "ic95_superior": 1.57,
+   "p_valor": 0.0001,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Based on 2 studies [25, 33], Pilates exercises increased knee range of motion compared with conventional exercises in the short‐term (SMD 1.07; 95% CI 0.56 to 1.57; I 2 = 0%; p = 0.0001; 2 studies; n = 70; low‐quality evidence) (Supporting Information S3)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Só 2 estudos relataram: sem eventos adversos graves/relacionados à intervenção.",
+  "trecho": "Only two studies provided data on adverse events. Rêgo et al. (2023) stated that no participant experienced adverse effects related to the intervention, such as pain or musculoskeletal discomfort, during the treatment or between sessions [32]. Rabiei et al. (2023) reported no serious adverse events in the pain neuroscience education followed by Pilates exercises group or in the Pilates exercises group [30]."
+ },
+ "financiamento_conflitos": {
+  "descricao": "Financiado pela CAPES; autores declaram nenhum conflito de interesse.",
+  "trecho": "This work was funded by the Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES) – Finance Code 001."
+ },
+ "observacoes": "Dosagem detalhada no material suplementar (S2), não disponível. Meta-análise de baixa/muito baixa qualidade de evidência; SMD com sinal invertido (paper: negativo = a favor do Pilates)."
+}

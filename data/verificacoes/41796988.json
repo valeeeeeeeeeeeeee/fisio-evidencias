@@ -1,0 +1,43 @@
+{
+ "pmid": "41796988",
+ "versao_regras": 1,
+ "veredito": "aprovado_com_ressalvas",
+ "motivos": [
+  "PEDro 7/10 (boa); integridade ok (registro NCT05731037 enviado em 2023-01-27, antes do recrutamento iniciado em março de 2023)",
+  "Erros menores de extração: supervisão parcial registrada como não informada; p do desfecho de satisfação omitido",
+  "Sem grupo sem exercício: os dois braços fazem o mesmo programa e só a frequência difere; níveis promissor (sem superioridade entre grupos)"
+ ],
+ "qualidade": {
+  "instrumento": "PEDro",
+  "nota": 7,
+  "classificacao": "boa",
+  "itens": [
+   {"item": "1. Critérios de elegibilidade especificados", "atende": "sim", "justificativa": "Critérios de inclusão e exclusão detalhados.", "trecho": "Inclusion criteria were sports‐active men and women, age 18–60 years, BMI 18.5–30, patellar tendon pain duration of 3–24 months"},
+   {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Randomização em blocos gerada por computador.", "trecho": "A randomization procedure was performed using a computer‐generated block randomization (blocks of 4 or 6) procedure."},
+   {"item": "3. Alocação sigilosa", "atende": "sim", "justificativa": "Acesso ao módulo de randomização restrito a colegas independentes.", "trecho": "Allocation concealment was ensured by restricting access to the randomization module in REDcap to two independent colleagues who were not involved in the follow‐up measurements."},
+   {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Autores declaram grupos semelhantes exceto IMC; duração dos sintomas e VISA-P basal (55,9 vs 48,8, diferença menor que o MCID) comparáveis. Item limítrofe: mais casos bilaterais no ER.", "trecho": "Baseline characteristics were similar in the two groups, except for a significantly higher BMI in the ER group (Table 2)."},
+   {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Participantes não cegados.", "trecho": "The participants and the sports physiotherapists delivering the interventions could not be blinded to treatment allocation."},
+   {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "Fisioterapeutas não cegados.", "trecho": "The participants and the sports physiotherapists delivering the interventions could not be blinded to treatment allocation."},
+   {"item": "7. Avaliadores cegos para pelo menos um desfecho-chave", "atende": "nao", "justificativa": "Avaliador AA cego, mas os desfechos-chave (VISA-P, primário, e NRS) são autorrelatados por participantes não cegos; pela regra PEDro, o avaliador do desfecho autorrelatado é o participante. Avaliação conservadora.", "trecho": null},
+   {"item": "8. Desfecho-chave medido em > 85% dos alocados", "atende": "sim", "justificativa": "3 perdas em 52 randomizados (94% com seguimento).", "trecho": "During the intervention, there was one dropout in each of the intervention groups (personal causes and unable to be contacted), and one participant in the SR group was excluded"},
+   {"item": "9. Análise por intenção de tratar", "atende": "sim", "justificativa": "Análises declaradas por ITT (modelo misto).", "trecho": "All analyses were performed as intention‐to‐treat."},
+   {"item": "10. Comparação estatística entre grupos", "atende": "sim", "justificativa": "Interação grupo x tempo do VISA-P relatada.", "trecho": "There was no significant group (p = 0.16) or interaction (p = 0.54) effect"},
+   {"item": "11. Medidas de efeito e de variabilidade", "atende": "sim", "justificativa": "Médias com dispersão e IC95% por grupo e momento na Tabela 3.", "trecho": "12 weeks | 68.3 ± 3.1 (62.0 to 74.7) | 63.9 ± 3.3 (57.2 to 70.7)"}
+  ]
+ },
+ "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
+ "fidelidade": {
+  "citacoes_aprovadas": true,
+  "nao_encontrados": 0,
+  "erros_de_extracao": [],
+  "erros_menores": [
+   "supervisionado = null nos 4 exercícios, mas o paper informa supervisão parcial: treino individual em academia, com uma sessão supervisionada por fisioterapeuta nas semanas 1, 3 e 6 e contato por mensagem/telefone nas semanas 2, 4 e 9 (não muda dosagem nem nível)",
+   "Desfecho 4 (satisfação com o tratamento): p > 0,9999 consta no texto mas p_valor/significativo_entre_grupos ficaram null (desfecho não sustenta nenhum nível)",
+   "Descanso entre séries (1-2 min) e aquecimento de 5 min em bicicleta não registrados na descrição (não altera séries, repetições, carga nem frequência)"
+  ],
+  "omissoes_revisadas": [],
+  "divergencias_p_ic_revisadas": []
+ },
+ "concorda_classificacao": true,
+ "observacoes": "Dosagem conferida com a Tabela 1 e o texto (3x15 a 60% na semana 1, 3x12 a 70% nas semanas 2-3, 3x10 a 75% nas semanas 4-5, 4x10 a 75% nas semanas 6-12; 3x/semana no SR e 1x/semana no ER; 12 semanas). Desfechos às 12 semanas conferidos: VISA-P SR 55,9→68,3 (+12,4, abaixo do MCID 13 do paper) e ER 48,8→63,9 (+15,1); NRS na atividade SR 5,7→2,6 e ER 6,3→3,3; interações p = 0,54 e 0,85. A significância intragrupo vem do efeito principal de tempo (p < 0,0001) do modelo misto, sem teste por grupo; os autores afirmam melhora significativa nos dois grupos. Promissor nos 4 exercícios está coerente. A Tabela 3 diz 'mean ± SD' mas os valores parecem EPM (inconsistência do paper, sem efeito na planilha)."
+}

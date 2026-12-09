@@ -1,0 +1,51 @@
+{
+  "pmid": "40462002",
+  "quando": "2026-12-09T14:27:43+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Eligible RCTs included those with an aerobic exercise intervention (e.g., aerobic walking, cycling, aquatic aerobics), a primary outcome of maximum oxygen consumption (VO2 max), and participants with knee OA.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "Systematic review registration CRD42022340966, 07/07/2022, PROSPERO.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "two reviewers (SS and ZFM) screened and",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Details of the included studies are",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The Cochrane Risk of Bias tool 2 (RoB-2) was utilized",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "These methodological limitations introduce uncertainty into the evidence base",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "may have contributed to inconsistencies in the reported effects of aerobic exercise on outcomes",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

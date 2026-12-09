@@ -1,0 +1,96 @@
+{
+  "pmid": "40890564",
+  "quando": "2026-12-09T14:28:00+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "series",
+      "trechos_no_texto": [
+        "s old | The MSE was performed with 3–4 s holds, 20 reps for 2 sets daily, for a 3‐week duration. The number of repetitions was",
+        "e SLR exercises was performed with 3–4 s holds, 20 reps for 2 sets daily, for a 3‐week duration). The number of repetitions wa",
+        "hase (walking on flat ground), 20 min of strength training (four sets, with six repetitions per set on the WB leg press machine),"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "ovided) years old | The MSE was performed with 3–4 s holds, 20 reps for 2 sets daily, for a 3‐week duration. The number of repe",
+        "ased by 5 every second day so that at program end (Day 15), 55 repetitions twice daily were performed for a further 4 weeks after prog",
+        "ars old | The SLR exercises was performed with 3–4 s holds, 20 reps for 2 sets daily, for a 3‐week duration). The number of rep"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "plied on the participant's knees. The exercise was begun at 50% 1RM and progressively increased by 5% every 2 weeks, with a wor"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "2) years old | Participants completed a progressive program 3 times weekly for 12 weeks, with the first 6 weeks completed under superv",
+        "8) years old | Participants completed a progressive program 3 times weekly for 12 weeks, with the first 6 weeks completed under superv",
+        "sing a mini trampoline and stationary biking were completed 3 times weekly for 5 weeks. Repetitions and sets were not reported. Prior"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "e efficacy of CKC versus OKC exercises in the short term (≤ 13 weeks) were included. Low‐certainty evidence found that CKC exerc",
+        "months to 6 months, and long‐term > 6 months), for example, 4 weeks and 8 weeks, the data from the longest follow‐up time point",
+        "months, and long‐term > 6 months), for example, 4 weeks and 8 weeks, the data from the longest follow‐up time point were extrac"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "series",
+      "trechos_no_texto": [
+        "s old | The MSE was performed with 3–4 s holds, 20 reps for 2 sets daily, for a 3‐week duration. The number of repetitions was",
+        "e SLR exercises was performed with 3–4 s holds, 20 reps for 2 sets daily, for a 3‐week duration). The number of repetitions wa",
+        "hase (walking on flat ground), 20 min of strength training (four sets, with six repetitions per set on the WB leg press machine),"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "ovided) years old | The MSE was performed with 3–4 s holds, 20 reps for 2 sets daily, for a 3‐week duration. The number of repe",
+        "ased by 5 every second day so that at program end (Day 15), 55 repetitions twice daily were performed for a further 4 weeks after prog",
+        "ars old | The SLR exercises was performed with 3–4 s holds, 20 reps for 2 sets daily, for a 3‐week duration). The number of rep"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "plied on the participant's knees. The exercise was begun at 50% 1RM and progressively increased by 5% every 2 weeks, with a wor"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "2) years old | Participants completed a progressive program 3 times weekly for 12 weeks, with the first 6 weeks completed under superv",
+        "8) years old | Participants completed a progressive program 3 times weekly for 12 weeks, with the first 6 weeks completed under superv",
+        "sing a mini trampoline and stationary biking were completed 3 times weekly for 5 weeks. Repetitions and sets were not reported. Prior"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "e efficacy of CKC versus OKC exercises in the short term (≤ 13 weeks) were included. Low‐certainty evidence found that CKC exerc",
+        "months to 6 months, and long‐term > 6 months), for example, 4 weeks and 8 weeks, the data from the longest follow‐up time point",
+        "months, and long‐term > 6 months), for example, 4 weeks and 8 weeks, the data from the longest follow‐up time point were extrac"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

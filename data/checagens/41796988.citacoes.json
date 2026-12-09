@@ -1,0 +1,211 @@
+{
+  "pmid": "41796988",
+  "quando": "2026-12-09T14:32:48+00:00",
+  "total": 40,
+  "exatos": 40,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Fifty‐two participants with chronic patellar tendinopathy were randomized to a short restitution group (SR, 3 exercise days/week) or an extended restitution group (ER, 1 exercise day/week). ... Thus, 52 participants were randomized into 1 of 2 groups.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].fase_reabilitacao.trecho",
+      "trecho": "Fifty‐two participants with chronic patellar tendinopathy were randomized",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Sets and reps | 3 × 15 | 3 × 12 | 3 × 10 | 4 × 10",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "The volume started at 3 sets in each exercise, progressing to 4 sets after 6 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[2]",
+      "trecho": "The program was started at a load of 15 repetition maximum [RM] ~60% of 1 RM and progressed to 10 RM (~75% of 1 RM) during the first 3 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[3]",
+      "trecho": "The exercise program lasted for 12 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[4]",
+      "trecho": "short restitution group (SR, 3 exercise days/week)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[5]",
+      "trecho": "An increase in load was recommended when the participant was able to perform 2 repetitions more than the desired number within the limits of pain.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "The leg press was performed from 10° to 90° of knee flexion.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].fase_reabilitacao.trecho",
+      "trecho": "Fifty‐two participants with chronic patellar tendinopathy were randomized",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Sets and reps | 3 × 15 | 3 × 12 | 3 × 10 | 4 × 10",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "The volume started at 3 sets in each exercise, progressing to 4 sets after 6 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[2]",
+      "trecho": "The program was started at a load of 15 repetition maximum [RM] ~60% of 1 RM and progressed to 10 RM (~75% of 1 RM) during the first 3 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[3]",
+      "trecho": "The exercise program lasted for 12 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[4]",
+      "trecho": "short restitution group (SR, 3 exercise days/week)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[5]",
+      "trecho": "An increase in load was recommended when the participant was able to perform 2 repetitions more than the desired number within the limits of pain.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "Knee extension was performed from 100° to 30° of knee flexion.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].fase_reabilitacao.trecho",
+      "trecho": "Fifty‐two participants with chronic patellar tendinopathy were randomized",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "Sets and reps | 3 × 15 | 3 × 12 | 3 × 10 | 4 × 10",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "The volume started at 3 sets in each exercise, progressing to 4 sets after 6 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[2]",
+      "trecho": "The program was started at a load of 15 repetition maximum [RM] ~60% of 1 RM and progressed to 10 RM (~75% of 1 RM) during the first 3 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[3]",
+      "trecho": "The exercise program lasted for 12 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[4]",
+      "trecho": "extended restitution group (ER, 1 exercise day/week)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[5]",
+      "trecho": "An increase in load was recommended when the participant was able to perform 2 repetitions more than the desired number within the limits of pain.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].especificidade.trecho",
+      "trecho": "The leg press was performed from 10° to 90° of knee flexion.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].fase_reabilitacao.trecho",
+      "trecho": "Fifty‐two participants with chronic patellar tendinopathy were randomized",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "Sets and reps | 3 × 15 | 3 × 12 | 3 × 10 | 4 × 10",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[1]",
+      "trecho": "The volume started at 3 sets in each exercise, progressing to 4 sets after 6 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[2]",
+      "trecho": "The program was started at a load of 15 repetition maximum [RM] ~60% of 1 RM and progressed to 10 RM (~75% of 1 RM) during the first 3 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[3]",
+      "trecho": "The exercise program lasted for 12 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[4]",
+      "trecho": "extended restitution group (ER, 1 exercise day/week)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[5]",
+      "trecho": "An increase in load was recommended when the participant was able to perform 2 repetitions more than the desired number within the limits of pain.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].especificidade.trecho",
+      "trecho": "Knee extension was performed from 100° to 30° of knee flexion.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "0 weeks | 55.9 ± 2.8 (50.1 to 61.7) | 48.8 ± 3.7 (41.1 to 56.6) | 0.16 | < 0.0001 | 0.54 ... 12 weeks | 68.3 ± 3.1 (62.0 to 74.7) | 63.9 ± 3.3 (57.2 to 70.7)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "0 weeks | 55.9 ± 2.8 (50.1 to 61.7) | 48.8 ± 3.7 (41.1 to 56.6) | 0.16 | < 0.0001 | 0.54 ... 12 weeks | 68.3 ± 3.1 (62.0 to 74.7) | 63.9 ± 3.3 (57.2 to 70.7)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "0 weeks | 5.7 ± 0.5 (4.7 to 6.6) | 6.3 ± 0.5 (5.3 to 7.3) | 0.24 | < 0.0001 | 0.85 ... 12 weeks | 2.6 ± 0.3 (2.1 to 3.2) | 3.3 ± 0.4 (2.4 to 4.1)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "0 weeks | 5.7 ± 0.5 (4.7 to 6.6) | 6.3 ± 0.5 (5.3 to 7.3) | 0.24 | < 0.0001 | 0.85 ... 12 weeks | 2.6 ± 0.3 (2.1 to 3.2) | 3.3 ± 0.4 (2.4 to 4.1)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "12 weeks | 26 (93) | 23 (96) | > 0.9999",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "one participant in the SR group was excluded due to abnormal symptom (significant doppler and thickening throughout the entire length of the tendon) in response to training",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "This work was supported by Lundbeck Foundation.",
+      "resultado": "exato"
+    }
+  ]
+}

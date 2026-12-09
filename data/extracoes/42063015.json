@@ -1,0 +1,217 @@
+{
+  "pmid": "42063015",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "ECR em dor patelofemoral; o exercício difere entre os braços (treino foot-core adicionado ao fortalecimento de quadril e joelho); desfechos de dor e função."
+  },
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "40 adultos de 18 a 30 anos com dor patelofemoral unilateral há pelo menos 3 meses",
+    "n_total": 40,
+    "idade_media": "EG 23,89 anos; CG 22,94 anos",
+    "trecho": "40 participants with PFP were randomly allocated to an experimental group (EG; foot-core plus hip–knee strengthening; age 23.89 ± 1.58 years) or a control group (CG; hip–knee strengthening; age 22.94 ± 2.11 years) for 6 weeks."
+  },
+  "grupos": [
+    {
+      "nome": "EG",
+      "tipo": "exercicio",
+      "n": 20
+    },
+    {
+      "nome": "CG",
+      "tipo": "exercicio",
+      "n": 20
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Treino de foot-core associado ao fortalecimento de quadril e joelho (foot-core training plus hip–knee strengthening)",
+      "descricao": "Treino do 'foot-core' (fortalecimento e propriocepção dos músculos intrínsecos e extrínsecos do pé) somado ao fortalecimento de quadril e joelho, este com metade das séries do grupo controle. Os exercícios individuais estão no material suplementar S3, não disponível.",
+      "grupo": "EG",
+      "fase_reabilitacao": {
+        "nivel": "cronica",
+        "base": "tempo",
+        "tempo": {
+          "min": 3,
+          "max": null,
+          "unidade": "meses"
+        },
+        "trecho": "(3) symptom duration ≥ 3 months"
+      },
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "6",
+      "progressao": null,
+      "supervisionado": true,
+      "trechos": [
+        "The experimental group performed foot-core training in addition to hip and knee strengthening; to ensure equal intervention time between groups, the number of sets in the hip–knee strengthening program was reduced by half in the experimental group. Each training session lasted 40 min, three times per week, for 6 weeks.",
+        "Each session was supervised and guided by the same trainer."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "VAS (0-10) do EG caiu de 5,31 para 0,98 (-4,33, acima do MCID de 2), mas a diferença sobre o CG (-0,227) é muito menor que o MCID; AKPS +2,06 também abaixo do MCID de 10. Sem superioridade clinicamente relevante entre grupos.",
+        "desfechos_base": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "nome": "Fortalecimento de quadril e joelho (hip and knee muscle strengthening)",
+      "descricao": "Programa de fortalecimento muscular de quadril e joelho (grupo controle), com o dobro de séries do programa do EG. Exercícios individuais no material suplementar, não disponível.",
+      "grupo": "CG",
+      "fase_reabilitacao": {
+        "nivel": "cronica",
+        "base": "tempo",
+        "tempo": {
+          "min": 3,
+          "max": null,
+          "unidade": "meses"
+        },
+        "trecho": "(3) symptom duration ≥ 3 months"
+      },
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "6",
+      "progressao": null,
+      "supervisionado": true,
+      "trechos": [
+        "The control group performed hip and knee muscle strengthening training.",
+        "Each training session lasted 40 min, three times per week, for 6 weeks.",
+        "Each session was supervised and guided by the same trainer."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "promissor",
+        "justificativa": "VAS (0-10) do CG caiu de 5,09 para 1,10 (-3,99, acima do MCID de 2); sem superioridade clinicamente relevante do outro braço (diferença entre grupos de 0,227 ponto). AKPS +8,37, abaixo do MCID.",
+        "desfechos_base": [
+          1
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "VAS dor (0-10)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "6 semanas (pós-intervenção)",
+      "grupo": "EG",
+      "comparacao": "EG vs CG",
+      "resultado": "Diferença ajustada EG-CG -0,227 (IC95% -0,419 a -0,035), p = 0,022; EG 5,31 para 0,98; CG 5,09 para 1,10",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.227,
+      "ic95_inferior": -0.419,
+      "ic95_superior": -0.035,
+      "p_valor": 0.022,
+      "p_operador": "=",
+      "basal_grupo": 5.31,
+      "final_grupo": 0.98,
+      "melhora_intragrupo": null,
+      "mcid_chave": "EVA/VAS dor (0-100 mm)",
+      "mcid_referencia": 2,
+      "mcid_fonte": "MCID da chave (20 mm) convertido para escala 0-10 (2 pontos)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": true,
+      "trecho": "EG5.31 ± 1.25 ... 0.98 ± 0.71a-0.227(-0.419, -0.035)0.0220.135 CG5.09 ± 1.31 ... 1.10 ± 0.67a ... EG demonstrated a greater reduction in post-intervention VAS than the CG (P = 0.022; ηp² = 0.135)."
+    },
+    {
+      "instrumento": "VAS dor (0-10)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "6 semanas (pós-intervenção)",
+      "grupo": "CG",
+      "comparacao": "CG vs EG",
+      "resultado": "Diferença ajustada EG-CG -0,227 (IC95% -0,419 a -0,035), p = 0,022 (a favor do EG); CG 5,09 para 1,10",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 0.227,
+      "ic95_inferior": 0.035,
+      "ic95_superior": 0.419,
+      "p_valor": 0.022,
+      "p_operador": "=",
+      "basal_grupo": 5.09,
+      "final_grupo": 1.1,
+      "melhora_intragrupo": null,
+      "mcid_chave": "EVA/VAS dor (0-100 mm)",
+      "mcid_referencia": 2,
+      "mcid_fonte": "MCID da chave (20 mm) convertido para escala 0-10 (2 pontos)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": true,
+      "trecho": "EG5.31 ± 1.25 ... 0.98 ± 0.71a-0.227(-0.419, -0.035)0.0220.135 CG5.09 ± 1.31 ... 1.10 ± 0.67a ... EG demonstrated a greater reduction in post-intervention VAS than the CG (P = 0.022; ηp² = 0.135)."
+    },
+    {
+      "instrumento": "AKPS (0-100)",
+      "dominio": "funcao",
+      "primario": false,
+      "momento": "6 semanas (pós-intervenção)",
+      "grupo": "EG",
+      "comparacao": "EG vs CG",
+      "resultado": "Diferença ajustada EG-CG 2,06 (IC95% 0,89 a 3,22), p = 0,001; EG 83,77 para 95,00; CG 85,72 para 94,09",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 2.06,
+      "ic95_inferior": 0.89,
+      "ic95_superior": 3.22,
+      "p_valor": 0.001,
+      "p_operador": "=",
+      "basal_grupo": 83.77,
+      "final_grupo": 95.0,
+      "melhora_intragrupo": null,
+      "mcid_chave": "Kujala / AKPS (0-100)",
+      "mcid_referencia": 10,
+      "mcid_fonte": "config/criterios.yaml",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": true,
+      "trecho": "EG83.77 ± 7.40 ... 95.00 ± 3.98 ... 2.06(0.89, 3.22)0.0010.257 CG85.72 ± 6.21 ... 94.09 ± 4.77 ... Post-intervention AKPS was higher in the EG than in the CG (mean difference = 2.06, 95% CI 0.89 to 3.22; P = 0.001; ηp² = 0.257)."
+    },
+    {
+      "instrumento": "AKPS (0-100)",
+      "dominio": "funcao",
+      "primario": false,
+      "momento": "6 semanas (pós-intervenção)",
+      "grupo": "CG",
+      "comparacao": "CG vs EG",
+      "resultado": "Diferença ajustada EG-CG 2,06 (IC95% 0,89 a 3,22), p = 0,001 (a favor do EG); CG 85,72 para 94,09",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -2.06,
+      "ic95_inferior": -3.22,
+      "ic95_superior": -0.89,
+      "p_valor": 0.001,
+      "p_operador": "=",
+      "basal_grupo": 85.72,
+      "final_grupo": 94.09,
+      "melhora_intragrupo": null,
+      "mcid_chave": "Kujala / AKPS (0-100)",
+      "mcid_referencia": 10,
+      "mcid_fonte": "config/criterios.yaml",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": false,
+      "trecho": "EG83.77 ± 7.40 ... 95.00 ± 3.98 ... 2.06(0.89, 3.22)0.0010.257 CG85.72 ± 6.21 ... 94.09 ± 4.77 ... Post-intervention AKPS was higher in the EG than in the CG (mean difference = 2.06, 95% CI 0.89 to 3.22; P = 0.001; ηp² = 0.257)."
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "não informado",
+    "trecho": null
+  },
+  "financiamento_conflitos": {
+    "descricao": "não informado",
+    "trecho": null
+  },
+  "observacoes": "Dosagem individual dos exercícios no material suplementar S3, não disponível. Ensaio testa o acréscimo de treino foot-core ao fortalecimento de quadril e joelho (metade das séries no EG). Diferença de VAS entre grupos (0,23 ponto) muito abaixo do MCID."
+}

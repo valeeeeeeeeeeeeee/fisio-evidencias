@@ -1,0 +1,274 @@
+{
+ "pmid": "42030701",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Revisão sistemática com meta-análise de treinamento resistido (vs controle e vs outros exercícios) em OA de joelho, com desfechos de dor e função."
+ },
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Adultos com osteoartrite de joelho (88 estudos em OA 'precoce', 13 pré-operatórios, 19 pós-artroplastia)",
+  "n_total": 10253,
+  "n_estudos": 120,
+  "idade_media": "63,7 anos (OA pré-cirúrgica); 66,8 (pré-op); 67,6 (pós-TKA)",
+  "trecho": "120 trials (10 253 participants) were included: 88 on early knee osteoarthritis, 13 on preoperative phases,"
+ },
+ "grupos": [
+  {
+   "nome": "Treinamento resistido",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Controle/cuidado usual",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Treinamento resistido na OA de joelho (resistance training, early KOA)",
+   "descricao": "Treinamento resistido (pesos livres, máquinas, treino funcional ou misto) contra controle/cuidado usual; dosagem descrita é a mais comum entre os estudos, não um protocolo único.",
+   "grupo": "Treinamento resistido",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": "3",
+   "repeticoes": "8-12",
+   "carga": "Moderada (a mais comum entre os estudos)",
+   "frequencia_semanal": "3 sessões/semana",
+   "duracao_semanas": "10 semanas (mediana)",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Most trials prescribed 3 weekly sessions (67 %, n = 59), typically\nusing 3 sets per exercise.",
+    "The most common repetition range was 8\n−12 per set (53 %, n =4 7 )",
+    "RT interventions ranged from 3 to 130 weeks (median: 10 weeks).",
+    "Moderate intensity was most\ncommon (49 %, n = 43)"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Dor (SMD 0,63, P < 0,001) e função (SMD 0,55, P < 0,001) a favor do treinamento resistido, ambos >= 0,5 (regra provisória de SMD).",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Treinamento resistido pré-operatório na OA de joelho (resistance training, preoperative KOA)",
+   "descricao": "Treinamento resistido pré-cirúrgico; dosagem mais comum entre os estudos.",
+   "grupo": "Treinamento resistido",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": "3",
+   "repeticoes": "8-12",
+   "carga": "Moderada (a mais comum entre os estudos)",
+   "frequencia_semanal": "3 sessões/semana",
+   "duracao_semanas": "4 semanas (mediana)",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Most studies prescribed 3 weekly sessions with 3 sets per exer-\ncise (69%, n = 9), and 8−12 repetitions per set (77 %, n = 10).",
+    "RT interventions ranged from 4 to 12 weeks (median: 4\nweeks).",
+    "Moderate\nintensity was most common (54 %, n = 7)"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Dor sem diferença (SMD 0,28, P = 0,310); função P = 0,050, não significativa pelo critério p < 0,05.",
+    "desfechos_base": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "nome": "Treinamento resistido após artroplastia total de joelho (resistance training after TKA/TKR)",
+   "descricao": "Treinamento resistido pós-artroplastia; dosagem mais comum entre os estudos.",
+   "grupo": "Treinamento resistido",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": "3",
+   "repeticoes": "8-12",
+   "carga": "Moderada (a mais comum entre os estudos)",
+   "frequencia_semanal": "3 sessões/semana",
+   "duracao_semanas": "8 semanas (mediana)",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Most studies prescribed 3 weekly sessions with 3 sets per exer-\ncise, commonly using 8 −12 repetitions (42 %, n = 8)",
+    "RT interventions ranged from 1 to 60 weeks (median: 8\nweeks).",
+    "Moderate intensity\nwas most common (32 %, n = 6)"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Função do joelho SMD 0,63, P = 0,030 (GRADE baixo), >= 0,5; dor SMD 0,40 significativa, mas < 0,5.",
+    "desfechos_base": [
+     5,
+     4
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Dor (SMD), WOMAC/KOOS",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "até 6 meses (seguimento)",
+   "grupo": "Treinamento resistido",
+   "comparacao": "Treinamento resistido vs controle/cuidado usual",
+   "resultado": "SMD = -0,63 (a favor do treinamento resistido), P < 0,001; GRADE moderado",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.63,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "self-reported knee pain (SMD = −0.63; P < 0.001; moderate GRADE)"
+  },
+  {
+   "instrumento": "Função autorrelatada (SMD)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "até 6 meses (seguimento)",
+   "grupo": "Treinamento resistido",
+   "comparacao": "Treinamento resistido vs controle/cuidado usual",
+   "resultado": "SMD = -0,55 (a favor do treinamento resistido), P < 0,001; GRADE moderado",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.55,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "function (SMD = −0.55; P < 0.001; mod-\nerate GRADE)"
+  },
+  {
+   "instrumento": "Dor (SMD), WOMAC/KOOS",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "até 6 meses (seguimento)",
+   "grupo": "Treinamento resistido",
+   "comparacao": "Treinamento resistido vs controle/cuidado usual",
+   "resultado": "SMD = -0,28, P = 0,310; GRADE baixo",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.28,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.31,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "(SMD = −0.28; P = 0.310; low GRADE) or quality of life"
+  },
+  {
+   "instrumento": "Função autorrelatada (SMD)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "até 6 meses (seguimento)",
+   "grupo": "Treinamento resistido",
+   "comparacao": "Treinamento resistido vs controle/cuidado usual",
+   "resultado": "SMD = -0,69, P = 0,050; GRADE baixo",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.69,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.05,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "function (SMD = −0.69;\nP = 0.050; low GRADE)"
+  },
+  {
+   "instrumento": "Dor (SMD), WOMAC/KOOS",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "até 6 meses (seguimento)",
+   "grupo": "Treinamento resistido",
+   "comparacao": "Treinamento resistido vs controle/cuidado usual",
+   "resultado": "SMD = -0,40 (a favor do treinamento resistido), P < 0,001; GRADE alto",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.4,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "self-reported knee pain\n(SMD = −0.40; P < 0.001; high GRADE)"
+  },
+  {
+   "instrumento": "Função do joelho autorrelatada (SMD)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "até 6 meses (seguimento)",
+   "grupo": "Treinamento resistido",
+   "comparacao": "Treinamento resistido vs controle/cuidado usual",
+   "resultado": "SMD = -0,63 (a favor do treinamento resistido), P = 0,030; GRADE baixo",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.63,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.03,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "knee function\n(SMD = −0.63; P = 0.030; low GRADE)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Eventos adversos em geral leves; diferenças de risco não significativas vs controle (OA não cirúrgica: +3% leves, +1% graves).",
+  "trecho": "none were serious complications\n(eg, infection or revision surgery)."
+ },
+ "financiamento_conflitos": {
+  "descricao": "Sem financiamento específico; sem conflitos declarados.",
+  "trecho": "This research did not receive any speci ﬁc grant from funding agen-"
+ },
+ "observacoes": "Meta-análise: dosagem é a mais comum entre estudos (sem protocolo único); itens genéricos. Desfechos SMD sem IC95% no texto (só nos forest plots/figuras); significância por p. Função pré-op P = 0,050 tratada como não significativa. Sinal do SMD invertido para convenção do projeto (positivo = a favor de RT). Fase da reabilitação não informada por exercício."
+}

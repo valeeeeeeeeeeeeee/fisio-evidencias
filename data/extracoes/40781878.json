@@ -1,0 +1,204 @@
+{
+ "pmid": "40781878",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Meta-análise de ECRs de Pilates vs controles em OA de joelho, com dor/função"
+ },
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Adultos >= 40 anos com osteoartrite de joelho (critérios ACR ou Kellgren-Lawrence); 8 ECRs",
+  "n_total": 322,
+  "n_estudos": 8,
+  "idade_media": "51,9 a 65,8 anos (entre estudos)",
+  "trecho": "Eight RCTs involving 322 participants were included."
+ },
+ "grupos": [
+  {
+   "nome": "Pilates",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Controle sem intervenção",
+   "tipo": "controle",
+   "n": null
+  },
+  {
+   "nome": "Educação em saúde",
+   "tipo": "controle",
+   "n": null
+  },
+  {
+   "nome": "Outros exercícios",
+   "tipo": "exercicio",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Pilates (Pilates exercise)",
+   "descricao": "Exercício de Pilates, modalidade mente-corpo, sozinho ou em combinação com outras terapias, agrupado entre 8 ECRs em OA de joelho; protocolos variam entre os estudos (sessões de 20 a 60 min, 2-3x/semana, 6-8 semanas; programas não detalhados na revisão).",
+   "grupo": "Pilates",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": "6-8",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "The intervention duration ranged from 6 to 8 weeks.",
+    "Karimi N [42] | Iran | 2021 | NA | 0/30 | 60.0 ± 4.6 | 61.4 ± 4.9 | NA | 10/10 | PE (60 min, 3/w, 8w) | Suspension training"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Contra controle sem intervenção, WOMAC total com SMD agrupado -1,70 (IC95% -3,14 a -0,25; p = 0,02), >= 0,5 (regra de SMD do projeto). Contra outros exercícios, sem diferença; certeza da evidência muito baixa (GRADE).",
+    "desfechos_base": [
+     0
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "WOMAC total (SMD)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "6-8 semanas (fim da intervenção)",
+   "grupo": "Pilates",
+   "comparacao": "Pilates vs controle sem intervenção",
+   "resultado": "SMD -1,70 (IC95% -3,14 a -0,25; p = 0,02), a favor do Pilates (sinal invertido no registro: positivo = a favor do primeiro grupo); heterogeneidade substancial (I2 = 68%)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 1.7,
+   "ic95_inferior": 0.25,
+   "ic95_superior": 3.14,
+   "p_valor": 0.02,
+   "p_operador": "=",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto: SMD >= 0,5 (config mcid)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Two studies compared Pilates with blank control group. The pooled result showed an SMD of −1.70 (95% CI: −3.14 to −0.25; p = 0.02), with substantial heterogeneity (I2 = 68%)"
+  },
+  {
+   "instrumento": "WOMAC total (SMD)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "6-8 semanas (fim da intervenção)",
+   "grupo": "Pilates",
+   "comparacao": "Pilates vs educação em saúde",
+   "resultado": "SMD -1,42 (IC95% -2,39 a -0,45), a favor do Pilates (sinal invertido no registro); síntese descritiva",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 1.42,
+   "ic95_inferior": 0.45,
+   "ic95_superior": 2.39,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto: SMD >= 0,5 (config mcid)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "A descriptive synthesis was conducted, and the reported SMD was −1.42 [95% CI: −2.39 to −0.45], favoring Pilates"
+  },
+  {
+   "instrumento": "VAS dor (0-10 cm)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "6-8 semanas (fim da intervenção)",
+   "grupo": "Pilates",
+   "comparacao": "Pilates vs educação em saúde",
+   "resultado": "MD -1,74 cm (IC95% -2,51 a -0,97), a favor do Pilates",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -1.74,
+   "ic95_inferior": -2.51,
+   "ic95_superior": -0.97,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "EVA/VAS dor (0-100 mm)",
+   "mcid_referencia": 2,
+   "mcid_fonte": "MCID da chave = 20 mm, convertido para 2 cm (escala 0-10 cm)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "A descriptive synthesis was conducted, and the reported MD was −1.74 [95% CI: −2.51 to −0.97], favouring Pilates"
+  },
+  {
+   "instrumento": "VAS dor (0-10 cm)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "6-8 semanas (fim da intervenção)",
+   "grupo": "Pilates",
+   "comparacao": "Pilates vs outros exercícios",
+   "resultado": "MD agrupado -0,40 cm (IC95% -1,41 a 0,61; p = 0,44), sem diferença",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": -0.4,
+   "ic95_inferior": -1.41,
+   "ic95_superior": 0.61,
+   "p_valor": 0.44,
+   "p_operador": "=",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "EVA/VAS dor (0-100 mm)",
+   "mcid_referencia": 2,
+   "mcid_fonte": "MCID da chave = 20 mm, convertido para 2 cm (escala 0-10 cm)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Four studies compared Pilates with other forms of exercise, and the pooled result showed a MD of −0.40 (95% CI: −1.41 to 0.61, p = 0.44)"
+  },
+  {
+   "instrumento": "WOMAC total (SMD)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "6-8 semanas (fim da intervenção)",
+   "grupo": "Pilates",
+   "comparacao": "Pilates vs outros exercícios",
+   "resultado": "SMD 0,10 (IC95% -0,52 a 0,71; p = 0,76) no sinal do paper (negativo = a favor do Pilates); registrado com sinal invertido: -0,10; sem diferença",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": -0.1,
+   "ic95_inferior": -0.71,
+   "ic95_superior": 0.52,
+   "p_valor": 0.76,
+   "p_operador": "=",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto: SMD >= 0,5 (config mcid)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Five studies compared Pilates with other forms of exercise. The pooled result showed an SMD of 0.10 (95% CI: −0.52 to 0.71; p = 0.76)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Nenhum evento adverso relatado nos 8 ECRs; só 2 monitoraram ativamente, então a segurança é incerta.",
+  "trecho": "No adverse events were reported in any of the studies."
+ },
+ "financiamento_conflitos": {
+  "descricao": "Sem financiamento externo; sem conflito de interesse declarado.",
+  "trecho": "Funding: This research received no external funding."
+ },
+ "observacoes": "Certeza da evidência GRADE muito baixa para VAS e WOMAC; heterogeneidade alta; viés de publicação suspeito. Dosagem varia entre estudos e não é detalhada (generico). Contra outros exercícios, sem diferença. SMD com sinal invertido em relação ao paper (positivo = a favor do primeiro grupo). MCID da VAS convertido de 20 mm para 2 cm."
+}

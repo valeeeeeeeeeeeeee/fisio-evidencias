@@ -1,0 +1,71 @@
+{
+  "pmid": "41702669",
+  "quando": "2026-12-09T14:33:02+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Comparators of interest were placebo/sham/attention control (defined as such by the study authors26), no intervention (eg, wait-list) or other relevant interventions",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "We prospectively registered the protocol for this overview in PROSPERO (CRD42023446888). Protocol deviations were minor (online supplemental data 3).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "Overviews of systematic reviews can address several questions within a topic, particularly when multiple reviews already exist and also allow for the critical reassessment of meta-analyses and updating with supplementary trials when the synthesised evidence is incomplete or outdated.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two authors (TS and FT) independently screened the titles and abstracts of the retrieved records against the inclusion criteria.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two authors (TS and FT) independently extracted outcome data for meta-analyses.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Characteristics of the included systematic reviews (SRs)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The identified supplementary RCTs were also assessed using ROB-2.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "For meta-analysis, a random effects (RE) model with the restricted maximum likelihood heterogeneity estimator was used to estimate the effect of exercise therapy on pain and physical function for each comparison.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[11].trecho",
+      "trecho": "sensitivity analyses were conducted by removal of outlying studies59 and studies with overall high risk of bias.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "with findings not robust to sensitivity analysis (including only larger, higher-quality trials employing more credible controls)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "This suggests imbalance in the distribution of effect modifiers across the trials",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Visual and statistical evidence of small-study bias was observed in analyses of short-term pain and physical function in knee osteoarthritis, resulting in a downgrade in the certainty of evidence.",
+      "resultado": "exato"
+    }
+  ]
+}

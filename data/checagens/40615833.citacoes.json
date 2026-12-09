@@ -1,0 +1,121 @@
+{
+  "pmid": "40615833",
+  "quando": "2026-12-09T14:30:31+00:00",
+  "total": 22,
+  "exatos": 22,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "This study included 38 articles that assessed the impact of various exercise therapies on rehabilitation outcomes following ACLR, involving a total of 1,345 patients",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The intensity is gradually increased by adjusting the vibration frequency and load, with training performed 2–3 times per week, each session lasting 15–30 min, and the intervention period typically lasts 6–12 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "The intensity is gradually increased by adjusting the water depth and resistance, with training performed 3 times per week, each session lasting 30–60 min, and the intervention period typically lasts 4–12 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "Common exercises include leg presses and squats, with intensity set at 30–50% of 1RM.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "This training is performed 2–3 times per week, with each session lasting 20–30 min, and the intervention period typically lasts 4–8 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "This training is performed 3–4 times per week, with each session lasting 30–60 min, and the intervention period typically lasts 6–12 weeks, with intensity adjusted according to the recovery progress.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[0]",
+      "trecho": "It is performed 2–4 times per week, with each session lasting 30–45 min, and the intervention period lasts 6–12 weeks, with intensity gradually increased as recovery progresses.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[0]",
+      "trecho": "The intensity is set at 60–80% of the one-repetition maximum (1RM), and the intervention period generally lasts 4–12 weeks, with the load progressively increased as recovery advances.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[1]",
+      "trecho": "Training is performed 2–3 times per week, with each session lasting 30–45 min.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[6].trechos[0]",
+      "trecho": "This training is performed 2–3 times per week, each session lasting 30–40 min",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[6].trechos[1]",
+      "trecho": "The intensity is automatically adjusted by the device to maintain a constant speed, with the intervention period typically ranging from 6–12 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "compared to the control group, WBVT significantly improved quadriceps strength [SMD = 1.66, 95% CI (0.44, 2.87), P < 0.05]",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "and WR also showed positive effects [SMD = 1.66, 95% CI (0.44, 2.87), P < 0.05]",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "progressive training (PT) [SMD = 0.75, 95% CI (−0.42, 1.91), P > 0.05] led to some improvement in quadriceps strength",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "WR significantly improved hamstring strength [SMD = 2.05, 95% CI (0.32, 3.79),P < 0.01]",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "while MT also showed positive effects [SMD = 1.71, 95% CI (−0.21, 3.64), P = 0.04]",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[5].trecho",
+      "trecho": "ET [SMD = 1.18, 95% CI (−0.61, 2.97), P > 0.05] resulted in a moderate increase in hamstring strength",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[6].trecho",
+      "trecho": "BFRT significantly improved knee strength compared to the control group [SMD = 2.00, 95% CI (−0.65, 4.65), P < 0.05]",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[7].trecho",
+      "trecho": "MT also showed positive effects [SMD = 1.52, 95% CI (−0.50, 3.54), P > 0.05]",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[8].trecho",
+      "trecho": "IT [SMD = 0.47, 95% CI (−0.85, 1.78), P > 0.05] provided some improvement in knee strength",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[9].trecho",
+      "trecho": "WBVT did not have a significant effect on knee joint strength recovery (SMD = 0.96, 95% CI: -0.37, 2.28, P > 0.05)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[10].trecho",
+      "trecho": "When compared to PT, BFRT demonstrated a more significant improvement in knee strength [SMD = 2.83, 95% CI (0.05, 5.60), P < 0.05]",
+      "resultado": "exato"
+    }
+  ]
+}

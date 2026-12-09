@@ -1,8 +1,8 @@
 {
   "pmid": "39853665",
-  "quando": "2026-12-09T14:25:24+00:00",
-  "total": 7,
-  "exatos": 7,
+  "quando": "2026-12-09T14:28:30+00:00",
+  "total": 11,
+  "exatos": 11,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -19,16 +19,36 @@
     },
     {
       "caminho": "exercicios[1].trechos[0]",
-      "trecho": "Quadricep strengthening exercise | Outpatient Home‐based | Outpatient: 3 sessions per week (one session was at home) for 4 weeks Home‐based: Home exercises from week 5 to week 12",
+      "trecho": "Hip strengthening exercise | Outpatient Home‐based | Outpatient: 3 sessions per week (one session was at home) for 4 weeks Home‐based: Home exercises from week 5 to week 12",
       "resultado": "exato"
     },
     {
       "caminho": "exercicios[2].trechos[0]",
-      "trecho": "Tai Chi Chuan (TCC) exercises | Outpatient | 45 min, 5 days per week for 12 weeks",
+      "trecho": "Quadricep strengthening exercise | Outpatient Home‐based | Outpatient: 3 sessions per week (one session was at home) for 4 weeks Home‐based: Home exercises from week 5 to week 12",
       "resultado": "exato"
     },
     {
       "caminho": "exercicios[3].trechos[0]",
+      "trecho": "Quadricep strengthening exercise | Outpatient Home‐based | Outpatient: 3 sessions per week (one session was at home) for 4 weeks Home‐based: Home exercises from week 5 to week 12",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].fase_reabilitacao.trecho",
+      "trecho": "Tai Chi Chuan (TCC) exercises | Outpatient | 45 min, 5 days per week for 12 weeks | 2 weeks postop",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[0]",
+      "trecho": "Tai Chi Chuan (TCC) exercises | Outpatient | 45 min, 5 days per week for 12 weeks | 2 weeks postop",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].fase_reabilitacao.trecho",
+      "trecho": "Combined kinematic chain exercise | Inpatient | Combined kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times a week for 30 min (20 times) for 4 weeks CPM: Once a day for 20 min, five times a week for 4 weeks | 3 days postop",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[0]",
       "trecho": "Combined kinematic chain exercise | Inpatient | Combined kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times a week for 30 min (20 times) for 4 weeks",
       "resultado": "exato"
     },

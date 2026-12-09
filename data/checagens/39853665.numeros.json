@@ -1,6 +1,6 @@
 {
   "pmid": "39853665",
-  "quando": "2026-12-09T14:25:24+00:00",
+  "quando": "2026-12-09T14:28:30+00:00",
   "aprovado": true,
   "numeros_sem_suporte": [],
   "texto_disponivel": true,
@@ -42,6 +42,24 @@
       ]
     },
     {
+      "exercicio": 1,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "sessions (approximately 60 min) over 12 weeks Sessions were 2 times per week in weeks 1 through 3, a single time per week in weeks 4 thr",
+        "l reality 10 min a day in the sitting position for 3 weeks, twice a week Post‐surgical rehabilitation 10 repetitions of each exercis",
+        "ly) each session lasting about 40–60 min After discharge: 4–5 sessions per week for 4 weeks | POD‐0 | NR Cai et al. (2018) | Standard care"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ctors Impairments | — | ROM deficits defined as 90° or less 6 weeks postoperative (Papotto and Mills 2012), < 80° 4 days postop",
+        "OKS of 26 or less (Barker et al. 2021) | OKS of 26 or less 6 weeks postoperative 47 (Hamilton et al. 2020)WOMAC‐PF of 9 or hig",
+        "ya 2022; Zhong et al. 2021). All interventions began within 2 weeks after arthroplasty, except for four studies, which started"
+      ]
+    },
+    {
       "exercicio": 2,
       "campo": "series",
       "trechos_no_texto": [
@@ -52,6 +70,60 @@
     },
     {
       "exercicio": 2,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "tion for 3 weeks, twice a week Post‐surgical rehabilitation 10 repetitions of each exercise twice a day | Virtual reality — After disc",
+        "in exercise | Inpatient | Combined kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times",
+        "chain exercise | Inpatient | Open kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times"
+      ]
+    },
+    {
+      "exercicio": 3,
+      "campo": "series",
+      "trechos_no_texto": [
+        "patient | Combined kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times a week",
+        "| Inpatient | Open kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times a week",
+        "e —One‐on‐one hybrid teaching programme on postop day three—Two sets of five to 10 repetitions lasting at least 15 min per day f"
+      ]
+    },
+    {
+      "exercicio": 3,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "tion for 3 weeks, twice a week Post‐surgical rehabilitation 10 repetitions of each exercise twice a day | Virtual reality — After disc",
+        "in exercise | Inpatient | Combined kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times",
+        "chain exercise | Inpatient | Open kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times"
+      ]
+    },
+    {
+      "exercicio": 3,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "sessions (approximately 60 min) over 12 weeks Sessions were 2 times per week in weeks 1 through 3, a single time per week in weeks 4 thr",
+        "l reality 10 min a day in the sitting position for 3 weeks, twice a week Post‐surgical rehabilitation 10 repetitions of each exercis",
+        "ly) each session lasting about 40–60 min After discharge: 4–5 sessions per week for 4 weeks | POD‐0 | NR Cai et al. (2018) | Standard care"
+      ]
+    },
+    {
+      "exercicio": 3,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ctors Impairments | — | ROM deficits defined as 90° or less 6 weeks postoperative (Papotto and Mills 2012), < 80° 4 days postop",
+        "OKS of 26 or less (Barker et al. 2021) | OKS of 26 or less 6 weeks postoperative 47 (Hamilton et al. 2020)WOMAC‐PF of 9 or hig",
+        "ya 2022; Zhong et al. 2021). All interventions began within 2 weeks after arthroplasty, except for four studies, which started"
+      ]
+    },
+    {
+      "exercicio": 4,
+      "campo": "series",
+      "trechos_no_texto": [
+        "patient | Combined kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times a week",
+        "| Inpatient | Open kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times a week",
+        "e —One‐on‐one hybrid teaching programme on postop day three—Two sets of five to 10 repetitions lasting at least 15 min per day f"
+      ]
+    },
+    {
+      "exercicio": 4,
       "campo": "repeticoes",
       "trechos_no_texto": [
         "tion for 3 weeks, twice a week Post‐surgical rehabilitation 10 repetitions of each exercise twice a day | Virtual reality — After disc",

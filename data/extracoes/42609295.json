@@ -1,0 +1,285 @@
+{
+ "pmid": "42609295",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "NMA de ECRs de modalidades de treino resistido após reconstrução do LCA, com desfecho de função do joelho"
+ },
+ "condicao": "lca",
+ "populacao": {
+  "descricao": "Adultos e adolescentes após reconstrução primária do LCA (22 ECRs)",
+  "n_total": 797,
+  "n_estudos": 22,
+  "idade_media": null,
+  "trecho": "Twenty-two trials (n = 797) were included."
+ },
+ "grupos": [
+  {
+   "nome": "BFRT",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "ET",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "IKT",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "PT",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "CON",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Treino com restrição de fluxo sanguíneo (blood flow restriction training, BFRT)",
+   "descricao": "exercício resistido de baixa carga com compressão externa controlada (manguito) para restringir parcialmente o fluxo sanguíneo; categoria agrupada de 12 estudos. Dosagem específica não informada de forma agrupada (ver Suplementar 2).",
+   "grupo": "BFRT",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "blood flow restriction training (BFRT), applying controlled external compression during low-load resistance exercise to partially restrict blood flow and stimulate muscle growth"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Função do joelho: BFRT vs CON sem diferença significativa (p = 0.972); ranking SUCRA não é evidência de superioridade.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Treino excêntrico (eccentric training, ET)",
+   "descricao": "treino resistido com ênfase na contração excêntrica sob carga mecânica; categoria agrupada de 8 estudos. Dosagem específica não informada de forma agrupada (ver Suplementar 2).",
+   "grupo": "ET",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "eccentric training (ET), emphasizing controlled muscle lengthening under mechanical load to enhance tensile strength and hypertrophy"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Função do joelho: ET vs CON sem diferença significativa (p = 0.451); ranking SUCRA não é evidência de superioridade.",
+    "desfechos_base": [
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Treino isocinético (isokinetic training, IKT)",
+   "descricao": "esforço máximo a velocidade angular constante em dinamômetro isocinético; categoria agrupada de 3 estudos. Dosagem específica não informada de forma agrupada (ver Suplementar 2).",
+   "grupo": "IKT",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "isokinetic training (IKT), allowing maximal effort through constant angular velocity to facilitate uniform load across the range of motion"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Função do joelho: IKT vs CON sem diferença significativa (p = 0.096); ranking SUCRA não é evidência de superioridade.",
+    "desfechos_base": [
+     2
+    ]
+   }
+  },
+  {
+   "nome": "Treino pliométrico (plyometric training, PT)",
+   "descricao": "exercícios de ciclo alongamento-encurtamento para força explosiva; categoria agrupada de 2 estudos. Dosagem específica não informada de forma agrupada (ver Suplementar 2).",
+   "grupo": "PT",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "plyometric training (PT), promoting explosive strength through rapid stretch-shortening cycles"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Função do joelho: PT vs CON sem diferença significativa (p = 0.896); ranking SUCRA não é evidência de superioridade.",
+    "desfechos_base": [
+     3
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Função do joelho (SMD)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "fim da intervenção (4 a 24 semanas)",
+   "comparacao": "BFRT vs CON",
+   "resultado": "SMD 0.04 (IC95% -2.22 a 2.3), p = 0.972",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.04,
+   "ic95_inferior": -2.22,
+   "ic95_superior": 2.3,
+   "p_valor": 0.972,
+   "p_operador": "=",
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "0.04 (-2.22, 2.30), p = 0.972"
+  },
+  {
+   "instrumento": "Função do joelho (SMD)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "fim da intervenção (4 a 24 semanas)",
+   "comparacao": "ET vs CON",
+   "resultado": "SMD 0.9 (IC95% -1.44 a 3.24), p = 0.451",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.9,
+   "ic95_inferior": -1.44,
+   "ic95_superior": 3.24,
+   "p_valor": 0.451,
+   "p_operador": "=",
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "0.90 (-1.44, 3.24), p = 0.451"
+  },
+  {
+   "instrumento": "Função do joelho (SMD)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "fim da intervenção (4 a 24 semanas)",
+   "comparacao": "IKT vs CON",
+   "resultado": "SMD 2.35 (IC95% -0.41 a 5.12), p = 0.096",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 2.35,
+   "ic95_inferior": -0.41,
+   "ic95_superior": 5.12,
+   "p_valor": 0.096,
+   "p_operador": "=",
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "2.35 (-0.41, 5.12), p = 0.096"
+  },
+  {
+   "instrumento": "Função do joelho (SMD)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "fim da intervenção (4 a 24 semanas)",
+   "comparacao": "PT vs CON",
+   "resultado": "SMD -0.3 (IC95% -4.8 a 4.2), p = 0.896",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": -0.3,
+   "ic95_inferior": -4.8,
+   "ic95_superior": 4.2,
+   "p_valor": 0.896,
+   "p_operador": "=",
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "-0.30 (-4.80, 4.20), p = 0.896"
+  },
+  {
+   "instrumento": "Força de quadríceps (SMD)",
+   "dominio": "forca",
+   "primario": true,
+   "momento": "fim da intervenção",
+   "comparacao": "BFRT vs CON",
+   "resultado": "SMD 0.40 (IC95% 0.07 a 0.73), p = 0.018",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.4,
+   "ic95_inferior": 0.07,
+   "ic95_superior": 0.73,
+   "p_valor": 0.018,
+   "p_operador": "=",
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "0.40 (0.07, 0.73), p = 0.018"
+  },
+  {
+   "instrumento": "Qualidade de vida (SMD)",
+   "dominio": "outro",
+   "primario": false,
+   "momento": "fim da intervenção",
+   "comparacao": "ET vs CON",
+   "resultado": "SMD 1.31 (IC95% 0.01 a 2.63), p = 0.050; certeza muito baixa (GRADE)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 1.31,
+   "ic95_inferior": 0.01,
+   "ic95_superior": 2.63,
+   "p_valor": 0.05,
+   "p_operador": "=",
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "1.31 (0.01, 2.63), p = 0.050"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Sem financiamento e sem conflito de interesse declarados",
+  "trecho": "Funding: The author(s) declared that financial support was not received for this work and/or its publication."
+ },
+ "observacoes": "Dosagem por modalidade só no material suplementar (Suplementar 2), não disponível; faixa global entre estudos: Across studies, training frequency ranged from 2 to 6 sessions per week, with intervention durations varying from 4 to 24 weeks. CON é reabilitação multimodal usual, não ausência de exercício. Tabela 2 rotulada SMD pelo paper. Qualidade de vida não é domínio de satisfação do critério (classificada como 'outro'); força e massa muscular não bastam."
+}

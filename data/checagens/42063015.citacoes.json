@@ -1,0 +1,71 @@
+{
+  "pmid": "42063015",
+  "quando": "2026-12-09T14:34:03+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "40 participants with PFP were randomly allocated to an experimental group (EG; foot-core plus hip–knee strengthening; age 23.89 ± 1.58 years) or a control group (CG; hip–knee strengthening; age 22.94 ± 2.11 years) for 6 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].fase_reabilitacao.trecho",
+      "trecho": "(3) symptom duration ≥ 3 months",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The experimental group performed foot-core training in addition to hip and knee strengthening; to ensure equal intervention time between groups, the number of sets in the hip–knee strengthening program was reduced by half in the experimental group. Each training session lasted 40 min, three times per week, for 6 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Each session was supervised and guided by the same trainer.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].fase_reabilitacao.trecho",
+      "trecho": "(3) symptom duration ≥ 3 months",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "The control group performed hip and knee muscle strengthening training.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Each training session lasted 40 min, three times per week, for 6 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[2]",
+      "trecho": "Each session was supervised and guided by the same trainer.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "EG5.31 ± 1.25 ... 0.98 ± 0.71a-0.227(-0.419, -0.035)0.0220.135 CG5.09 ± 1.31 ... 1.10 ± 0.67a ... EG demonstrated a greater reduction in post-intervention VAS than the CG (P = 0.022; ηp² = 0.135).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "EG5.31 ± 1.25 ... 0.98 ± 0.71a-0.227(-0.419, -0.035)0.0220.135 CG5.09 ± 1.31 ... 1.10 ± 0.67a ... EG demonstrated a greater reduction in post-intervention VAS than the CG (P = 0.022; ηp² = 0.135).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "EG83.77 ± 7.40 ... 95.00 ± 3.98 ... 2.06(0.89, 3.22)0.0010.257 CG85.72 ± 6.21 ... 94.09 ± 4.77 ... Post-intervention AKPS was higher in the EG than in the CG (mean difference = 2.06, 95% CI 0.89 to 3.22; P = 0.001; ηp² = 0.257).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "EG83.77 ± 7.40 ... 95.00 ± 3.98 ... 2.06(0.89, 3.22)0.0010.257 CG85.72 ± 6.21 ... 94.09 ± 4.77 ... Post-intervention AKPS was higher in the EG than in the CG (mean difference = 2.06, 95% CI 0.89 to 3.22; P = 0.001; ηp² = 0.257).",
+      "resultado": "exato"
+    }
+  ]
+}

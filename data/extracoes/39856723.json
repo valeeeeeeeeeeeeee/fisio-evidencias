@@ -48,8 +48,8 @@
     "trecho": null
    },
    "classificacao_satisfacao": {
-    "nivel": "nao_atende",
-    "justificativa": "Efeito agrupado significativo em VAS (-0,70) e Lysholm (7,90), mas abaixo do MCID do config (VAS 2 cm; Lysholm 10); o MCID do paper (0,5 DP do controle) não foi usado. WOMAC total e Lequesne sem chave de MCID no config.",
+    "nivel": "recomendado",
+    "justificativa": "Efeito agrupado significativo a favor do IMST em VAS (MD -0,70; IC95% -0,92 a -0,49) e Lysholm (MD 7,90; IC95% 5,91 a 9,89), ambos >= MCID declarado pelo paper (Tabela 3: VAS 0,43; LKSS 4,56). Ressalva: MCID do paper é distributivo (0,5 DP), bem abaixo dos MCID ancorados do config.",
     "desfechos_base": [
      0,
      2
@@ -77,9 +77,9 @@
    "final_grupo": null,
    "melhora_intragrupo": null,
    "mcid_chave": "EVA/VAS dor (0-100 mm)",
-   "mcid_referencia": 2,
-   "mcid_fonte": "MCID do config (20 mm) convertido para 2 cm, pois o paper usa escala em que a média é 2,54 (provavelmente 0-10); o paper declara MCID próprio de 0,43 (0,5 DP do controle), não adotado",
-   "atinge_mcid": false,
+   "mcid_referencia": 0.43,
+   "mcid_fonte": "paper, Tabela 3 (MCID = SD*0.5 do controle): \"VAS scores2.543.250.860.43 < 0.00001Yes\"; config não usado (regra: MCID do paper prevalece)",
+   "atinge_mcid": true,
    "melhora_intragrupo_atinge_mcid": null,
    "trecho": "IMST reduced the VAS scores in patients with KOA (MD = −0.70, 95% CI = − 0.92 to − 0.49, Z = 6.44, P < 0.00001)"
   },
@@ -127,9 +127,9 @@
    "final_grupo": null,
    "melhora_intragrupo": null,
    "mcid_chave": "Lysholm (0-100)",
-   "mcid_referencia": 10,
-   "mcid_fonte": "MCID do config; o paper declara 4,56 (0,5 DP do controle), não adotado",
-   "atinge_mcid": false,
+   "mcid_referencia": 4.56,
+   "mcid_fonte": "paper, Tabela 3 (MCID = SD*0.5 do controle): \"LKSS scores77.9070.169.114.56 < 0.00001Yes\"; config não usado (regra: MCID do paper prevalece)",
+   "atinge_mcid": true,
    "melhora_intragrupo_atinge_mcid": null,
    "trecho": "IMST training had a more substantial improvement effect on LKSS scores in patients with KOA than other treatment methods (MD = 7.90, 95% CI = 5.91 to 9.89, Z = 7.79, P < 0.00001)"
   },
@@ -167,5 +167,5 @@
   "descricao": "não informado no texto disponível",
   "trecho": null
  },
- "observacoes": "Controles heterogêneos (sem tratamento, outros exercícios, acupuntura, injeção, massagem) e muitos ECRs testam IMST somado ao tratamento do controle. Abstract rotula MDs como SMD; o texto do corpo diz MD. Dosagem por estudo está na Tabela 1 (ex.: 8 semanas, 3x/semana), mas não é agrupada. Paper declara MCID = 0,5*DP do controle (Tabela 3), o que tornaria VAS/WOMAC/Lysholm clinicamente relevantes; adotei o MCID do config (conservador). Verificador: conferir essa escolha. p < 0.00001 mantido só em 'resultado' (p_valor null: o validador não reconhece 1e-05 no trecho)."
+ "observacoes": "Controles heterogêneos (sem tratamento, outros exercícios, acupuntura, injeção, massagem) e muitos ECRs testam IMST somado ao tratamento do controle. Abstract rotula MDs como SMD; o texto do corpo diz MD. Dosagem por estudo está na Tabela 1 (ex.: 8 semanas, 3x/semana), mas não é agrupada. Paper declara MCID = 0,5*DP do controle (Tabela 3); aplicado a VAS (0,43) e Lysholm (4,56) conforme regra do config. WOMAC e Lequesne sem chave no config (MCID do paper não aplicado: sem chave). O MCID do paper é distributivo e baixo; WOMAC total (MD -6,05) não atinge nem o do paper (6,35), apesar de a Tabela 3 dizer 'Yes'. n total pode contar controles compartilhados duas vezes. p < 0.00001 mantido só em 'resultado'."
 }

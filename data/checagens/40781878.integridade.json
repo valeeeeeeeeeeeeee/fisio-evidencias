@@ -1,0 +1,27 @@
+{
+  "pmid": "40781878",
+  "doi": "10.1080/07853890.2025.2540616",
+  "quando": "2026-12-09T14:28:10+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "The efficacy and safety of pilates exercise in patients with knee osteoarthritis: a systematic review with meta-analysis of randomized controlled trials",
+      "similaridade_titulo": 1.0,
+      "revista": "Annals of Medicine",
+      "editora": "Informa UK Limited"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42024533708"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

@@ -1,0 +1,27 @@
+{
+  "pmid": "40890564",
+  "doi": "10.1002/pri.70105",
+  "quando": "2026-12-09T14:27:56+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "The Efficacy of Closed Versus Open Kinetic Chain Exercise in Knee Osteoarthritis—A Systematic Review and Meta‐Analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Physiotherapy Research International",
+      "editora": "Wiley"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42023470739"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

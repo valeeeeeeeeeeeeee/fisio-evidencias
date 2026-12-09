@@ -29,15 +29,43 @@
  "exercicios": [
   {
    "nome": "Fortalecimento de quadril (hip strengthening exercise) pós-ATJ",
-   "descricao": "Fortalecimento de quadril ambulatorial por 4 semanas e domiciliar da semana 5 à 12, em pacientes com dor elevada após artroplastia total de joelho; exercícios específicos não descritos na revisão.",
+   "descricao": "Fortalecimento de quadril na fase ambulatorial (semanas 1-4); exercícios específicos não descritos na revisão.",
    "grupo": "Exercício pós-ATJ",
-   "fase": null,
+   "fase": "semanas 1-4 (ambulatorial)",
    "fase_reabilitacao": null,
    "series": null,
    "repeticoes": null,
    "carga": null,
    "frequencia_semanal": "3x/semana (1 sessão em casa)",
-   "duracao_semanas": "12",
+   "duracao_semanas": "4",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Hip strengthening exercise | Outpatient Home‐based | Outpatient: 3 sessions per week (one session was at home) for 4 weeks Home‐based: Home exercises from week 5 to week 12"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Revisão narrativa sem meta-análise: sem diferença entre grupos com IC95% ou MCID por exercício; só valores de p/qualitativo. Sem dados numéricos suficientes.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Fortalecimento de quadril (hip strengthening exercise) pós-ATJ",
+   "descricao": "Fortalecimento de quadril (hip strengthening exercise) domiciliar da semana 5 à 12; frequência, séries e repetições não informadas.",
+   "grupo": "Exercício pós-ATJ",
+   "fase": "semanas 5-12 (domiciliar)",
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
    "progressao": null,
    "supervisionado": null,
    "trechos": [
@@ -57,15 +85,43 @@
   },
   {
    "nome": "Fortalecimento de quadríceps (quadriceps strengthening exercise) pós-ATJ",
-   "descricao": "Fortalecimento de quadríceps ambulatorial por 4 semanas e domiciliar da semana 5 à 12; exercícios específicos não descritos.",
+   "descricao": "Fortalecimento de quadríceps na fase ambulatorial (semanas 1-4); exercícios específicos não descritos na revisão.",
    "grupo": "Exercício pós-ATJ",
-   "fase": null,
+   "fase": "semanas 1-4 (ambulatorial)",
    "fase_reabilitacao": null,
    "series": null,
    "repeticoes": null,
    "carga": null,
    "frequencia_semanal": "3x/semana (1 sessão em casa)",
-   "duracao_semanas": "12",
+   "duracao_semanas": "4",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Quadricep strengthening exercise | Outpatient Home‐based | Outpatient: 3 sessions per week (one session was at home) for 4 weeks Home‐based: Home exercises from week 5 to week 12"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Revisão narrativa sem meta-análise: sem diferença entre grupos com IC95% ou MCID por exercício; só valores de p/qualitativo. Sem dados numéricos suficientes.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Fortalecimento de quadríceps (quadriceps strengthening exercise) pós-ATJ",
+   "descricao": "Fortalecimento de quadríceps (quadriceps strengthening exercise) domiciliar da semana 5 à 12; frequência, séries e repetições não informadas.",
+   "grupo": "Exercício pós-ATJ",
+   "fase": "semanas 5-12 (domiciliar)",
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
    "progressao": null,
    "supervisionado": null,
    "trechos": [
@@ -88,16 +144,25 @@
    "descricao": "Tai Chi ambulatorial iniciado 2 semanas após a cirurgia, em pacientes idosos.",
    "grupo": "Exercício pós-ATJ",
    "fase": null,
-   "fase_reabilitacao": null,
+   "fase_reabilitacao": {
+    "nivel": "aguda",
+    "base": "tempo",
+    "tempo": {
+     "min": 2,
+     "max": 2,
+     "unidade": "semanas"
+    },
+    "trecho": "Tai Chi Chuan (TCC) exercises | Outpatient | 45 min, 5 days per week for 12 weeks | 2 weeks postop"
+   },
    "series": null,
    "repeticoes": null,
    "carga": null,
-   "frequencia_semanal": "5x/semana",
+   "frequencia_semanal": "5x/semana, 45 min por sessão",
    "duracao_semanas": "12",
    "progressao": null,
    "supervisionado": null,
    "trechos": [
-    "Tai Chi Chuan (TCC) exercises | Outpatient | 45 min, 5 days per week for 12 weeks"
+    "Tai Chi Chuan (TCC) exercises | Outpatient | 45 min, 5 days per week for 12 weeks | 2 weeks postop"
    ],
    "especificidade": {
     "nivel": "generico",
@@ -113,17 +178,26 @@
   },
   {
    "nome": "Exercício combinado de cadeia cinética aberta e fechada (combined kinematic chain exercise) pós-ATJ",
-   "descricao": "Exercício combinado de cadeia cinética, internado, iniciado 3 dias após a cirurgia, por 4 semanas.",
+   "descricao": "Exercício combinado de cadeia cinética, contexto 'Inpatient' (supervisão não informada), iniciado 3 dias após a cirurgia, por 4 semanas.",
    "grupo": "Exercício pós-ATJ",
    "fase": null,
-   "fase_reabilitacao": null,
+   "fase_reabilitacao": {
+    "nivel": "aguda",
+    "base": "tempo",
+    "tempo": {
+     "min": 3,
+     "max": 3,
+     "unidade": "dias"
+    },
+    "trecho": "Combined kinematic chain exercise | Inpatient | Combined kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times a week for 30 min (20 times) for 4 weeks CPM: Once a day for 20 min, five times a week for 4 weeks | 3 days postop"
+   },
    "series": "2",
    "repeticoes": "10",
-   "carga": "não informado",
-   "frequencia_semanal": "5x/semana, 30 min",
+   "carga": null,
+   "frequencia_semanal": "5x/semana, 30 min por sessão (20 sessões); descanso de 30-40 s entre séries",
    "duracao_semanas": "4",
    "progressao": null,
-   "supervisionado": true,
+   "supervisionado": null,
    "trechos": [
     "Combined kinematic chain exercise | Inpatient | Combined kinematic chain exercise 10 repetitions, 2 sets, with a rest period of 30–40 s between sets 5 times a week for 30 min (20 times) for 4 weeks"
    ],

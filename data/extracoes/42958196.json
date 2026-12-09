@@ -1,0 +1,160 @@
+{
+ "pmid": "42958196",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Meta-análise de ECRs de exercício após artroplastia total de joelho, com desfechos de dor e função."
+ },
+ "condicao": "artroplastia",
+ "populacao": {
+  "descricao": "Adultos submetidos a artroplastia total de joelho primária (11 ECRs)",
+  "n_total": 1096,
+  "n_estudos": 11,
+  "idade_media": null,
+  "trecho": "Eleven RCTs (N = 1,096: 550 intervention, 546 control) [13, 17, 19, 25–32] were included."
+ },
+ "grupos": [
+  {
+   "nome": "Reabilitação baseada em exercício",
+   "tipo": "exercicio",
+   "n": 550
+  },
+  {
+   "nome": "Reabilitação pós-operatória de rotina",
+   "tipo": "controle",
+   "n": 546
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Reabilitação baseada em exercício pós-ATJ, agrupada (exercise-based rehabilitation after TKA)",
+   "descricao": "Categoria agrupada de 11 ECRs: treino com faixa elástica, relaxamento muscular progressivo, imagética motora, realidade virtual/mista, exercícios Otago, bola suíça, programa domiciliar progressivo, somados à reabilitação de rotina. Dosagem varia entre estudos e não é padronizada.",
+   "grupo": "Reabilitação baseada em exercício",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Such interventions frequently incorporate progressive muscle relaxation, motor imagery, elastic band resistance training, and virtual reality-based relaxation exercises",
+    "interventions varied in modality, intensity, and frequency without standardized protocols, precluding specific exercise prescriptions"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Meta-análise: SMD de função 1,19 (IC95% 0,67-1,71) e de dor 0,71 (IC95% 0,21-1,21) a favor do exercício, ambos >= 0,5; certeza GRADE baixa e I2 > 90%.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Função do joelho (SMD; WOMAC, KSS, HSS, KOOS)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "seguimento global (≤4 a ≥24 semanas)",
+   "grupo": null,
+   "comparacao": "Reabilitação baseada em exercício vs Reabilitação pós-operatória de rotina",
+   "resultado": "SMD +1,19 (IC95% 0,67 a 1,71) a favor do exercício; certeza GRADE baixa.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 1.19,
+   "ic95_inferior": 0.67,
+   "ic95_superior": 1.71,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "regra provisória do projeto (SMD >= 0,5)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "exercise-based rehabilitation was associated with improved knee function (SMD = 1.19, 95% CI [0.67, 1.71]; Fig. 4A)"
+  },
+  {
+   "instrumento": "Dor (SMD; VAS, NRS, NPRS)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "seguimento global (≤4 a ≥24 semanas)",
+   "grupo": null,
+   "comparacao": "Reabilitação baseada em exercício vs Reabilitação pós-operatória de rotina",
+   "resultado": "SMD paper -0,71 (IC95% -1,21 a -0,21), negativo = menos dor no exercício; registrado como +0,71 (0,21 a 1,21) pela convenção; resultado não robusto nos subgrupos iniciais.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.71,
+   "ic95_inferior": 0.21,
+   "ic95_superior": 1.21,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "regra provisória do projeto (SMD >= 0,5)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "the pooled analysis suggested a possible reduction in pain favoring the exercise-based rehabilitation group (SMD = − 0.71, 95% CI [− 1.21, − 0.21]; Fig. 5A)"
+  },
+  {
+   "instrumento": "Função do joelho (SMD; WOMAC, KSS, HSS, KOOS)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "12 semanas",
+   "grupo": null,
+   "comparacao": "Reabilitação baseada em exercício vs Reabilitação pós-operatória de rotina",
+   "resultado": "SMD +0,55 (IC95% 0,24 a 0,86), P = 0,0005; I2 = 64%; único subgrupo temporal interpretável.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.55,
+   "ic95_inferior": 0.24,
+   "ic95_superior": 0.86,
+   "p_valor": 0.0005,
+   "p_operador": "=",
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "regra provisória do projeto (SMD >= 0,5)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Significant improvements emerged at 12 weeks (k = 4, n = 483, SMD = 0.55, 95% CI [0.24, 0.86], P = 0.0005, I2 = 64%)"
+  },
+  {
+   "instrumento": "Tampa Scale of Kinesiophobia (SMD)",
+   "dominio": "outro",
+   "primario": true,
+   "momento": "seguimento global",
+   "grupo": null,
+   "comparacao": "Reabilitação baseada em exercício vs Reabilitação pós-operatória de rotina",
+   "resultado": "SMD paper -1,22 (IC95% -1,72 a -0,72), negativo = menos cinesiofobia no exercício.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "exercise-based rehabilitation was associated with a reduction in kinesiophobia compared with routine postoperative rehabilitation (SMD = − 1.22, 95% CI [− 1.72, − 0.72]; Fig. 3A)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "observacoes": "Meta-análise com dosagem heterogênea; protocolos individuais dos estudos não detalhados no texto. Resultados com I2 >= 90% e certeza GRADE baixa; subgrupos ≤4 e ≥24 semanas não interpretáveis."
+}

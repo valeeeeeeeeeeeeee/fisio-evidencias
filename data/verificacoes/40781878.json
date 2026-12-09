@@ -1,0 +1,49 @@
+{
+  "pmid": "40781878",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: duas falhas críticas (item 4, busca restrita ao inglês sem justificativa; item 7, lista de excluídos só no material suplementar, não verificável)",
+    "Reprovação só por qualidade metodológica: integridade ok, citações 10/10 encontradas, sem erro relevante de extração"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Pergunta e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "Critérios de inclusão por participante, intervenção, comparação, desfechos e desenho.", "trecho": "(1) Participant: Adults aged ≥40 years who met the diagnostic criteria for KOA according to the ACR criteria or the Kellgren-Lawrence grading system"},
+      {"item": "2. Protocolo registrado antes da revisão", "atende": "parcial", "justificativa": "Registro prospectivo no PROSPERO (CRD42024533708), sem desvios maiores declarados; conteúdo do protocolo (plano de meta-análise e de heterogeneidade) não verificável no texto: parcial conservador.", "trecho": "this protocol was prospectively registered in the International Prospective Register of Systematic Reviews (PROSPERO) under the registration number CRD42024533708"},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "sim", "justificativa": "Só ECR, justificado pela confiabilidade da evidência.", "trecho": "although we included only randomized controlled trials to enhance the reliability of the evidence"},
+      {"item": "4. Busca abrangente", "atende": "nao", "justificativa": "Cinco bases, termos e busca manual/listas de referências, mas restrição a artigos em inglês sem justificativa (os próprios autores a apontam como limitação e possível causa do viés de publicação); o 'sim parcial' do AMSTAR 2 exige restrições de publicação justificadas. Sem busca em registros de ensaios nem consulta a especialistas.", "trecho": null},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes, terceiro em caso de discordância.", "trecho": "Two researchers independently reviewed all titles and abstracts."},
+      {"item": "6. Extração de dados em duplicata", "atende": "sim", "justificativa": "Extração independente por dois pesquisadores com formulário padronizado.", "trecho": "Data extraction from the included studies was independently performed by two researchers."},
+      {"item": "7. Lista justificada de estudos excluídos", "atende": "nao_informado", "justificativa": "Motivos de exclusão no texto só agregados; a lista está remetida ao Supplementary Material 3, não disponível no texto-fonte (D2). Pode estar no suplemento.", "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Tabela 1 descreve população, intervenção (com tempo, frequência e duração), comparador e desfechos; sem cenário nem tempo de seguimento.", "trecho": "Table 1 summarizes the characteristics of the 8 included RCTs, detailing the first author, geographical location, publication year, participant information, intervention protocols, outcome assessment indicators, and adverse events."},
+      {"item": "9. Avaliação adequada do risco de viés", "atende": "sim", "justificativa": "RoB 1.0 da Cochrane, em duplicata, com geração da sequência, sigilo, cegamento e relato seletivo.", "trecho": "Two researchers independently assessed the risk of bias in the included studies using the Cochrane Risk of Bias Tool (RoB 1.0) for RCTs [30]."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relata o financiamento dos ECRs incluídos.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados", "atende": "sim", "justificativa": "MD/SMD com IC95%, modelo de efeitos aleatórios quando heterogêneo, heterogeneidade investigada. Ressalva: dois ECRs de três braços (Karimi, Akodu) parecem usar o mesmo grupo Pilates em duas comparações sem dividir o n.", "trecho": "If I2 < 50% and p > 0.01, a fixed-effect model was used to evaluate the summary model of SMD with 95% CI; otherwise, a random-effects model was applied [33]."},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao", "justificativa": "Sensibilidade só por exclusão sequencial (leave-one-out), sem análise por risco de viés; incluiu estudos de alto risco.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação", "atende": "sim", "justificativa": "Discute a qualidade dos estudos e rebaixa a certeza (GRADE) por risco de viés.", "trecho": "The overall effect size is likely influenced by unreliable randomization methods, the inability to blind doctors, participants, or statistical analysts, and other aspects of the study designs."},
+      {"item": "14. Explicação da heterogeneidade", "atende": "sim", "justificativa": "Subgrupos por controle, duração, idade, região e tamanho amostral, discutidos.", "trecho": "To explore potential sources of heterogeneity, we performed subgroup analyses based on control group type (health education, blank control, other exercises), intervention duration, participant age, geographic region and ethnicity, and sample size."},
+      {"item": "15. Viés de publicação investigado", "atende": "sim", "justificativa": "Funil e teste de Egger, com discussão do impacto.", "trecho": "Egger’s test [34] and funnel plots [35] were used to examine potential publication bias in the RCTs included in this meta-analysis."},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Declara ausência de conflito e de financiamento externo.", "trecho": "Funding: This research received no external funding."}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Descrição do exercício resume os protocolos como '2-3x/semana', mas a Tabela 1 traz um estudo (Akodu) com 'PE(2/d, 8w)'; os campos estruturados de dosagem estão null/'6-8' e corretos, então a linha da planilha não muda."
+    ],
+    "omissoes_revisadas": [],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferidos todos os desfechos: sinais das SMDs de WOMAC invertidos corretamente para a convenção do projeto (negativo no paper = a favor do Pilates); VAS em MD (cm) mantida com MCID 2 cm. 'Recomendado' sustentado pela comparação Pilates vs controle sem intervenção (2 ECRs, SMD -1,70; IC95% -3,14 a -0,25; p = 0,02), que cumpre a regra de SMD >= 0,5; contra outros exercícios, sem diferença. Especificidade 'generico' correta. Fragilidades do paper: certeza GRADE muito baixa, viés de publicação (Egger p = 0,0039 e 0,0154), contagens inconsistentes entre texto e Tabela 3 (WOMAC 6 vs 8 ECRs), possível dupla contagem do grupo Pilates em ECRs de três braços. Reprovado só por qualidade (AMSTAR 2 criticamente baixa)."
+}

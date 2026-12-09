@@ -1,0 +1,66 @@
+{
+  "pmid": "42609295",
+  "quando": "2026-12-09T14:40:35+00:00",
+  "total": 11,
+  "exatos": 11,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "(a) Participants: adults or adolescents who underwent primary ACLR, regardless of sex, age, graft type, or baseline activity level; (b) Interventions: structured resistance-based training programs",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The review was registered with PROSPERO (CRD420251182456).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two reviewers independently applied these criteria to all retrieved records.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Data extraction was carried out independently by two investigators using a standardized form.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "The detailed study characteristics, including intervention protocols, adherence rates, and outcome measures, are summarized in Supplementary File 2.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Two reviewers independently evaluated the methodological quality of each RCT using the Cochrane Risk of Bias 2 (RoB 2) tool",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "A frequentist random-effects network meta-analysis framework was applied using the network and mvmeta packages.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "The assessment considered within-study bias, reporting bias, indirectness, imprecision, heterogeneity, and incoherence.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "Exploratory univariable meta-regression analyses were additionally performed where sufficient direct comparisons were available to examine whether selected intervention parameters modified treatment effects.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Potential publication bias was assessed using comparison-adjusted funnel plots, Egger’s test, and supplementary trim-and-fill analysis",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

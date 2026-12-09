@@ -1,0 +1,18 @@
+{
+  "pmid": "41275226",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 2: o fator testado é a Educação em Ciência da Dor (PSE) adicionada ao exercício; o exercício é cointervenção igual nos braços (PSE + exercício vs exercício). Também mistura joelho e quadril e inclui estudo de PSE isolada pré-cirúrgica."},
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Adultos com osteoartrite dolorosa de joelho ou quadril, ou aguardando artroplastia",
+    "n_total": null,
+    "n_estudos": 10,
+    "trecho": "Adults (aged over 18-years) waiting for primary knee or hip replacement, or with diagnosed painful knee or hip osteoarthritis"
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "Não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "Financiado pelo NIHR Bristol Biomedical Research Centre; sem conflitos declarados", "trecho": "The authors declare no competing interests."}
+}

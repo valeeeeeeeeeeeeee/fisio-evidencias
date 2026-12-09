@@ -1,0 +1,61 @@
+{
+  "pmid": "41796988",
+  "quando": "2026-12-09T14:33:35+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Inclusion criteria were sports‐active men and women, age 18–60 years, BMI 18.5–30, patellar tendon pain duration of 3–24 months",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "A randomization procedure was performed using a computer‐generated block randomization (blocks of 4 or 6) procedure.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "Allocation concealment was ensured by restricting access to the randomization module in REDcap to two independent colleagues who were not involved in the follow‐up measurements.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Baseline characteristics were similar in the two groups, except for a significantly higher BMI in the ER group (Table 2).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "The participants and the sports physiotherapists delivering the interventions could not be blinded to treatment allocation.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "The participants and the sports physiotherapists delivering the interventions could not be blinded to treatment allocation.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "During the intervention, there was one dropout in each of the intervention groups (personal causes and unable to be contacted), and one participant in the SR group was excluded",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "All analyses were performed as intention‐to‐treat.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "There was no significant group (p = 0.16) or interaction (p = 0.54) effect",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "12 weeks | 68.3 ± 3.1 (62.0 to 74.7) | 63.9 ± 3.3 (57.2 to 70.7)",
+      "resultado": "exato"
+    }
+  ]
+}

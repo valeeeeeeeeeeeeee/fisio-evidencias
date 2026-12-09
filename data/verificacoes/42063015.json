@@ -1,0 +1,48 @@
+{
+  "pmid": "42063015",
+  "versao_regras": 1,
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "Dosagem individual dos exercícios (séries, repetições, carga, progressão) só no material suplementar S3, não disponível: os dois programas ficam com dosagem incompleta e especificidade genérica",
+    "Inconsistência do próprio paper no VAS basal: Tabela 1 (5,27 vs 4,99) difere da Tabela 2 (5,31 vs 5,09); não muda a comparação entre grupos",
+    "Erro menor de extração: a descrição dos dois exercícios omite o aquecimento de 5 min e o alongamento final (2 x 30 s por músculo) feitos pelos dois grupos"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 8,
+    "classificacao": "boa",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade", "atende": "sim", "justificativa": "Critérios de inclusão e exclusão listados.", "trecho": "Inclusion criteria: (1) retropatellar or peripatellar pain; (2) pain provoked by at least two functional activities"},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Sequência aleatória simples gerada por computador.", "trecho": "All participants were randomly allocated to the experimental group (EG, n = 20) or the control group (CG, n = 20) according to a computer-generated simple random sequence."},
+      {"item": "3. Alocação sigilosa", "atende": "sim", "justificativa": "Envelopes opacos, selados e numerados, preparados por pesquisador independente.", "trecho": "Allocation was concealed using sequentially numbered, opaque, sealed envelopes prepared by an independent researcher."},
+      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Sem diferenças basais nas características demográficas e clínicas, incluindo VAS e AKPS.", "trecho": "Baseline demographic and clinical characteristics are shown in Table 1, with no significant differences between groups (all P > 0.05)."},
+      {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Desenho só com avaliador cego; participantes não cegos.", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "O mesmo treinador supervisionou as sessões; sem cegamento do terapeuta.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "sim", "justificativa": "Avaliadores de desfecho cegos para o grupo.", "trecho": "Outcome assessors were blinded to group allocation"},
+      {"item": "8. Desfecho medido em > 85% dos alocados", "atende": "sim", "justificativa": "Nenhuma perda: 100% avaliados no pós-intervenção.", "trecho": "All participants completed the intervention and post-intervention assessments (0 lost to follow-up)."},
+      {"item": "9. Análise por intenção de tratar", "atende": "sim", "justificativa": "Todos receberam o tratamento alocado e todos os dados entraram na análise.", "trecho": "Outcome data from all participants were included in the analysis."},
+      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "ANCOVA entre grupos no VAS (desfecho primário).", "trecho": "The primary treatment effect was estimated using analysis of covariance (ANCOVA), with the post-intervention value as the dependent variable, group as the fixed factor, and the corresponding baseline value as a covariate."},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Diferenças médias ajustadas com IC95% e médias com DP.", "trecho": "Adjusted between-group mean differences with 95% confidence intervals (CIs) were reported."}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Descrição dos exercícios 0 e 1 omite o aquecimento de 5 min e o alongamento final (quadríceps, isquiotibiais, sóleo, gastrocnêmio, trato iliotibial; 2 séries de 30 s) comuns aos dois grupos; não muda a dosagem do fortalecimento nem o nível"
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "series", "conclusao": "outro_grupo_ou_contexto", "justificativa": "As 'two sets' de 30 s são do alongamento pós-treino comum aos dois grupos, não das séries do treino foot-core nem do fortalecimento; as séries do programa estão só no suplemento S3 (o texto diz apenas que o EG fez metade das séries do CG)."},
+      {"exercicio": 1, "campo": "series", "conclusao": "outro_grupo_ou_contexto", "justificativa": "As 'two sets' de 30 s são do alongamento pós-treino, não do fortalecimento de quadril e joelho do CG, cujo número de séries não é informado no texto principal."}
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferido contra o texto completo (PMC13295930). Dosagem correta: 40 min/sessão, 3x/semana, 6 semanas, supervisionado, nos dois grupos; séries, repetições e carga não informadas no texto principal (suplemento S3), null correto. Números de VAS (Tabela 2: -0,227; IC95% -0,419 a -0,035; p = 0,022) e AKPS (Tabela 3: 2,06; IC95% 0,89 a 3,22; p = 0,001) conferem, momento pós-intervenção (6 semanas), e os sinais seguem a ordem da comparação (EG-CG favorece o EG em ambos; CG vs EG com sinal invertido, correto). Os dois exercícios como promissor estão corretos: superioridade entre grupos significativa, mas muito abaixo do MCID (0,23/10 no VAS, 2,06 no AKPS), e melhora intragrupo do VAS significativa (marcador 'a', p < 0,05 vs basal) e >= 2 pontos nos dois braços (EG -4,33; CG -3,99). Especificidade 'generico' correta (exercícios individuais só no suplemento). Registro ChiCTR2400087664 em 1/8/2024, antes do recrutamento (set-out/2024): prospectivo. Fase crônica correta (sintomas >= 3 meses). O texto obtido não traz as seções de financiamento e conflito de interesse; intervenção de exercício puro, sem produto de fabricante. Pequenas inconsistências do paper (VAS basal entre Tabelas 1 e 2; p de adução do quadril 0,001 na tabela vs < 0,001 no texto; IC do valgo -1,62 vs -1,67) não afetam os desfechos que sustentam o nível."
+}

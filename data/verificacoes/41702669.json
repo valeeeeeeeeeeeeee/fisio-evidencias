@@ -1,0 +1,146 @@
+{
+ "pmid": "41702669",
+ "versao_regras": 1,
+ "veredito": "reprovado",
+ "motivos": [
+  "Revisão sistemática com AMSTAR 2 criticamente baixa: duas falhas críticas (item 4, restrição ao inglês sem justificativa; item 7, lista de excluídos não disponível no texto-fonte)",
+  "Reprovação só por qualidade: integridade ok, citações 5/5 e extração fiel ao texto"
+ ],
+ "qualidade": {
+  "instrumento": "AMSTAR2",
+  "nota": null,
+  "classificacao": "criticamente_baixa",
+  "itens": [
+   {
+    "item": "1. Pergunta e critérios de inclusão com componentes PICO",
+    "atende": "sim",
+    "justificativa": "População (adultos com OA de joelho, quadril, mão, ombro, tornozelo), intervenção (exercício), comparadores e desfechos (dor e função) definidos.",
+    "trecho": "Comparators of interest were placebo/sham/attention control (defined as such by the study authors26), no intervention (eg, wait-list) or other relevant interventions"
+   },
+   {
+    "item": "2. Protocolo registrado antes da revisão, com desvios justificados",
+    "atende": "sim",
+    "justificativa": "Protocolo prospectivo no PROSPERO (CRD42023446888); desvios declarados e justificados (expansão post hoc dos critérios de priorização e do limiar de pequenos estudos).",
+    "trecho": "We prospectively registered the protocol for this overview in PROSPERO (CRD42023446888). Protocol deviations were minor (online supplemental data 3)."
+   },
+   {
+    "item": "3. Explicação da escolha dos delineamentos incluídos",
+    "atende": "sim",
+    "justificativa": "Justifica o desenho de overview com revisões e ECRs suplementares (em vez de NMA) para atualizar evidência incompleta ou desatualizada.",
+    "trecho": "Overviews of systematic reviews can address several questions within a topic, particularly when multiple reviews already exist and also allow for the critical reassessment of meta-analyses and updating with supplementary trials when the synthesised evidence is incomplete or outdated."
+   },
+   {
+    "item": "4. Busca abrangente na literatura",
+    "atende": "nao",
+    "justificativa": "Várias bases, rastreamento de citações e registros de ensaios, mas restrição ao inglês sem justificativa (requisito do 'sim parcial' do AMSTAR 2) e sem literatura cinzenta ou consulta a especialistas. Mesmo critério aplicado nas demais verificações do projeto.",
+    "trecho": null
+   },
+   {
+    "item": "5. Seleção dos estudos em duplicata",
+    "atende": "sim",
+    "justificativa": "Dois autores triaram títulos e resumos de forma independente.",
+    "trecho": "Two authors (TS and FT) independently screened the titles and abstracts of the retrieved records against the inclusion criteria."
+   },
+   {
+    "item": "6. Extração de dados em duplicata",
+    "atende": "sim",
+    "justificativa": "Dados de desfecho para meta-análise extraídos de forma independente por dois autores (características dos estudos por um só autor).",
+    "trecho": "Two authors (TS and FT) independently extracted outcome data for meta-analyses."
+   },
+   {
+    "item": "7. Lista de estudos excluídos com justificativa",
+    "atende": "nao_informado",
+    "justificativa": "Motivos de exclusão só no material suplementar (table S30), não disponível no texto-fonte (decisão D2); a lista pode estar no suplemento.",
+    "trecho": null
+   },
+   {
+    "item": "8. Descrição adequada dos estudos incluídos",
+    "atende": "parcial",
+    "justificativa": "Tabelas descrevem população, intervenção, comparador, desfechos, país e momentos, mas a dose das intervenções é descrita de forma incompleta, sobretudo nas revisões.",
+    "trecho": "Characteristics of the included systematic reviews (SRs)"
+   },
+   {
+    "item": "9. Técnica satisfatória para avaliar risco de viés",
+    "atende": "sim",
+    "justificativa": "RoB-1/RoB-2 das revisões e RoB-2 aplicado pelos autores aos ECRs suplementares; AMSTAR 2 para as revisões.",
+    "trecho": "The identified supplementary RCTs were also assessed using ROB-2."
+   },
+   {
+    "item": "10. Fontes de financiamento dos estudos incluídos",
+    "atende": "nao",
+    "justificativa": "Não relata o financiamento dos estudos primários incluídos.",
+    "trecho": null
+   },
+   {
+    "item": "11. Métodos adequados de meta-análise",
+    "atende": "sim",
+    "justificativa": "Modelo de efeitos aleatórios com REML e ajuste HKSJ, desfechos reescalados 0-100, análises separadas por tipo de OA, comparação e momento.",
+    "trecho": "For meta-analysis, a random effects (RE) model with the restricted maximum likelihood heterogeneity estimator was used to estimate the effect of exercise therapy on pain and physical function for each comparison."
+   },
+   {
+    "item": "12. Impacto do risco de viés dos estudos na meta-análise",
+    "atende": "sim",
+    "justificativa": "Análise de sensibilidade removendo estudos de alto risco de viés.",
+    "trecho": "sensitivity analyses were conducted by removal of outlying studies59 and studies with overall high risk of bias."
+   },
+   {
+    "item": "13. Risco de viés considerado na interpretação",
+    "atende": "sim",
+    "justificativa": "Certeza GRADE refeita e interpretação condicionada à sensibilidade com estudos maiores e de maior qualidade.",
+    "trecho": "with findings not robust to sensitivity analysis (including only larger, higher-quality trials employing more credible controls)"
+   },
+   {
+    "item": "14. Explicação e discussão da heterogeneidade",
+    "atende": "sim",
+    "justificativa": "Usa intervalos de predição, subgrupos e discute possíveis modificadores de efeito.",
+    "trecho": "This suggests imbalance in the distribution of effect modifiers across the trials"
+   },
+   {
+    "item": "15. Investigação do viés de publicação",
+    "atende": "sim",
+    "justificativa": "Funil e teste de Egger para análises com 10 ou mais estudos; viés de pequenos estudos identificado e usado para rebaixar a certeza.",
+    "trecho": "Visual and statistical evidence of small-study bias was observed in analyses of short-term pain and physical function in knee osteoarthritis, resulting in a downgrade in the certainty of evidence."
+   },
+   {
+    "item": "16. Conflitos de interesse e financiamento da revisão",
+    "atende": "nao_informado",
+    "justificativa": "Financiamento declarado (sem financiamento específico), mas a declaração de conflitos de interesse dos autores não aparece no texto-fonte.",
+    "trecho": null
+   }
+  ]
+ },
+ "integridade": {
+  "resultado_script": "ok",
+  "bloqueios": [],
+  "ressalvas": []
+ },
+ "fidelidade": {
+  "citacoes_aprovadas": true,
+  "nao_encontrados": 0,
+  "erros_de_extracao": [],
+  "erros_menores": [],
+  "omissoes_revisadas": [
+   {
+    "exercicio": 0,
+    "campo": "series",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Trechos são de injeções (PRP, ácido hialurônico) nos grupos comparadores de ECRs suplementares individuais; o exercício extraído é a categoria agrupada de 56 estudos vs sem intervenção, sem dosagem única."
+   },
+   {
+    "exercicio": 0,
+    "campo": "repeticoes",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Mesmos trechos de injeções em comparadores de outros ECRs; não há repetições para o exercício agrupado."
+   },
+   {
+    "exercicio": 0,
+    "campo": "duracao_semanas",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "'4-week period' é o prazo de contato com autores (não é dosagem); 'GLA:D for 8 weeks' e '4x over 7 weeks' são de ECRs individuais de outras comparações, não da meta-análise exercício vs sem intervenção."
+   }
+  ],
+  "divergencias_p_ic_revisadas": []
+ },
+ "concorda_classificacao": true,
+ "observacoes": "Overview (5 revisões + 28 ECRs) com reanálise. Dados conferidos no texto: joelho, exercício vs sem intervenção, curto prazo, dor MD -12,4 (IC95% -15,6 a -9,2; n=4184; 56 estudos) e função MD -10,0 (IC95% -12,8 a -7,2), certeza muito baixa; sinal negativo = a favor do exercício (escala 0-100, menor melhor). Nível 'recomendado' coerente com as regras usando o MCID de 8 pontos declarado pelo paper (regra do criterios.yaml: usar o MCID do paper); com o MCID padrão de 20 da EVA não atingiria. O desfecho de função também atinge o MCID de 8 do paper, mas ficou sem mcid_chave (sem impacto no nível). Especificidade 'generico' correta. Efeito menor em estudos grandes e nulo no longo prazo. Reprovação só por qualidade (AMSTAR 2 criticamente baixa), não por extração."
+}

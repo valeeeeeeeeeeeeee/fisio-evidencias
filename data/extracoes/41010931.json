@@ -1,0 +1,19 @@
+{
+  "pmid": "41010931",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 2 e 3: efeito agrupado de gait speed (análise computadorizada da marcha) misturando exercício, massagem, dieta e vibração; sem efeito atribuível ao exercício e sem desfecho de dor/função/satisfação agrupado"},
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Pacientes com osteoartrite de joelho em 7 ECRs com análise computadorizada da marcha",
+    "n_total": null,
+    "n_estudos": 7,
+    "trecho": "Out of 2143 articles, 7 studies met the inclusion criteria."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Meta-análise do SMD de velocidade de marcha (fixed effects, I2 98%) agrupando exercício, massagem, dieta e vibração; excluída."
+}

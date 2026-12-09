@@ -1,0 +1,56 @@
+{
+  "pmid": "39856723",
+  "quando": "2026-12-09T14:29:53+00:00",
+  "total": 9,
+  "exatos": 9,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "the control group consisted of either a non-intervention group or another group receiving treatment other than IMST and the experimental group received IMST alone or in addition to the treatment administered to the control group",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The study protocol was registered on PROSPERO (CRD42024607528).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two reviewers independently searched for and selected relevant articles from eight databases",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two reviewers independently reviewed the relevant literature and systematically extracted the following data",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Table 1 presents the key characteristics of the 33 included studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "We utilized the Risk of Bias 2 (RoB 2) tool",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Second, most studies included in this analysis did not employ allocation concealment or double-blind methods, which are critical to reducing bias.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "Additionally, we utilized subgroup and sensitivity analyses to explore clinical and statistical heterogeneity sources.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Outcome indicators with ≥ 10 publications were examined for potential publication bias using a funnel plot and Egger’s test.",
+      "resultado": "exato"
+    }
+  ]
+}

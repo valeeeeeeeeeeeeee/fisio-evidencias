@@ -1,0 +1,184 @@
+{
+  "pmid": "42609295",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "Revisão sistemática com AMSTAR 2 criticamente baixa (duas falhas críticas: item 4, restrição a inglês sem justificativa; item 7, sem lista de estudos excluídos com motivos)",
+    "Revista fora do MEDLINE (ressalva de integridade)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {
+        "item": "1. Questão e critérios com componentes PICO",
+        "atende": "sim",
+        "justificativa": "Critérios descrevem participantes, intervenções, comparadores, desfechos e desenho.",
+        "trecho": "(a) Participants: adults or adolescents who underwent primary ACLR, regardless of sex, age, graft type, or baseline activity level; (b) Interventions: structured resistance-based training programs"
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão (crítico)",
+        "atende": "parcial",
+        "justificativa": "Registro PROSPERO citado, mas sem data do registro nem declaração de desvios do protocolo.",
+        "trecho": "The review was registered with PROSPERO (CRD420251182456)."
+      },
+      {
+        "item": "3. Justificativa dos desenhos de estudo incluídos",
+        "atende": "nao",
+        "justificativa": "Inclui só ECR sem explicar a escolha do desenho.",
+        "trecho": null
+      },
+      {
+        "item": "4. Busca abrangente (crítico)",
+        "atende": "nao",
+        "justificativa": "Cinco bases, termos de busca e listas de referências, mas restrição a artigos em inglês sem justificativa (apenas citada como limitação); o 'sim parcial' do AMSTAR 2 exige justificar restrições de publicação. Sem registros de ensaios nem especialistas.",
+        "trecho": null
+      },
+      {
+        "item": "5. Seleção em duplicata",
+        "atende": "sim",
+        "justificativa": "Dois revisores independentes na seleção.",
+        "trecho": "Two reviewers independently applied these criteria to all retrieved records."
+      },
+      {
+        "item": "6. Extração em duplicata",
+        "atende": "sim",
+        "justificativa": "Extração independente por dois investigadores.",
+        "trecho": "Data extraction was carried out independently by two investigators using a standardized form."
+      },
+      {
+        "item": "7. Lista justificada de estudos excluídos (crítico)",
+        "atende": "nao",
+        "justificativa": "71 textos completos avaliados e 49 excluídos sem lista com motivos no texto; o paper não indica que ela esteja em material suplementar.",
+        "trecho": null
+      },
+      {
+        "item": "8. Descrição adequada dos estudos incluídos",
+        "atende": "parcial",
+        "justificativa": "Texto traz só descrição agregada; detalhes por estudo no Suplementar 2 (não aberto).",
+        "trecho": "The detailed study characteristics, including intervention protocols, adherence rates, and outcome measures, are summarized in Supplementary File 2."
+      },
+      {
+        "item": "9. Avaliação adequada do risco de viés (crítico)",
+        "atende": "sim",
+        "justificativa": "RoB 2 em duplicata para os ECR, com os cinco domínios.",
+        "trecho": "Two reviewers independently evaluated the methodological quality of each RCT using the Cochrane Risk of Bias 2 (RoB 2) tool"
+      },
+      {
+        "item": "10. Fontes de financiamento dos estudos incluídos",
+        "atende": "nao",
+        "justificativa": "Não relata o financiamento dos estudos incluídos.",
+        "trecho": null
+      },
+      {
+        "item": "11. Métodos de meta-análise adequados (crítico)",
+        "atende": "sim",
+        "justificativa": "NMA frequentista de efeitos aleatórios (REML), com avaliação de consistência global e local.",
+        "trecho": "A frequentist random-effects network meta-analysis framework was applied using the network and mvmeta packages."
+      },
+      {
+        "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+        "atende": "nao",
+        "justificativa": "Sem análise de sensibilidade ou subgrupo por risco de viés.",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação (crítico)",
+        "atende": "sim",
+        "justificativa": "GRADE por comparação considerou o viés dos estudos e as conclusões foram moduladas pela certeza.",
+        "trecho": "The assessment considered within-study bias, reporting bias, indirectness, imprecision, heterogeneity, and incoherence."
+      },
+      {
+        "item": "14. Heterogeneidade explicada e discutida",
+        "atende": "sim",
+        "justificativa": "I2, meta-regressão exploratória, leave-one-out e discussão da heterogeneidade dos protocolos.",
+        "trecho": "Exploratory univariable meta-regression analyses were additionally performed where sufficient direct comparisons were available to examine whether selected intervention parameters modified treatment effects."
+      },
+      {
+        "item": "15. Viés de publicação investigado (crítico)",
+        "atende": "sim",
+        "justificativa": "Funil ajustado por comparação, Egger e trim-and-fill.",
+        "trecho": "Potential publication bias was assessed using comparison-adjusted funnel plots, Egger’s test, and supplementary trim-and-fill analysis"
+      },
+      {
+        "item": "16. Conflitos de interesse e financiamento da revisão",
+        "atende": "sim",
+        "justificativa": "Declara ausência de conflito e de financiamento.",
+        "trecho": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": [
+      "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+    ]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {
+        "exercicio": 0,
+        "campo": "frequencia_semanal",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "2 a 6 sessões/semana é a faixa global de todos os estudos e modalidades, não a dosagem do BFRT; registrada em observações."
+      },
+      {
+        "exercicio": 0,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "4 a 24 semanas é a faixa global de todos os estudos; 'six weeks' é o prazo de contato com autores."
+      },
+      {
+        "exercicio": 1,
+        "campo": "frequencia_semanal",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Faixa global de todos os estudos, não específica do ET."
+      },
+      {
+        "exercicio": 1,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Faixa global de todos os estudos; 'six weeks' é prazo de contato com autores."
+      },
+      {
+        "exercicio": 2,
+        "campo": "frequencia_semanal",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Faixa global de todos os estudos, não específica do IKT."
+      },
+      {
+        "exercicio": 2,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Faixa global de todos os estudos; 'six weeks' é prazo de contato com autores."
+      },
+      {
+        "exercicio": 3,
+        "campo": "frequencia_semanal",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Faixa global de todos os estudos, não específica do PT."
+      },
+      {
+        "exercicio": 3,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Faixa global de todos os estudos; 'six weeks' é prazo de contato com autores."
+      }
+    ],
+    "divergencias_p_ic_revisadas": [
+      {
+        "desfecho": 5,
+        "conclusao": "vale_p",
+        "justificativa": "Tabela 4 traz 1.31 (0.01, 2.63), p = 0.050: o próprio paper é inconsistente (IC exclui 0, p não é < 0,05; critério do paper é P < 0.05). Pela regra conservadora vale o p (não significativo); a extração refeita traz significativo_entre_grupos = false, coerente. QV é domínio 'outro' e não sustenta nível."
+      }
+    ]
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Reverificação após a extração refeita: desfecho 5 corrigido (significativo_entre_grupos = false), sem outros erros. Números das Tabelas 1, 2 e 4 conferidos no texto: SMD da coluna (modalidade) em relação à linha (CON), positivo a favor da modalidade, coerente com 'X vs CON'. Nenhuma comparação de função do joelho foi significativa (GRADE muito baixa); força não é domínio de satisfação; os 4 exercícios como nao_atende estão corretos. Especificidade 'generico' correta (categorias agrupadas). Dosagem por modalidade só no Suplementar 2, não aberto; faixas globais (2-6 sessões/semana, 4-24 semanas) não são de um grupo. AMSTAR 2 avaliado de novo de forma independente: itens 4 e 7 seguem como falhas críticas (inglês sem justificativa; nenhuma lista de excluídos indicada). Reprovação só por qualidade, não por extração."
+}
