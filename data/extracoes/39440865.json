@@ -1,0 +1,144 @@
+{
+ "pmid": "39440865",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "abstract",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Crossover randomizado comparando cargas relativas de leg press em tendinopatia patelar; desfecho de dor (NRS) durante o exercício; sem efeito. Desfecho agudo, de uma sessão."
+ },
+ "condicao": "tendinopatia_patelar",
+ "populacao": {
+  "descricao": "Indivíduos com tendinopatia patelar",
+  "n_total": 14,
+  "idade_media": null,
+  "trecho": "We recruited 14 individuals with patellar tendinopathy for this randomized crossover study."
+ },
+ "grupos": [
+  {
+   "nome": "6RM",
+   "tipo": "exercicio",
+   "n": 14
+  },
+  {
+   "nome": "10RM",
+   "tipo": "exercicio",
+   "n": 14
+  },
+  {
+   "nome": "14RM",
+   "tipo": "exercicio",
+   "n": 14
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Leg press unilateral com carga de 6RM (single-legged leg press, 6RM)",
+   "descricao": "Uma série de leg press unilateral com carga relativa de 6 repetições máximas, em sessão única.",
+   "grupo": "6RM",
+   "series": "1",
+   "repeticoes": "6RM",
+   "carga": "6RM",
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "participants performed one set of single-legged leg presses during one session with three relative loads (6 repetition maximum (RM), 10RM, and 14RM)"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem diferença de dor entre as cargas (p = 0.942); dor durante o exercício em sessão única, sem melhora clínica avaliada.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Leg press unilateral com carga de 10RM (single-legged leg press, 10RM)",
+   "descricao": "Uma série de leg press unilateral com carga relativa de 10 repetições máximas, em sessão única.",
+   "grupo": "10RM",
+   "series": "1",
+   "repeticoes": "10RM",
+   "carga": "10RM",
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "participants performed one set of single-legged leg presses during one session with three relative loads (6 repetition maximum (RM), 10RM, and 14RM)"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem diferença de dor entre as cargas (p = 0.942); dor durante o exercício em sessão única, sem melhora clínica avaliada.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Leg press unilateral com carga de 14RM (single-legged leg press, 14RM)",
+   "descricao": "Uma série de leg press unilateral com carga relativa de 14 repetições máximas, em sessão única.",
+   "grupo": "14RM",
+   "series": "1",
+   "repeticoes": "14RM",
+   "carga": "14RM",
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "participants performed one set of single-legged leg presses during one session with three relative loads (6 repetition maximum (RM), 10RM, and 14RM)"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem diferença de dor entre as cargas (p = 0.942); dor durante o exercício em sessão única, sem melhora clínica avaliada.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "NRS dor (0-10)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "durante o exercício, sessão única",
+   "comparacao": "6RM vs 10RM vs 14RM",
+   "resultado": "No differences in pain during either of the three relative loads were observed (F(2, 26) = 0.06, p = 0.942). The participants' experienced pain was 4.5 NRS (SD1.7), 4.5 NRS (SD1.7), and 4.6 NRS (SD2.0) during the 6RM, 10RM, and 14RM loads, respectively.",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.942,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_referencia": 2,
+   "mcid_fonte": "config/criterios.yaml (NPRS 0-10)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "No differences in pain during either of the three relative loads were observed (F(2, 26) = 0.06, p = 0.942). The participants' experienced pain was 4.5 NRS (SD1.7), 4.5 NRS (SD1.7), and 4.6 NRS (SD2.0) during the 6RM, 10RM, and 14RM loads, respectively."
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "observacoes": "Extração só do abstract; dosagem além de série única e cargas RM não informada. Desfecho é dor aguda durante uma sessão, não resposta ao tratamento; elegibilidade limítrofe (pergunta 3)."
+}

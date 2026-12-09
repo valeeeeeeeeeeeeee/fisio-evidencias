@@ -1,0 +1,94 @@
+{
+  "pmid": "40715528",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": true, "motivo": "Meta-análise de ECRs em pós-LCA; exercícios de core + exercício tradicional vs exercício tradicional isolado; desfechos de dor e função."},
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "Indivíduos após reconstrução do LCA (10 ECRs)",
+    "n_total": 463,
+    "n_estudos": 10,
+    "idade_media": null,
+    "trecho": "The total sample size of included studies was 463."
+  },
+  "grupos": [
+    {"nome": "Exercícios de core + exercício tradicional", "tipo": "exercicio", "n": null},
+    {"nome": "Exercício tradicional", "tipo": "controle", "n": null}
+  ],
+  "exercicios": [
+    {
+      "nome": "Exercícios de core / estabilidade do tronco (core stability exercises)",
+      "descricao": "Exercícios de core adicionados ao programa tradicional de reabilitação pós-LCA; os exercícios específicos e a dosagem não são descritos na revisão.",
+      "grupo": "Exercícios de core + exercício tradicional",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": ["EG: core stability exercises + traditional exercises; CG: traditional exercisse"],
+      "especificidade": {"nivel": "generico", "trecho": null},
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "A meta-análise relata apenas 'evidência forte' de melhora no IKDC e na dor sem diferença, sem diferença média, IC95% ou p no texto; sem dados numéricos suficientes para aplicar o MCID.",
+        "desfechos_base": [0, 1]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "IKDC",
+      "dominio": "funcao",
+      "primario": false,
+      "momento": "não informado",
+      "grupo": "Exercícios de core + exercício tradicional",
+      "comparacao": "core + tradicional vs tradicional",
+      "resultado": "Evidência forte de melhora significativa no IKDC a favor do grupo de core; valores numéricos não informados no texto.",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "mcid_fonte": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "The meta-analysis demonstrated strong evidence of significant improvement in IKDC score and hop test score"
+    },
+    {
+      "instrumento": "VAS, KOOS-pain e HSS (dor)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "não informado",
+      "grupo": "Exercícios de core + exercício tradicional",
+      "comparacao": "core + tradicional vs tradicional",
+      "resultado": "Evidência forte de mudanças não significativas na dor entre os grupos; valores numéricos não informados no texto.",
+      "significativo_entre_grupos": null,
+      "diferenca_entre_grupos": null,
+      "ic95_inferior": null,
+      "ic95_superior": null,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": null,
+      "mcid_fonte": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "The meta-analysis suggested strong evidence of non-significant changes in VAS, KOOS-pain, and HSS scores between the CE and the traditional exercise groups."
+    }
+  ],
+  "eventos_adversos": {"descricao": "Não informado.", "trecho": null},
+  "financiamento_conflitos": {
+    "descricao": "Sem financiamento específico; autores declaram não ter conflitos de interesse.",
+    "trecho": "The authors declare no competing interests."
+  },
+  "observacoes": "Meta-análise sem diferenças médias, IC95% ou p no texto (figuras/suplemento não disponíveis). Dosagem dos exercícios de core não descrita. A duração dos programas varia entre estudos."
+}

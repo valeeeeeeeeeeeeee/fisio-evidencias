@@ -1,0 +1,21 @@
+{
+  "pmid": "32790575",
+  "quando": "2026-12-08T23:51:51+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "STUDY DESIGN: Prospective randomized controlled trial.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "all Ps < 0.01 for hamstring, quadriceps, VAS, and AKPS",
+      "resultado": "exato"
+    }
+  ]
+}

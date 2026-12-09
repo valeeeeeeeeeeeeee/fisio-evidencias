@@ -1,0 +1,7 @@
+{"pmid":"34028164","tipo_estudo":"revisao_sistematica","fonte_texto":"abstract",
+"triagem":{"incluido":false,"motivo":"pergunta 4: revisão multi-condição (lombar, cervical, osteoporose, OA de joelho) de Pilates; o texto disponível (só abstract) não traz resultado, dosagem nem n separados para o joelho"},
+"condicao":"oa_joelho",
+"populacao":{"descricao":"Adultos com 50 anos ou mais com condições musculoesqueléticas crônicas diversas (7 estudos, 397 participantes)","n_total":397,"n_estudos":7,"idade_media":null,"trecho":"Seven studies were included, with a combined total sample of 397 participants (73% female)."},
+"grupos":[],"exercicios":[],"desfechos":[],
+"eventos_adversos":{"descricao":"Nenhum evento adverso significativo relatado","trecho":"No significant adverse effects were reported."},
+"financiamento_conflitos":{"descricao":"não informado","trecho":null}}

@@ -1,0 +1,42 @@
+{
+  "pmid": "34924251",
+  "veredito": "reprovado",
+  "motivos": [
+    "ECR com PEDro < 4 (2/10, avaliação possível só pelo abstract: sigilo de alocação, comparabilidade basal, cegamento, perdas, ITT e medidas de variabilidade não informados)",
+    "Extração baseada só no abstract (sem texto completo aberto)",
+    "Registro retrospectivo (NCT04925726: primeiro envio 2021-06-08, início do estudo 2018-07-10)",
+    "Amostra pequena (n = 30) e sem dados numéricos de desfecho no abstract"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 2,
+    "classificacao": "ruim",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade especificados", "atende": "nao_informado", "justificativa": "O abstract descreve a população incluída (35-50 anos, ativos, lesão degenerativa, pós-APM), mas não especifica critérios de inclusão/exclusão.", "trecho": null},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Participantes randomizados entre os dois grupos.", "trecho": "physically active patients who were randomized into LBE (n = 15) and AE (n = 15) groups"},
+      {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Sigilo de alocação não relatado no abstract.", "trecho": null},
+      {"item": "4. Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Comparabilidade basal não relatada.", "trecho": null},
+      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Não relatado (e improvável em exercício aquático vs solo).", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Cegamento do avaliador não relatado.", "trecho": null},
+      {"item": "8. Desfecho-chave em > 85% dos alocados", "atende": "nao_informado", "justificativa": "Perdas e número analisado não relatados.", "trecho": null},
+      {"item": "9. Análise por intenção de tratar", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "10. Comparação estatística entre grupos", "atende": "sim", "justificativa": "Relata comparação entre grupos (sem diferença significativa).", "trecho": "There was no significant difference between groups for any of these parameters at any of the follow-ups."},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "nao_informado", "justificativa": "O abstract não traz estimativas pontuais nem medidas de variabilidade.", "trecho": null}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": ["registro retrospectivo (NCT04925726): primeiro envio 2021-06-08, início do estudo 2018-07-10"]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Dosagem (sessões de 1 h, 3x/semana, 4 semanas, comum aos dois grupos) e direção do efeito (melhora intragrupo nos dois braços, sem diferença entre grupos) conferem com o abstract. Os dois exercícios ficam 'nao_atende' (sem dados numéricos para MCID, sem superioridade entre grupos) e 'generico' (o abstract não descreve os exercícios): concordo. Reprovação só por qualidade (PEDro 2 a partir do abstract); com o texto completo a nota provavelmente subiria. Não houve falha de rede nas checagens."
+}

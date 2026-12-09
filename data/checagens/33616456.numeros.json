@@ -1,0 +1,23 @@
+{
+  "pmid": "33616456",
+  "quando": "2026-12-08T23:51:32+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "s). We hypothesized that a greater load magnitude of 90% of 1 repetition maximum (RM) would yield a more positive clinical outcome,"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "s). We hypothesized that a greater load magnitude of 90% of 1 repetition maximum (RM) would yield a more positive clinical outcome,"
+      ]
+    }
+  ]
+}

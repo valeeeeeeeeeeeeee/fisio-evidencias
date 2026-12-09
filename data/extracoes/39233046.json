@@ -1,0 +1,196 @@
+{
+  "pmid": "39233046",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Meta-análise em rede de ECRs em OA de joelho com nó de exercício isolado (E) e dieta+exercício (DE) vs controle; desfechos de dor e função."
+  },
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Adultos com sobrepeso/obesidade e osteoartrite de joelho (13 ECRs)",
+    "n_total": 2800,
+    "n_estudos": 13,
+    "idade_media": "53,8 a 69,7 anos (faixa das médias dos estudos)",
+    "trecho": "13 RCTs on knee OA (KOA) (2800 participants) with 7 interventions: diet (D); exercise (E); diet and exercise (DE); pharmacological (L); psychological (P); psychological, diet, and exercise (PDE); and Mediterranean diets (M) were networked."
+  },
+  "grupos": [
+    {
+      "nome": "Exercício (E)",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Dieta + exercício (DE)",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Controle/placebo (C)",
+      "tipo": "controle",
+      "n": null
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Exercício agrupado, sem dosagem (exercise, nó E da meta-análise em rede)",
+      "descricao": "Categoria ampla de exercício/atividade física (inclui exercício terapêutico estruturado) usada isoladamente; sem protocolo ou dosagem descritos no texto principal.",
+      "grupo": "Exercício (E)",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "In this review, we have used the term ‘exercise’ as an umbrella term to include physical activity, which is used to refer to everyday exercise (e.g., walking or cycling to work) or general activities of daily living (e.g., housework), and therapeutic exercise which includes structured, planned, and repetitive activities undertaken for the improvement or maintenance of OA."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Dor SMD -0,4 (IC95% -2,9 a 2,1) e função SMD 0,18 (IC95% -3,5 a 3,8), ambos não significativos vs controle.",
+        "desfechos_base": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "nome": "Dieta combinada a exercício, sem dosagem (diet and exercise, nó DE)",
+      "descricao": "Intervenção combinada de dieta para perda de peso mais exercício; o efeito não é atribuível só ao exercício, e a dosagem não é descrita no texto principal.",
+      "grupo": "Dieta + exercício (DE)",
+      "fase": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "In this review, we have used the term ‘exercise’ as an umbrella term to include physical activity, which is used to refer to everyday exercise (e.g., walking or cycling to work) or general activities of daily living (e.g., housework), and therapeutic exercise which includes structured, planned, and repetitive activities undertaken for the improvement or maintenance of OA.",
+        "Only the DE intervention was statistically significant compared to the control (SMD: −2.2, 95%CI: −4.1, −0.2)."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Dor SMD -2,2 (IC95% -4,1 a -0,2), significativa vs controle e >= 0,5 (regra provisória de SMD); função SMD -3,2 (IC95% -6,3 a -0,2). Certeza muito baixa/baixa e efeito combinado com dieta.",
+        "desfechos_base": [
+          0,
+          2
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor (convertida para escala 0-20; SMD)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "último seguimento de cada ECR (3 a 24 meses)",
+      "grupo": "Dieta + exercício (DE)",
+      "comparacao": "DE vs controle",
+      "resultado": "SMD −2.2 (IC95% −4.1 a −0.2); certeza muito baixa (GRADE)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -2.2,
+      "ic95_inferior": -4.1,
+      "ic95_superior": -0.2,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml: regra provisória SMD >= 0.5 para meta-análises",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "Only the DE intervention was statistically significant compared to the control (SMD: −2.2, 95%CI: −4.1, −0.2)."
+    },
+    {
+      "instrumento": "Dor (convertida para escala 0-20; SMD)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "último seguimento de cada ECR (3 a 24 meses)",
+      "grupo": "Exercício (E)",
+      "comparacao": "E vs controle",
+      "resultado": "SMD −0.4 (IC95% −2.9 a 2.1); não significativo",
+      "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": -0.4,
+      "ic95_inferior": -2.9,
+      "ic95_superior": 2.1,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml: regra provisória SMD >= 0.5 para meta-análises",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "E (SMD: −0.4, 95%CI: −2.9, 2.1)"
+    },
+    {
+      "instrumento": "Função física (convertida para 0-100; SMD)",
+      "dominio": "funcao",
+      "primario": false,
+      "momento": "último seguimento de cada ECR (3 a 24 meses)",
+      "grupo": "Dieta + exercício (DE)",
+      "comparacao": "DE vs controle",
+      "resultado": "SMD −3.2 (IC95% −6.3 a −0.2)",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -3.2,
+      "ic95_inferior": -6.3,
+      "ic95_superior": -0.2,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml: regra provisória SMD >= 0.5 para meta-análises",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "only PDE (SMD: −15.8, 95%CI: −22.2, −9.3) and DE (SMD: −3.2, 95%CI: −6.3, −0.2) were statistically different from the control."
+    },
+    {
+      "instrumento": "Função física (convertida para 0-100; SMD)",
+      "dominio": "funcao",
+      "primario": false,
+      "momento": "último seguimento de cada ECR (3 a 24 meses)",
+      "grupo": "Exercício (E)",
+      "comparacao": "E vs controle",
+      "resultado": "SMD 0.18 (IC95% −3.5 a 3.8); não significativo",
+      "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": 0.18,
+      "ic95_inferior": -3.5,
+      "ic95_superior": 3.8,
+      "p_valor": null,
+      "p_operador": null,
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml: regra provisória SMD >= 0.5 para meta-análises",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "and E (SMD: 0.18, 95%CI: −3.5, 3.8) alone were not effective in improving physical function compared to control."
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Poucos estudos detalharam; os relatados envolveram exercício (quedas da esteira, tropeços, distensão muscular).",
+    "trecho": "Those that did were primarily related to exercise in the E or DE group, such as falls from the treadmill, tripping, muscle strain, or other body injuries."
+  },
+  "financiamento_conflitos": {
+    "descricao": "Sem financiamento específico; um autor presta consultoria a fabricantes de órteses/produtos (Thuasne, Contura).",
+    "trecho": "There was no funding provided for this work."
+  },
+  "observacoes": "Meta-análise em rede focada em perda de peso; exercício é um nó genérico, sem dosagem. Risco de viés alto em 12 de 13 estudos; certeza GRADE muito baixa a baixa. Efeito de DE não separa dieta de exercício."
+}

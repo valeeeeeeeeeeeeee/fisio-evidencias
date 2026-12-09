@@ -1,0 +1,36 @@
+{
+  "pmid": "41452311",
+  "quando": "2026-12-08T23:50:04+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Participants with chronic unilateral PT were randomized to a 12-week rehabilitation program based on either LL-BFRT (n = 16) or HSRT (n = 20).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Participants with chronic unilateral PT were randomized to a 12-week rehabilitation program based on either LL-BFRT (n = 16) or HSRT (n = 20).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Participants with chronic unilateral PT were randomized to a 12-week rehabilitation program based on either LL-BFRT (n = 16) or HSRT (n = 20).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "LL-BFRT: 0 weeks 3.9 ± 0.5, 12 weeks 2.2 ± 0.5, 52 weeks 1.8 ± 0.5",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "HSRT (0 weeks 4.2 ± 0.4, 12 weeks 2.2 ± 0.4, 52 weeks 1.1 ± 0.5)",
+      "resultado": "exato"
+    }
+  ]
+}

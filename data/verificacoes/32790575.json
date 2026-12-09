@@ -1,0 +1,41 @@
+{
+  "pmid": "32790575",
+  "veredito": "reprovado",
+  "motivos": [
+    "ECR com escala PEDro < 4 (2/10, ruim) avaliado só pelo abstract",
+    "Extração baseada só no abstract (texto completo PMC7734366 não obtido): dosagem e magnitude dos efeitos não informadas",
+    "ECR sem registro prospectivo identificado no texto disponível"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 2,
+    "classificacao": "ruim",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade", "atende": "nao_informado", "justificativa": "O abstract só descreve a população (PFP com isquiotibiais inflexíveis); critérios de inclusão/exclusão não especificados.", "trecho": null},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Declarado como ECR randomizado; método de geração da sequência não descrito no abstract.", "trecho": "STUDY DESIGN: Prospective randomized controlled trial."},
+      {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Sigilo de alocação não relatado no abstract.", "trecho": null},
+      {"item": "4. Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Comparabilidade basal não relatada no abstract.", "trecho": null},
+      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Cegamento do avaliador não relatado no abstract.", "trecho": null},
+      {"item": "8. Desfecho medido em > 85% dos alocados", "atende": "nao_informado", "justificativa": "O abstract informa 46 participantes (25/21), mas não o número alocado nem as perdas.", "trecho": null},
+      {"item": "9. Análise por intenção de tratar", "atende": "nao_informado", "justificativa": "Tipo de análise não relatado no abstract.", "trecho": null},
+      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "Comparação estatística entre grupos relatada para VAS e AKPS.", "trecho": "all Ps < 0.01 for hamstring, quadriceps, VAS, and AKPS"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "nao_informado", "justificativa": "O abstract não traz médias, diferenças, DP nem IC; só valores de p.", "trecho": null}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": ["ECR sem número de registro encontrado no texto disponível"]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferido contra o abstract (única fonte disponível). Dosagem toda null está correta: o abstract não descreve séries, repetições, carga, frequência nem duração. Direção do efeito correta (favorece o alongamento dinâmico em VAS e AKPS, p < 0,01). Os dois exercícios como nao_atende estão corretos: há superioridade entre grupos, mas sem magnitude para comparar com o MCID, e sem dados intragrupo. Especificidade 'generico' correta para os dois. Reprovação apenas por qualidade (PEDro 2/10 pelo abstract); integridade, citações e extração sem falhas. Com o texto completo (PMC7734366) a nota PEDro e a classificação provavelmente mudariam: vale reextrair se o Europe PMC voltar a responder."
+}

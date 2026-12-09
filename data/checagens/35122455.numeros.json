@@ -1,0 +1,16 @@
+{
+  "pmid": "35122455",
+  "quando": "2026-12-08T23:53:47+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ged effect on knee motion or patient function between 3 and 12 months. CONCLUSIONS: Low to moderate evidence from mostly small RC"
+      ]
+    }
+  ]
+}

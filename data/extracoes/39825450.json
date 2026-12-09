@@ -1,0 +1,191 @@
+{
+ "pmid": "39825450",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "ECR em dor patelofemoral; dois braços de exercício diferentes (FST vs SST); dor (VAS) e função (Kujala)."
+ },
+ "condicao": "patelofemoral",
+ "populacao": {
+  "descricao": "40 estudantes universitários sedentários, 18-30 anos, com dor patelofemoral",
+  "n_total": 40,
+  "n_estudos": null,
+  "idade_media": "21,8 (FST) e 22,1 (SST) anos",
+  "trecho": "Forty non-exercise-habituated college students aged between 18 and 30 years with PFPS were randomly assigned to either the SST group (n = 20) or the FST group (n = 20)."
+ },
+ "grupos": [
+  {
+   "nome": "FST",
+   "tipo": "exercicio",
+   "n": 20
+  },
+  {
+   "nome": "SST",
+   "tipo": "exercicio",
+   "n": 20
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Treino de força funcional (functional strength training, FST)",
+   "descricao": "Treino de quadril, joelho e core: 2 primeiras semanas com foco em controle motor de quadril e joelho nos padrões de movimento diários; 4 semanas seguintes com fortalecimento de quadril e joelho e controle motor em atividades com carga. Variáveis e progressão estão no Apêndice 1 (não disponível).",
+   "grupo": "FST",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "6",
+   "progressao": null,
+   "supervisionado": true,
+   "trechos": [
+    "Both groups engaged in three sessions of training at the clinic each week for a duration of six weeks weeks (Fig. 2).",
+    "An experienced physiotherapist guided the participants through the exercises during each session, providing individual supervision."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "FST superior ao SST em dor (p = 0,026) e função (p = 0,006), mas a diferença entre grupos não é relatada em número, então não se verifica >= MCID entre grupos. Melhora intragrupo >= MCID (VAS 5,27 para 1,74; KPS 61,80 para 85,34).",
+    "desfechos_base": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "nome": "Treino de força padrão (standard strength training, SST)",
+   "descricao": "Exercícios tradicionais com e sem carga, com foco em fortalecimento muscular, derivados da diretriz clínica do BJSM. Variáveis e progressão estão no Apêndice 2 (não disponível).",
+   "grupo": "SST",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "6",
+   "progressao": null,
+   "supervisionado": true,
+   "trechos": [
+    "Both groups engaged in three sessions of training at the clinic each week for a duration of six weeks weeks (Fig. 2).",
+    "The SST is derived from the Clinical Practice Guidelines of British Journal of Sports Medicine [24]and comprises both traditional weight-bearing and non-weight-bearing exercises, with a particular focus on muscle strengthening."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Melhora intragrupo em função (KPS 63,25 para 78,44, 15,19 pontos) >= MCID de 8 do paper, sem superioridade sobre o FST (o FST foi superior). Dor melhorou 1,89 cm, abaixo do MCID de 2 cm.",
+    "desfechos_base": [
+     3
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VAS dor (0-10 cm)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "6 semanas",
+   "grupo": "FST",
+   "comparacao": "FST vs SST",
+   "resultado": "Diferença entre grupos p = 0,026 a favor do FST; FST 5,27 para 1,74 (diferença entre grupos em pontos não relatada).",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.026,
+   "p_operador": "=",
+   "basal_grupo": 5.27,
+   "final_grupo": 1.74,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 2,
+   "mcid_fonte": "MCID de 2 cm declarado pelo paper",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "with respect to pain (P = 0.026) ... FST5.27 ± 1.39 ... 1.74 ± 1.11†‡66.98↓<0.001"
+  },
+  {
+   "instrumento": "VAS dor (0-10 cm)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "6 semanas",
+   "grupo": "SST",
+   "comparacao": "FST vs SST",
+   "resultado": "SST 4,76 para 2,87.",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.026,
+   "p_operador": "=",
+   "basal_grupo": 4.76,
+   "final_grupo": 2.87,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 2,
+   "mcid_fonte": "MCID de 2 cm declarado pelo paper",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": false,
+   "trecho": "with respect to pain (P = 0.026) ... SST4.76 ± 0.65 ... 2.87 ± 1.03†39.71↓"
+  },
+  {
+   "instrumento": "Kujala (KPS, 0-100)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "6 semanas",
+   "grupo": "FST",
+   "comparacao": "FST vs SST",
+   "resultado": "Diferença entre grupos p = 0,006 a favor do FST; FST 61,80 para 85,34 (diferença entre grupos em pontos não relatada).",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.006,
+   "p_operador": "=",
+   "basal_grupo": 61.8,
+   "final_grupo": 85.34,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 8,
+   "mcid_fonte": "MCID de 8 declarado pelo paper",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "and KPS scores (P = 0.006) ... FST61.80 ± 5.50 ... 85.34 ± 6.20†‡38.09↑"
+  },
+  {
+   "instrumento": "Kujala (KPS, 0-100)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "6 semanas",
+   "grupo": "SST",
+   "comparacao": "FST vs SST",
+   "resultado": "SST 63,25 para 78,44.",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.006,
+   "p_operador": "=",
+   "basal_grupo": 63.25,
+   "final_grupo": 78.44,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 8,
+   "mcid_fonte": "MCID de 8 declarado pelo paper",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "and KPS scores (P = 0.006) ... SST63.25 ± 6.19 ... 78.44 ± 7.54†24.02↑"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Nenhum paciente teve lesão relacionada ao esporte, como quedas ou entorses ligamentares.",
+  "trecho": "Throughout the training process, no patients experienced any sports-related injuries, including falls or joint ligament strains."
+ },
+ "financiamento_conflitos": {
+  "descricao": "Não informado no texto disponível.",
+  "trecho": null
+ },
+ "observacoes": "Dosagem detalhada (séries, repetições, carga, progressão) nos Apêndices 1 e 2, não disponíveis; registrada como null. Diferença entre grupos relatada só como p; não verificável vs MCID."
+}

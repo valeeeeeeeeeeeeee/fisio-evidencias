@@ -1,0 +1,26 @@
+{
+  "pmid": "41316610",
+  "quando": "2026-12-08T23:49:25+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 88 patients with patellar tendinopathy were recruited and randomly allocated",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "a 4-week ET program with static stretching",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The mean scores for VISA-P, NPRS, and PPT showed significant improvement (p < .001) in both groups at 4 weeks",
+      "resultado": "exato"
+    }
+  ]
+}

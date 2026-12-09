@@ -1,0 +1,32 @@
+{
+ "pmid":"39298099","tipo_estudo":"revisao_sistematica","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"RS de reabilitação na dor persistente pós-artroplastia (condição ativa); o braço com exercício neuromuscular difere do braço só com educação; desfechos de dor e função"},
+ "condicao":"artroplastia",
+ "populacao":{"descricao":"Pessoas com dor persistente no joelho (mais de 3 meses) após artroplastia total de joelho; revisão com 1 estudo incluído","n_total":null,"n_estudos":1,"idade_media":null,
+  "trecho":"people with persistent knee pain more than 3 months after a total knee replacement"},
+ "grupos":[
+  {"nome":"Educação em neurociência da dor + exercício neuromuscular","tipo":"exercicio","n":null},
+  {"nome":"Educação em neurociência da dor isolada","tipo":"controle","n":null}],
+ "exercicios":[
+  {"nome":"Exercício neuromuscular (neuromuscular exercise) associado à educação em neurociência da dor",
+   "descricao":"Programa de exercício neuromuscular somado à educação em neurociência da dor; dosagem e exercícios específicos não informados no abstract",
+   "grupo":"Educação em neurociência da dor + exercício neuromuscular","fase":null,"series":null,"repeticoes":null,"carga":null,
+   "frequencia_semanal":null,"duracao_semanas":null,"progressao":null,"supervisionado":null,
+   "trechos":["This study's interventions were pain neuroscience education alone and pain neuroscience education plus neuromuscular exercise."],
+   "especificidade":{"nivel":"generico","trecho":"This study's interventions were pain neuroscience education alone and pain neuroscience education plus neuromuscular exercise."},
+   "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"Sem diferenças significativas entre grupos em dor ou função e sem dados numéricos no abstract.","desfechos_base":[0,1]}}],
+ "desfechos":[
+  {"instrumento":"Dor (instrumento não informado)","dominio":"dor","primario":null,"momento":"não informado","grupo":null,
+   "comparacao":"PNE + exercício neuromuscular vs PNE isolada","resultado":"Sem diferença estatisticamente significativa entre grupos; valores não informados",
+   "significativo_entre_grupos":null,"diferenca_entre_grupos":null,"ic95_inferior":null,"ic95_superior":null,"p_valor":null,"p_operador":null,
+   "melhora_intragrupo":null,"mcid_referencia":null,"atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"There were no statistically significant between-group differences for pain reduction or functional improvement."},
+  {"instrumento":"Função (instrumento não informado)","dominio":"funcao","primario":null,"momento":"não informado","grupo":null,
+   "comparacao":"PNE + exercício neuromuscular vs PNE isolada","resultado":"Sem diferença estatisticamente significativa entre grupos; valores não informados",
+   "significativo_entre_grupos":null,"diferenca_entre_grupos":null,"ic95_inferior":null,"ic95_superior":null,"p_valor":null,"p_operador":null,
+   "melhora_intragrupo":null,"mcid_referencia":null,"atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"There were no statistically significant between-group differences for pain reduction or functional improvement."}],
+ "eventos_adversos":{"descricao":"não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Baseado só no abstract (sem texto completo). RS com apenas 1 estudo incluído; dosagem não informada."
+}

@@ -1,0 +1,27 @@
+{
+ "pmid":"34763461","tipo_estudo":"meta_analise","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"MA de exercício pré-operatório vs controle antes de artroplastia total de joelho (condição ativa), desfecho WOMAC; texto completo indisponível, confirmado pelo abstract"},
+ "condicao":"artroplastia",
+ "populacao":{"descricao":"Pacientes em pré-operatório de artroplastia total de joelho (TKA), 12 estudos","n_total":889,"n_estudos":12,"idade_media":null,
+  "trecho":"12 were finally included for the quantitative analysis, comprising 889 patients"},
+ "grupos":[{"nome":"Exercício pré-operatório","tipo":"exercicio","n":null},{"nome":"Controle","tipo":"controle","n":null}],
+ "exercicios":[{
+  "nome":"Exercício funcional pré-operatório (preoperative functional exercise / prehabilitation)",
+  "descricao":"Categoria agrupada de exercício pré-operatório antes da artroplastia total de joelho; o abstract não descreve os exercícios.",
+  "grupo":"Exercício pré-operatório","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":null,"progressao":null,"supervisionado":null,
+  "trechos":["Preoperative exercise intervention before TKA can improve knee flexion and flexibility"],
+  "especificidade":{"nivel":"generico","trecho":null},
+  "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"WOMAC total agrupado (MD -10,59; IC95% -11,88 a -9,29) é significativo, mas o abstract não informa subescala/escala nem MCID do paper; sem MCID aplicável, não é possível confirmar >= MCID. Demais desfechos (ROM, força, qualidade de vida) não são dor/função/satisfação.","desfechos_base":[0]}
+ }],
+ "desfechos":[{
+  "instrumento":"WOMAC (escore agrupado)","dominio":"funcao","primario":null,"momento":"após a intervenção (pré-operatório)",
+  "comparacao":"exercício pré-operatório vs controle",
+  "resultado":"MD =-10.59; 95% CI: -11.88 to -9.29; Z=16.03; P<0.00001",
+  "significativo_entre_grupos":true,"diferenca_entre_grupos":-10.59,"ic95_inferior":-11.88,"ic95_superior":-9.29,"p_valor":null,"p_operador":null,
+  "melhora_intragrupo":null,"mcid_referencia":null,"mcid_fonte":"WOMAC total/escala não especificada no abstract; sem MCID aplicável","atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+  "trecho":"the WOMAC score (The Western Ontario and McMaster Universities Osteoarthritis Index), were higher for the experimental group patients (MD =-10.59; 95% CI: -11.88 to -9.29; Z=16.03; P<0.00001)"
+ }],
+ "eventos_adversos":{"descricao":"não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Só abstract disponível; dosagem dos exercícios não informada."
+}

@@ -1,0 +1,16 @@
+{
+  "pmid": "39510391",
+  "quando": "2026-12-08T23:46:10+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "The 13 included studies assessed prehabilitation among patients at risk of poor outcomes",
+      "resultado": "exato"
+    }
+  ]
+}

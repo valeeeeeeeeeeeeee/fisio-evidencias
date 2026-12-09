@@ -1,0 +1,138 @@
+{
+ "pmid": "39354997",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Lesão meniscal (condição ativa); exercício personalizado vs cuidado padrão sem exercício; dor/função; ECR com resultados."
+ },
+ "condicao": "menisco",
+ "populacao": {
+  "descricao": "Jogadores de ultimate frisbee (18-45 anos) com lesão meniscal grau I-II confirmada por imagem",
+  "n_total": 76,
+  "idade_media": null,
+  "trecho": "Seventy-six patients with confirmed meniscal injuries participated in the study, divided into an intervention group (n = 38) and a control group (n = 38)."
+ },
+ "grupos": [
+  {
+   "nome": "EPI (prescrição de exercício personalizada + cuidado padrão)",
+   "tipo": "exercicio",
+   "n": 38
+  },
+  {
+   "nome": "CON (cuidado padrão sem exercício)",
+   "tipo": "controle",
+   "n": 38
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Programa de exercício personalizado FITT-VP (personalized exercise prescription)",
+   "descricao": "Prescrição individualizada pelos princípios FITT-VP, combinando fortalecimento, aeróbico, flexibilidade, treino neuromuscular e exercício aquático, com ajustes online e presenciais (meses 1, 2, 3 e 6). Séries, repetições, carga e frequência estão em tabelas suplementares.",
+   "grupo": "EPI (prescrição de exercício personalizada + cuidado padrão)",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": "Intensidade ajustada gradualmente conforme FITT-VP",
+   "supervisionado": null,
+   "trechos": [
+    "In addition to standard care, participates received a personalized exercise prescription based on the FITT-VP principle.",
+    "Under the FITT-VP principle, the exercise intensity was gradually adjusted during training."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": "Currently, commonly used exercise modalities include strength training, aerobic training, flexibility training, neuromuscular training and aquatic exercise."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Diferenças entre grupos significativas porém abaixo do MCID (Lysholm, VAS e IKDC; diferenças calculadas a partir das médias). Melhora intragrupo do IKDC (70,131 para 93,315) >= MCID de 10 do paper; significância intragrupo não testada.",
+    "desfechos_base": [
+     2
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VAS dor (0-10)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "1 mês",
+   "grupo": "EPI (prescrição de exercício personalizada + cuidado padrão)",
+   "comparacao": "EPI vs CON",
+   "resultado": "EPI 1.921 ± 0.673 vs CON 2.710 ± 1.112 (p < 0.001)",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 2,
+   "mcid_fonte": "Paper: MCID 2-point reduction",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "The EPI group had a significantly lower VAS score at 1 month (1.921 ± 0.673) than the CON group (2.710 ± 1.112) (p < 0.001)."
+  },
+  {
+   "instrumento": "Lysholm (0-100)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "1 mês",
+   "grupo": "EPI (prescrição de exercício personalizada + cuidado padrão)",
+   "comparacao": "EPI vs CON",
+   "resultado": "EPI 86.316 ± 3.750 vs CON 82.579 ± 3.818 (p < 0.001)",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 10,
+   "mcid_fonte": "Paper: MCID 10-point improvement",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "The EPI group’s LRS score at 1 month (86.316 ± 3.750) was significantly higher than the CON group’s (82.579 ± 3.818) (p < 0.001)."
+  },
+  {
+   "instrumento": "IKDC subjetivo (0-100)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "6 meses",
+   "grupo": "EPI (prescrição de exercício personalizada + cuidado padrão)",
+   "comparacao": "EPI vs CON",
+   "resultado": "EPI 93.315 ± 1.847 vs CON 87.789 ± 4.437 (p < 0.001); basal EPI 70.131 ± 3.677",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "basal_grupo": 70.131,
+   "final_grupo": 93.315,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 10,
+   "mcid_fonte": "Paper: MCID 10-point improvement",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "IKDC | 71.079 ± 3.996 | 70.131 ± 3.677 | 0.286 ... 6-month follow-up | 87.789 ± 4.437 | 93.315 ± 1.847 | <0.001"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Financiamento público (Shantou Science and Technology Plan Medical and Health Project); sem conflito declarado.",
+  "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+ },
+ "observacoes": "Dosagem (séries, repetições, carga, frequência) está em Supplementary Tables 1 e 2, não disponíveis. Duração do programa: seis meses (texto não traz em semanas). Tabela 1 tem linhas duplicadas (Lysholm = Height; BMI = Weight), então o basal do Lysholm não foi usado. Texto e abstract divergem no ROM/TCAI/VAS aos 6 meses. Diferenças entre grupos não vêm prontas no paper, por isso ficam null."
+}

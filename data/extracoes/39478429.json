@@ -1,0 +1,18 @@
+{
+  "pmid": "39478429",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "pergunta 4: análise secundária de modificadores de efeito (diferenças de subgrupo/interação), sem resultado de eficácia entre os braços QE vs HE nem dosagem; só abstract disponível"},
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "Pacientes com dor patelofemoral (análise secundária de ECR de 26 semanas)",
+    "n_total": 200,
+    "trecho": "A secondary analysis of a 26-week randomized trial involving 200 participants with patellofemoral pain."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Abstract apenas. Relata somente diferenças de efeito entre subgrupos (modificadores), não o efeito principal QE vs HE; sem dosagem dos programas."
+}

@@ -1,0 +1,188 @@
+{
+ "pmid": "33616456",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "abstract",
+ "triagem": {
+  "incluido": true,
+  "motivo": "ECR em tendinopatia patelar (condição ativa); dois braços de exercício com cargas diferentes; VISA-P e NRS"
+ },
+ "condicao": "tendinopatia_patelar",
+ "populacao": {
+  "descricao": "Adultos com tendinopatia patelar crônica",
+  "n_total": 44,
+  "n_estudos": null,
+  "idade_media": null,
+  "trecho": "A total of 44 adult participants with chronic patellar tendinopathy were included and randomized"
+ },
+ "grupos": [
+  {
+   "nome": "MSR",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "HSR",
+   "tipo": "exercicio",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Treino de resistência lenta moderada (moderate slow resistance, MSR)",
+   "descricao": "Programa de resistência lenta com carga moderada (55% de 1RM), com volume total igual ao do grupo HSR. Exercícios específicos não descritos no abstract.",
+   "grupo": "MSR",
+   "series": null,
+   "repeticoes": null,
+   "carga": "55% de 1RM",
+   "frequencia_semanal": null,
+   "duracao_semanas": "12",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "randomized to undergo moderate slow resistance (MSR group; 55% of 1 RM)",
+    "a 12-week loading intervention for patellar tendinopathy"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Sem diferença entre MSR e HSR; VISA-P do grupo MSR melhorou 82.6-59.9 em 52 semanas (>= MCID 13), mantido. Em 12 semanas a melhora (12.6) fica abaixo do MCID.",
+    "desfechos_base": [
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Treino de resistência lenta pesada (heavy slow resistance, HSR)",
+   "descricao": "Programa de resistência lenta com carga alta (90% de 1RM), com volume total igual ao do grupo MSR. Exercícios específicos não descritos no abstract.",
+   "grupo": "HSR",
+   "series": null,
+   "repeticoes": null,
+   "carga": "90% de 1RM",
+   "frequencia_semanal": null,
+   "duracao_semanas": "12",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "heavy slow resistance (HSR group; 90% of 1 RM)",
+    "a 12-week loading intervention for patellar tendinopathy"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Sem diferença entre HSR e MSR; VISA-P do grupo HSR melhorou 79.7-58.8 em 52 semanas (>= MCID 13), mantido. Em 12 semanas a melhora (11.7) fica abaixo do MCID.",
+    "desfechos_base": [
+     3
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VISA-P",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "12 semanas",
+   "grupo": "MSR",
+   "comparacao": "MSR vs HSR",
+   "resultado": "MSR 59.9 -> 72.5; HSR não superior ao MSR em nenhum desfecho clínico",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": 59.9,
+   "final_grupo": 72.5,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 13,
+   "mcid_fonte": "config/criterios.yaml (VISA-P)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": false,
+   "trecho": "(MSR: 0 weeks, 59.9 ± 2.5; 12 weeks, 72.5 ± 2.9; 52 weeks, 82.6 ± 2.5)"
+  },
+  {
+   "instrumento": "VISA-P",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "52 semanas",
+   "grupo": "MSR",
+   "comparacao": "MSR vs HSR",
+   "resultado": "MSR 59.9 -> 82.6; HSR não superior ao MSR em nenhum desfecho clínico",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": 59.9,
+   "final_grupo": 82.6,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 13,
+   "mcid_fonte": "config/criterios.yaml (VISA-P)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "(MSR: 0 weeks, 59.9 ± 2.5; 12 weeks, 72.5 ± 2.9; 52 weeks, 82.6 ± 2.5)"
+  },
+  {
+   "instrumento": "VISA-P",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "12 semanas",
+   "grupo": "HSR",
+   "comparacao": "HSR vs MSR",
+   "resultado": "HSR 58.8 -> 70.5; HSR não superior ao MSR em nenhum desfecho clínico",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": 58.8,
+   "final_grupo": 70.5,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 13,
+   "mcid_fonte": "config/criterios.yaml (VISA-P)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": false,
+   "trecho": "(HSR: 0 weeks, 58.8 ± 4.3; 12 weeks, 70.5 ± 4.4; 52 weeks, 79.7 ± 4.6)"
+  },
+  {
+   "instrumento": "VISA-P",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "52 semanas",
+   "grupo": "HSR",
+   "comparacao": "HSR vs MSR",
+   "resultado": "HSR 58.8 -> 79.7; HSR não superior ao MSR em nenhum desfecho clínico",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": 58.8,
+   "final_grupo": 79.7,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 13,
+   "mcid_fonte": "config/criterios.yaml (VISA-P)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "(HSR: 0 weeks, 58.8 ± 4.3; 12 weeks, 70.5 ± 4.4; 52 weeks, 79.7 ± 4.6)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "observacoes": "Só abstract disponível; dosagem (séries, repetições, frequência, exercícios) não informada. Sem estatística entre grupos numérica; baseado em melhora intragrupo em 52 semanas (a de 12 semanas fica < MCID)."
+}

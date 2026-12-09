@@ -1,0 +1,92 @@
+{
+ "pmid": "35310174",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Meta-análise de ECRs de exercício pré-operatório vs controle em artroplastia (joelho e quadril) com desfecho de dor/função; resultado do joelho separado (condição artroplastia ativa)."
+ },
+ "condicao": "artroplastia",
+ "populacao": {
+  "descricao": "Adultos que aguardavam artroplastia total de quadril ou joelho (4 ECRs com joelho ou quadril/joelho, 3 só quadril; 7 estudos)",
+  "n_total": 614,
+  "n_estudos": 7,
+  "idade_media": null,
+  "trecho": "Of the seven studies included, the data of 614 patients were studied."
+ },
+ "grupos": [
+  {
+   "nome": "Reabilitação pré-operatória com exercício",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Controle",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Reabilitação pré-operatória com exercícios (preoperative rehabilitation: resistência, funcional, domiciliar, alongamento)",
+   "descricao": "Programas pré-operatórios agrupados: exercício de resistência, funcional, domiciliar e aquecimento com alongamento; dosagem não informada na meta-análise.",
+   "grupo": "Reabilitação pré-operatória com exercício",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Type of exercise | Functional exercise | Resistance exercise | Resistance exercise | Preoperative home exercise | Resistance exercise | Stretching warm-up training | Resistance exercise"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "No joelho, SMD de dor 0,00 (IC95% -0,18 a 0,19), sem diferença significativa e abaixo do SMD de 0,5 do projeto; conclusão dos autores: sem benefício clinicamente significativo.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "WOMAC/escores de dor (SMD, cirurgia de joelho)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "pós-operatório (não especificado)",
+   "grupo": null,
+   "comparacao": "exercício pré-operatório vs controle (artroplastia de joelho)",
+   "resultado": "SMD 0.00, IC95% -0.18 a 0.19; no significant changes",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.0,
+   "ic95_inferior": -0.18,
+   "ic95_superior": 0.19,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "config/criterios.yaml (SMD de meta-análise)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "0.00 was the standardized mean difference and (−0.18–0.19) was the 95% CI in knee surgery. No significant changes were observed"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Autores declaram não ter conflitos de interesse; financiamento não informado.",
+  "trecho": "The authors declare that they have no conflicts of interest."
+ },
+ "observacoes": "Meta-análise com métodos inconsistentes (seção 2.4 e 2.5 descrevem AKI/MLR, texto aparentemente copiado de outro estudo); dosagem dos programas não descrita. Verificador deve olhar a qualidade (AMSTAR 2)."
+}

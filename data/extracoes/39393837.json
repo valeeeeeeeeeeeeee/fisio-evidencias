@@ -1,0 +1,14 @@
+{
+ "pmid": "39393837",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "abstract",
+ "triagem": {"incluido": false, "motivo": "pergunta 1/3: meta-análise de OA de joelho, quadril e mão sem resultado numérico separado do joelho; só abstract disponível, subgrupo de joelho sem valores"},
+ "condicao": "oa_joelho",
+ "populacao": {"descricao": "Participantes com OA sintomática ou radiográfica de joelho, quadril ou mão (186 estudos)", "n_total": 12735, "n_estudos": 186, "idade_media": null,
+  "trecho": "A total of 186 studies comprising 12 735 participants with symptomatic or radiographic knee, hip or hand OA were included."},
+ "grupos": [],
+ "exercicios": [],
+ "desfechos": [],
+ "eventos_adversos": {"descricao": "não informado", "trecho": null},
+ "financiamento_conflitos": {"descricao": "não informado", "trecho": null}
+}

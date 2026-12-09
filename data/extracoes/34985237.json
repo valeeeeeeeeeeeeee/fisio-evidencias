@@ -1,0 +1,108 @@
+{
+ "pmid": "34985237",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "abstract",
+ "triagem": {"incluido": true, "motivo": "ECR em dor patelofemoral comparando dois protocolos de exercício (com e sem restrição de fluxo sanguíneo) com Kujala e dor"},
+ "condicao": "patelofemoral",
+ "populacao": {
+  "descricao": "Adultos de 18-40 anos com dor patelofemoral",
+  "n_total": 60,
+  "idade_media": null,
+  "trecho": "POPULATION: 60 volunteer patients, 18-40 years of age with patellofemoral pain."
+ },
+ "grupos": [
+  {"nome": "Fortalecimento de quadril e joelho a 70% de 1RM (referência)", "tipo": "exercicio", "n": null},
+  {"nome": "Fortalecimento com restrição de fluxo sanguíneo a 30% de 1RM (experimental)", "tipo": "exercicio", "n": null}
+ ],
+ "exercicios": [
+  {
+   "nome": "Fortalecimento de quadril e joelho de alta carga (hip and knee strengthening at 70% 1RM)",
+   "descricao": "Grupo de referência: exercícios de fortalecimento de quadril e joelho a 70% de 1 repetição máxima. Exercícios individuais não listados no abstract.",
+   "grupo": "Fortalecimento de quadril e joelho a 70% de 1RM (referência)",
+   "series": null,
+   "repeticoes": null,
+   "carga": "70% de 1RM",
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "4",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Participants were randomly assigned to (1 reference group) hip and knee strengthening at (70% of 1 repetition maximum)",
+    "Treatments took place 3 times per week for 4weeks"
+   ],
+   "especificidade": {"nivel": "generico", "trecho": null},
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Kujala (primário): sem diferença entre grupos e sem valores numéricos no abstract; melhora intragrupo só descrita como efeito significativo do tempo, sem magnitude. Dados insuficientes para comparar com o MCID.",
+    "desfechos_base": [0]
+   }
+  },
+  {
+   "nome": "Fortalecimento de quadril e joelho com restrição de fluxo sanguíneo (blood flow restriction strengthening)",
+   "descricao": "Grupo experimental: fortalecimento de quadril e joelho a 30% de 1RM com 70% da pressão de oclusão do membro. Exercícios individuais não listados no abstract.",
+   "grupo": "Fortalecimento com restrição de fluxo sanguíneo a 30% de 1RM (experimental)",
+   "series": null,
+   "repeticoes": null,
+   "carga": "30% de 1RM a 70% da pressão de oclusão do membro",
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "4",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "(2 experimental group) Strengthening with blood flow restriction at (30% of 1 repetition maximum at 70% of limb occlution pressure)",
+    "Treatments took place 3 times per week for 4weeks"
+   ],
+   "especificidade": {"nivel": "generico", "trecho": null},
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Kujala (primário) sem diferença entre grupos. Dor máxima (worst pain) pós-tratamento favoreceu o grupo BFR (p=0,02), mas sem diferença numérica, escala nem MCID informados; sem dados suficientes para atingir o MCID.",
+    "desfechos_base": [0, 1]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Kujala Anterior Knee Pain Scale",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "pós-tratamento e 2 meses",
+   "comparacao": "BFR vs fortalecimento convencional",
+   "resultado": "Sem diferença entre grupos no desfecho principal; efeito significativo do tempo em ambos os grupos; valores não informados no abstract",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml (Kujala/AKPS)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "No difference were found for the main outcome of this study between groups. There was a significant effect of time for all outcome measures in both groups."
+  },
+  {
+   "instrumento": "Dor máxima (worst pain)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "pós-tratamento",
+   "comparacao": "BFR vs fortalecimento convencional",
+   "resultado": "F(1,58)=5.27, P=0.02; médias 0.76 (0.48, 1.04) vs 1.30 (0.91, 1.68) no grupo de referência, melhor no grupo BFR; diferença e escala não informadas",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.02,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_referencia": null,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "in worst pain post-treatment F(1,58)=5.27, P=0.02, partial η2=0.08, 0.76 (0.48, 1.04) vs. reference group 1.30 (0.91, 1.68) with significantly better scores in the blood flow restriction group"
+  }
+ ],
+ "eventos_adversos": {"descricao": "não informado", "trecho": null},
+ "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+ "observacoes": "Apenas abstract disponível. Tamanho de cada grupo, exercícios individuais, séries e repetições não informados."
+}

@@ -1,0 +1,63 @@
+{
+  "pmid": "39233046",
+  "quando": "2026-12-08T23:45:49+00:00",
+  "total": 10,
+  "exatos": 8,
+  "aproximados": 2,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "13 RCTs on knee OA (KOA) (2800 participants) with 7 interventions: diet (D); exercise (E); diet and exercise (DE); pharmacological (L); psychological (P); psychological, diet, and exercise (PDE); and Mediterranean diets (M) were networked.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "In this review, we have used the term ‘exercise’ as an umbrella term to include physical activity, which is used to refer to everyday exercise (e.g., walking or cycling to work) or general activities of daily living (e.g., housework), and therapeutic exercise which includes structured, planned, and repetitive activities undertaken for the improvement or maintenance of OA.",
+      "resultado": "aproximado",
+      "similaridade": 0.999
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "In this review, we have used the term ‘exercise’ as an umbrella term to include physical activity, which is used to refer to everyday exercise (e.g., walking or cycling to work) or general activities of daily living (e.g., housework), and therapeutic exercise which includes structured, planned, and repetitive activities undertaken for the improvement or maintenance of OA.",
+      "resultado": "aproximado",
+      "similaridade": 0.999
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Only the DE intervention was statistically significant compared to the control (SMD: −2.2, 95%CI: −4.1, −0.2).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Only the DE intervention was statistically significant compared to the control (SMD: −2.2, 95%CI: −4.1, −0.2).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "E (SMD: −0.4, 95%CI: −2.9, 2.1)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "only PDE (SMD: −15.8, 95%CI: −22.2, −9.3) and DE (SMD: −3.2, 95%CI: −6.3, −0.2) were statistically different from the control.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "and E (SMD: 0.18, 95%CI: −3.5, 3.8) alone were not effective in improving physical function compared to control.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "Those that did were primarily related to exercise in the E or DE group, such as falls from the treadmill, tripping, muscle strain, or other body injuries.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "There was no funding provided for this work.",
+      "resultado": "exato"
+    }
+  ]
+}

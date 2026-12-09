@@ -1,0 +1,51 @@
+{
+  "pmid": "41905494",
+  "quando": "2026-12-08T23:51:05+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Following 10 withdrawals, 30 participants were included in the final analyses.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "once a day, with 3 sets of 15",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "repetitions of eccentric exercises for 12 weeks",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[2]",
+      "trecho": "became less than 4, on a scale 0–10, a 5 kg load was added.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "squatting down for 3 s to approximately 70° of knee",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "mean difference=-3.07, g=1.19, P<0.01) from pre - to ... 67.70% (mean difference= -2.93, g=1.10, P<0.01) in the EEG compared to the CG after the",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "difference=20.24, g=1.42, P<0.01) after the intervention in the EEG. ... statistically significantly higher by 18.50% (mean difference=12.20, g=0.74, P=0.04) in the",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "This research did not receive any specific grant from funding agencies in the public,",
+      "resultado": "exato"
+    }
+  ]
+}

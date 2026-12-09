@@ -1,0 +1,31 @@
+{
+ "pmid":"41905494","tipo_estudo":"ECR","fonte_texto":"texto_completo",
+ "triagem":{"incluido":true,"motivo":"ECR de exercício excêntrico (agachamento em declive) vs controle sem intervenção em tendinopatia patelar; desfechos VISA-P e EVA"},
+ "condicao":"tendinopatia_patelar",
+ "populacao":{"descricao":"Atletas profissionais (vôlei, basquete, handebol) de 18 a 35 anos com tendinopatia patelar unilateral; 40 randomizados, 30 analisados","n_total":30,"n_estudos":null,"idade_media":null,
+  "trecho":"Following 10 withdrawals, 30 participants were included in the final analyses."},
+ "grupos":[{"nome":"Grupo de exercício excêntrico (EEG)","tipo":"exercicio","n":null},{"nome":"Grupo controle (CG)","tipo":"controle","n":null}],
+ "exercicios":[{
+  "nome":"Agachamento excêntrico unipodal em prancha declinada (single-leg decline squat)",
+  "descricao":"Em pé sobre a perna lesionada em prancha com declive de 25°, agachar em 3 s até cerca de 70° de flexão do joelho com tronco ereto; retorno à posição inicial com a perna não lesionada. Carga adicionada em mochila conforme a dor.",
+  "grupo":"Grupo de exercício excêntrico (EEG)","fase":null,"series":"3","repeticoes":"15","carga":"Sem carga no início; acréscimo de 5 kg em mochila quando a dor na EVA ficou abaixo de 4","frequencia_semanal":"diária (uma vez ao dia)","duracao_semanas":"12",
+  "progressao":"Quando a dor na EVA (0-10) ficou abaixo de 4, adicionar 5 kg; se a dor permanecesse abaixo de 4, aumentar em incrementos de 5 kg na sessão seguinte",
+  "supervisionado":null,
+  "trechos":["once a day, with 3 sets of 15","repetitions of eccentric exercises for 12 weeks","became less than 4, on a scale 0–10, a 5 kg load was added."],
+  "especificidade":{"nivel":"especifico","trecho":"squatting down for 3 s to approximately 70° of knee"},
+  "classificacao_satisfacao":{"nivel":"recomendado","justificativa":"EVA de dor (0-10) 12 semanas: diferença entre grupos -2,93 (p<0,01), acima do MCID de 2 (NPRS); VISA-P teve diferença de 12,20 (p=0,04), abaixo do MCID de 13, mas melhora intragrupo de 20,24. Dor é desfecho secundário; o primário foi controle postural.","desfechos_base":[0]}
+ }],
+ "desfechos":[
+  {"instrumento":"EVA dor (0-10)","dominio":"dor","primario":false,"momento":"12 semanas","grupo":"Grupo de exercício excêntrico (EEG)","comparacao":"EEG vs CG","resultado":"EEG vs CG pós-intervenção: diferença média -2,93, P<0,01; queda intragrupo no EEG de -3,07, P<0,01",
+   "significativo_entre_grupos":true,"diferenca_entre_grupos":-2.93,"ic95_inferior":null,"ic95_superior":null,"p_valor":0.01,"p_operador":"<","melhora_intragrupo":-3.07,
+   "mcid_referencia":2,"mcid_fonte":"config/criterios.yaml (NPRS 0-10)","atinge_mcid":true,"melhora_intragrupo_atinge_mcid":true,
+   "trecho":"mean difference=-3.07, g=1.19, P<0.01) from pre - to ... 67.70% (mean difference= -2.93, g=1.10, P<0.01) in the EEG compared to the CG after the"},
+  {"instrumento":"VISA-P (0-100)","dominio":"dor","primario":false,"momento":"12 semanas","grupo":"Grupo de exercício excêntrico (EEG)","comparacao":"EEG vs CG","resultado":"EEG vs CG pós-intervenção: diferença média 12,20, P=0,04; melhora intragrupo no EEG de 20,24, P<0,01",
+   "significativo_entre_grupos":true,"diferenca_entre_grupos":12.2,"ic95_inferior":null,"ic95_superior":null,"p_valor":0.04,"p_operador":"=","melhora_intragrupo":20.24,
+   "mcid_referencia":13,"mcid_fonte":"config/criterios.yaml (VISA-P)","atinge_mcid":false,"melhora_intragrupo_atinge_mcid":true,
+   "trecho":"difference=20.24, g=1.42, P<0.01) after the intervention in the EEG. ... statistically significantly higher by 18.50% (mean difference=12.20, g=0.74, P=0.04) in the"}
+ ],
+ "eventos_adversos":{"descricao":"Não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"Sem financiamento específico; sem conflitos declarados","trecho":"This research did not receive any specific grant from funding agencies in the public,"},
+ "observacoes":"Desfecho primário do estudo é controle postural (CoPv, YBT), não elegível como dor/função; dor/função são secundários. EVA 0-10 usou o MCID do NPRS. Atrito de 25% (10 desistências); n por grupo não informado no texto. Supervisão: demonstrada no início e semanalmente por fisioterapeuta."
+}

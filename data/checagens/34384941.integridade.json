@@ -1,0 +1,32 @@
+{
+  "pmid": "34384941",
+  "doi": "10.1016/j.ptsp.2021.08.002",
+  "quando": "2026-12-08T23:51:35+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "registro retrospectivo (NCT03917849): primeiro envio 2019-04-08, início do estudo 2018-01-02"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Inertial flywheel vs heavy slow resistance training among athletes with patellar tendinopathy: A randomised trial",
+      "similaridade_titulo": 1.0,
+      "revista": "Physical Therapy in Sport",
+      "editora": "Elsevier BV"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT03917849",
+        "existe": true,
+        "data_inicio": "2018-01-02",
+        "primeiro_envio": "2019-04-08"
+      }
+    ],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ressalvas"
+}

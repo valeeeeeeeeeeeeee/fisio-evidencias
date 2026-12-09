@@ -1,0 +1,174 @@
+{
+ "pmid": "36320162",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "abstract",
+ "triagem": {
+  "incluido": true,
+  "motivo": "MA de exercício aquático vs sem exercício e vs terrestre; dor e função em OA de joelho"
+ },
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Pessoas com osteoartrite de joelho (22 ECRs)",
+  "n_total": 1394,
+  "n_estudos": 22,
+  "idade_media": null,
+  "trecho": "Twenty-two studies with 1394 participants were included."
+ },
+ "grupos": [
+  {
+   "nome": "Exercício aquático",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Sem exercício",
+   "tipo": "controle",
+   "n": 746
+  },
+  {
+   "nome": "Exercício terrestre",
+   "tipo": "exercicio",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Exercício aquático (aquatic exercise)",
+   "descricao": "Programa de exercício aquático para osteoartrite de joelho, agrupado em meta-análise; tipo de exercício, séries, carga e frequência não descritos no abstract.",
+   "grupo": "Exercício aquático",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Randomized controlled trials evaluating aquatic exercise for people with knee osteoarthritis compared with no exercise and land-based exercise were included."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Dor imediata vs sem exercício: SMD -0,58 (IC95% -0,82 a -0,33), significativo e >= 0,5 (regra SMD do projeto). Efeito em 3 meses (SMD -0,48) abaixo de 0,5; sem diferença vs exercício terrestre.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Dor relatada pelo paciente (SMD)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "imediatamente pós-intervenção",
+   "comparacao": "exercício aquático vs sem exercício",
+   "resultado": "SMD -0,58 (IC95% -0,82 a -0,33)",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -0.58,
+   "ic95_inferior": -0.82,
+   "ic95_superior": -0.33,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Compared with no exercise (13 trials with 746 participants), low-to high-certainty evidence revealed that aquatic exercise yielded significant improvements in patient-reported pain (SMD -0.58, 95% CI -0.82 to -0.33)"
+  },
+  {
+   "instrumento": "Rigidez (SMD)",
+   "dominio": "outro",
+   "primario": false,
+   "momento": "imediatamente pós-intervenção",
+   "comparacao": "exercício aquático vs sem exercício",
+   "resultado": "SMD -0,57 (IC95% -1,03 a -0,11)",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -0.57,
+   "ic95_inferior": -1.03,
+   "ic95_superior": -0.11,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "stiffness (SMD -0.57, 95% CI -1.03 to -0.11)"
+  },
+  {
+   "instrumento": "Função física (SMD)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "imediatamente pós-intervenção",
+   "comparacao": "exercício aquático vs sem exercício",
+   "resultado": "SMD -0,35 (IC95% -0,52 a -0,18)",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -0.35,
+   "ic95_inferior": -0.52,
+   "ic95_superior": -0.18,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "physical function (SMD -0.35, 95% CI -0.52 to -0.18) immediately postintervention"
+  },
+  {
+   "instrumento": "Dor relatada pelo paciente (SMD)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "3 meses pós-intervenção",
+   "comparacao": "exercício aquático vs sem exercício",
+   "resultado": "SMD -0,48 (IC95% -0,91 a -0,06)",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -0.48,
+   "ic95_inferior": -0.91,
+   "ic95_superior": -0.06,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "pain at three months postintervention (SMD -0.48, 95% CI -0.91 to -0.06)"
+  },
+  {
+   "instrumento": "Dor (SMD)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "pós-intervenção",
+   "comparacao": "exercício aquático vs exercício terrestre",
+   "resultado": "SMD -0,12 (IC95% -0,29 a 0,04); sem diferença",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": -0.12,
+   "ic95_inferior": -0.29,
+   "ic95_superior": 0.04,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "on pain (SMD -0.12, 95% CI -0.29 to 0.04)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Nenhum estudo relatou evento adverso grave relacionado ao exercício aquático.",
+  "trecho": "No study reported a serious adverse event in relation to aquatic exercise."
+ },
+ "financiamento_conflitos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "observacoes": "Só abstract disponível; dosagem não informada. Certeza GRADE baixa a alta."
+}

@@ -1,0 +1,22 @@
+{
+  "pmid": "36320162",
+  "doi": "10.1177/02692155221134240",
+  "quando": "2026-12-08T23:55:59+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Efficacy and safety of aquatic exercise in knee osteoarthritis: A systematic review and meta-analysis of randomized controlled trials",
+      "similaridade_titulo": 1.0,
+      "revista": "Clinical Rehabilitation",
+      "editora": "SAGE Publications"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}

@@ -1,0 +1,36 @@
+{
+  "pmid": "39094114",
+  "quando": "2026-12-08T23:44:15+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 23 studies involving 3824 patients, of whom 2294 (60%) were female, were included in the systematic review.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "A total of 13 (57%) studies provided telehealth-supported exercise programs, 4 (17%) provided physical activity programs, and 6 (26%) provided treatments in combination.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "In 19 studies, a significant difference and a small effect size were observed (n=2512; g=–0.39; 95% CI –0.67 to –0.11; P<.001",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "The meta-analysis supported the telehealth-based intervention with a Hedges g effect size of –0.51 (n=2373; 95% CI –0.98 to –0.05; P=.03",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The funders played no role in the design, conduct, or reporting of this study.",
+      "resultado": "exato"
+    }
+  ]
+}

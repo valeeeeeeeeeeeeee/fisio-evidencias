@@ -1,0 +1,21 @@
+{
+  "pmid": "40075371",
+  "quando": "2026-12-08T23:47:57+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 276 patients were included across the 11 studies, with 139 patients receiving BFRT treatment and 137 patients undergoing conventional rehabilitation.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

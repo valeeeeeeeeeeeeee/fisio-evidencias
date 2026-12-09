@@ -1,0 +1,24 @@
+{
+  "pmid": "34985237",
+  "doi": "10.23736/S1973-9087.22.06691-6",
+  "quando": "2026-12-08T23:52:48+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "ECR sem número de registro encontrado no texto disponível"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Comparing hip and knee focused exercises versus hip and knee focused exercises with the use of blood flow restriction training in adults with patellofemoral pain",
+      "similaridade_titulo": 1.0,
+      "revista": "European Journal of Physical and Rehabilitation Medicine",
+      "editora": "Edizioni Minerva Medica"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ressalvas"
+}

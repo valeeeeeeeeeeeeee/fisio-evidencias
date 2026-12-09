@@ -1,0 +1,7 @@
+{"pmid":"33609357","tipo_estudo":"meta_analise","fonte_texto":"abstract",
+"triagem":{"incluido":false,"motivo":"pergunta 1: revisão multi-região (ombro, quadril, joelho) sem resultado separado do joelho; só abstract disponível"},
+"condicao":"patelofemoral",
+"populacao":{"descricao":"Adultos com distúrbios musculoesqueléticos de membros superiores e inferiores (inclui dor patelofemoral e OA entre outros), sem resultado separado do joelho","n_total":1244,"n_estudos":21,"idade_media":null,"trecho":"Twenty-one randomized controlled trials (n = 1244 participants) were included."},
+"grupos":[],"exercicios":[],"desfechos":[],
+"eventos_adversos":{"descricao":"não informado","trecho":null},
+"financiamento_conflitos":{"descricao":"não informado","trecho":null}}

@@ -1,0 +1,96 @@
+{
+  "pmid": "38363950",
+  "quando": "2026-12-08T23:43:42+00:00",
+  "total": 17,
+  "exatos": 17,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Forty-five participants (19 males and 26 females) were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The participants performed ten repetitions and 3 sets of each exercise, with 30-second breaks in between 2 sets.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Participants in this group performed 4 weeks of hip strengthening exercises along with CPT.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "To perform hip abductor strengthening, the participants were in a side-lying position with the hip and knees extended and an elastic band tied proximal to the ankle joint.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "The participants performed ten repetitions and 3 sets of each exercise, with 30-second breaks in between 2 sets.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Participants in this group performed 4 weeks of hip strengthening exercises along with CPT.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "The participants were in a side-lying position with the feet together, the hip and knee flexed nearly 45°, and elastic resistance strapped across the knees.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "The participants performed ten repetitions and 3 sets of each exercise, with 30-second breaks in between 2 sets.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "Participants in this group performed 4 weeks of hip strengthening exercises along with CPT.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].especificidade.trecho",
+      "trecho": "The participants sat at the edge of a treatment table with 90° knee flexion.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "The participants did each exercise with ten repetitions and 3 sets.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[1]",
+      "trecho": "Participants in this group performed 4 weeks of proprioceptive training of the affected knee joint along with CPT.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].especificidade.trecho",
+      "trecho": "This proprioceptive training consisted of 8 exercises which includeda.Exercise for balance on 1 leg on a stable surface (duration—10 sec. with 300 knee flexion)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "EG 1- CG | 44.533 | 4.092 | <.001* ... EG 1 | 51.200 ± 11.977 | <.001* | 4.275",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "EG 1- EG 2 | 14.733 | 4.092 | .002*",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "EG 2- CG | 29.800 | 4.092 | <.001* ... EG 2 | 38.800 ± 8.291 | <.001* | 4.680",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors have no conflicts of interest to disclose.",
+      "resultado": "exato"
+    }
+  ]
+}

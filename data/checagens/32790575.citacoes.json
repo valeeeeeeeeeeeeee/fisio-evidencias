@@ -1,0 +1,46 @@
+{
+  "pmid": "32790575",
+  "quando": "2026-12-08T23:51:11+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 46 patients (25, static stretching; 21, dynamic stretching) participated.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "dynamic hamstring stretching with strengthening exercises was superior for improving muscle activation time and clinical outcomes compared with static hamstring stretching with strengthening exercises",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "dynamic hamstring stretching with strengthening exercises",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "compared with static hamstring stretching with strengthening exercises",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "static hamstring stretching with strengthening exercises",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Significantly improved muscle activation time and clinical outcomes of the affected knees were observed in the dynamic stretching group compared with the static stretching group (all Ps < 0.01 for hamstring, quadriceps, VAS, and AKPS).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "Significantly improved muscle activation time and clinical outcomes of the affected knees were observed in the dynamic stretching group compared with the static stretching group (all Ps < 0.01 for hamstring, quadriceps, VAS, and AKPS).",
+      "resultado": "exato"
+    }
+  ]
+}

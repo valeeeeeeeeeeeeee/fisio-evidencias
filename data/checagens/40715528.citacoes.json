@@ -1,0 +1,36 @@
+{
+  "pmid": "40715528",
+  "quando": "2026-12-08T23:48:46+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "The total sample size of included studies was 463.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "EG: core stability exercises + traditional exercises; CG: traditional exercisse",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The meta-analysis demonstrated strong evidence of significant improvement in IKDC score and hop test score",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "The meta-analysis suggested strong evidence of non-significant changes in VAS, KOOS-pain, and HSS scores between the CE and the traditional exercise groups.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

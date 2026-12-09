@@ -1,0 +1,33 @@
+{
+ "pmid":"39808622","tipo_estudo":"meta_analise","fonte_texto":"texto_completo",
+ "triagem":{"incluido":true,"motivo":"Meta-análise de 6 ECRs em pós-LCA (condição ativa); braço com treino de equilíbrio em realidade virtual adicionado à reabilitação convencional; desfechos IKDC e VAS. Dúvida: o controle também recebe treino de equilíbrio convencional."},
+ "condicao":"lca",
+ "populacao":{"descricao":"Pacientes após reconstrução unilateral do LCA com autoenxerto, 6 ECRs","n_total":464,"n_estudos":6,"idade_media":null,
+  "trecho":"A total of 6 RCTs from 2020–2023 [24–29] involving 464 patients after unilateral ACLR were included (232 patients in the treatment group and 232 patients in the control group)."},
+ "grupos":[{"nome":"Treino de equilíbrio em realidade virtual + reabilitação convencional","tipo":"exercicio","n":232},{"nome":"Reabilitação convencional","tipo":"controle","n":232}],
+ "exercicios":[{
+  "nome":"Treino de equilíbrio em realidade virtual (virtual reality balance training)",
+  "descricao":"Treino de equilíbrio com sistemas de realidade virtual (esteira VR, Dynstable, TechnoBody) somado à reabilitação convencional; protocolos variam entre os estudos e não são detalhados no texto (ver Tabela S1 suplementar, não disponível).",
+  "grupo":"Treino de equilíbrio em realidade virtual + reabilitação convencional","fase":null,
+  "series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":"8-12",
+  "progressao":null,"supervisionado":null,
+  "trechos":["The minimum intervention duration was 8 weeks and the maximum was 12 weeks."],
+  "especificidade":{"nivel":"generico","trecho":null},
+  "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"Efeito agrupado significativo no IKDC (MD 3,88) mas abaixo do MCID de 11,5; VAS sem MCID aplicável (escala não informada); evidência de certeza baixa/muito baixa.","desfechos_base":[0,1]}
+ }],
+ "desfechos":[
+  {"instrumento":"IKDC","dominio":"funcao","primario":true,"momento":"8-12 semanas","comparacao":"RV + convencional vs convencional (meta-análise)",
+   "resultado":"MD = 3.88, 95%CI: 0.95~6.81, P = 0.01, I2 = 90%","significativo_entre_grupos":true,
+   "diferenca_entre_grupos":3.88,"ic95_inferior":0.95,"ic95_superior":6.81,"p_valor":0.01,"p_operador":"=",
+   "mcid_referencia":11.5,"mcid_fonte":"config/criterios.yaml","atinge_mcid":false,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"MD = 3.88, 95%CI: 0.95~6.81, P = 0.01, I2 = 90%"},
+  {"instrumento":"VAS","dominio":"dor","primario":false,"momento":"8-12 semanas","comparacao":"RV + convencional vs convencional (meta-análise)",
+   "resultado":"MD = -0.52, 95%CI: -0.65~-0.39, P<0.00001, I2 = 0%","significativo_entre_grupos":true,
+   "diferenca_entre_grupos":-0.52,"ic95_inferior":-0.65,"ic95_superior":-0.39,"p_valor":null,"p_operador":null,
+   "mcid_referencia":null,"mcid_fonte":"escala do VAS não informada no paper","atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"VR balance training significantly reduced VAS pain scores in postoperative patients with ACLR, compared with the control group (MD = -0.52, 95%CI: -0.65~-0.39, P<0.00001, I2 = 0%, Fig 8)"}
+ ],
+ "eventos_adversos":{"descricao":"Não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"Financiamento público (National Natural Science Foundation of China e Tianjin Health Commission); sem conflito com fabricante declarado.","trecho":"Funding: The funding support from the National Natural Science Foundation of China (Grant no. 81873316) and the Tianjin Health Commission Jinmen medical talent project (Grant no. TJSJMYXYC-D2-028) for this work is gratefully acknowledged."},
+ "observacoes":"Dosagem detalhada no material suplementar (S1 Table), não disponível. Controle recebe reabilitação convencional que pode incluir treino de equilíbrio; o fator testado é a modalidade VR. Verificador: avaliar AMSTAR 2."
+}

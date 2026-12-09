@@ -1,0 +1,31 @@
+{
+  "pmid": "34985237",
+  "quando": "2026-12-08T23:55:24+00:00",
+  "total": 4,
+  "exatos": 4,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "Participants were randomly assigned to (1 reference group) hip and knee strengthening",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "DESIGN: A randomized observed-blind controlled trial.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "Between group differences showed a significant difference for isometric strength of Knee extensor values at 2 month follow-up F(1,58)=5.56, P=0.02",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "0.76 (0.48, 1.04) vs. reference group 1.30 (0.91, 1.68)",
+      "resultado": "exato"
+    }
+  ]
+}

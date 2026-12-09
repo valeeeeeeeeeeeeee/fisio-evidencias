@@ -1,0 +1,12 @@
+{
+ "pmid":"42394841","tipo_estudo":"meta_analise","fonte_texto":"texto_completo",
+ "triagem":{"incluido":false,"motivo":"pergunta 2: restrição de fluxo sanguíneo (BFR) é o fator testado; comparadores majoritariamente com o mesmo exercício sem BFR (acréscimo ao mesmo exercício)"},
+ "condicao":"patelofemoral",
+ "populacao":{"descricao":"Adolescentes e adultos com dor patelofemoral, 11 ECRs na meta-análise","n_total":508,"n_estudos":11,"idade_media":null,"trecho":"A total of 11 studies were included in the quantitative synthesis, comprising 508 participants"},
+ "grupos":[],
+ "exercicios":[],
+ "desfechos":[],
+ "eventos_adversos":{"descricao":"não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Excluída na revisão: BFRT vs exercício sem BFR (ex.: 'the same training performed without blood flow restriction'); exercício igual entre braços."
+}

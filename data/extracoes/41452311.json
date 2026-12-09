@@ -1,0 +1,26 @@
+{
+ "pmid":"41452311","tipo_estudo":"ECR","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"ECR com dois braços de exercício diferentes (LL-BFRT vs HSRT), tendinopatia patelar, desfecho dor/VISA-P; texto completo indisponível, só abstract"},
+ "condicao":"tendinopatia_patelar",
+ "populacao":{"descricao":"Participantes com tendinopatia patelar unilateral crônica (homens)","n_total":null,"idade_media":null,"trecho":"Participants with chronic unilateral PT were randomized to a 12-week rehabilitation program based on either LL-BFRT (n = 16) or HSRT (n = 20)."},
+ "grupos":[{"nome":"LL-BFRT","tipo":"exercicio","n":16},{"nome":"HSRT","tipo":"exercicio","n":20}],
+ "exercicios":[
+  {"nome":"Treino resistido de baixa carga com restrição de fluxo sanguíneo (low-load blood-flow restricted training, LL-BFRT)","descricao":"Programa de reabilitação de 12 semanas com treino resistido de baixa carga associado a restrição de fluxo sanguíneo; detalhes de execução não informados no abstract.","grupo":"LL-BFRT","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":"12","progressao":null,"supervisionado":null,
+   "trechos":["Participants with chronic unilateral PT were randomized to a 12-week rehabilitation program based on either LL-BFRT (n = 16) or HSRT (n = 20)."],
+   "especificidade":{"nivel":"generico","trecho":null},
+   "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"No desfecho primário (NRS no SLDS, 12 semanas) a melhora intragrupo foi 3,9 para 2,2 (1,7 ponto), abaixo do MCID de 2; sem diferença entre grupos numérica; VISA-P sem valores no abstract.","desfechos_base":[0]}},
+  {"nome":"Treino resistido pesado e lento (heavy slow resistance training, HSRT)","descricao":"Programa de reabilitação de 12 semanas com treino resistido pesado e lento; detalhes de execução não informados no abstract.","grupo":"HSRT","series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":"12","progressao":null,"supervisionado":null,
+   "trechos":["Participants with chronic unilateral PT were randomized to a 12-week rehabilitation program based on either LL-BFRT (n = 16) or HSRT (n = 20)."],
+   "especificidade":{"nivel":"generico","trecho":null},
+   "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"No desfecho primário (NRS no SLDS, 12 semanas) a melhora intragrupo foi 4,2 para 2,2 (2,0 pontos), no limite do MCID de 2 mas sem comparação numérica entre grupos; classificado conservadoramente pelos dados do abstract.","desfechos_base":[1]}}
+ ],
+ "desfechos":[
+  {"instrumento":"NRS 0-10 durante single-leg decline squat","dominio":"dor","primario":true,"momento":"12 semanas","grupo":"LL-BFRT","comparacao":"LL-BFRT vs HSRT","resultado":"LL-BFRT: 0 weeks 3.9 ± 0.5, 12 weeks 2.2 ± 0.5; sem diferença entre grupos relatada","significativo_entre_grupos":null,"diferenca_entre_grupos":null,"ic95_inferior":null,"ic95_superior":null,"p_valor":null,"p_operador":null,"basal_grupo":3.9,"final_grupo":2.2,"melhora_intragrupo":null,"mcid_referencia":2,"mcid_fonte":"config/criterios.yaml (NPRS 0-10)","atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"LL-BFRT: 0 weeks 3.9 ± 0.5, 12 weeks 2.2 ± 0.5, 52 weeks 1.8 ± 0.5"},
+  {"instrumento":"NRS 0-10 durante single-leg decline squat","dominio":"dor","primario":true,"momento":"12 semanas","grupo":"HSRT","comparacao":"LL-BFRT vs HSRT","resultado":"HSRT: 0 weeks 4.2 ± 0.4, 12 weeks 2.2 ± 0.4; sem diferença entre grupos relatada","significativo_entre_grupos":null,"diferenca_entre_grupos":null,"ic95_inferior":null,"ic95_superior":null,"p_valor":null,"p_operador":null,"basal_grupo":4.2,"final_grupo":2.2,"melhora_intragrupo":null,"mcid_referencia":2,"mcid_fonte":"config/criterios.yaml (NPRS 0-10)","atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"HSRT (0 weeks 4.2 ± 0.4, 12 weeks 2.2 ± 0.4, 52 weeks 1.1 ± 0.5)"}
+ ],
+ "eventos_adversos":{"descricao":"não informado","trecho":null},
+ "financiamento_conflitos":{"descricao":"não informado","trecho":null},
+ "observacoes":"Apenas abstract disponível: dosagem não informada. VISA-P descrito como clinicamente relevante, sem valores."
+}

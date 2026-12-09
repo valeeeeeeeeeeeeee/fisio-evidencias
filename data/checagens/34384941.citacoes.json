@@ -1,0 +1,36 @@
+{
+  "pmid": "34384941",
+  "quando": "2026-12-08T23:51:39+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Fourty two participants (1 woman, 41 men) with longstanding (>3 months) patellar tendinopathy were randomised into inertial flywheel resistance (N = 21) or heavy slow resistance (N = 21) group.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Both programmes consisted of three supervised inertial flywheel or heavy slow resistance exercise sessions per week in a fitness center during 12 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Both programmes consisted of three supervised inertial flywheel or heavy slow resistance exercise sessions per week in a fitness center during 12 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Both groups showed significant improvements in VISA-P scores from 0 to 12 weeks but there was not statistically significant between-group difference (P = 0.506).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "No adverse events or side effects occurred in any of the groups during the intervention period.",
+      "resultado": "exato"
+    }
+  ]
+}

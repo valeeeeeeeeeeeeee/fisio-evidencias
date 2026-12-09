@@ -1,0 +1,36 @@
+{
+  "pmid": "39298099",
+  "quando": "2026-12-08T23:44:52+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "people with persistent knee pain more than 3 months after a total knee replacement",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "This study's interventions were pain neuroscience education alone and pain neuroscience education plus neuromuscular exercise.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "This study's interventions were pain neuroscience education alone and pain neuroscience education plus neuromuscular exercise.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "There were no statistically significant between-group differences for pain reduction or functional improvement.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "There were no statistically significant between-group differences for pain reduction or functional improvement.",
+      "resultado": "exato"
+    }
+  ]
+}

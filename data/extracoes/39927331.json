@@ -1,0 +1,63 @@
+{
+ "pmid": "39927331",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {"incluido": true, "motivo": "Meta-análise de ECRs que compara exercício terapêutico específico vs reabilitação convencional após cirurgia do LCA, com dor e função."},
+ "condicao": "lca",
+ "populacao": {
+  "descricao": "Pacientes após cirurgia do LCA (11 ECRs; idades de 10 a 36 anos)",
+  "n_total": 552, "n_estudos": 11, "idade_media": null,
+  "trecho": "A total of 11 randomized controlled trials (whole-body vibration training = 4, core-stability training = 2, strength training = 3, blood flow restriction training = 1, and aquatic training = 1) involving 552 anterior cruciate ligament surgery patients were included."
+ },
+ "grupos": [
+  {"nome": "Exercício terapêutico específico", "tipo": "exercicio", "n": null},
+  {"nome": "Reabilitação convencional", "tipo": "controle", "n": null}
+ ],
+ "exercicios": [
+  {
+   "nome": "Exercício terapêutico específico agregado (specific exercise therapy: vibração de corpo inteiro, estabilização do core, fortalecimento, restrição de fluxo, aquático)",
+   "descricao": "Categoria agrupada na meta-análise: treino com vibração de corpo inteiro, estabilização do core, fortalecimento (incluindo isocinético e nórdico), restrição de fluxo sanguíneo e treino aquático, adicionados à reabilitação e comparados à reabilitação convencional. Dosagem varia entre estudos e não é agregada.",
+   "grupo": "Exercício terapêutico específico",
+   "series": null, "repeticoes": null, "carga": null, "frequencia_semanal": null,
+   "duracao_semanas": null, "progressao": null, "supervisionado": null,
+   "trechos": ["The treatment duration varied from 1 to 6 months."],
+   "especificidade": {"nivel": "generico", "trecho": null},
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Função do joelho (Lysholm/IKDC): SMD 2,06 (IC95% 0,88 a 3,24; p = 0,001), significativo e acima do limiar de SMD 0,5. Dor (VAS) significativa, mas com diferença de -0,53. Alta heterogeneidade (I2 = 91,1%).",
+    "desfechos_base": [1]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VAS dor", "dominio": "dor", "primario": true, "momento": "pós-intervenção (1 a 6 meses)",
+   "comparacao": "exercício terapêutico vs reabilitação convencional",
+   "resultado": "WMD = −0.53, 95% CI: −0.82 ‐ −0.24, and p < 0.001",
+   "significativo_entre_grupos": true, "diferenca_entre_grupos": -0.53,
+   "ic95_inferior": -0.82, "ic95_superior": -0.24, "p_valor": 0.001, "p_operador": "<",
+   "melhora_intragrupo": null, "mcid_referencia": null, "mcid_fonte": "escala da VAS não informada no paper (0-10 ou 0-100); MCID não aplicado",
+   "atinge_mcid": null, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "ET significantly lowered VAS scores compared to conventional rehabilitation (WMD = −0.53, 95% CI: −0.82 ‐ −0.24, and p < 0.001)"
+  },
+  {
+   "instrumento": "Função do joelho (Lysholm/IKDC, SMD)", "dominio": "funcao", "primario": true, "momento": "pós-intervenção",
+   "comparacao": "exercício terapêutico vs reabilitação convencional",
+   "resultado": "SMD = 2.06, 95% CI: 0.88 ‐ 3.24, and p = 0.001",
+   "significativo_entre_grupos": true, "diferenca_entre_grupos": 2.06,
+   "ic95_inferior": 0.88, "ic95_superior": 3.24, "p_valor": 0.001, "p_operador": "=",
+   "melhora_intragrupo": null, "mcid_referencia": 0.5, "mcid_fonte": "regra provisória do projeto para SMD (config/criterios.yaml)",
+   "atinge_mcid": true, "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "ET significantly improved knee joint function (SMD = 2.06, 95% CI: 0.88 ‐ 3.24, and p = 0.001)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Os estudos originais não informaram eventos adversos.",
+  "trecho": "the original studies did not provide relevant information on possible adverse events"
+ },
+ "financiamento_conflitos": {
+  "descricao": "Financiamento do projeto da Jiangsu University; sem conflitos declarados.",
+  "trecho": "This research was supported by the Jiangsu University blue project funding project."
+ },
+ "observacoes": "Meta-análise com categorias agregadas e heterogeneidade alta; dosagem por exercício não extraível do agregado. Risco de viés avaliado com RoB 2.0 (não AMSTAR 2)."
+}

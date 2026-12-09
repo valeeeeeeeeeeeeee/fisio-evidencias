@@ -1,0 +1,51 @@
+{
+  "pmid": "36752745",
+  "quando": "2026-12-08T23:56:49+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Thirty-four male youth soccer players (15-16 years) with PT were randomly assigned to a CON ( n = 18) or ALT ( n = 16) program.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The ALT program consisted of 60 minutes of balance training, eccentric and isometric exercises, static stretching, and a dual-task progression.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Both programs were conducted until painlessness was reported during full training load.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "The ALT program consisted of 60 minutes of balance training, eccentric and isometric exercises, static stretching, and a dual-task progression.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "The CON program consisted of 30 minutes of eccentric and isometric exercises and static stretching.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Both programs were conducted until painlessness was reported during full training load.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "The CON program consisted of 30 minutes of eccentric and isometric exercises and static stretching.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Players in the ALT group required a shorter program duration (ALT: 47.1 ± 15.6 days, CON: 58.2 ± 24.6 days)",
+      "resultado": "exato"
+    }
+  ]
+}

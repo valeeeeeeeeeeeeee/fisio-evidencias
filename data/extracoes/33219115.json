@@ -1,0 +1,231 @@
+{
+ "pmid": "33219115",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "ECR de tendinopatia patelar comparando dois programas de exercício (PTLE vs EET) com VISA-P, satisfação e retorno ao esporte"
+ },
+ "condicao": "tendinopatia_patelar",
+ "populacao": {
+  "descricao": "Atletas de 18-35 anos com tendinopatia patelar crônica confirmada por ultrassom",
+  "n_total": 76,
+  "idade_media": "24 anos (DP 4)",
+  "trecho": "76 patients with clinically diagnosed and ultrasound-confirmed PT were randomly assigned in a 1:1 ratio to receive either PTLE or EET"
+ },
+ "grupos": [
+  {
+   "nome": "PTLE",
+   "tipo": "exercicio",
+   "n": 38
+  },
+  {
+   "nome": "EET",
+   "tipo": "exercicio",
+   "n": 38
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Isometria de quadríceps no leg press ou cadeira extensora, unilateral (single-leg isometric hold)",
+   "descricao": "PTLE estágio 1: contração isométrica de quadríceps em flexão de joelho de 60°, unilateral, dentro do limite de dor aceitável (VAS <= 3).",
+   "grupo": "PTLE",
+   "fase": "estágio 1",
+   "series": null,
+   "repeticoes": "5 repetições de 45 s",
+   "carga": "70% da contração voluntária máxima",
+   "frequencia_semanal": "diária",
+   "duracao_semanas": "24 (programa total; duração de cada estágio individualizada, mínimo 1 semana)",
+   "progressao": "Avanço ao estágio seguinte se VAS <= 3 no agachamento unipodal (teste de provocação de dor) e exercícios do estágio feitos por pelo menos 1 semana; isometria mantida nos estágios seguintes",
+   "supervisionado": false,
+   "trechos": [
+    "stage 1 consisted of daily isometric exercises (single-leg leg-press or leg-extension, 5 repetitions of 45 s mid-range (60° knee flexion) quadriceps isometric hold at 70% of maximum voluntary contraction)",
+    "We have provided detailed information regarding the unsupervised exercise programmes in the patient information brochures",
+    "Patients were randomly assigned to PTLE within the limits of acceptable pain (interventional treatment) or pain-provoking EET (control treatment) during 24 weeks (figure 2).",
+    "Progression to each subsequent stage was defined using individualised progression criteria, based on the level of pain experienced during a pain provocation test that consisted of one single-leg squat. If the VAS-score was 3 or less and exercises of the stage were performed for at least 1 week, progression to the next stage was advised."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "stage 1 consisted of daily isometric exercises (single-leg leg-press or leg-extension, 5 repetitions of 45 s mid-range (60° knee flexion) quadriceps isometric hold at 70% of maximum voluntary contraction)"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "VISA-P (MCID 13, declarado no paper): diferença entre grupos 9 (IC95% 1 a 16; p=0,023) a favor do PTLE, mas < MCID; melhora intragrupo de 56 para 84 (>= MCID). Promissor.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Exercício isotônico unilateral no leg press ou cadeira extensora (single-leg isotonic leg-press/leg-extension)",
+   "descricao": "PTLE estágio 2: isotônico unilateral, progredindo de maior repetição/menor amplitude para menos repetições, mais carga e maior amplitude; isometria do estágio 1 mantida.",
+   "grupo": "PTLE",
+   "fase": "estágio 2",
+   "series": "4",
+   "repeticoes": "15 progredindo para 6",
+   "carga": "carga crescente (não quantificada)",
+   "frequencia_semanal": "isotônico em dias alternados (a cada segundo dia); isometria a cada primeiro dia",
+   "duracao_semanas": "24 (programa total; duração de cada estágio individualizada, mínimo 1 semana)",
+   "progressao": "Início 4 séries de 15 repetições entre 10° e 60° de flexão, progredindo para 4 séries de 6 com carga crescente e ângulos entre quase extensão total e 90° de flexão",
+   "supervisionado": false,
+   "trechos": [
+    "Stage 2 consisted of the isometric exercises of stage 1 on every first day, and new isotonic exercises performed on every second day.",
+    "The isotonic exercises were also performed as a single-leg leg-press or leg-extension, and started with 4 sets of 15 repetitions between 10° and 60° of knee flexion and slowly progressed to 4 sets of 6 repetitions with increasing load and knee angles between almost full extension and 90° flexion.",
+    "Progression to each subsequent stage was defined using individualised progression criteria, based on the level of pain experienced during a pain provocation test that consisted of one single-leg squat. If the VAS-score was 3 or less and exercises of the stage were performed for at least 1 week, progression to the next stage was advised.",
+    "Patients were randomly assigned to PTLE within the limits of acceptable pain (interventional treatment) or pain-provoking EET (control treatment) during 24 weeks (figure 2)."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "The isotonic exercises were also performed as a single-leg leg-press or leg-extension, and started with 4 sets of 15 repetitions between 10° and 60° of knee flexion and slowly progressed to 4 sets of 6 repetitions with increasing load and knee angles between almost full extension and 90° flexion."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "VISA-P (MCID 13, declarado no paper): diferença entre grupos 9 (IC95% 1 a 16; p=0,023) a favor do PTLE, mas < MCID; melhora intragrupo de 56 para 84 (>= MCID). Promissor.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Pliometria e corrida: jump squats, box jumps e mudanças de direção (plyometric loading: jump squats, box jumps, cutting manoeuvers)",
+   "descricao": "PTLE estágio 3: carga de armazenamento de energia, de bilateral para unilateral; isometria e isotônico mantidos.",
+   "grupo": "PTLE",
+   "fase": "estágio 3",
+   "series": "3 progredindo para 6",
+   "repeticoes": "10",
+   "carga": "não informado",
+   "frequencia_semanal": "a cada terceiro dia",
+   "duracao_semanas": "24 (programa total; duração de cada estágio individualizada, mínimo 1 semana)",
+   "progressao": "Início com 3 séries de 10 repetições com as duas pernas, progredindo para 6 séries de 10 com uma perna",
+   "supervisionado": false,
+   "trechos": [
+    "Stage 3 consisted of plyometric (energy storage) loading and running exercises (jump squats, box jumps and cutting manoeuvers) on every third day, starting with 3 sets of 10 repetitions using both legs and slowly progressed to 6 sets of 10 repetitions using one leg.",
+    "Progression to each subsequent stage was defined using individualised progression criteria, based on the level of pain experienced during a pain provocation test that consisted of one single-leg squat. If the VAS-score was 3 or less and exercises of the stage were performed for at least 1 week, progression to the next stage was advised.",
+    "Patients were randomly assigned to PTLE within the limits of acceptable pain (interventional treatment) or pain-provoking EET (control treatment) during 24 weeks (figure 2)."
+   ],
+   "especificidade": {
+    "nivel": "programa",
+    "trecho": "Stage 3 consisted of plyometric (energy storage) loading and running exercises (jump squats, box jumps and cutting manoeuvers) on every third day, starting with 3 sets of 10 repetitions using both legs and slowly progressed to 6 sets of 10 repetitions using one leg."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "VISA-P (MCID 13, declarado no paper): diferença entre grupos 9 (IC95% 1 a 16; p=0,023) a favor do PTLE, mas < MCID; melhora intragrupo de 56 para 84 (>= MCID). Promissor.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Agachamento declinado unilateral excêntrico (single-leg decline squat, eccentric exercise therapy)",
+   "descricao": "EET: agachamento unilateral em prancha declinada de 25°, fase excêntrica com a perna sintomática e concêntrica sobretudo com a perna contralateral, com dor (VAS >= 5).",
+   "grupo": "EET",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": "carga adicional em mochila, se pouca ou nenhuma dor (valor não informado)",
+   "frequencia_semanal": "2x/dia",
+   "duracao_semanas": "12 (primeiro estágio)",
+   "progressao": "Carga em mochila para aumentar a intensidade; estágio 2 (exercícios específicos do esporte) se adesão completa e dor aceitável",
+   "supervisionado": false,
+   "trechos": [
+    "The control treatment was pain-provoking EET, performed twice daily for a duration of 12 weeks (first stage).",
+    "Stage 1 of the EET consisted of a single-leg decline squat, where the downward component (eccentric phase) was performed with the symptomatic leg and the upward component (concentric phase) mainly performed using the contralateral leg.",
+    "The eccentric exercises were performed on a decline board with a 25° slope",
+    "Additional load in a backpack was advised to increase the intensity of the exercise if no or only minimal pain was experienced when performing the exercises.",
+    "Patients were instructed to perform the exercises with pain (VAS score ≥5 points on a scale 0–10 during the exercises).",
+    "We have provided detailed information regarding the unsupervised exercise programmes in the patient information brochures"
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "Stage 1 of the EET consisted of a single-leg decline squat, where the downward component (eccentric phase) was performed with the symptomatic leg and the upward component (concentric phase) mainly performed using the contralateral leg."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "VISA-P (MCID 13): melhora intragrupo de 57 para 75 (>= MCID), mas inferior ao PTLE no desfecho primário às 24 semanas. Promissor.",
+    "desfechos_base": [
+     1
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VISA-P (0-100)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "24 semanas",
+   "grupo": "PTLE",
+   "comparacao": "PTLE vs EET",
+   "resultado": "Diferença ajustada entre grupos 9 (IC95% 1 a 16; p=0,023) a favor do PTLE; PTLE 56 -> 84",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 9,
+   "ic95_inferior": 1,
+   "ic95_superior": 16,
+   "p_valor": 0.023,
+   "p_operador": "=",
+   "basal_grupo": 56,
+   "final_grupo": 84,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 13,
+   "mcid_fonte": "declarado no paper (MCID de 13 pontos no cálculo amostral)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "The estimated mean VISA-P score improved significantly from 56 (95% CI 52 to 61) at baseline to 84 (95% CI 79 to 89); p<0.001 at 24 weeks in the PTLE group ... The adjusted mean between-group difference in VISA-P score was not significant at 12 weeks (1 (95% CI −6 to 8); p=0.69) and significant at 24 weeks (9 (95% CI 1 to 16); p=0.023), in favour of the PTLE group."
+  },
+  {
+   "instrumento": "VISA-P (0-100)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "24 semanas",
+   "grupo": "EET",
+   "comparacao": "PTLE vs EET (braço EET)",
+   "resultado": "EET 57 -> 75 (p<0,001 intragrupo); diferença entre grupos em favor do PTLE (ver outro desfecho)",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": 57,
+   "final_grupo": 75,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 13,
+   "mcid_fonte": "declarado no paper (MCID de 13 pontos no cálculo amostral)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "The estimated mean VISA-P score improved significantly from 56 (95% CI 52 to 61) at baseline to 84 (95% CI 79 to 89); p<0.001 at 24 weeks in the PTLE group and from 57 (95% CI 53 to 62) to 75 (95% CI 69 to 82); p<0.001 in the EET group"
+  },
+  {
+   "instrumento": "Satisfação do paciente (satisfeito: excelente/bom)",
+   "dominio": "satisfacao",
+   "primario": false,
+   "momento": "24 semanas",
+   "grupo": "PTLE",
+   "comparacao": "PTLE vs EET",
+   "resultado": "81% vs 83% satisfeitos; sem diferença (p=0,81)",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.81,
+   "p_operador": "=",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": null,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "After 24 weeks, this was 81% (n=30) in the PTLE group and 83% (n=25) in the EET group. The dichotomised patient satisfaction was not statistically different between both groups at 12 weeks (p=0.18) and 24 weeks (p=0.81)."
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Sem eventos adversos graves nos exercícios; duas entorses de tornozelo durante o esporte.",
+  "trecho": "No serious adverse events occurred while performing the specific exercises of PTLE and EET during the trial. Two patients sustained ankle sprains while playing sports during the follow-up period."
+ },
+ "financiamento_conflitos": {
+  "descricao": "Bolsa da NBA e GE Healthcare; equipamento de ultrassom da GE (não é fabricante do produto testado).",
+  "trecho": "Funding: Research grant from the National Basketball Association (NBA) and GE Healthcare Orthopaedics and Sports Medicine Collaboration. Ultrasound equipment for this study provided by GE Healthcare."
+ },
+ "observacoes": "Estágio 4 do PTLE (exercícios específicos do esporte) não extraído como item; dosagem completa no apêndice suplementar, não disponível. Abstract relata p=0,54 para satisfação, enquanto Resultados/Tabela relatam p=0,81 (usado o dos Resultados). Séries do estágio 1 não informadas. A progressão do EET inclui estágio 2 de exercícios específicos do esporte."
+}

@@ -1,0 +1,27 @@
+{
+  "pmid": "36072023",
+  "quando": "2026-12-08T23:55:57+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 1,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "st-Operative Return to Sports trial (ACL-SPORTS) | 5 weeks, 2x/week + 2-year follow up | Report the RTS and second ACL injury i",
+        ".6 | ACL | Late: 3–9 months post-op | ACL-SPORTS | 5 weeks, 2x/week + 2-year follow-up | Examine the effect of ACL-SPORTS on st",
+        "et al., 2013). Both groups underwent 10 training sessions, two times per week for 5 weeks. Arundale et al. (2018) evaluated RTS rates of"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ommittee assessments, showing less functional disability at 6 weeks compared to the CG (Maddison et al., 2006). Despite high RT",
+        "alized Post-Operative Return to Sports trial (ACL-SPORTS) | 5 weeks, 2x/week + 2-year follow up | Report the RTS and second ACL",
+        "17.2 ± 2.6 | ACL | Late: 3–9 months post-op | ACL-SPORTS | 5 weeks, 2x/week + 2-year follow-up | Examine the effect of ACL-SPO"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "pmid": "39718487",
+  "quando": "2026-12-08T23:46:18+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Mediation analyses based on a randomized clinical trial (n = 76) in patellar tendinopathy comparing PTLE with eccentric exercise therapy (EET).",
+      "resultado": "exato"
+    }
+  ]
+}

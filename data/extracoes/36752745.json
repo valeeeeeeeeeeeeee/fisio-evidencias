@@ -1,0 +1,24 @@
+{
+ "pmid":"36752745","tipo_estudo":"ECR","fonte_texto":"abstract",
+ "triagem":{"incluido":true,"motivo":"ECR com dois programas de exercício distintos (ALT com equilíbrio e dupla tarefa vs CON), tendinopatia patelar, desfechos de retorno à competição, dor e desempenho (só abstract)"},
+ "condicao":"tendinopatia_patelar",
+ "populacao":{"descricao":"Jogadores de futebol jovens do sexo masculino (15-16 anos) com tendinopatia patelar","n_total":34,"idade_media":null,"trecho":"Thirty-four male youth soccer players (15-16 years) with PT were randomly assigned to a CON ( n = 18) or ALT ( n = 16) program."},
+ "grupos":[{"nome":"ALT","tipo":"exercicio","n":16},{"nome":"CON","tipo":"exercicio","n":18}],
+ "exercicios":[
+  {"nome":"Programa alternativo multimodal (ALT: equilíbrio, excêntricos, isométricos, alongamento estático e dupla tarefa)","descricao":"Sessões de 60 minutos de treino de equilíbrio, exercícios excêntricos e isométricos, alongamento estático e progressão com dupla tarefa, mantidas até a ausência de dor em carga plena de treino.","grupo":"ALT","fase":null,"series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":null,"progressao":"Progressão com dupla tarefa; mantido até relato de ausência de dor na carga plena de treino","supervisionado":null,
+   "trechos":["The ALT program consisted of 60 minutes of balance training, eccentric and isometric exercises, static stretching, and a dual-task progression.","Both programs were conducted until painlessness was reported during full training load."],
+   "especificidade":{"nivel":"programa","trecho":"The ALT program consisted of 60 minutes of balance training, eccentric and isometric exercises, static stretching, and a dual-task progression."},
+   "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"Abstract sem diferenças numéricas, IC95% ou p para dor/função; só a duração do programa (47,1 vs 58,2 dias) e afirmações qualitativas. Sem dados suficientes para MCID.","desfechos_base":[0]}},
+  {"nome":"Programa convencional (CON: excêntricos, isométricos e alongamento estático)","descricao":"Sessões de 30 minutos de exercícios excêntricos e isométricos e alongamento estático, mantidas até a ausência de dor em carga plena de treino.","grupo":"CON","fase":null,"series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":null,"progressao":null,"supervisionado":null,
+   "trechos":["The CON program consisted of 30 minutes of eccentric and isometric exercises and static stretching.","Both programs were conducted until painlessness was reported during full training load."],
+   "especificidade":{"nivel":"programa","trecho":"The CON program consisted of 30 minutes of eccentric and isometric exercises and static stretching."},
+   "classificacao_satisfacao":{"nivel":"nao_atende","justificativa":"Abstract sem dados numéricos de dor/função com comparação entre grupos; sem dados suficientes para MCID.","desfechos_base":[0]}}
+ ],
+ "desfechos":[
+  {"instrumento":"Duração do programa até o retorno à competição (dias)","dominio":"retorno_esporte","primario":null,"momento":"até ausência de dor em carga plena","grupo":"ALT","comparacao":"ALT vs CON","resultado":"ALT: 47.1 ± 15.6 days, CON: 58.2 ± 24.6 days; sem p ou IC95% no abstract","significativo_entre_grupos":null,"diferenca_entre_grupos":null,"ic95_inferior":null,"ic95_superior":null,"p_valor":null,"p_operador":null,"melhora_intragrupo":null,"mcid_referencia":null,"mcid_fonte":null,"atinge_mcid":null,"melhora_intragrupo_atinge_mcid":null,
+   "trecho":"Players in the ALT group required a shorter program duration (ALT: 47.1 ± 15.6 days, CON: 58.2 ± 24.6 days)"}
+ ],
+ "eventos_adversos":{"descricao":"Não informado no abstract","trecho":null},
+ "financiamento_conflitos":{"descricao":"Não informado no abstract","trecho":null},
+ "observacoes":"Apenas abstract disponível. Dor medida como correlatos relacionados a lesão/dor (incidência de lesão, interrupções de treino por dor) sem números no abstract."
+}

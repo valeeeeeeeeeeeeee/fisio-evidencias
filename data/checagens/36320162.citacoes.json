@@ -1,0 +1,51 @@
+{
+  "pmid": "36320162",
+  "quando": "2026-12-08T23:56:01+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Twenty-two studies with 1394 participants were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Randomized controlled trials evaluating aquatic exercise for people with knee osteoarthritis compared with no exercise and land-based exercise were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Compared with no exercise (13 trials with 746 participants), low-to high-certainty evidence revealed that aquatic exercise yielded significant improvements in patient-reported pain (SMD -0.58, 95% CI -0.82 to -0.33)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "stiffness (SMD -0.57, 95% CI -1.03 to -0.11)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "physical function (SMD -0.35, 95% CI -0.52 to -0.18) immediately postintervention",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "pain at three months postintervention (SMD -0.48, 95% CI -0.91 to -0.06)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "on pain (SMD -0.12, 95% CI -0.29 to 0.04)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "No study reported a serious adverse event in relation to aquatic exercise.",
+      "resultado": "exato"
+    }
+  ]
+}

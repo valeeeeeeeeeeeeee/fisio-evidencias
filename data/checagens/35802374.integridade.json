@@ -1,0 +1,26 @@
+{
+  "pmid": "35802374",
+  "doi": "10.1001/jamanetworkopen.2022.20394",
+  "quando": "2026-12-08T23:55:06+00:00",
+  "bloqueios": [
+    "Título no Crossref difere do PubMed (similaridade 0.79): possível DOI errado"
+  ],
+  "ressalvas": [
+    "ECR sem número de registro encontrado no texto disponível"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effect of Physical Therapy vs Arthroscopic Partial Meniscectomy in People With Degenerative Meniscal Tears",
+      "similaridade_titulo": 0.79,
+      "revista": "JAMA Network Open",
+      "editora": "American Medical Association (AMA)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "bloqueado"
+}

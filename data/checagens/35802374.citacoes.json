@@ -1,0 +1,36 @@
+{
+  "pmid": "35802374",
+  "quando": "2026-12-08T23:55:09+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "We included and randomized a total of 321 patients (mean [SD] age, 58 [6.6] years; 161 women [50.2%], 160 men [49.8%]) to either surgery (n = 159) or physical therapy (n = 162).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The treatment protocol consisted of a physical therapist–led incremental exercise program over a period of 8 weeks, consisting of 16 sessions of 30 minutes each.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The crude mixed-model analysis found a mean between-group difference in patient-reported knee function on the IKDC at the 5-year follow-up of 2.8 points (95% CI, −0.9 to 6.5 points; P < .001 for noninferiority).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "the exercise-based physical therapy group had a mean improvement of 25.1 (17.8) points (from 46.5 [14.6] to 73.1 [17.7] points) on the IKDC questionnaire score for knee function.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "52 of 162 participants (32.1%) in the physical therapy group underwent delayed arthroscopic partial meniscectomy due to persistence of knee symptoms",
+      "resultado": "exato"
+    }
+  ]
+}

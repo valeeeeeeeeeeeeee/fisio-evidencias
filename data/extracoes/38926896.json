@@ -1,0 +1,23 @@
+{
+ "pmid":"38926896","tipo_estudo":"meta_analise","fonte_texto":"texto_completo",
+ "triagem":{"incluido":true,"motivo":"Meta-análise de ECRs de exercício domiciliar vs controle sem exercício em OA de joelho (e quadril), com dor e função."},
+ "condicao":"oa_joelho",
+ "populacao":{"descricao":"Adultos com osteoartrite de joelho e/ou quadril (16 ECRs); resultados com subgrupo de joelho","n_total":3015,"n_estudos":16,"idade_media":"55 a 74 anos (faixa entre estudos)","trecho":"A total of 16 randomized controlled trials involving 3,015participants were included, with 1,519 participants in the intervention group and 1,496 in the control group."},
+ "grupos":[{"nome":"Exercício domiciliar","tipo":"exercicio","n":1519},{"nome":"Controle","tipo":"controle","n":1496}],
+ "exercicios":[{
+  "nome":"Exercício domiciliar (home-based exercise, HBE)",
+  "descricao":"Exercício realizado em casa, sem restrição de forma específica; os estudos incluídos variam (ex.: Tai Chi e cinesioterapia, programas educativos associados). Categoria agrupada, não reprodutível.",
+  "grupo":"Exercício domiciliar","fase":null,"series":null,"repeticoes":null,"carga":null,"frequencia_semanal":null,"duracao_semanas":null,"progressao":null,"supervisionado":false,
+  "trechos":["The intervention group received HBE, without restrictions on specific forms of exercise"],
+  "especificidade":{"nivel":"generico","trecho":null},
+  "classificacao_satisfacao":{"nivel":"recomendado","justificativa":"Função no subgrupo joelho: SMD -0,91 (IC95% -1,66 a -0,17; p=0,016), significativo e >= SMD 0,5. Dor agrupada (SMD -0,38) ficou abaixo do limiar; heterogeneidade alta (I2 92,5%).","desfechos_base":[2]}
+ }],
+ "desfechos":[
+  {"instrumento":"SMD dor (WOMAC dor, VAS, NRS combinados)","dominio":"dor","primario":true,"momento":"fim do tratamento (8 semanas a 12 meses)","comparacao":"HBE vs controle (joelho e quadril)","resultado":"SMD -0.38, 95% CI (-0.58, -0.18); P = 0.001","significativo_entre_grupos":true,"diferenca_entre_grupos":-0.38,"ic95_inferior":-0.58,"ic95_superior":-0.18,"p_valor":0.001,"p_operador":"=","melhora_intragrupo":null,"mcid_referencia":0.5,"mcid_fonte":"config/criterios.yaml (SMD)","atinge_mcid":false,"melhora_intragrupo_atinge_mcid":null,"trecho":"HBE significantly improved pain [SMD=-0.38, 95% CI (-0.58, -0.18); P = 0.001]"},
+  {"instrumento":"SMD função (WOMAC função e TCS combinados)","dominio":"funcao","primario":true,"momento":"fim do tratamento (8 semanas a 12 meses)","comparacao":"HBE vs controle (joelho e quadril)","resultado":"SMD -0.60, 95% CI (-1.01, -0.19); P = 0.004","significativo_entre_grupos":true,"diferenca_entre_grupos":-0.60,"ic95_inferior":-1.01,"ic95_superior":-0.19,"p_valor":0.004,"p_operador":"=","melhora_intragrupo":null,"mcid_referencia":0.5,"mcid_fonte":"config/criterios.yaml (SMD)","atinge_mcid":true,"melhora_intragrupo_atinge_mcid":null,"trecho":"joint function [SMD=-0.60, 95% CI (-1.01, -0.19); P = 0.004]"},
+  {"instrumento":"SMD função (WOMAC função e TCS combinados), subgrupo joelho","dominio":"funcao","primario":true,"momento":"fim do tratamento (8 semanas a 12 meses)","comparacao":"HBE vs controle (somente OA de joelho)","resultado":"SMD -0.91, 95% CI (-1.66, -0.17); P = 0.016","significativo_entre_grupos":true,"diferenca_entre_grupos":-0.91,"ic95_inferior":-1.66,"ic95_superior":-0.17,"p_valor":0.016,"p_operador":"=","melhora_intragrupo":null,"mcid_referencia":0.5,"mcid_fonte":"config/criterios.yaml (SMD)","atinge_mcid":true,"melhora_intragrupo_atinge_mcid":null,"trecho":"HBE can significantly improve the joint function [SMD=-0.91, 95% CI (-1.66, -0.17); P = 0.016]"}
+ ],
+ "eventos_adversos":{"descricao":"Não informado como desfecho da meta-análise.","trecho":null},
+ "financiamento_conflitos":{"descricao":"Financiado por projeto de medicina chinesa de Guangxi; sem conflitos declarados.","trecho":"The authors declare that they have no competing interests."},
+ "observacoes":"Meta-análise mistura joelho e quadril; desfechos de função e dor no subgrupo joelho (dor KOA SMD -0,44, IC -0,71 a -0,18). Dosagem não agregada; heterogeneidade alta (I2 >70%); avaliação de risco de viés pela Cochrane, sem AMSTAR 2."
+}

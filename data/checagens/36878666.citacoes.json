@@ -1,0 +1,26 @@
+{
+  "pmid": "36878666",
+  "quando": "2026-12-08T23:40:46+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "For this study, 63 patients (33 and 30 patients in the surgery and in the exercise group, respectively) reporting baseline mechanical symptoms were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "randomised to surgery or 12-week supervised exercise and education",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The risk difference and relative risk at any time point was 28.7% (95% CI 8.6% to 48.8%) and 1.83 (95% CI 0.98 to 2.70) of reporting mechanical symptoms in the exercise group compared with the surgery group.",
+      "resultado": "exato"
+    }
+  ]
+}

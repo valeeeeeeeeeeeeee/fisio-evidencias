@@ -1,0 +1,71 @@
+{
+  "pmid": "38198492",
+  "quando": "2026-12-08T23:42:27+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Thirty runners were allocated to gait retraining groups focusing on impact (n = 10) or cadence (n = 10), or to a control group (n = 10).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "In the experimental groups, the protocol was performed four times a week, with a gradual duration from 15 to 30 minutes, over two weeks. There were two supervised (first and fifth session) and six unsupervised sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "A screen positioned in front of the treadmill showed a graph of real-time tibial acceleration captured by the accelerometer. On the screen, the participant saw a line representing approximately 50% of the average peak tibial acceleration obtained during the baseline assessment",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "A screen positioned in front of the treadmill showed a graph of real-time tibial acceleration captured by the accelerometer. On the screen, the participant saw a line representing approximately 50% of the average peak tibial acceleration obtained during the baseline assessment",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "In the experimental groups, the protocol was performed four times a week, with a gradual duration from 15 to 30 minutes, over two weeks. There were two supervised (first and fifth session) and six unsupervised sessions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Cadence group participants received guidance regarding their cadence and ran with the help of a metronome with an adjusted cadence increased by 7.5 to 10%",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "Cadence group participants received guidance regarding their cadence and ran with the help of a metronome with an adjusted cadence increased by 7.5 to 10%",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Impact x Control—mean difference (MD) −3.2, 95% CI −5.1 to −1.3, p = 0.001",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "Cadence x Control—MD −2.9, 95% CI −4.8 to −1.0, p = 0.002",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "Impact x Control–MD 10.8, 95% CI 1.0 to 20.6, p = 0.027",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "two participants of the impact group reported minor problems; one reported calf soreness, while the other reported bilateral upper trapezius discomfort.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.",
+      "resultado": "exato"
+    }
+  ]
+}

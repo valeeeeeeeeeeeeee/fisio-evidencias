@@ -1,0 +1,226 @@
+{
+ "pmid": "38363950",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "PFPS (condição ativa); fortalecimento de quadril difere entre braços; AKPS; ECR com resultados"
+ },
+ "condicao": "patelofemoral",
+ "populacao": {
+  "descricao": "Adultos de 18 a 35 anos com dor patelofemoral, Calicut, Índia",
+  "n_total": 45,
+  "idade_media": "25,47 (EG1), 26,00 (EG2), 25,27 (CG) anos",
+  "trecho": "Forty-five participants (19 males and 26 females) were included."
+ },
+ "grupos": [
+  {
+   "nome": "EG 1",
+   "tipo": "exercicio",
+   "n": 15
+  },
+  {
+   "nome": "EG 2",
+   "tipo": "exercicio",
+   "n": 15
+  },
+  {
+   "nome": "CG",
+   "tipo": "controle",
+   "n": 15
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Abdução isolada do quadril em decúbito lateral com faixa elástica (isolated hip abductor strengthening)",
+   "descricao": "Decúbito lateral, quadril e joelhos estendidos, faixa elástica proximal ao tornozelo; abdução do quadril até cerca de 30° contra resistência. Associado à fisioterapia convencional.",
+   "grupo": "EG 1",
+   "series": "3",
+   "repeticoes": "10",
+   "carga": "faixa elástica (resistência não quantificada)",
+   "frequencia_semanal": null,
+   "duracao_semanas": "4",
+   "progressao": null,
+   "supervisionado": true,
+   "trechos": [
+    "The participants performed ten repetitions and 3 sets of each exercise, with 30-second breaks in between 2 sets.",
+    "Participants in this group performed 4 weeks of hip strengthening exercises along with CPT."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "To perform hip abductor strengthening, the participants were in a side-lying position with the hip and knees extended and an elastic band tied proximal to the ankle joint."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "AKPS pós EG1 vs CG: diferença 44,533 pontos (p<0,001) e vs EG2 14,733 (p=0,002), ambas acima do MCID de 10; melhora intragrupo 51,2.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Abdução com rotação lateral do quadril em decúbito lateral com faixa elástica (hip abductor with lateral rotator strengthening)",
+   "descricao": "Decúbito lateral, pés juntos, quadril e joelho fletidos cerca de 45°, faixa elástica ao redor dos joelhos; abdução contra a resistência sem compensações. Associado à fisioterapia convencional.",
+   "grupo": "EG 1",
+   "series": "3",
+   "repeticoes": "10",
+   "carga": "faixa elástica (resistência não quantificada)",
+   "frequencia_semanal": null,
+   "duracao_semanas": "4",
+   "progressao": null,
+   "supervisionado": true,
+   "trechos": [
+    "The participants performed ten repetitions and 3 sets of each exercise, with 30-second breaks in between 2 sets.",
+    "Participants in this group performed 4 weeks of hip strengthening exercises along with CPT."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "The participants were in a side-lying position with the feet together, the hip and knee flexed nearly 45°, and elastic resistance strapped across the knees."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Mesmo programa de quadril de EG1: AKPS diferença 44,533 vs CG (p<0,001) e 14,733 vs EG2 (p=0,002), acima do MCID de 10.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Rotação lateral do quadril sentado com faixa elástica (hip lateral rotator strengthening)",
+   "descricao": "Sentado na borda da maca, joelho a 90°, coxa estabilizada por tira; faixa elástica no tornozelo presa a poste rígido; rotação externa do quadril até cerca de 30°. Associado à fisioterapia convencional.",
+   "grupo": "EG 1",
+   "series": "3",
+   "repeticoes": "10",
+   "carga": "faixa elástica (resistência não quantificada)",
+   "frequencia_semanal": null,
+   "duracao_semanas": "4",
+   "progressao": null,
+   "supervisionado": true,
+   "trechos": [
+    "The participants performed ten repetitions and 3 sets of each exercise, with 30-second breaks in between 2 sets.",
+    "Participants in this group performed 4 weeks of hip strengthening exercises along with CPT."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "The participants sat at the edge of a treatment table with 90° knee flexion."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Mesmo programa de quadril de EG1: AKPS diferença 44,533 vs CG (p<0,001) e 14,733 vs EG2 (p=0,002), acima do MCID de 10.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Programa de treino proprioceptivo do joelho (proprioceptive training)",
+   "descricao": "8 exercícios: equilíbrio unipodal em superfície estável e instável (com movimentos de braços, olhos fechados, arremesso de bola com parceiro) a 30° de flexão do joelho, e subir/descer escada de 3 degraus. Associado à fisioterapia convencional.",
+   "grupo": "EG 2",
+   "series": "3",
+   "repeticoes": "10",
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": "4",
+   "progressao": null,
+   "supervisionado": true,
+   "trechos": [
+    "The participants did each exercise with ten repetitions and 3 sets.",
+    "Participants in this group performed 4 weeks of proprioceptive training of the affected knee joint along with CPT."
+   ],
+   "especificidade": {
+    "nivel": "programa",
+    "trecho": "This proprioceptive training consisted of 8 exercises which includeda.Exercise for balance on 1 leg on a stable surface (duration—10 sec. with 300 knee flexion)"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "AKPS pós EG2 vs CG: diferença 29,800 pontos (p<0,001), acima do MCID de 10; melhora intragrupo 38,8.",
+    "desfechos_base": [
+     2
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Kujala AKPS (0-100)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "4 semanas",
+   "grupo": "EG 1",
+   "comparacao": "EG 1 vs CG",
+   "resultado": "Diferença pós-intervenção 44.533 (EP 4.092), p < .001; melhora intragrupo EG 1 51.200",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 44.533,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": 51.2,
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml (Kujala/AKPS)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "EG 1- CG | 44.533 | 4.092 | <.001* ... EG 1 | 51.200 ± 11.977 | <.001* | 4.275"
+  },
+  {
+   "instrumento": "Kujala AKPS (0-100)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "4 semanas",
+   "grupo": "EG 1",
+   "comparacao": "EG 1 vs EG 2",
+   "resultado": "Diferença pós-intervenção 14.733 (EP 4.092), p = .002",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 14.733,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.002,
+   "p_operador": "=",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml (Kujala/AKPS)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "EG 1- EG 2 | 14.733 | 4.092 | .002*"
+  },
+  {
+   "instrumento": "Kujala AKPS (0-100)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "4 semanas",
+   "grupo": "EG 2",
+   "comparacao": "EG 2 vs CG",
+   "resultado": "Diferença pós-intervenção 29.800 (EP 4.092), p < .001; melhora intragrupo EG 2 38.800",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 29.8,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": 38.8,
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml (Kujala/AKPS)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "EG 2- CG | 29.800 | 4.092 | <.001* ... EG 2 | 38.800 ± 8.291 | <.001* | 4.680"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Financiado pelo King Saud University Researchers Supporting Project; sem conflitos de interesse declarados.",
+  "trecho": "The authors have no conflicts of interest to disclose."
+ },
+ "observacoes": "Dosagem detalhada (CERT) no material suplementar, não disponível; frequência semanal não informada. Registro retrospectivo. Grupo controle (CPT: IFT + exercícios de quadríceps/SLR) não extraído como exercício. Intragrupo 51.200 e 38.800 vêm da Tabela 2 (AKPS_Post - AKPS_Pre)."
+}

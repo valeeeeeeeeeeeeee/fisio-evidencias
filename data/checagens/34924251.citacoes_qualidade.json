@@ -1,0 +1,21 @@
+{
+  "pmid": "34924251",
+  "quando": "2026-12-08T23:53:22+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "physically active patients who were randomized into LBE (n = 15) and AE (n = 15) groups",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "There was no significant difference between groups for any of these parameters at any of the follow-ups.",
+      "resultado": "exato"
+    }
+  ]
+}

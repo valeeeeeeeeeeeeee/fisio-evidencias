@@ -1,0 +1,166 @@
+{
+  "pmid": "37137673",
+  "quando": "2026-12-08T23:41:49+00:00",
+  "total": 31,
+  "exatos": 31,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "200 participants underwent randomization; 100 assigned to QE and 100 to HE (mean age 27.2 years (SD 6.4); 69% female).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "QE-1: Sitting leg\nextension\n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands on ankles 3/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[2]",
+      "trecho": "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "QE-1: Sitting leg\nextension\n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands on ankles 3/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "QE-2: Squat 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding weight in a backpack\n(e.g. sand, flour, bottles of water)\nor by holding dumbbells in the\nhands. \n3/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[2]",
+      "trecho": "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "QE-2: Squat 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding weight in a backpack\n(e.g. sand, flour, bottles of water)\nor by holding dumbbells in the\nhands. \n3/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "QE-3: Lunge 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAs above 3/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[2]",
+      "trecho": "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].especificidade.trecho",
+      "trecho": "QE-3: Lunge 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAs above 3/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "HE-1: Clam-shell 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands just above\nboth knees \n3/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[1]",
+      "trecho": "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[2]",
+      "trecho": "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].especificidade.trecho",
+      "trecho": "HE-1: Clam-shell 8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands just above\nboth knees \n3/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[0]",
+      "trecho": "HE-2: Side-\nlying/standing hip\nabduction \n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAs above \n3/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[1]",
+      "trecho": "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[2]",
+      "trecho": "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].especificidade.trecho",
+      "trecho": "HE-2: Side-\nlying/standing hip\nabduction \n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAs above \n3/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[0]",
+      "trecho": "HE-3: Standing\nhip extension \n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands from\nunderneath the foot to the knee of\nthe moving limb \n3/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[1]",
+      "trecho": "The exercise interventions lasted for 12 weeks with three weekly home-based exercise sessions consisting of three sets of 8-12 repetitions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[2]",
+      "trecho": "The participants were instructed to increase resistance whenever they could complete 14 repetitions in a set.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].especificidade.trecho",
+      "trecho": "HE-3: Standing\nhip extension \n8-12 reps./3 sets 2-4 sec/repetition 1 min. 30 sec\n– 2 min. \nAdding elastic bands from\nunderneath the foot to the knee of\nthe moving limb \n3/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The mean changes in AKPS questionnaire score from baseline to week 12 were 7.6 (95%CI 5.8 to 9.5) in the QE group and 7.0 (95%CI 5.2 to 8.9) in the HE group (group difference: 0.6 points, 95% CI −2.0 to 3.2; p=0.636 for test of superiority).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "The mean changes in AKPS questionnaire score from baseline to week 12 were 7.6 (95%CI 5.8 to 9.5) in the QE group and 7.0 (95%CI 5.2 to 8.9) in the HE group (group difference: 0.6 points, 95% CI −2.0 to 3.2; p=0.636 for test of superiority).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "Change in KOOS Pain – score (0-100) 9.3 (6.8 to 11.8) 6.4 (3.8 to 8.9) 2.9 (-0.6 to 6.5)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "Change in KOOS Pain – score (0-100) 9.3 (6.8 to 11.8) 6.4 (3.8 to 8.9) 2.9 (-0.6 to 6.5)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "Adverse events were typically mild to moderate, mostly related to muscle soreness, and were similar in the two groups (table 4).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "There was no external funding.",
+      "resultado": "exato"
+    }
+  ]
+}

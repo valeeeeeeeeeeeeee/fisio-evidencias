@@ -1,0 +1,126 @@
+{
+  "pmid": "35310174",
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa (7 falhas críticas: itens 2, 4, 7, 9, 11, 13 e 15)",
+    "Sinais fortes de paper mill: seções 2.4 e 2.5 (métodos e análise estatística) descrevem outro estudo (MLR/NLR e lesão renal aguda, regressão logística, curva ROC, SPSS) e definem 'p>0.05' como significativo; não há método de meta-análise para os desfechos relatados",
+    "Números incoerentes: 209 registros, 104 relevantes e 97 excluídos não fecham; busca declarada 2006-2020 mas inclui ECR de 2004 (Gocen); n da Tabela 2 (ex.: ref. [14] 18 vs 20) não bate com a Tabela 1 (160); linha 'Total' da Tabela 3 sem sentido; Discussão afirma 'very significant effect' e, logo depois, nenhum benefício"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {
+        "item": "1. Pergunta e critérios de inclusão com componentes PICO",
+        "atende": "nao",
+        "justificativa": "População, intervenção e comparador citados, mas o componente de desfecho dos critérios de elegibilidade aparece só como '(iv) outcomes', sem especificar quais.",
+        "trecho": null
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão (crítico)",
+        "atende": "nao_informado",
+        "justificativa": "Nenhum protocolo nem registro PROSPERO citado; o script de integridade não achou registro.",
+        "trecho": null
+      },
+      {
+        "item": "3. Justificativa dos desenhos de estudo incluídos",
+        "atende": "nao",
+        "justificativa": "Restringe a ECR sem explicar a escolha.",
+        "trecho": null
+      },
+      {
+        "item": "4. Busca abrangente (crítico)",
+        "atende": "nao",
+        "justificativa": "Quatro bases e palavras-chave, mas restrição a inglês e a 2006-2020 sem justificativa, sem literatura cinzenta nem busca em referências descrita; inclui ECR de 2004 fora do período declarado. Não cumpre nem o 'sim parcial' (exige justificar restrições).",
+        "trecho": null
+      },
+      {
+        "item": "5. Seleção de estudos em duplicidade",
+        "atende": "nao",
+        "justificativa": "Menciona dois revisores só no abstract ('extracting appropriate studies'), sem dizer que a seleção foi independente nem como o consenso foi obtido; os métodos não descrevem o processo.",
+        "trecho": null
+      },
+      {
+        "item": "6. Extração de dados em duplicidade",
+        "atende": "nao",
+        "justificativa": "Mesma frase genérica do abstract; não informa extração independente nem resolução de divergências.",
+        "trecho": null
+      },
+      {
+        "item": "7. Lista justificada de estudos excluídos (crítico)",
+        "atende": "nao",
+        "justificativa": "Só categorias genéricas de exclusão, sem lista de estudos excluídos; os números do fluxo não fecham (209, 104, 97).",
+        "trecho": null
+      },
+      {
+        "item": "8. Descrição adequada dos estudos incluídos",
+        "atende": "nao",
+        "justificativa": "Tabela 1 traz país, idade, n, cirurgia e uma palavra sobre o tipo de exercício; não descreve comparadores, desfechos, dosagem nem seguimento (não cumpre nem o 'sim parcial').",
+        "trecho": null
+      },
+      {
+        "item": "9. Avaliação adequada do risco de viés (crítico)",
+        "atende": "nao_informado",
+        "justificativa": "Diz apenas que a Figura 14 mostra a 'methodological quality'; nenhum instrumento nem critério (sigilo de alocação, cegamento) descrito no texto.",
+        "trecho": null
+      },
+      {
+        "item": "10. Fontes de financiamento dos estudos incluídos",
+        "atende": "nao_informado",
+        "justificativa": "Não relatadas.",
+        "trecho": null
+      },
+      {
+        "item": "11. Métodos de meta-análise adequados (crítico)",
+        "atende": "nao",
+        "justificativa": "Só a frase 'random-effects meta-analysis' no abstract; a seção de análise estatística descreve outro estudo (qui-quadrado, Spearman, índice de Youden, SPSS, 'p>0.05 indicated statistically significant'); não há método para SMD nem avaliação de heterogeneidade.",
+        "trecho": null
+      },
+      {
+        "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+        "atende": "nao_informado",
+        "justificativa": "Não avaliado.",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação (crítico)",
+        "atende": "nao",
+        "justificativa": "Discussão e conclusão não mencionam o risco de viés dos estudos primários.",
+        "trecho": null
+      },
+      {
+        "item": "14. Explicação e discussão da heterogeneidade",
+        "atende": "nao",
+        "justificativa": "Heterogeneidade não relatada nem discutida, apesar de juntar exercícios e instrumentos diferentes.",
+        "trecho": null
+      },
+      {
+        "item": "15. Viés de publicação investigado (crítico)",
+        "atende": "nao",
+        "justificativa": "Houve meta-análise; os autores citam gráficos de funil, mas com 2-3 estudos por análise e sem discutir a probabilidade nem o impacto do viés de publicação.",
+        "trecho": null
+      },
+      {
+        "item": "16. Conflitos de interesse da revisão relatados",
+        "atende": "sim",
+        "justificativa": "Declaração de ausência de conflitos.",
+        "trecho": "The authors declare that they have no conflicts of interest."
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Extração fiel ao texto: SMD do joelho 0,00 (IC95% -0,18 a 0,19), sem diferença, nível 'nao_atende' e especificidade 'generico' corretos; dosagem null porque a revisão não a descreve. A reprovação vem da qualidade (AMSTAR 2 criticamente baixa) e de sinais fortes de paper mill (métodos de outro estudo, fluxo e tabelas incoerentes). O script de integridade não acusou retratação (PubMed e Crossref sem notícia em 2026-12-08), mas a revista (J Healthc Eng, Hindawi/Wiley) teve retratações em massa de artigos de 2021-2022: vale nova checagem futura. Certeza 'muito_baixa' abaixo do teto calculado, por o risco de viés ser muito grave."
+}

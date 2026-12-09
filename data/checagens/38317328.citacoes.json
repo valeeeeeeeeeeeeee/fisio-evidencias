@@ -1,0 +1,26 @@
+{
+  "pmid": "38317328",
+  "quando": "2026-12-08T23:42:23+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "For both knee and hip, data from 280 studies showed moderate benefit for pain, physical function ADL, and physical function SPORT in favor of interventions 3 to 6 months.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "randomized controlled trials comparing land-based, resistance exercise-only interventions with no intervention, or any other intervention",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "data from 280 studies showed moderate benefit for pain, physical function ADL, and physical function SPORT in favor of interventions 3 to 6 months",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "pmid": "40111909",
+  "tipo_estudo": "revisao_sistematica",
+  "fonte_texto": "abstract",
+  "triagem": {"incluido": false, "motivo": "pergunta 3 e 4: revisão narrativa de intervenções heterogêneas (exercício, terapia manual, dispositivos, educação) com desfecho principal amplitude de movimento; sem dados de dor/função nem comparação de exercício; conclui evidência insuficiente"},
+  "condicao": "artroplastia",
+  "populacao": {"descricao": "Adultos com rigidez ou artrofibrose após artroplastia de joelho", "n_total": null, "n_estudos": 16, "trecho": "Sixteen studies were included, comprising two randomised-controlled trials (n = 76)"},
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Apenas abstract disponível."
+}

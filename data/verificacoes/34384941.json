@@ -1,0 +1,46 @@
+{
+  "pmid": "34384941",
+  "veredito": "reprovado",
+  "motivos": [
+    "ECR com escala PEDro < 4: nota 2/10 (ruim), avaliada só pelo abstract; itens não relatados contam como não atendidos",
+    "Extração baseada só no abstract (sem texto completo aberto)",
+    "Registro retrospectivo (NCT03917849): primeiro envio 2019-04-08, início do estudo 2018-01-02"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 2,
+    "classificacao": "ruim",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade especificados", "atende": "nao_informado", "justificativa": "O abstract só cita tendinopatia patelar > 3 meses; critérios de inclusão/exclusão não especificados.", "trecho": null},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Participantes randomizados entre os dois grupos.", "trecho": "were randomised into inertial flywheel resistance (N = 21) or heavy slow resistance (N = 21) group"},
+      {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Sigilo de alocação não relatado no abstract.", "trecho": null},
+      {"item": "4. Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Comparação basal não relatada no abstract.", "trecho": null},
+      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Não relatado (e improvável em estudo de exercício).", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Cegamento do avaliador não relatado no abstract.", "trecho": null},
+      {"item": "8. Desfecho-chave em > 85% dos alocados", "atende": "nao_informado", "justificativa": "Perdas e n analisado não relatados no abstract.", "trecho": null},
+      {"item": "9. Análise por intenção de tratar", "atende": "nao_informado", "justificativa": "Tipo de análise não relatado.", "trecho": null},
+      {"item": "10. Comparação estatística entre grupos", "atende": "sim", "justificativa": "Comparação entre grupos do VISA-P relatada com valor de p.", "trecho": "there was not statistically significant between-group difference (P = 0.506)"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "nao_informado", "justificativa": "O abstract não traz médias, diferenças, DP ou IC.", "trecho": null}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": [
+      "registro retrospectivo (NCT03917849): primeiro envio 2019-04-08, início do estudo 2018-01-02"
+    ]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "populacao.n_total = null, mas o abstract informa 42 participantes (21 por grupo); não altera dosagem, resultado nem nível",
+      "observacoes cita o registro NCT03917849 sem apontar que é retrospectivo (primeiro envio 2019-04-08, início 2018-01-02)"
+    ],
+    "omissoes_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Dosagem conferida no abstract: 3 sessões supervisionadas/semana por 12 semanas nos dois braços (correto); séries, repetições, carga e progressão não informados. VISA-P: ambos melhoraram 0-12 semanas, sem diferença entre grupos (P = 0.506), sem valores; nao_atende nos dois exercícios e especificidade generico estão corretos. Reprovação só por qualidade (PEDro < 4 pelo abstract); integridade e citações passaram. Texto completo não disponível (sem PMCID; Elsevier)."
+}

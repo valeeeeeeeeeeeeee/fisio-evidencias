@@ -1,0 +1,24 @@
+{
+  "pmid": "36072023",
+  "doi": "10.3389/fpsyg.2022.939209",
+  "quando": "2026-12-08T23:55:54+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Interventions for increasing return to sport rates after an anterior cruciate ligament reconstruction surgery: A systematic review",
+      "similaridade_titulo": 1.0,
+      "revista": "Frontiers in Psychology",
+      "editora": "Frontiers Media SA"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "PubMed-not-MEDLINE",
+    "registros": [],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ressalvas"
+}

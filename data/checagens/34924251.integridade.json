@@ -1,0 +1,32 @@
+{
+  "pmid": "34924251",
+  "doi": "10.1016/j.jos.2021.11.011",
+  "quando": "2026-12-08T23:52:44+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "registro retrospectivo (NCT04925726): primeiro envio 2021-06-08, início do estudo 2018-07-10"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Aquatic vs. land-based exercise after arthroscopic partial meniscectomy in middle-aged active patients with a degenerative meniscal tear: A randomized, controlled study",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Orthopaedic Science",
+      "editora": "Elsevier BV"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT04925726",
+        "existe": true,
+        "data_inicio": "2018-07-10",
+        "primeiro_envio": "2021-06-08"
+      }
+    ],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ressalvas"
+}

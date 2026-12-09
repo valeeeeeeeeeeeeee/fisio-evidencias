@@ -1,0 +1,21 @@
+{
+  "pmid": "34384941",
+  "quando": "2026-12-08T23:52:14+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "were randomised into inertial flywheel resistance (N = 21) or heavy slow resistance (N = 21) group",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "there was not statistically significant between-group difference (P = 0.506)",
+      "resultado": "exato"
+    }
+  ]
+}

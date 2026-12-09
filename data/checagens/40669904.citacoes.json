@@ -1,0 +1,26 @@
+{
+  "pmid": "40669904",
+  "quando": "2026-12-08T23:48:30+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "58 systematic reviews were selected.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "The number of intervention-related adverse events was small.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The funder played no role in the study design; collection, analysis and interpretation of data; writing of the report; and the decision to submit the article for publication.",
+      "resultado": "exato"
+    }
+  ]
+}

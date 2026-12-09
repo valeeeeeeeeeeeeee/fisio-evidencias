@@ -1,0 +1,111 @@
+{
+  "pmid": "41155865",
+  "quando": "2026-12-08T23:49:57+00:00",
+  "total": 20,
+  "exatos": 20,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Four RCTs, including 148 patients undergoing total knee arthroplasty (mean age: 67 ± 6.5 years), met the inclusion criteria.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "3 sessions a week10 min warm-up on an ergometer bike THEN4 sessions of Leg press exercise and four sessions of Leg extension exercise The first session: 30 repsThe second and third: 15 repsThe fourth until volitional contraction failure",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Pressure was 60% of the LOPThe load was 30% 1 RM, but increased if the fourth session surpassed 15 reps",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[2]",
+      "trecho": "8 weeks before a primary TKAThe control group: 2 to 3 weeks of usual preoperative care",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "3 sessions a week10 min warm-up on an ergometer bike THEN4 sessions of Leg press exercise and four sessions of Leg extension exercise The first session: 30 repsThe second and third: 15 repsThe fourth until volitional contraction failure",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "2 sessions of 50 min a week Pressure was 40% of the individual LOP, alternating between both legs during cycling ergometer training",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "6 weeks before a TKAThe control group had a standard clinical treatment",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[2]",
+      "trecho": "For each session, BFR was applied 3 times, for 1 min in the first week and 6 min in the sixth week, in each leg",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "2 sessions of 50 min a week Pressure was 40% of the individual LOP, alternating between both legs during cycling ergometer training",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "2 to 3 sessions a week -Brief warm-up THENLeg press, leg extension, leg curl, and calf extension at anintensity of 30% of 1 RM",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "4 weeks before surgeryThe control group: no exercise",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].especificidade.trecho",
+      "trecho": "2 to 3 sessions a week -Brief warm-up THENLeg press, leg extension, leg curl, and calf extension at anintensity of 30% of 1 RM",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "2 to 3 sessions a week -Squats, forward lunges using body weight for resistance, and seated bilateral knee extensions at 30% of the maximum isometric voluntary contraction. The exercise consisted of three sets of 10 reps",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[1]",
+      "trecho": "4weeks before surgeryBoth groups had a 10 min warm-up",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].especificidade.trecho",
+      "trecho": "2 to 3 sessions a week -Squats, forward lunges using body weight for resistance, and seated bilateral knee extensions at 30% of the maximum isometric voluntary contraction. The exercise consisted of three sets of 10 reps",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "for both the 30 STS (+3.1 repetitions, 95% CI 1.9–4.2)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "the 6 MWT (+58 m, 95% CI 30–85)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "1 RM leg press, SMD = 0.82, 95% CI 0.41–1.23",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "no adverse events directly attributable to BFR training were reported",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.",
+      "resultado": "exato"
+    }
+  ]
+}

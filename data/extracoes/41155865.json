@@ -1,0 +1,209 @@
+{
+ "pmid": "41155865",
+ "tipo_estudo": "revisao_sistematica",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Revisão sistemática de ECRs de treino com restrição de fluxo (exercício) pré-artroplastia total de joelho; condição ativa; desfechos de força e função; sem meta-análise"
+ },
+ "condicao": "artroplastia",
+ "populacao": {
+  "descricao": "Pacientes com osteoartrite de joelho em fase final, programados para artroplastia total de joelho (4 ECRs, prehab)",
+  "n_total": 148,
+  "n_estudos": 4,
+  "idade_media": "67 ± 6,5 anos",
+  "trecho": "Four RCTs, including 148 patients undergoing total knee arthroplasty (mean age: 67 ± 6.5 years), met the inclusion criteria."
+ },
+ "grupos": [
+  {
+   "nome": "Exercício com BFR",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Controle (cuidado usual, sem intervenção ou BFR simulado)",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Leg press e cadeira extensora com BFR (leg press and leg extension with blood flow restriction)",
+   "descricao": "Pré-operatório: aquecimento em bicicleta e leg press + cadeira extensora com manguito na coxa, estudo de Jørgensen et al.; perna contralateral não treinada",
+   "grupo": "Exercício com BFR",
+   "series": "4",
+   "repeticoes": "30; 15; 15; até a falha volitiva",
+   "carga": "30% de 1RM (aumenta se a 4ª série passar de 15 rep); pressão 60% da LOP",
+   "frequencia_semanal": "3x/semana",
+   "duracao_semanas": "8",
+   "progressao": "Carga aumentada se a 4ª série superar 15 repetições",
+   "supervisionado": null,
+   "trechos": [
+    "3 sessions a week10 min warm-up on an ergometer bike THEN4 sessions of Leg press exercise and four sessions of Leg extension exercise The first session: 30 repsThe second and third: 15 repsThe fourth until volitional contraction failure",
+    "Pressure was 60% of the LOPThe load was 30% 1 RM, but increased if the fourth session surpassed 15 reps",
+    "8 weeks before a primary TKAThe control group: 2 to 3 weeks of usual preoperative care"
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "3 sessions a week10 min warm-up on an ergometer bike THEN4 sessions of Leg press exercise and four sessions of Leg extension exercise The first session: 30 repsThe second and third: 15 repsThe fourth until volitional contraction failure"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Em função (30STS, 6MWT) o review dá diferenças com IC95% sem o zero, mas sem MCID numérico declarado; texto do review é contraditório (diferenças não significativas entre grupos e controle superior aos 12 meses). Força não basta.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Ciclismo com BFR (cycling ergometer training with blood flow restriction)",
+   "descricao": "Treino em cicloergômetro com manguito na coxa alternando as pernas, 6 semanas pré-cirurgia, estudo de Franz et al.",
+   "grupo": "Exercício com BFR",
+   "series": null,
+   "repeticoes": "BFR aplicado 3 vezes por sessão (1 min na 1ª semana a 6 min na 6ª semana) em cada perna",
+   "carga": "40% da pressão individual de oclusão do membro (LOP)",
+   "frequencia_semanal": "2x/semana (50 min)",
+   "duracao_semanas": "6",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "2 sessions of 50 min a week Pressure was 40% of the individual LOP, alternating between both legs during cycling ergometer training",
+    "6 weeks before a TKAThe control group had a standard clinical treatment",
+    "For each session, BFR was applied 3 times, for 1 min in the first week and 6 min in the sixth week, in each leg"
+   ],
+   "especificidade": {
+    "nivel": "programa",
+    "trecho": "2 sessions of 50 min a week Pressure was 40% of the individual LOP, alternating between both legs during cycling ergometer training"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Só força (leg press SMD 0,82) e função com tamanho de efeito sem valores numéricos no review; sem dor ou escala com MCID.",
+    "desfechos_base": [
+     2
+    ]
+   }
+  },
+  {
+   "nome": "Programa de resistência de membros inferiores com BFR (leg press, extension, curl, calf extension with BFR)",
+   "descricao": "Leg press, cadeira extensora, flexora e extensão de panturrilha com manguito na coxa, 4 semanas pré-cirurgia, estudo de Przkora et al.",
+   "grupo": "Exercício com BFR",
+   "series": null,
+   "repeticoes": "até a fadiga volitiva",
+   "carga": "30% de 1RM",
+   "frequencia_semanal": "2 a 3x/semana",
+   "duracao_semanas": "4",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "2 to 3 sessions a week -Brief warm-up THENLeg press, leg extension, leg curl, and calf extension at anintensity of 30% of 1 RM",
+    "4 weeks before surgeryThe control group: no exercise"
+   ],
+   "especificidade": {
+    "nivel": "programa",
+    "trecho": "2 to 3 sessions a week -Brief warm-up THENLeg press, leg extension, leg curl, and calf extension at anintensity of 30% of 1 RM"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem diferença significativa entre grupos em força ou função.",
+    "desfechos_base": []
+   }
+  },
+  {
+   "nome": "Agachamento, avanço e extensão de joelho sentado com BFR (squats, lunges, seated knee extension with BFR)",
+   "descricao": "Agachamento e avanço com peso corporal e extensão bilateral sentada com manguitos na coxa e na panturrilha (100-120 mmHg), estudo de Kubo et al.",
+   "grupo": "Exercício com BFR",
+   "series": "3",
+   "repeticoes": "10",
+   "carga": "30% da contração isométrica voluntária máxima na extensão; peso corporal em agachamento e avanço",
+   "frequencia_semanal": "2 a 3x/semana",
+   "duracao_semanas": "4",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "2 to 3 sessions a week -Squats, forward lunges using body weight for resistance, and seated bilateral knee extensions at 30% of the maximum isometric voluntary contraction. The exercise consisted of three sets of 10 reps",
+    "4weeks before surgeryBoth groups had a 10 min warm-up"
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "2 to 3 sessions a week -Squats, forward lunges using body weight for resistance, and seated bilateral knee extensions at 30% of the maximum isometric voluntary contraction. The exercise consisted of three sets of 10 reps"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem diferença significativa entre BFR e treino de baixa intensidade com manguito a 20 mmHg.",
+    "desfechos_base": []
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "30 s sit-to-stand (30 STS)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "não informado no review",
+   "grupo": "Exercício com BFR",
+   "comparacao": "BFR vs controle (Jørgensen et al.)",
+   "resultado": "+3.1 repetitions, 95% CI 1.9–4.2",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 3.1,
+   "ic95_inferior": 1.9,
+   "ic95_superior": 4.2,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_referencia": null,
+   "mcid_fonte": "Review diz que excede o MCID, sem valor",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "for both the 30 STS (+3.1 repetitions, 95% CI 1.9–4.2)"
+  },
+  {
+   "instrumento": "6 min walk test (6 MWT)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "não informado no review",
+   "grupo": "Exercício com BFR",
+   "comparacao": "BFR vs controle (Jørgensen et al.)",
+   "resultado": "+58 m, 95% CI 30–85",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 58,
+   "ic95_inferior": 30,
+   "ic95_superior": 85,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_referencia": null,
+   "mcid_fonte": "Review diz que excede o MCID, sem valor",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "the 6 MWT (+58 m, 95% CI 30–85)"
+  },
+  {
+   "instrumento": "1RM leg press",
+   "dominio": "forca",
+   "primario": null,
+   "momento": "não informado no review",
+   "grupo": "Exercício com BFR",
+   "comparacao": "BFR vs controles (Franz et al.)",
+   "resultado": "SMD = 0.82, 95% CI 0.41–1.23",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.82,
+   "ic95_inferior": 0.41,
+   "ic95_superior": 1.23,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_referencia": null,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "1 RM leg press, SMD = 0.82, 95% CI 0.41–1.23"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Nenhum evento adverso atribuível ao BFR relatado; um ECR não relatou eventos adversos",
+  "trecho": "no adverse events directly attributable to BFR training were reported"
+ },
+ "financiamento_conflitos": {
+  "descricao": "Sem financiamento específico",
+  "trecho": "This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors."
+ },
+ "observacoes": "O review mistura afirmações contraditórias sobre Jørgensen (funcional 'exceeding MCID' vs 'sem diferença significativa entre grupos'); verificador deve olhar. Revisão narrativa, sem meta-análise; BFR é acréscimo ao exercício em parte dos ECRs (controle com sham)."
+}

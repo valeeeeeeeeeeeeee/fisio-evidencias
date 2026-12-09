@@ -1,0 +1,131 @@
+{
+  "pmid": "40346599",
+  "quando": "2026-12-08T23:48:52+00:00",
+  "total": 24,
+  "exatos": 24,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "This randomized, single-blind, multicenter trial included 273 patients with KOA who were divided into either the physical therapy group (n = 133) or the glucocorticoid injection group (n = 140).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "(1) Lunge: The patient stood with the affected side forward, ensuring that the angle of the stride did not exceed 45°. The patient was asked to maintain this position for 3 s before standing. The exercise was performed 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between sets.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "The participants underwent exercise training four times a week for 6 weeks, and they were all guided by the same rehabilitation physician and followed the same rehabilitation protocol.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "(1) Lunge: The patient stood with the affected side forward, ensuring that the angle of the stride did not exceed 45°. The patient was asked to maintain this position for 3 s before standing. The exercise was performed 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between sets.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "(2) Prone bridge. The patient assumed a prone posture with flexed elbows at 90° and was supported below the shoulder joints to maintain a stable torso. This posture was supported by the elbows and feet. The exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between sets.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "The participants underwent exercise training four times a week for 6 weeks, and they were all guided by the same rehabilitation physician and followed the same rehabilitation protocol.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].especificidade.trecho",
+      "trecho": "(2) Prone bridge. The patient assumed a prone posture with flexed elbows at 90° and was supported below the shoulder joints to maintain a stable torso. This posture was supported by the elbows and feet. The exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between sets.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "(3) Double bridge exercise: The patient laid on their back with their arms at their sides and raised their pelvis while keeping their shoulders, hips, and ankles in a straight line. This position was held for 30 s, after which patients lowered themselves back down. This exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between each set.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "The participants underwent exercise training four times a week for 6 weeks, and they were all guided by the same rehabilitation physician and followed the same rehabilitation protocol.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].especificidade.trecho",
+      "trecho": "(3) Double bridge exercise: The patient laid on their back with their arms at their sides and raised their pelvis while keeping their shoulders, hips, and ankles in a straight line. This position was held for 30 s, after which patients lowered themselves back down. This exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between each set.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "(1) Straight leg raise exercise: This exercise was performed in the supine position by straightening the leg on the affected side and slowly raising it upward to 45°. The position was maintained for 3 s before the leg was slowly lowered.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[1]",
+      "trecho": "The participants underwent exercise training four times a week for 6 weeks, and they were all guided by the same rehabilitation physician and followed the same rehabilitation protocol.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].especificidade.trecho",
+      "trecho": "(1) Straight leg raise exercise: This exercise was performed in the supine position by straightening the leg on the affected side and slowly raising it upward to 45°. The position was maintained for 3 s before the leg was slowly lowered.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[0]",
+      "trecho": "(2) Seated knee extension exercise: The patient sat on a quadriceps chair and slowly extended the knee within the pain-free range.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[1]",
+      "trecho": "The participants underwent exercise training four times a week for 6 weeks, and they were all guided by the same rehabilitation physician and followed the same rehabilitation protocol.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].especificidade.trecho",
+      "trecho": "(2) Seated knee extension exercise: The patient sat on a quadriceps chair and slowly extended the knee within the pain-free range.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[0]",
+      "trecho": "(3) Clam training: The patient assumed a lateral position, and an elastic band was placed around both knee joints to increase resistance. The heels were placed together, and the knees were bent upward. This exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between each set",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[1]",
+      "trecho": "The participants underwent exercise training four times a week for 6 weeks, and they were all guided by the same rehabilitation physician and followed the same rehabilitation protocol.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].especificidade.trecho",
+      "trecho": "(3) Clam training: The patient assumed a lateral position, and an elastic band was placed around both knee joints to increase resistance. The heels were placed together, and the knees were bent upward. This exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between each set",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The mean (± SD) total WOMAC score at 1 year was 76.85 ± 2.50 in the physical therapy group and 99.55 ± 2.09 in the glucocorticoid injection group (mean difference = − 22.70; 95% confidence interval [95% CI] − 23.43 to − 21.96; p < 0.001).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "the mean VAS score was 1.44 ± 0.69 in the physical therapy group and 3.66 ± 0.77 in the glucocorticoid injection group (mean difference = − 2.22; 95% CI − 2.44 to − 1.98; p < 0.001)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "better SF-36 scores than patients in the glucocorticoid injection group did (91.27 ± 3.59 versus 79.16 ± 1.63; mean difference = 12.11; 95% CI 11.36–12.85; p < 0.001)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "In the physical therapy group, aggravation of pain (n = 14) and knee swelling (n = 3) were the most commonly reported adverse events",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

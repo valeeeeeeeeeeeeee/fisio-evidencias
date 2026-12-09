@@ -1,0 +1,26 @@
+{
+  "pmid": "33616456",
+  "quando": "2026-12-08T23:52:14+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "A total of 44 adult participants with chronic patellar tendinopathy were included and randomized",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "HSR loading was not superior to MSR loading for any of the measured clinical outcomes",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "(HSR: 0 weeks, 58.8 ± 4.3; 12 weeks, 70.5 ± 4.4; 52 weeks, 79.7 ± 4.6)",
+      "resultado": "exato"
+    }
+  ]
+}

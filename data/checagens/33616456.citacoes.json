@@ -1,0 +1,56 @@
+{
+  "pmid": "33616456",
+  "quando": "2026-12-08T23:51:31+00:00",
+  "total": 9,
+  "exatos": 9,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 44 adult participants with chronic patellar tendinopathy were included and randomized",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "randomized to undergo moderate slow resistance (MSR group; 55% of 1 RM)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "a 12-week loading intervention for patellar tendinopathy",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "heavy slow resistance (HSR group; 90% of 1 RM)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "a 12-week loading intervention for patellar tendinopathy",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "(MSR: 0 weeks, 59.9 ± 2.5; 12 weeks, 72.5 ± 2.9; 52 weeks, 82.6 ± 2.5)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "(MSR: 0 weeks, 59.9 ± 2.5; 12 weeks, 72.5 ± 2.9; 52 weeks, 82.6 ± 2.5)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "(HSR: 0 weeks, 58.8 ± 4.3; 12 weeks, 70.5 ± 4.4; 52 weeks, 79.7 ± 4.6)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "(HSR: 0 weeks, 58.8 ± 4.3; 12 weeks, 70.5 ± 4.4; 52 weeks, 79.7 ± 4.6)",
+      "resultado": "exato"
+    }
+  ]
+}

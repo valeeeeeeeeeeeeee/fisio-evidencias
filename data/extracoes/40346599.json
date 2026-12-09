@@ -1,0 +1,275 @@
+{
+ "pmid": "40346599",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Condição ativa (menisco/OA), exercício só no braço de fisioterapia vs injeção de corticoide, desfechos de dor/função, ECR com resultados"
+ },
+ "condicao": "menisco",
+ "populacao": {
+  "descricao": "Pacientes de 50-70 anos com lesão meniscal degenerativa e osteoartrite de joelho (Kellgren-Lawrence 1-4)",
+  "n_total": 273,
+  "idade_media": "57,68 anos (fisioterapia)",
+  "trecho": "This randomized, single-blind, multicenter trial included 273 patients with KOA who were divided into either the physical therapy group (n = 133) or the glucocorticoid injection group (n = 140)."
+ },
+ "grupos": [
+  {
+   "nome": "Fisioterapia",
+   "tipo": "exercicio",
+   "n": 133
+  },
+  {
+   "nome": "Injeção de corticoide",
+   "tipo": "controle",
+   "n": 140
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Avanço (lunge) com sustentação",
+   "descricao": "Em pé, membro afetado à frente, ângulo da passada até 45°; manter 3 s antes de levantar. Descanso de 1 min entre séries.",
+   "grupo": "Fisioterapia",
+   "fase": null,
+   "series": "3",
+   "repeticoes": "15 (sustentação de 3 s)",
+   "carga": null,
+   "frequencia_semanal": "4x/semana",
+   "duracao_semanas": "6",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "(1) Lunge: The patient stood with the affected side forward, ensuring that the angle of the stride did not exceed 45°. The patient was asked to maintain this position for 3 s before standing. The exercise was performed 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between sets.",
+    "The participants underwent exercise training four times a week for 6 weeks, and they were all guided by the same rehabilitation physician and followed the same rehabilitation protocol."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "(1) Lunge: The patient stood with the affected side forward, ensuring that the angle of the stride did not exceed 45°. The patient was asked to maintain this position for 3 s before standing. The exercise was performed 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between sets."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Fisioterapia (exercício + kinesiotape) vs injeção de corticoide: VAS diferença -2,22 (IC95% -2,44 a -1,98; p<0,001), >= MCID 2 (NPRS 0-10), no momento de 12 meses; WOMAC total também significativo. Resultado do pacote combinado, não do exercício isolado.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Ponte prona (prone bridge)",
+   "descricao": "Decúbito ventral apoiado nos cotovelos (90°) e pés, tronco estável em posição neutra. Descanso de 1 min entre séries.",
+   "grupo": "Fisioterapia",
+   "fase": null,
+   "series": "3",
+   "repeticoes": "15",
+   "carga": null,
+   "frequencia_semanal": "4x/semana",
+   "duracao_semanas": "6",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "(2) Prone bridge. The patient assumed a prone posture with flexed elbows at 90° and was supported below the shoulder joints to maintain a stable torso. This posture was supported by the elbows and feet. The exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between sets.",
+    "The participants underwent exercise training four times a week for 6 weeks, and they were all guided by the same rehabilitation physician and followed the same rehabilitation protocol."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "(2) Prone bridge. The patient assumed a prone posture with flexed elbows at 90° and was supported below the shoulder joints to maintain a stable torso. This posture was supported by the elbows and feet. The exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between sets."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Fisioterapia (exercício + kinesiotape) vs injeção de corticoide: VAS diferença -2,22 (IC95% -2,44 a -1,98; p<0,001), >= MCID 2 (NPRS 0-10), no momento de 12 meses; WOMAC total também significativo. Resultado do pacote combinado, não do exercício isolado.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Ponte dupla (double bridge)",
+   "descricao": "Decúbito dorsal, elevar a pelve mantendo ombros, quadris e tornozelos alinhados; sustentar 30 s. Descanso de 1 min entre séries.",
+   "grupo": "Fisioterapia",
+   "fase": null,
+   "series": "3",
+   "repeticoes": "15 (sustentação de 30 s)",
+   "carga": null,
+   "frequencia_semanal": "4x/semana",
+   "duracao_semanas": "6",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "(3) Double bridge exercise: The patient laid on their back with their arms at their sides and raised their pelvis while keeping their shoulders, hips, and ankles in a straight line. This position was held for 30 s, after which patients lowered themselves back down. This exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between each set.",
+    "The participants underwent exercise training four times a week for 6 weeks, and they were all guided by the same rehabilitation physician and followed the same rehabilitation protocol."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "(3) Double bridge exercise: The patient laid on their back with their arms at their sides and raised their pelvis while keeping their shoulders, hips, and ankles in a straight line. This position was held for 30 s, after which patients lowered themselves back down. This exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between each set."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Fisioterapia (exercício + kinesiotape) vs injeção de corticoide: VAS diferença -2,22 (IC95% -2,44 a -1,98; p<0,001), >= MCID 2 (NPRS 0-10), no momento de 12 meses; WOMAC total também significativo. Resultado do pacote combinado, não do exercício isolado.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Elevação da perna estendida (straight leg raise)",
+   "descricao": "Em decúbito dorsal, elevar lentamente a perna afetada estendida até 45°, mantendo 3 s antes de baixar. Séries e repetições não informadas para este exercício.",
+   "grupo": "Fisioterapia",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "4x/semana",
+   "duracao_semanas": "6",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "(1) Straight leg raise exercise: This exercise was performed in the supine position by straightening the leg on the affected side and slowly raising it upward to 45°. The position was maintained for 3 s before the leg was slowly lowered.",
+    "The participants underwent exercise training four times a week for 6 weeks, and they were all guided by the same rehabilitation physician and followed the same rehabilitation protocol."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "(1) Straight leg raise exercise: This exercise was performed in the supine position by straightening the leg on the affected side and slowly raising it upward to 45°. The position was maintained for 3 s before the leg was slowly lowered."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Fisioterapia (exercício + kinesiotape) vs injeção de corticoide: VAS diferença -2,22 (IC95% -2,44 a -1,98; p<0,001), >= MCID 2 (NPRS 0-10), no momento de 12 meses; WOMAC total também significativo. Resultado do pacote combinado, não do exercício isolado.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Extensão de joelho sentado (seated knee extension)",
+   "descricao": "Sentado na cadeira extensora, estender lentamente o joelho dentro da faixa sem dor. Séries, repetições e carga não informadas.",
+   "grupo": "Fisioterapia",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "4x/semana",
+   "duracao_semanas": "6",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "(2) Seated knee extension exercise: The patient sat on a quadriceps chair and slowly extended the knee within the pain-free range.",
+    "The participants underwent exercise training four times a week for 6 weeks, and they were all guided by the same rehabilitation physician and followed the same rehabilitation protocol."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "(2) Seated knee extension exercise: The patient sat on a quadriceps chair and slowly extended the knee within the pain-free range."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Fisioterapia (exercício + kinesiotape) vs injeção de corticoide: VAS diferença -2,22 (IC95% -2,44 a -1,98; p<0,001), >= MCID 2 (NPRS 0-10), no momento de 12 meses; WOMAC total também significativo. Resultado do pacote combinado, não do exercício isolado.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Exercício da concha (clam) com faixa elástica",
+   "descricao": "Decúbito lateral, faixa elástica ao redor dos joelhos, calcanhares juntos, joelhos elevados. Descanso de 1 min entre séries.",
+   "grupo": "Fisioterapia",
+   "fase": null,
+   "series": "3",
+   "repeticoes": "15",
+   "carga": "faixa elástica (resistência não especificada)",
+   "frequencia_semanal": "4x/semana",
+   "duracao_semanas": "6",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "(3) Clam training: The patient assumed a lateral position, and an elastic band was placed around both knee joints to increase resistance. The heels were placed together, and the knees were bent upward. This exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between each set",
+    "The participants underwent exercise training four times a week for 6 weeks, and they were all guided by the same rehabilitation physician and followed the same rehabilitation protocol."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "(3) Clam training: The patient assumed a lateral position, and an elastic band was placed around both knee joints to increase resistance. The heels were placed together, and the knees were bent upward. This exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between each set"
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Fisioterapia (exercício + kinesiotape) vs injeção de corticoide: VAS diferença -2,22 (IC95% -2,44 a -1,98; p<0,001), >= MCID 2 (NPRS 0-10), no momento de 12 meses; WOMAC total também significativo. Resultado do pacote combinado, não do exercício isolado.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "WOMAC total (0-240)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "12 meses",
+   "grupo": "Fisioterapia",
+   "comparacao": "Fisioterapia vs injeção de corticoide",
+   "resultado": "Diferença média -22,70 (IC95% -23,43 a -21,96; p<0,001); menor = melhor.",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -22.7,
+   "ic95_inferior": -23.43,
+   "ic95_superior": -21.96,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "mcid_referencia": null,
+   "mcid_fonte": "Paper define MCID como 12% de melhora do basal; não convertido em pontos",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "The mean (± SD) total WOMAC score at 1 year was 76.85 ± 2.50 in the physical therapy group and 99.55 ± 2.09 in the glucocorticoid injection group (mean difference = − 22.70; 95% confidence interval [95% CI] − 23.43 to − 21.96; p < 0.001)."
+  },
+  {
+   "instrumento": "VAS dor (0-10)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "12 meses",
+   "grupo": "Fisioterapia",
+   "comparacao": "Fisioterapia vs injeção de corticoide",
+   "resultado": "Diferença média -2,22 (IC95% -2,44 a -1,98; p<0,001); VAS 1,44 vs 3,66.",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -2.22,
+   "ic95_inferior": -2.44,
+   "ic95_superior": -1.98,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "mcid_referencia": 2,
+   "mcid_fonte": "config NPRS 0-10 = 2; paper menciona MCID de 1,5-3",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "the mean VAS score was 1.44 ± 0.69 in the physical therapy group and 3.66 ± 0.77 in the glucocorticoid injection group (mean difference = − 2.22; 95% CI − 2.44 to − 1.98; p < 0.001)"
+  },
+  {
+   "instrumento": "SF-36",
+   "dominio": "outro",
+   "primario": false,
+   "momento": "12 meses",
+   "grupo": "Fisioterapia",
+   "comparacao": "Fisioterapia vs injeção de corticoide",
+   "resultado": "Diferença média 12,11 (IC95% 11,36-12,85; p<0,001); qualidade de vida.",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 12.11,
+   "ic95_inferior": 11.36,
+   "ic95_superior": 12.85,
+   "p_valor": 0.001,
+   "p_operador": "<",
+   "mcid_referencia": null,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "better SF-36 scores than patients in the glucocorticoid injection group did (91.27 ± 3.59 versus 79.16 ± 1.63; mean difference = 12.11; 95% CI 11.36–12.85; p < 0.001)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Fisioterapia: piora da dor (n=14) e edema do joelho (n=3); corticoide: dor transitória (n=10) e reações alérgicas (n=5). Sem complicações graves.",
+  "trecho": "In the physical therapy group, aggravation of pain (n = 14) and knee swelling (n = 3) were the most commonly reported adverse events"
+ },
+ "financiamento_conflitos": {
+  "descricao": "Financiado por projeto da Sichuan Medical Association; financiadores sem papel; sem conflitos declarados.",
+  "trecho": "The authors declare no competing interests."
+ },
+ "observacoes": "A fisioterapia incluiu também kinesiotape (5x/semana por 6 semanas) além dos exercícios; o efeito não é atribuível só ao exercício. Comparador é injeção de corticoide (sem controle sem tratamento). Dosagem de SLR e extensão de joelho: séries/repetições não informadas; protocolo completo na Tabela S4 suplementar, não disponível. Sessões supervisionadas quinzenais, restante domiciliar (misto), por isso supervisionado = null."
+}

@@ -1,0 +1,19 @@
+{
+  "pmid": "36050795",
+  "tipo_estudo": "revisao_sistematica",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 4: revisão rápida mista (narrativa) sobre conteúdo e entrega de intervenções pré-operatórias de TKR; classifica estudos só por significância em pelo menos um desfecho, sem tamanhos de efeito, desfechos por exercício nem dosagem extraível; inclui também estudos qualitativos; autores declaram que não visa evidência definitiva de efetividade"},
+  "condicao": "artroplastia",
+  "populacao": {
+    "descricao": "Pacientes na lista de espera para artroplastia total de joelho (52 estudos incluídos: resultados e visões de pacientes/profissionais)",
+    "n_total": null,
+    "n_estudos": 52,
+    "trecho": "From 3263 records identified, 52 studies were included (29 outcomes studies, 21 views studies, two outcomes/views studies)."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "National Institute for Health and Care Research (ICA-CDRF-2018-04-ST2-006)", "trecho": "National Institute for Health and Care Research (ICA-CDRF-2018-04-ST2-006)."},
+  "observacoes": "Excluído na revisão: síntese narrativa por contagem de estudos com diferença significativa; sem dados numéricos por exercício."
+}

@@ -1,0 +1,36 @@
+{
+  "pmid": "38385220",
+  "quando": "2026-12-08T23:43:01+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "121 patients aged 18-40 years with a magnetic resonance imaging-verified meniscal tear were randomized to surgery or 12 weeks of supervised exercise and patient education",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "randomized to surgery or 12 weeks of supervised exercise and patient education",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].especificidade.trecho",
+      "trecho": "randomized to surgery or 12 weeks of supervised exercise and patient education",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "traumatic tears (18.8 versus 16.0 in the surgery versus exercise therapy groups; adjusted mean difference, 4.8 [95% confidence interval, -1.7 to 11.2])",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "nontraumatic tears (20.6 versus 17.3 in the surgery versus exercise therapy groups; adjusted mean difference, 7.0 [95% confidence interval, -3.7 to 17.7])",
+      "resultado": "exato"
+    }
+  ]
+}

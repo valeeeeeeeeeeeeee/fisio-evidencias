@@ -1,0 +1,26 @@
+{
+  "pmid": "41320898",
+  "quando": "2026-12-08T23:51:05+00:00",
+  "total": 3,
+  "exatos": 3,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Seven studies, comprising 419 patients in total, were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Preoperative high-intensity strength training as the prehabilitation programs for patients scheduled for TKA lead to better postoperative recovery, enhanced physical function, and improved quality of life.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "WOMAC (pSMD = -0.78, 95% CI, -1.22 to -0.34)",
+      "resultado": "exato"
+    }
+  ]
+}

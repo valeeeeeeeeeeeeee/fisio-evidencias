@@ -1,0 +1,268 @@
+{
+ "pmid": "41239361",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Meta-análise de ECRs de exercício tardio pós-artroplastia (condição ativa), com desfechos de dor/função; compara programas ≤ 12 vs > 12 semanas."
+ },
+ "condicao": "artroplastia",
+ "populacao": {
+  "descricao": "Pacientes ≥ 2 meses após artroplastia total de joelho",
+  "n_total": 1160,
+  "n_estudos": 15,
+  "idade_media": null,
+  "trecho": "Fifteen studies involving 1,160 TKA patients were included."
+ },
+ "grupos": [
+  {
+   "nome": "Later-stage ≤ 12 semanas",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Later-stage > 12 semanas",
+   "tipo": "exercicio",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Exercícios de fase tardia pós-ATJ com duração ≤ 12 semanas (later-stage exercise ≤ 12 weeks)",
+   "descricao": "Programas heterogêneos iniciados ≥ 2 meses após artroplastia total de joelho, com foco em fortalecimento e treino funcional secundário; dosagem varia entre estudos e não é agrupada.",
+   "grupo": "Later-stage ≤ 12 semanas",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": "≤ 12",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Both durations primarily focused on strengthening exercises, with 100% of the interventions lasting ≤ 12 weeks and 83% of those lasting > 12 weeks",
+    "interventions lasting ≤ 12 weeks more often included functional training as a secondary component (78%)"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Melhora pré-pós agrupada de TUG (2.78 s vs MDC 1.1 s), sentar-levantar (2.78 s vs 1.7 s) e escada (3.35 s vs 0.2 s) acima do MDC, sem grupo controle; dor e incapacidade abaixo do MDC. Certeza muito baixa a moderada.",
+    "desfechos_base": [
+     0,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "nome": "Exercícios de fase tardia pós-ATJ com duração > 12 semanas (later-stage exercise > 12 weeks)",
+   "descricao": "Programas heterogêneos iniciados ≥ 2 meses após artroplastia total de joelho, com fortalecimento e alongamento; dosagem varia entre estudos e não é agrupada.",
+   "grupo": "Later-stage > 12 semanas",
+   "fase": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": "> 12",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Both durations primarily focused on strengthening exercises, with 100% of the interventions lasting ≤ 12 weeks and 83% of those lasting > 12 weeks",
+    "those with durations > 12 weeks more likely incorporated stretching exercises (67%)"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Apenas TUG (1 estudo, 1.58 s vs MDC 1.1 s) atinge o MDC em desfecho de função, sem controle; dor e incapacidade abaixo do MDC. Evidência frágil.",
+    "desfechos_base": [
+     1
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Timed up-and-go (s)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "≤ 12 semanas",
+   "grupo": "Later-stage ≤ 12 semanas",
+   "comparacao": "mudança pré-pós agrupada, sem controle",
+   "resultado": "Redução de 2.78 s (p < 0.01; I2: 67%)",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": -2.78,
+   "mcid_referencia": 1.1,
+   "mcid_fonte": "MDC citado pela revisão (não MCID)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "For interventions ≤ 12 weeks, four studies [42, 44, 47, 48] revealed marked duration reductions of 2.78 s (p < 0.01; I2: 67%). ... The observed decrease in duration exceeded the MDC of 1.1 s [57]."
+  },
+  {
+   "instrumento": "Timed up-and-go (s)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "> 12 semanas",
+   "grupo": "Later-stage > 12 semanas",
+   "comparacao": "mudança pré-pós, 1 estudo",
+   "resultado": "Redução de 1.58 s (p < 0.01)",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": -1.58,
+   "mcid_referencia": 1.1,
+   "mcid_fonte": "MDC citado pela revisão (não MCID)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "For interventions > 12 weeks, one study [54] reported a reduction of 1.58 s (p < 0.01). ... The observed decrease in duration exceeded the MDC of 1.1 s [57]."
+  },
+  {
+   "instrumento": "Five-times sit-to-stand (s)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "≤ 12 semanas",
+   "grupo": "Later-stage ≤ 12 semanas",
+   "comparacao": "mudança pré-pós agrupada, sem controle",
+   "resultado": "Redução de 2.78 s (p < 0.01; I2: 37%)",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": -2.78,
+   "mcid_referencia": 1.7,
+   "mcid_fonte": "MDC citado pela revisão (não MCID)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "The interventions ≤ 12 weeks showed a remarkable reduction in the duration of 2.78 s [42, 53] (p < 0.01; I2: 37%) ... Notably, the observed improvement exceeded the MDC value of 1.7 s [55]."
+  },
+  {
+   "instrumento": "Stair climbing test (s)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "≤ 12 semanas",
+   "grupo": "Later-stage ≤ 12 semanas",
+   "comparacao": "mudança pré-pós agrupada, sem controle",
+   "resultado": "Redução de 3.35 s (p < 0.01; I2: 0%)",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": -3.35,
+   "mcid_referencia": 0.2,
+   "mcid_fonte": "MDC citado pela revisão (não MCID)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "For interventions ≤ 12 weeks, three studies [43, 47, 48] showed marked duration reductions of 3.35 s (p < 0.01; I2: 0%). ... The reduction exceeded the MDC of 0.2 s [58]."
+  },
+  {
+   "instrumento": "VAS dor (0-10)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "≤ 12 semanas",
+   "grupo": "Later-stage ≤ 12 semanas",
+   "comparacao": "mudança pré-pós agrupada, sem controle",
+   "resultado": "Redução de 1.18 pontos (p < 0.01; I2: 87%)",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": -1.18,
+   "mcid_referencia": 2.8,
+   "mcid_fonte": "MDC citado pela revisão (não MCID)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": false,
+   "trecho": "For interventions ≤ 12 weeks, four studies [43, 44, 52, 53] reported a marked reduction of 1.18 points (p < 0.01; I2: 87%)."
+  },
+  {
+   "instrumento": "VAS dor (0-10)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "> 12 semanas",
+   "grupo": "Later-stage > 12 semanas",
+   "comparacao": "mudança pré-pós agrupada, sem controle",
+   "resultado": "Redução de 0.72 pontos (p < 0.01)",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": -0.72,
+   "mcid_referencia": 2.8,
+   "mcid_fonte": "MDC citado pela revisão (não MCID)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": false,
+   "trecho": "For interventions > 12 weeks, two studies [45, 50] showed a reduction of 0.72 points (p < 0.01)."
+  },
+  {
+   "instrumento": "Escore de incapacidade (WOMAC/OKS/HSS, %)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "≤ 12 semanas",
+   "grupo": "Later-stage ≤ 12 semanas",
+   "comparacao": "mudança pré-pós agrupada, sem controle",
+   "resultado": "Redução de 17.18% (p < 0.01; I2: 100%)",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": -17.18,
+   "mcid_referencia": 19,
+   "mcid_fonte": "MDC citado pela revisão (não MCID)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": false,
+   "trecho": "The reduction for interventions ≤ 12 weeks was 17.18% [28, 42–44, 47–49, 52, 53] (p < 0.01; I2: 100%), whereas that for interventions > 12 weeks was 10.40% [30, 50, 54] (p = 0.03)."
+  },
+  {
+   "instrumento": "Escore de incapacidade (WOMAC/OKS/HSS, %)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "> 12 semanas",
+   "grupo": "Later-stage > 12 semanas",
+   "comparacao": "mudança pré-pós agrupada, sem controle",
+   "resultado": "Redução de 10.40% (p = 0.03)",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": -10.4,
+   "mcid_referencia": 19,
+   "mcid_fonte": "MDC citado pela revisão (não MCID)",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": false,
+   "trecho": "The reduction for interventions ≤ 12 weeks was 17.18% [28, 42–44, 47–49, 52, 53] (p < 0.01; I2: 100%), whereas that for interventions > 12 weeks was 10.40% [30, 50, 54] (p = 0.03)."
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "observacoes": "Sem grupo controle: efeitos são mudanças pré-pós agrupadas; o MDC citado pela revisão foi usado no lugar do MCID. Dosagem não agrupada; material suplementar indisponível. PEDro dos estudos incluídos 2-8; GRADE muito baixa a moderada."
+}
