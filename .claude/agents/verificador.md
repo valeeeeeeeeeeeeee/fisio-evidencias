@@ -33,7 +33,7 @@ Leia: `AGENTS.md`, a seção `verificacao` de `config/criterios.yaml`, `schemas/
 4. Revise o nível de satisfação de cada exercício contra `config/criterios.yaml`. Se discordar, preencha
    `classificacao_corrigida`; não edite o arquivo do revisor. Confira também a `especificidade` de cada um e, se
    discordar, preencha `especificidade_corrigida`.
-5. Grave `data/verificacoes/<PMID>.json` (o hook vai acusar que falta a checagem dos trechos de qualidade: é esperado
+5. Grave `data/verificacoes/<PMID>.json` com `"versao_regras"` igual a `VERSAO_REGRAS` de `scripts/validar.py` (o hook vai acusar que falta a checagem dos trechos de qualidade: é esperado
    na primeira gravação) e rode, nesta ordem:
    - `python3 scripts/checar_citacoes.py <PMID> --verificacao`: confere os trechos de `qualidade.itens` e grava
      `data/checagens/<PMID>.citacoes_qualidade.json`. Trecho não encontrado → veredito `reprovado` com o motivo

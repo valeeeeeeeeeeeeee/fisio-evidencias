@@ -33,7 +33,13 @@ verificado_* ─(orquestrador)→ sem_recomendacao   (a extração não tem nenh
 verificado_* ─(resumidor)→ resumido
 resumido ─(você, via /aprovar)→ aprovado_humano | rejeitado_humano
 aprovado_humano ─(gerar_planilha)→ na_planilha
+verificado_* … na_planilha ─(estado.py revalidar --aplicar)→ extraido (reverificar) | triado (reabrir)
 ```
+
+**Portão de revalidação:** `gerar_planilha.py` passa extração e verificação de novo por `validar.py` antes de incluir
+(nota e classificação de qualidade recalculadas dos itens). Cada verificação grava `versao_regras` (= `VERSAO_REGRAS`
+de `scripts/validar.py`); ao mudar uma regra da verificação, some 1 a `VERSAO_REGRAS` e rode
+`python3 scripts/estado.py revalidar` para ver e reenfileirar as verificações que deixaram de valer.
 
 Nunca edite `data/papers.jsonl` à mão: use `python3 scripts/estado.py`.
 As transições acima são impostas por código (`TRANSICOES` em `scripts/comum.py`): uma mudança fora do fluxo

@@ -7,6 +7,8 @@
                "concorda_classificacao", "observacoes"],
   "properties": {
     "pmid": {"type": "string", "pattern": "^[0-9]+$"},
+    "versao_regras": {"type": "integer", "minimum": 1,
+                      "description": "VERSAO_REGRAS de scripts/validar.py com que a verificação foi feita"},
     "veredito": {"enum": ["aprovado", "aprovado_com_ressalvas", "reprovado"]},
     "motivos": {"type": "array", "items": {"type": "string"}},
     "qualidade": {

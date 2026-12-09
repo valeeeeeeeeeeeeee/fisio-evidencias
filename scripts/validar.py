@@ -34,6 +34,10 @@ FALHA = {"nao", "nao_informado"}  # item não relatado conta como não atendido 
 TIPOS_REVISAO = {"Systematic Review", "Meta-Analysis", "Network Meta-Analysis"}
 TIPOS_META = {"Meta-Analysis", "Network Meta-Analysis"}
 MOTIVO_TRECHO_QUALIDADE = "avaliação de qualidade com trecho inexistente: refazer"
+# Versão das regras da verificação (este arquivo, a skill e as seções verificacao/satisfacao/mcid do critério).
+# Some 1 sempre que uma regra mudar: toda verificação gravada com versão anterior deixa de valer e volta à fila
+# (python3 scripts/estado.py revalidar).
+VERSAO_REGRAS = 1
 
 
 def erros_schema(dados: dict, schema_nome: str) -> list[str]:
@@ -282,6 +286,9 @@ def regras_verificacao(d: dict) -> list[str]:
     arq_e = EXTRACOES / f"{pmid}.json"
     ext = json.loads(arq_e.read_text(encoding="utf-8")) if arq_e.exists() else None
     erros = []
+    if d.get("versao_regras") != VERSAO_REGRAS:
+        erros.append(f"versao_regras = {d.get('versao_regras')!r}, mas as regras atuais são a versão {VERSAO_REGRAS}: "
+                     f"refaça a verificação com as regras atuais e grave versao_regras = {VERSAO_REGRAS}")
     if paper is None:
         erros.append(f"PMID {pmid} não está em data/papers.jsonl: não dá para conferir o instrumento")
     tipos = (paper or {}).get("tipos_publicacao")

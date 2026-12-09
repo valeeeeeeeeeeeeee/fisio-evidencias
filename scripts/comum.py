@@ -67,6 +67,9 @@ SO_POR_COMANDO = {"aprovado_humano": "aprovar", "rejeitado_humano": "rejeitar"}
 REABRIVEIS = {"verificado_ok", "verificado_ressalvas", "reprovado", "sem_recomendacao", "resumido",
               "aprovado_humano", "na_planilha"}
 
+# `estado.py reverificar` devolve um paper já processado a 'extraido' para refazer só a verificação (regras novas
+# da verificação; a extração continua válida). Sai da planilha até ser reaprovado no /aprovar.
+
 # `estado.py sem-texto` tira do fluxo (→ excluido_revisao) um paper já processado que só tem o abstract,
 # quando config/criterios.yaml → texto_completo.obrigatorio. Sai da planilha.
 SEM_TEXTO_EXCLUIVEIS = {"triado", "extraido"} | REABRIVEIS
@@ -169,7 +172,7 @@ def atualizar_paper(pmid: str, status: str | None = None, motivo: str | None = N
         if pmid not in papers:
             raise KeyError(f"PMID {pmid} não está em {PAPERS.name}")
         p = papers[pmid]
-        reabrindo = comando == "reabrir" and status == "triado" and p["status"] in REABRIVEIS
+        reabrindo = ((comando == "reabrir" and status == "triado") or (comando == "reverificar" and status == "extraido"))             and p["status"] in REABRIVEIS
         sem_texto = (comando == "sem-texto" and status == "excluido_revisao"
                      and p["status"] in SEM_TEXTO_EXCLUIVEIS)
         if sem_texto and p.get("fonte_texto") != "abstract":

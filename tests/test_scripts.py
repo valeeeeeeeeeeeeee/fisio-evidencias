@@ -144,7 +144,7 @@ def _classe_pedro(nota: int) -> str:
 def _verificacao(veredito="aprovado", nota=7):
     """Avaliação PEDro completa e coerente: itens 1-11, nota = itens 2-11 com 'sim', classificação calculada."""
     return {
-        "pmid": "99999999", "veredito": veredito, "motivos": [],
+        "pmid": "99999999", "versao_regras": validar.VERSAO_REGRAS, "veredito": veredito, "motivos": [],
         "qualidade": {"instrumento": "PEDro", "nota": nota, "classificacao": _classe_pedro(nota),
                       "itens": _itens_pedro(nota)},
         "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
@@ -332,11 +332,21 @@ def test_estado_adiciona_sem_duplicar_e_valida_status(dados_tmp):
         comum.atualizar_paper("99999999", "status_inventado")
 
 
+def _gravar_ver_planilha(ver):
+    """Grava a verificação com as checagens coerentes, mantendo o paper (status, issn) já cadastrado:
+    o portão de gerar_planilha revalida tudo com validar.py."""
+    p = comum.ler_papers()["99999999"]
+    _gravar_checagens(ver=ver)
+    p["tipos_publicacao"] = ["Randomized Controlled Trial"]
+    comum.PAPERS.write_text(json.dumps(p) + "\n", encoding="utf-8")
+    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+
+
 def test_gerar_planilha(dados_tmp):
     from openpyxl import load_workbook
     comum.adicionar_papers([_paper(status="aprovado_humano")])
     _gravar_extracao(dados_tmp, EXTRACAO)
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
+    _gravar_ver_planilha(_verificacao())
     res = gerar_planilha.gerar(marcar=True)
     assert res["exercicios"] == 1
     wb = load_workbook(res["arquivo"])
@@ -354,7 +364,7 @@ def test_planilha_aplica_correcao_do_verificador(dados_tmp):
     ver = _verificacao()
     ver["concorda_classificacao"] = False
     ver["classificacao_corrigida"] = [{"exercicio": 0, "nivel": "nao_atende", "motivo": "teste"}]
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    _gravar_ver_planilha(ver)
     linhas_ex, *_ = gerar_planilha.montar_linhas(comum.ler_papers(), {})
     assert [l[1] for l in linhas_ex] == ["nao_atende"]
 
@@ -367,7 +377,7 @@ def test_planilha_ordena_por_nivel(dados_tmp):
     for ex, nivel in zip(ext["exercicios"], ["nao_atende", "promissor", "recomendado"]):
         ex["classificacao_satisfacao"]["nivel"] = nivel
     _gravar_extracao(dados_tmp, ext)
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
+    _gravar_ver_planilha(_verificacao())
     linhas_ex, *_ = gerar_planilha.montar_linhas(comum.ler_papers(), {})
     assert [l[1] for l in linhas_ex] == ["recomendado", "promissor", "nao_atende"]
 
@@ -378,7 +388,7 @@ def test_planilha_inclui_reprovado_por_qualidade_com_motivo(dados_tmp):
     _gravar_extracao(dados_tmp, EXTRACAO)
     ver = _verificacao(veredito="reprovado", nota=2)
     ver["motivos"] = ["ECR com PEDro 2/10 (< 4)"]
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    _gravar_ver_planilha(ver)
     res = gerar_planilha.gerar()
     assert res["exercicios"] == 1
     ws = load_workbook(res["arquivo"])["Específicos"]
@@ -428,10 +438,10 @@ def test_planilha_separa_abas_por_especificidade_e_correcao_do_verificador(dados
     comum.adicionar_papers([_paper(status="aprovado_humano")])
     _gravar_extracao(dados_tmp, EXTRACAO)
     ver = _verificacao()
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    _gravar_ver_planilha(ver)
     assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[1][0] == "específico"
     ver["especificidade_corrigida"] = [{"exercicio": 0, "nivel": "generico", "motivo": "teste"}]
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    _gravar_ver_planilha(ver)
     assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[1][0] == "modalidade"
 
 
@@ -1005,7 +1015,7 @@ def test_planilha_traz_citacoes_e_so_mostra_jif_cadastrado(dados_tmp):
     from openpyxl import load_workbook
     comum.adicionar_papers([{**_paper(status="aprovado_humano"), "issn": "1234-5678"}])
     _gravar_extracao(dados_tmp, EXTRACAO)
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
+    _gravar_ver_planilha(_verificacao())
     wb = load_workbook(gerar_planilha.gerar()["arquivo"])
     cab =[c.value for c in wb["Específicos"][1]]
     assert cab[-1] == "Citações" and "Impact factor (JIF)" not in cab   # sem JIF conferido, sem coluna
@@ -1060,7 +1070,7 @@ def test_planilha_mostra_fase_da_reabilitacao(dados_tmp):
     ext["exercicios"][0]["fase_reabilitacao"] = _fase("cronica", "termo", "chronic")
     comum.adicionar_papers([_paper(status="aprovado_humano")])
     _gravar_extracao(dados_tmp, ext)
-    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
+    _gravar_ver_planilha(_verificacao())
     assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[0][0][5] == "crônica"
 
 
@@ -1107,3 +1117,54 @@ def test_validar_recusa_extracao_incluida_so_pelo_abstract(dados_tmp):
     ext = copy.deepcopy(EXTRACAO)
     ext["fonte_texto"] = "abstract"
     assert any("texto_completo.obrigatorio" in e for e in validar.regras_extracao(ext, None))
+
+
+# --- portão de revalidação (versao_regras) ---
+
+def test_planilha_barra_verificacao_de_regras_antigas(dados_tmp):
+    comum.adicionar_papers([_paper(status="na_planilha")])
+    _gravar_extracao(dados_tmp, EXTRACAO)
+    ver = _verificacao()
+    del ver["versao_regras"]                          # verificação legada
+    _gravar_ver_planilha(ver)
+    assert any("versao_regras" in e for e in gerar_planilha.portao("99999999"))
+    assert gerar_planilha.gerar()["exercicios"] == 0
+    ver["versao_regras"] = validar.VERSAO_REGRAS
+    _gravar_ver_planilha(ver)
+    assert gerar_planilha.portao("99999999") == []
+    assert gerar_planilha.gerar()["exercicios"] == 1
+
+
+def test_planilha_recalcula_nota_e_classificacao():
+    q = {"instrumento": "PEDro", "nota": 9, "classificacao": "excelente", "itens": _itens_pedro(5)}
+    assert gerar_planilha.qualidade_recalculada(q) == "PEDro 5/10"
+    q = {"instrumento": "AMSTAR2", "nota": None, "classificacao": "alta",
+         "itens": _itens({2: "nao", 7: "nao"}, 16)}
+    assert gerar_planilha.qualidade_recalculada(q) == "AMSTAR2: criticamente_baixa"
+
+
+def test_reverificar_devolve_a_extraido_so_pelo_comando(dados_tmp):
+    comum.adicionar_papers([{**_paper(status="na_planilha"), "fonte_texto": "texto_completo"}])
+    with pytest.raises(ValueError):
+        comum.atualizar_paper("99999999", "extraido")
+    comum.atualizar_paper("99999999", "extraido", "regras novas", comando="reverificar")
+    assert comum.ler_papers()["99999999"]["status"] == "extraido"
+
+
+def test_revalidar_escolhe_destino_de_cada_paper(dados_tmp):
+    import estado
+    comum.adicionar_papers([{**_paper(status="na_planilha"), "fonte_texto": "texto_completo"}])
+    _gravar_extracao(dados_tmp, EXTRACAO)
+    ver = _verificacao()
+    del ver["versao_regras"]
+    _gravar_ver_planilha(ver)
+    assert [(i["pmid"], i["acao"]) for i in estado.plano_revalidacao()] == [("99999999", "reverificar")]
+    p = comum.ler_papers()["99999999"]
+    p["fonte_texto"] = "abstract"
+    comum.PAPERS.write_text(json.dumps(p) + "\n", encoding="utf-8")
+    assert estado.plano_revalidacao()[0]["acao"] == "sem-texto"
+    ver["versao_regras"] = validar.VERSAO_REGRAS
+    p["fonte_texto"] = "texto_completo"
+    comum.PAPERS.write_text(json.dumps(p) + "\n", encoding="utf-8")
+    (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(ver))
+    assert estado.plano_revalidacao() == []
