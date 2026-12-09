@@ -8,6 +8,7 @@ Uso:
   python3 scripts/estado.py aprovar PMID [PMID ...]      # só papers 'resumido'
   python3 scripts/estado.py rejeitar PMID [--motivo "texto"]
   python3 scripts/estado.py reabrir PMID --motivo "texto"   # volta a 'triado' para refazer (sai da planilha)
+  python3 scripts/estado.py sem-texto PMID [PMID ...]   # exclui (excluido_revisao) quem só tem abstract
   python3 scripts/estado.py inicio PMID AGENTE [--etapa "texto"]   # avisa o painel (PMID "-" = sem paper)
   python3 scripts/estado.py fim PMID AGENTE                         # idem; marcar status já encerra
 """
@@ -18,7 +19,7 @@ import json
 import sys
 from collections import Counter
 
-from comum import REABRIVEIS, SO_POR_COMANDO, STATUS, atualizar_paper, ler_papers, registrar_atividade
+from comum import MOTIVO_SEM_TEXTO, REABRIVEIS, SO_POR_COMANDO, STATUS, atualizar_paper, ler_papers, registrar_atividade
 
 
 def main() -> int:
@@ -41,6 +42,8 @@ def main() -> int:
     ra = sub.add_parser("reabrir")
     ra.add_argument("pmid")
     ra.add_argument("--motivo", required=True)
+    st = sub.add_parser("sem-texto")
+    st.add_argument("pmids", nargs="+")
     for nome in ("inicio", "fim"):
         x = sub.add_parser(nome)
         x.add_argument("pmid")
@@ -92,6 +95,18 @@ def main() -> int:
             return 1
         atualizar_paper(args.pmid, "triado", f"reaberto ({atual}): {args.motivo}", comando="reabrir")
         print(f"{args.pmid}: {atual} → triado")
+    elif args.cmd == "sem-texto":
+        falhas = 0
+        for pmid in args.pmids:
+            atual = papers.get(pmid, {}).get("status")
+            try:
+                atualizar_paper(pmid, "excluido_revisao", f"{MOTIVO_SEM_TEXTO} (era {atual})", comando="sem-texto")
+            except (ValueError, KeyError) as e:
+                print(f"erro: {e}", file=sys.stderr)
+                falhas += 1
+                continue
+            print(f"{pmid}: {atual} → excluido_revisao")
+        return 1 if falhas else 0
     elif args.cmd == "rejeitar":
         try:
             atualizar_paper(args.pmid, "rejeitado_humano", args.motivo, comando="rejeitar")

@@ -5,7 +5,9 @@ Texto completo só de acesso aberto, nesta ordem:
   1. Europe PMC (JATS, inclui as tabelas do <floats-group>);
   2. Unpaywall: PDF de acesso aberto fora do PMC (precisa da variável UNPAYWALL_EMAIL, um e-mail de
      contato exigido pela API; sem ela, este passo é pulado).
-Nos demais, usa título + abstract e registra fonte_texto = "abstract".
+Só conta como texto completo o que passa em `texto_completo_valido` (config/criterios.yaml → texto_completo:
+pelo menos N caracteres além do título e do abstract). Nos demais, grava título + abstract e registra
+fonte_texto = "abstract": com `texto_completo.obrigatorio`, o paper é excluído na revisão.
 
 Uso: python3 scripts/obter_texto.py PMID [PMID ...]
 """
@@ -18,11 +20,26 @@ import xml.etree.ElementTree as ET
 
 import requests
 
-from comum import TEXTOS, atualizar_paper, imprimir_json, ler_papers, sessao_http
+from comum import TEXTOS, atualizar_paper, carregar_criterios, imprimir_json, ler_papers, sessao_http
 
 EUROPEPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 UNPAYWALL = "https://api.unpaywall.org/v2"
-MIN_TEXTO = 2000  # texto mais curto que isso = provavelmente sem corpo
+MIN_CORPO_PADRAO = 5000  # se config/criterios.yaml não definir texto_completo.min_caracteres_corpo
+
+
+def min_corpo() -> int:
+    return int((carregar_criterios().get("texto_completo") or {}).get("min_caracteres_corpo", MIN_CORPO_PADRAO))
+
+
+def tamanho_corpo(texto: str, paper: dict) -> int:
+    """Caracteres do texto além do título e do abstract (o que o abstract sozinho não daria).
+    Desconta os dois sempre, mesmo se a fonte os formatar diferente do PubMed: na dúvida, conta a menos."""
+    return max(len(texto) - len(paper.get("titulo") or "") - len(paper.get("abstract") or ""), 0)
+
+
+def texto_completo_valido(texto: str | None, paper: dict) -> bool:
+    """Definição de texto completo do projeto (config/criterios.yaml → texto_completo)."""
+    return bool(texto) and tamanho_corpo(texto, paper) >= min_corpo()
 
 
 def _limpo(el) -> str:
@@ -137,17 +154,19 @@ def obter(pmid: str, paper: dict, http) -> dict:
         r = _get(http, f"{EUROPEPMC}/{paper['pmcid']}/fullTextXML", avisos, timeout=60)
         if r is not None and r.status_code == 200 and r.text.strip().startswith("<"):
             try:
-                texto = jats_para_texto(r.text)
-                fonte = "texto_completo"
+                # JATS sem <body> é só metadado + abstract, por maior que fique
+                if ET.fromstring(r.text).find("body") is not None:
+                    texto = jats_para_texto(r.text)
+                    fonte = "texto_completo"
             except ET.ParseError:
                 texto = None
     email = os.environ.get("UNPAYWALL_EMAIL")
-    if (texto is None or len(texto) < MIN_TEXTO) and paper.get("doi") and email:
+    if not texto_completo_valido(texto, paper) and paper.get("doi") and email:
         achado = texto_unpaywall(paper["doi"], http, email, avisos)
-        if achado and len(achado[0]) >= MIN_TEXTO:
+        if achado and texto_completo_valido(achado[0], paper):
             texto = f"# {paper['titulo']}\n(fonte: PDF de acesso aberto via Unpaywall: {achado[1]})\n\n{achado[0]}\n"
             fonte = "texto_completo"
-    if texto is None or len(texto) < MIN_TEXTO:
+    if not texto_completo_valido(texto, paper):
         texto = f"# {paper['titulo']}\n\n## Abstract\n{paper.get('abstract') or '(sem abstract)'}\n"
         fonte = "abstract"
     destino.write_text(texto, encoding="utf-8")

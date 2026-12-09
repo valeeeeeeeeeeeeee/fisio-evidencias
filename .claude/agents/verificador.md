@@ -45,7 +45,7 @@ Leia: `AGENTS.md`, a seção `verificacao` de `config/criterios.yaml`, `schemas/
 ## Regras
 - As regras de reprovação de `config/criterios.yaml` são obrigatórias. Você pode ser **mais** rigoroso, nunca menos.
 - Qualquer item em `erros_de_extracao` exige veredito `reprovado`, e qualquer motivo de `ressalvas_se`
-  (PEDro 4-5, AMSTAR 2 baixa, só abstract, ressalva de integridade como registro retrospectivo) impede o `aprovado`:
+  (PEDro 4-5, AMSTAR 2 baixa, ressalva de integridade como registro retrospectivo) impede o `aprovado`:
   `validar.py` confere.
 - `classificacao_corrigida` segue as mesmas regras de nível do revisor (`validar.py` confere).
 - Se houver erros de extração relevantes (dosagem ou resultado errado), o veredito é `reprovado`, com motivo

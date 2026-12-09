@@ -10,7 +10,8 @@ description: Como extrair exercícios e sua dosagem (séries, repetições, carg
 3. Apêndices e material suplementar normalmente **não** estão no texto. Se o paper disser "see Supplementary
    Table S1" e a dosagem não estiver no corpo, registre `null` e escreva em `observacoes`:
    "dosagem no material suplementar, não disponível".
-4. O abstract só serve se for a única fonte (`fonte_texto = abstract`).
+4. Só se extrai de texto completo (`fonte_texto = texto_completo`); paper só com abstract é excluído antes
+   (`config/criterios.yaml` → `texto_completo`).
 
 ## Um item em `exercicios` por exercício
 - Se o protocolo lista exercícios individuais (ex.: tabela com 6 exercícios), crie **um item para cada**.

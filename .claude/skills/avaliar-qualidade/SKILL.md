@@ -74,13 +74,12 @@ Decisões do usuário (2026-12-08):
   não use `parcial` (não existe no 15) nem `nao_aplicavel` (houve meta-análise).
 - **D2, item 7 com a lista só no material suplementar que não foi aberto:** `nao_informado` (falha crítica igual;
   registre na justificativa que a lista pode estar no suplemento).
-- **D3, paper só com abstract:** continua sendo ressalva (no máximo `aprovado_com_ressalvas`), não reprova.
 
 Se `checar_integridade.py` achou um registro PROSPERO (CRD…) no texto, o item 2 não pode ser `nao` nem
 `nao_informado`: é `sim` ou `parcial`, conforme a data do registro e os desvios declarados.
 
 ## Veredito mínimo
-Qualquer motivo de `ressalvas_se` impede o `aprovado`: PEDro 4-5, AMSTAR 2 baixa, extração só pelo abstract,
+Qualquer motivo de `ressalvas_se` impede o `aprovado`: PEDro 4-5, AMSTAR 2 baixa,
 integridade com ressalvas (registro retrospectivo, fora do MEDLINE, conflito de interesse). `validar.py` confere.
 
 ## Armadilhas conhecidas

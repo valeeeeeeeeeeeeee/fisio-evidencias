@@ -25,7 +25,7 @@ para paciente sem avaliação. Toda saída final deve carregar esse aviso.
 
 ```
 encontrado ─(buscador: triagem)→ triado | excluido_triagem
-triado ─(revisor)→ extraido | excluido_revisao
+triado ─(revisor)→ extraido | excluido_revisao   (sem texto completo = excluido_revisao)
 extraido ─(verificador)→ verificado_ok | verificado_ressalvas | reprovado
 reprovado ─(gerar_planilha --elegivel)→ segue como verificado_* se a reprovação foi só por qualidade;
                                        fica reprovado se integridade, citações ou extração falharam
@@ -59,7 +59,9 @@ direta de `data/papers.jsonl`.
 3. **Script antes de julgamento:** o que pode ser checado por código (DOI, retratação,
    formato, citações) é checado pelos scripts de `scripts/`, não "de cabeça".
 4. **Os agentes trocam dados por arquivos** (`data/…`), nunca só pela conversa.
-5. Critérios de inclusão, de satisfação e de verificação ficam em `config/criterios.yaml`.
+5. **Só texto completo.** Paper sem texto completo de acesso aberto (regra `texto_completo` de
+   `config/criterios.yaml`) é excluído na revisão; `comum.py` recusa `extraido` sem ele.
+6. Critérios de inclusão, de satisfação e de verificação ficam em `config/criterios.yaml`.
    **Nenhum agente afrouxa esses critérios** nem as regras do verificador sem aprovação explícita do usuário
    (exceções da busca: veja a seção abaixo).
 

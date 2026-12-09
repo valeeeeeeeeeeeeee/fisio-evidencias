@@ -23,7 +23,6 @@ O nível final de cada exercício é o do verificador quando houver `classificac
 *<Autores> (<ano>). <Revista>.* DOI: <doi>, PMID <pmid>
 
 **Tipo:** ECR / revisão sistemática · **Participantes:** … · **Qualidade:** PEDro x/10 (ou AMSTAR 2: …) · **Verificação:** aprovado / com ressalvas / reprovado
-**Base:** texto completo / só abstract
 
 ## Em uma frase
 <o que o estudo mostrou>

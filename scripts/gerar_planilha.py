@@ -230,7 +230,7 @@ def gerar(marcar: bool = False) -> dict:
         "Fase da reabilitação: aguda (< 6 semanas), subaguda (6 a 12 semanas) ou crônica (> 12 semanas), pelo termo "
         "que o paper usa para a população ou pelo tempo desde a lesão, a cirurgia ou o início dos sintomas; "
         "'não informado' = o paper não diz.",
-        "Base do dado: 'só abstract' quando o texto completo não era de acesso aberto (confiança menor).",
+        "Só entram estudos lidos no texto completo (de acesso aberto); os que só tinham o abstract ficam fora.",
         "'não informado' = o paper não relata o dado; nada foi deduzido.", "",
         "Citações: número de citações do estudo no OpenAlex"
         + (f" (consultado em {consulta[-1]})" if consulta else "") + ". Célula vazia = sem DOI ou não encontrado.",

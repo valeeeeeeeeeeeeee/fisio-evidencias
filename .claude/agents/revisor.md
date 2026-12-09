@@ -14,7 +14,10 @@ Leia: `AGENTS.md`, `config/criterios.yaml`, `schemas/extracao.schema.json` e as 
 
 ## Tarefa
 0. Avise o painel: `python3 scripts/estado.py inicio <PMID> revisor`.
-1. `python3 scripts/obter_texto.py <PMID>` e leia `data/textos/<PMID>.txt` **inteiro**, incluindo tabelas.
+1. `python3 scripts/obter_texto.py <PMID>`. Se a saída der `fonte_texto: "abstract"` (sem texto completo de acesso
+   aberto, regra `texto_completo` de `config/criterios.yaml`), **não extraia**:
+   `python3 scripts/estado.py marcar <PMID> excluido_revisao --motivo "sem texto completo de acesso aberto (só abstract)"`. Fim.
+   Senão, leia `data/textos/<PMID>.txt` **inteiro**, incluindo tabelas.
 2. Confirme a elegibilidade com o texto completo (as 4 perguntas da skill `triar-elegibilidade`). Se não for elegível, grave a extração com
    `triagem.incluido = false`, `exercicios: []` e marque
    `python3 scripts/estado.py marcar <PMID> excluido_revisao --motivo "<motivo>"`. Fim.
@@ -42,5 +45,5 @@ Leia: `AGENTS.md`, `config/criterios.yaml`, `schemas/extracao.schema.json` e as 
 - Não avalie a qualidade metodológica; isso é do verificador.
 
 ## Resposta final (curta)
-PMID, elegível sim/não, nº de exercícios por nível (recomendado/promissor/não atende), se usou texto completo ou só abstract,
+PMID, elegível sim/não, nº de exercícios por nível (recomendado/promissor/não atende), ou "sem texto completo",
 e qualquer dúvida que o verificador deva olhar.

@@ -64,6 +64,15 @@ triagem:
     - Estudo só de cirurgia, sem reabilitação por exercício como intervenção comparada
     - Animais, cadáveres, modelos computacionais
 
+# Texto completo obrigatório. Aprovado pelo usuário em 2026-12-09.
+# Conta como texto completo: o artigo inteiro de acesso aberto (Europe PMC em JATS ou PDF via Unpaywall),
+# com pelo menos `min_caracteres_corpo` caracteres além do título e do abstract. Sem isso, o paper é
+# excluído na revisão (excluido_revisao, motivo "sem texto completo") e não é extraído: imposto por
+# scripts/obter_texto.py, scripts/comum.py (triado → extraido) e scripts/validar.py.
+texto_completo:
+  obrigatorio: true
+  min_caracteres_corpo: 5000
+
 satisfacao:
   # Classificação de cada exercício extraído:
   recomendado: >-
@@ -111,7 +120,6 @@ verificacao:
   ressalvas_se:
     - ECR com PEDro 4 ou 5
     - Revisão sistemática com AMSTAR 2 "baixa"
-    - Extração baseada só no abstract (sem texto completo aberto)
     - ECR sem registro prospectivo identificado
     - Revista fora do MEDLINE
     - Financiamento ou conflito de interesse com fabricante do produto testado

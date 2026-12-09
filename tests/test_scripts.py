@@ -293,7 +293,7 @@ def test_obter_texto_tenta_unpaywall_se_europepmc_falha(dados_tmp, monkeypatch):
     chamadas = []
     def unpaywall_falso(doi, http, email, avisos=None):
         chamadas.append(doi)
-        return "Full text. " * 300, "https://example.org/paper.pdf"
+        return "Full text. " * 600, "https://example.org/paper.pdf"
     monkeypatch.setattr(obter_texto, "texto_unpaywall", unpaywall_falso)
     p = _paper_pmc(dados_tmp)
     res = obter_texto.obter("99999999", p, _HttpSoFalhas({"www.ebi.ac.uk"}))
@@ -454,7 +454,7 @@ def test_painel_mostra_agente_trabalhando_e_encerra_ao_marcar(dados_tmp, monkeyp
     import painel
     from datetime import datetime, timezone
     monkeypatch.setattr(comum, "ATIVIDADE", dados_tmp / "atividade.jsonl")
-    comum.adicionar_papers([_paper(status="triado")])
+    comum.adicionar_papers([{**_paper(status="triado"), "fonte_texto": "texto_completo"}])
     comum.registrar_atividade("99999999", "revisor", "inicio")
     tela = painel.montar(comum.ler_papers(), comum.ler_atividade())
     assert "revisor      trabalhando: 99999999" in tela.replace("\033[32m", "").replace("\033[0m", "")
@@ -931,3 +931,48 @@ def test_planilha_mostra_fase_da_reabilitacao(dados_tmp):
     _gravar_extracao(dados_tmp, ext)
     (comum.VERIFICACOES / "99999999.json").write_text(json.dumps(_verificacao()))
     assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[0][0][5] == "crônica"
+
+
+# --- texto completo obrigatório (config/criterios.yaml → texto_completo) ---
+
+def test_obter_texto_recusa_pdf_curto_como_texto_completo(dados_tmp, monkeypatch):
+    monkeypatch.setenv("UNPAYWALL_EMAIL", "teste@example.org")
+    monkeypatch.setattr(obter_texto, "texto_unpaywall",
+                        lambda doi, http, email, avisos=None: ("Short. " * 300, "https://example.org/p.pdf"))
+    res = obter_texto.obter("99999999", _paper_pmc(dados_tmp), _HttpSoFalhas({"www.ebi.ac.uk"}))
+    assert res["fonte_texto"] == "abstract"
+
+
+def test_obter_texto_jats_sem_body_nao_e_texto_completo(dados_tmp, monkeypatch):
+    monkeypatch.delenv("UNPAYWALL_EMAIL", raising=False)
+    xml = ("<article><front><article-meta><title-group><article-title>T</article-title></title-group>"
+           "<abstract><p>" + "Abstract only. " * 800 + "</p></abstract></article-meta></front></article>")
+    class Http:
+        def get(self, url, **kw):
+            return type("R", (), {"status_code": 200, "text": xml})()
+    res = obter_texto.obter("99999999", _paper_pmc(dados_tmp), Http())
+    assert res["fonte_texto"] == "abstract"
+
+
+def test_so_abstract_nao_vira_extraido(dados_tmp):
+    comum.adicionar_papers([{**_paper(status="triado"), "fonte_texto": "abstract"}])
+    with pytest.raises(ValueError, match="sem texto completo"):
+        comum.atualizar_paper("99999999", "extraido")
+    comum.atualizar_paper("99999999", "excluido_revisao", "sem texto completo")
+
+
+def test_sem_texto_exclui_paper_ja_na_planilha(dados_tmp):
+    comum.adicionar_papers([{**_paper(status="na_planilha"), "fonte_texto": "abstract"},
+                            {**_paper("88888888", status="na_planilha"), "fonte_texto": "texto_completo"}])
+    comum.atualizar_paper("99999999", "excluido_revisao", "x", comando="sem-texto")
+    assert comum.ler_papers()["99999999"]["status"] == "excluido_revisao"
+    with pytest.raises(ValueError, match="fonte_texto"):
+        comum.atualizar_paper("88888888", "excluido_revisao", "x", comando="sem-texto")
+    with pytest.raises(ValueError, match="não permitida"):
+        comum.atualizar_paper("88888888", "excluido_revisao", "x")
+
+
+def test_validar_recusa_extracao_incluida_so_pelo_abstract(dados_tmp):
+    ext = copy.deepcopy(EXTRACAO)
+    ext["fonte_texto"] = "abstract"
+    assert any("texto_completo.obrigatorio" in e for e in validar.regras_extracao(ext, None))

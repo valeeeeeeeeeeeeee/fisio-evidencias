@@ -22,7 +22,8 @@ from jsonschema import Draft202012Validator
 
 import checar_citacoes
 import checar_numeros
-from comum import CHECAGENS, EXTRACOES, SCHEMAS, VERIFICACOES, carregar_criterios, ler_papers
+from comum import (CHECAGENS, EXTRACOES, MOTIVO_SEM_TEXTO, SCHEMAS, VERIFICACOES, carregar_criterios,
+                   exige_texto_completo, ler_papers)
 
 DOMINIOS_SATISFACAO = {"dor", "funcao", "satisfacao"}
 AMSTAR2_CRITICOS = {2, 4, 7, 9, 11, 13, 15}
@@ -105,6 +106,9 @@ def regras_extracao(d: dict, paper: dict | None) -> list[str]:
     erros = []
     crit_fase = carregar_criterios().get("fase_reabilitacao", {})
     nomes_grupos = {g["nome"] for g in d["grupos"]}
+    if d["triagem"]["incluido"] and d["fonte_texto"] != "texto_completo" and exige_texto_completo():
+        erros.append("extração só pelo abstract: config/criterios.yaml → texto_completo.obrigatorio; "
+                     f"grave triagem.incluido = false e marque excluido_revisao ({MOTIVO_SEM_TEXTO})")
     if d["triagem"]["incluido"] and not d["exercicios"]:
         erros.append("triagem.incluido = true mas nenhum exercício foi extraído")
     if paper and paper.get("fonte_texto") and paper["fonte_texto"] != d["fonte_texto"]:
