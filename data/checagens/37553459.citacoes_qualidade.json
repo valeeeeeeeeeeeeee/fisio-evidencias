@@ -1,0 +1,71 @@
+{
+  "pmid": "37553459",
+  "quando": "2026-12-09T07:13:27+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Studies assessing the effectiveness of any form and duration of exercise therapy with or without adjunct treatments were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "This living systematic review and network meta-analysis (NMA) was prospectively registered on PROSPERO (CRD42021289534)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Only studies published in English were screened for inclusion.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "were screened for inclusion by two authors independently",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "by two authors (GC and DC) in a previously constructed data extraction table",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Patient and trial characteristics (Additional file 1: Tables S1–S3)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Studies were assessed by two authors separately (GC and DC), and disagreements were resolved with the involvement of the senior author (NLM).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "a random-effects model was employed in all meta-analyses",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[11].trecho",
+      "trecho": "Subgroup and sensitivity analyses were not performed as all pairwise meta-analyses had a maximum of only three RCTs.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "are considered as of low/very low strength of evidence due to the high overall risk of bias of the included studies and intransitivity",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Potential publication bias was not assessed as no pairwise meta-analyses included more than 10 studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "There are no competing interests for any author.",
+      "resultado": "exato"
+    }
+  ]
+}

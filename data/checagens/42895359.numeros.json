@@ -1,6 +1,6 @@
 {
   "pmid": "42895359",
-  "quando": "2026-12-08T05:58:33+00:00",
+  "quando": "2026-12-09T09:26:08+00:00",
   "aprovado": true,
   "numeros_sem_suporte": [],
   "texto_disponivel": true,
@@ -33,5 +33,6 @@
         "c plyometrics. The Aquatic-Plyo training was conducted in a 3x4 water pool under the guidance of a trained physical therapi"
       ]
     }
-  ]
+  ],
+  "divergencias_p_ic": []
 }

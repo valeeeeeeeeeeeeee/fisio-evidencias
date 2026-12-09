@@ -1,0 +1,216 @@
+{
+  "pmid": "39853665",
+  "versao_regras": 1,
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "AMSTAR 2 baixa (uma falha crítica: item 7, lista justificada de excluídos não disponível no texto)",
+    "Erros menores de extração (fase de reabilitação e duração da fase domiciliar de Do e Yim 2020 não preenchidas), sem mudar dosagem nem nível"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "baixa",
+    "itens": [
+      {
+        "item": "1. Pergunta e critérios de inclusão com componentes PICO",
+        "atende": "sim",
+        "justificativa": "Critérios definidos por PICOS (população, intervenção, comparador, desfechos, desenho).",
+        "trecho": "Using the Population, Intervention, Comparison, Outcomes, and Study design (PICOS) framework"
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão",
+        "atende": "parcial",
+        "justificativa": "Protocolo registrado no PROSPERO e publicado; desvio declarado em seção própria. Conteúdo do protocolo (plano de meta-análise/heterogeneidade) não verificável no texto: parcial conservador.",
+        "trecho": "The protocol was registered in PROSPERO (CRD 42022355574) and published (Karimijashni et al. 2023)."
+      },
+      {
+        "item": "3. Justificativa dos desenhos de estudo incluídos",
+        "atende": "sim",
+        "justificativa": "Só ECR, justificado como maior nível de evidência para eficácia.",
+        "trecho": "Randomised controlled trial (RCT) as the highest level of evidence to assess intervention effectiveness."
+      },
+      {
+        "item": "4. Busca abrangente",
+        "atende": "parcial",
+        "justificativa": "Seis bases, estratégia no apêndice, listas de referências; sem registros de ensaios, literatura cinzenta ou especialistas, e restrita a revistas revisadas por pares.",
+        "trecho": "Medline, Embase, CINAHL, Web of Science, Pedro, and Otseeker databases were searched from inception to December 2023"
+      },
+      {
+        "item": "5. Seleção de estudos em duplicata",
+        "atende": "sim",
+        "justificativa": "Triagem por revisores independentes.",
+        "trecho": "Four independent reviewers screened titles, abstracts, and full texts."
+      },
+      {
+        "item": "6. Extração de dados em duplicata",
+        "atende": "sim",
+        "justificativa": "Extração por revisores independentes com formulário piloto.",
+        "trecho": "Data were extracted by four independent reviewers using a pre‐developed form"
+      },
+      {
+        "item": "7. Lista justificada de estudos excluídos",
+        "atende": "nao_informado",
+        "justificativa": "O texto só remete o fluxograma ao Apêndice B; não há lista de excluídos com motivo no texto disponível (D2: pode estar no suplemento, não aberto).",
+        "trecho": null
+      },
+      {
+        "item": "8. Descrição adequada dos estudos incluídos",
+        "atende": "parcial",
+        "justificativa": "Tabela 2 detalha intervenção, comparador, contexto, duração e desfechos; detalhes de população ficam no Apêndice C (não disponível).",
+        "trecho": "Details of interventions, control groups, timeframes, and assessments are in Table 2"
+      },
+      {
+        "item": "9. Técnica adequada de avaliação de risco de viés",
+        "atende": "sim",
+        "justificativa": "Cochrane RoB tool (geração de sequência, sigilo, cegamento, relato seletivo), por dois revisores.",
+        "trecho": "The methodological quality of the included studies was appraised by two independent reviewers using the Cochrane Risk of Bias (ROB) Tool"
+      },
+      {
+        "item": "10. Fontes de financiamento dos estudos incluídos",
+        "atende": "nao",
+        "justificativa": "Os financiamentos dos estudos incluídos não são relatados pela revisão.",
+        "trecho": null
+      },
+      {
+        "item": "11. Métodos de meta-análise adequados",
+        "atende": "nao_aplicavel",
+        "justificativa": "Sem meta-análise (síntese narrativa).",
+        "trecho": null
+      },
+      {
+        "item": "12. Impacto do risco de viés na meta-análise",
+        "atende": "nao_aplicavel",
+        "justificativa": "Sem meta-análise.",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação",
+        "atende": "sim",
+        "justificativa": "Conclusões e limitações citam o risco de viés alto/incerto.",
+        "trecho": "high or unclear risk of bias in most studies"
+      },
+      {
+        "item": "14. Explicação da heterogeneidade",
+        "atende": "sim",
+        "justificativa": "Heterogeneidade discutida como motivo da síntese narrativa e das conclusões inconclusivas.",
+        "trecho": "We could not draw conclusions about the efficacy of some rehabilitation interventions due to heterogeneity in intervention type, timing, intensity, duration, and outcome measures"
+      },
+      {
+        "item": "15. Viés de publicação investigado",
+        "atende": "nao_aplicavel",
+        "justificativa": "Sem meta-análise.",
+        "trecho": null
+      },
+      {
+        "item": "16. Conflitos de interesse da revisão",
+        "atende": "sim",
+        "justificativa": "Autores declaram não ter conflitos.",
+        "trecho": "The authors declare no conflicts of interest."
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Exercícios 0-3 (Do e Yim 2020): fase_reabilitacao null, embora a Tabela 2 informe início 'Within 12–52 weeks postop'; a planilha mostrará 'não informado' para a fase.",
+      "Exercícios 1 e 3 (fase domiciliar de Do e Yim): duracao_semanas null, embora o texto dê 'from week 5 to week 12' (8 semanas); a informação aparece no campo 'fase' ('semanas 5-12'), então a linha não perde o dado.",
+      "Exercício 5 (cadeia cinética combinada, An 2023): o braço também recebia CPM (20 min, 5x/semana, 4 semanas) como cointervenção, mencionado só no trecho de fase_reabilitacao e não na descrição."
+    ],
+    "omissoes_revisadas": [
+      {
+        "exercicio": 0,
+        "campo": "series",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Trechos com '2 sets'/'Two sets' são de An 2023 e Chang 2024; o fortalecimento de Do e Yim 2020 não informa séries."
+      },
+      {
+        "exercicio": 0,
+        "campo": "repeticoes",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Repetições citadas são de An 2023 e Gür 2023; Do e Yim 2020 não informa repetições."
+      },
+      {
+        "exercicio": 1,
+        "campo": "series",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Trechos com '2 sets'/'Two sets' são de An 2023 e Chang 2024; o fortalecimento de Do e Yim 2020 não informa séries."
+      },
+      {
+        "exercicio": 1,
+        "campo": "repeticoes",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Repetições citadas são de An 2023 e Gür 2023; Do e Yim 2020 não informa repetições."
+      },
+      {
+        "exercicio": 2,
+        "campo": "series",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Trechos com '2 sets'/'Two sets' são de An 2023 e Chang 2024; o fortalecimento de Do e Yim 2020 não informa séries."
+      },
+      {
+        "exercicio": 2,
+        "campo": "repeticoes",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Repetições citadas são de An 2023 e Gür 2023; Do e Yim 2020 não informa repetições."
+      },
+      {
+        "exercicio": 3,
+        "campo": "series",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Trechos com '2 sets'/'Two sets' são de An 2023 e Chang 2024; o fortalecimento de Do e Yim 2020 não informa séries."
+      },
+      {
+        "exercicio": 3,
+        "campo": "repeticoes",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Repetições citadas são de An 2023 e Gür 2023; Do e Yim 2020 não informa repetições."
+      },
+      {
+        "exercicio": 1,
+        "campo": "frequencia_semanal",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Frequências citadas são de outros estudos (Piva, Gür, Zhong); a fase domiciliar de Do e Yim (semanas 5-12) não tem frequência informada."
+      },
+      {
+        "exercicio": 1,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Trechos apontados são critérios de risco e início das intervenções de outros estudos; a fase domiciliar 'week 5 to week 12' está registrada em 'fase' (ver erro menor)."
+      },
+      {
+        "exercicio": 3,
+        "campo": "frequencia_semanal",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Frequências citadas são de outros estudos (Piva, Gür, Zhong); a fase domiciliar de Do e Yim (semanas 5-12) não tem frequência informada."
+      },
+      {
+        "exercicio": 3,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Trechos apontados são critérios de risco e início das intervenções de outros estudos; a fase domiciliar 'week 5 to week 12' está registrada em 'fase' (ver erro menor)."
+      },
+      {
+        "exercicio": 4,
+        "campo": "series",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Trechos de An 2023 e Chang 2024; o Tai Chi de Li 2019 só informa '45 min, 5 days per week for 12 weeks'."
+      },
+      {
+        "exercicio": 4,
+        "campo": "repeticoes",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Trechos de Gür 2023 e An 2023; o Tai Chi de Li 2019 não informa repetições."
+      }
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Reverificação após extração refeita: Tai Chi agora com 45 min/sessão, 5x/semana, 12 semanas; cadeia cinética combinada com supervisionado=null e descanso de 30-40 s; fortalecimento de Do e Yim separado por fase (ambulatorial 3x/semana por 4 semanas; domiciliar semanas 5-12). Dosagens conferidas na Tabela 2. Níveis nao_atende corretos (síntese narrativa só com p e direção, sem diferença entre grupos com IC ou MCID). Especificidade 'generico' correta para os 6 itens. AMSTAR 2 baixa (falha crítica no item 7; item 10 'nao')."
+}

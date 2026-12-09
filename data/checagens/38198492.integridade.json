@@ -1,0 +1,27 @@
+{
+  "pmid": "38198492",
+  "doi": "10.1371/journal.pone.0295645",
+  "quando": "2026-12-09T07:13:54+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effects of two gait retraining programs on pain, function, and lower limb kinematics in runners with patellofemoral pain: A randomized controlled trial",
+      "similaridade_titulo": 1.0,
+      "revista": "PLOS ONE",
+      "editora": "Public Library of Science (PLoS)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ReBEC",
+        "id": "RBR-8yb47v"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

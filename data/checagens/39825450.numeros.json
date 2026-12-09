@@ -1,0 +1,38 @@
+{
+  "pmid": "39825450",
+  "quando": "2026-12-09T09:24:13+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "series",
+      "trechos_no_texto": [
+        "as assessed by two-way ANOVA. Results were analyzed using a 2 × 2 ANOVA (2 groups, 2 time points). When significant between-g"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "as assessed by two-way ANOVA. Results were analyzed using a 2 × 2 ANOVA (2 groups, 2 time points). When significant between-g"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "series",
+      "trechos_no_texto": [
+        "as assessed by two-way ANOVA. Results were analyzed using a 2 × 2 ANOVA (2 groups, 2 time points). When significant between-g"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "as assessed by two-way ANOVA. Results were analyzed using a 2 × 2 ANOVA (2 groups, 2 time points). When significant between-g"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

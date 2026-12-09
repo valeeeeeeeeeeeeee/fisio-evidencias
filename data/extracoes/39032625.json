@@ -1,0 +1,215 @@
+{
+ "pmid": "39032625",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "IPD meta-análise de ECRs de exercício vs controle sem exercício em OA de joelho, com dor e função"
+ },
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Adultos >=45 anos com osteoartrite de joelho (dados individuais de 10 ECRs do OA Trial Bank)",
+  "n_total": 1769,
+  "n_estudos": 10,
+  "idade_media": "65.1 anos (DP 9.0)",
+  "trecho": "The mean age of the 1769 participants was 65.1 (SD 9.0) years, with more women (66.0%) than men included."
+ },
+ "grupos": [
+  {
+   "nome": "Exercício terapêutico",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Controle sem exercício",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Exercício terapêutico (qualquer modalidade, majoritariamente fortalecimento) (therapeutic exercise)",
+   "descricao": "Qualquer intervenção de exercício terapêutico terrestre ou aquático, sem restrição de conteúdo, duração, frequência ou intensidade; a maioria dos ECRs incluiu exercícios de fortalecimento, individuais ou em grupo.",
+   "grupo": "Exercício terapêutico",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Any land-based or water-based therapeutic exercise intervention regardless of content, duration, frequency or intensity",
+    "Most exercise interventions were land-based and included strengthening exercises, either individual or group based."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Em participantes com sintomas <=1 ano, dor de curto prazo MD −10,20 (IC95% −15,54 a −4,86) a favor do exercício, significativo e >= MCID 10; no conjunto total o efeito (−8,24) é significativo mas < MCID.",
+    "desfechos_base": [
+     4
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Dor, WOMAC/KOOS pain (padronizada 0-100)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "~3 meses (curto prazo)",
+   "comparacao": "Exercício vs controle sem exercício",
+   "resultado": "MD −8.24 (IC95% −9.93 a −6.55), todos os participantes",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -8.24,
+   "ic95_inferior": -9.93,
+   "ic95_superior": -6.55,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "WOMAC dor (0-100)",
+   "mcid_referencia": 10,
+   "mcid_fonte": "valor de referência do config (WOMAC/KOOS dor; paper cita faixas 4-17 KOOS e 10 NRS)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "One-stage IPD meta-analyses of the 10 included RCTs showed an overall effect in favour of exercise therapy compared to non-exercise controls on short- and long-term pain of MD −8.24 (95%CI −9.93 to −6.55) and MD −5.20 (95%CI −7.51 to −2.89), respectively and MD −6.98 (95%CI −8.43 to −5.53) and MD −4.88 (95%CI −6.90 to −2.87) for short- and long-term function on standardised 0–100 scales."
+  },
+  {
+   "instrumento": "Dor, WOMAC/KOOS pain (padronizada 0-100)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "~12 meses (longo prazo)",
+   "comparacao": "Exercício vs controle sem exercício",
+   "resultado": "MD −5.20 (IC95% −7.51 a −2.89), todos os participantes",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -5.2,
+   "ic95_inferior": -7.51,
+   "ic95_superior": -2.89,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "WOMAC dor (0-100)",
+   "mcid_referencia": 10,
+   "mcid_fonte": "valor de referência do config (WOMAC/KOOS dor; paper cita faixas 4-17 KOOS e 10 NRS)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "One-stage IPD meta-analyses of the 10 included RCTs showed an overall effect in favour of exercise therapy compared to non-exercise controls on short- and long-term pain of MD −8.24 (95%CI −9.93 to −6.55) and MD −5.20 (95%CI −7.51 to −2.89), respectively and MD −6.98 (95%CI −8.43 to −5.53) and MD −4.88 (95%CI −6.90 to −2.87) for short- and long-term function on standardised 0–100 scales."
+  },
+  {
+   "instrumento": "WOMAC function (padronizada 0-100)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "~3 meses (curto prazo)",
+   "comparacao": "Exercício vs controle sem exercício",
+   "resultado": "MD −6.98 (IC95% −8.43 a −5.53), todos os participantes",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -6.98,
+   "ic95_inferior": -8.43,
+   "ic95_superior": -5.53,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "WOMAC função (0-100)",
+   "mcid_referencia": 9,
+   "mcid_fonte": "valor de referência do config (paper cita 7,1-21 para WOMAC função)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "One-stage IPD meta-analyses of the 10 included RCTs showed an overall effect in favour of exercise therapy compared to non-exercise controls on short- and long-term pain of MD −8.24 (95%CI −9.93 to −6.55) and MD −5.20 (95%CI −7.51 to −2.89), respectively and MD −6.98 (95%CI −8.43 to −5.53) and MD −4.88 (95%CI −6.90 to −2.87) for short- and long-term function on standardised 0–100 scales."
+  },
+  {
+   "instrumento": "WOMAC function (padronizada 0-100)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "~12 meses (longo prazo)",
+   "comparacao": "Exercício vs controle sem exercício",
+   "resultado": "MD −4.88 (IC95% −6.90 a −2.87), todos os participantes",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -4.88,
+   "ic95_inferior": -6.9,
+   "ic95_superior": -2.87,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "WOMAC função (0-100)",
+   "mcid_referencia": 9,
+   "mcid_fonte": "valor de referência do config (paper cita 7,1-21 para WOMAC função)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "One-stage IPD meta-analyses of the 10 included RCTs showed an overall effect in favour of exercise therapy compared to non-exercise controls on short- and long-term pain of MD −8.24 (95%CI −9.93 to −6.55) and MD −5.20 (95%CI −7.51 to −2.89), respectively and MD −6.98 (95%CI −8.43 to −5.53) and MD −4.88 (95%CI −6.90 to −2.87) for short- and long-term function on standardised 0–100 scales."
+  },
+  {
+   "instrumento": "Dor, WOMAC/KOOS pain (padronizada 0-100)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "~3 meses (curto prazo)",
+   "comparacao": "Exercício vs controle sem exercício (sintomas <=1 ano)",
+   "resultado": "Subgrupo de sintomas curtos: MD −10.20 (IC95% −15.54 a −4.86)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -10.2,
+   "ic95_inferior": -15.54,
+   "ic95_superior": -4.86,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "WOMAC dor (0-100)",
+   "mcid_referencia": 10,
+   "mcid_fonte": "valor de referência do config (WOMAC/KOOS dor; paper cita faixas 4-17 KOOS e 10 NRS)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "24.08(19.2) 33.0 (25.6) −10.20 (−15.54;−4.86)a"
+  },
+  {
+   "instrumento": "Dor, WOMAC/KOOS pain (padronizada 0-100)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "~12 meses (longo prazo)",
+   "comparacao": "Exercício vs controle sem exercício (sintomas <=1 ano)",
+   "resultado": "Subgrupo de sintomas curtos: MD −9.40 (IC95% −16.59 a −2.22)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": -9.4,
+   "ic95_inferior": -16.59,
+   "ic95_superior": -2.22,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "WOMAC dor (0-100)",
+   "mcid_referencia": 10,
+   "mcid_fonte": "valor de referência do config (WOMAC/KOOS dor; paper cita faixas 4-17 KOOS e 10 NRS)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "21.4 (21.2) 30.9 (24.3) −9.40 (−16.59;−2.22)a"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Financiamento público (ZonMW, Dutch Arthritis Society, NHMRC); KB recebe royalties da Wolters Kluwer (UpToDate); sem conflito com fabricante de produto.",
+  "trecho": "KB receives royalties from Wolters Kluwer for UpToDate knee osteoarthritis clinical guidelines."
+ },
+ "observacoes": "IPD meta-análise cujo foco é a interação duração dos sintomas x exercício. Classificação 'recomendado' apoiada no subgrupo sintomas <=1 ano (−10,20 vs MCID 10, limítrofe); efeito geral < MCID. Dor padronizada de WOMAC/KOOS ou VAS/NRS (instrumentos mistos). Dosagem não descrita (heterogênea entre os 10 ECRs)."
+}

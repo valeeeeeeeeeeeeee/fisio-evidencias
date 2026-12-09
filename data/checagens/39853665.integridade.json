@@ -1,0 +1,27 @@
+{
+  "pmid": "39853665",
+  "doi": "10.1002/msc.70054",
+  "quando": "2026-12-09T14:28:25+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Postoperative Rehabilitation Interventions in Patients at Risk of Poorer Outcomes Following Total Knee Arthroplasty: A Systematic Review",
+      "similaridade_titulo": 1.0,
+      "revista": "Musculoskeletal Care",
+      "editora": "Wiley"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42022355574"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

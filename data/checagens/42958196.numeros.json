@@ -1,0 +1,19 @@
+{
+  "pmid": "42958196",
+  "quando": "2026-12-09T14:38:46+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "CI [0.67, 1.71]; I2 = 93%; low certainty). For pain, the ≤ 4-week pooled estimate (SMD = − 1.09, 95% CI [− 2.03, − 0.14]; I2",
+        "ion may be associated with reductions in kinesiophobia at ≤ 4 weeks and an interpretable 12-week improvement in knee function a",
+        "ductions in kinesiophobia at ≤ 4 weeks and an interpretable 12-week improvement in knee function after TKA; the ≤ 4-week and ≥"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

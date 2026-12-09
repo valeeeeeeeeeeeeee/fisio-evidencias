@@ -1,0 +1,19 @@
+{
+  "pmid": "38926896",
+  "quando": "2026-12-09T09:22:34+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "7.78) | 68.8(6.96) | HBE3 × 30 min/weekHEPpre-6 weeks60 min/2 weeks | HEPpre-6 weeks60 min/2 weeks | 12 W | F1,F5,F7,F8,F10 | K",
+        "min/weekHEPpre-6 weeks60 min/2 weeks | HEPpre-6 weeks60 min/2 weeks | 12 W | F1,F5,F7,F8,F10 | KOA Steinhilber, B [28] | 2017 |",
+        "[37]. The follow-up time for these studies ranged from 8 to 12 months. Regarding the three main outcomes, one study did not repor"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

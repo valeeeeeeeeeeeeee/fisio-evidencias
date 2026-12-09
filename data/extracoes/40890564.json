@@ -1,0 +1,145 @@
+{
+ "pmid": "40890564",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Meta-análise de 13 ECRs comparando exercícios de cadeia cinética fechada vs aberta em OA de joelho, com desfechos de dor e função."
+ },
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Adultos com osteoartrite de joelho sintomática (13 ECRs, 651 participantes, idade média 53 a 66 anos)",
+  "n_total": 651,
+  "n_estudos": 13,
+  "idade_media": null,
+  "trecho": "651 participants (166 men and 341 women from 9 studies (Bennell et al. 2014, 2020; Daşkapan et al. 2013; Desai et al. 2022; Girgin et al. 2020; Jan et al. 2009; Moreira et al. 2021; Özüdoğru and Gelecek 2023; Verma 2012) with 4 studies (Adegoke et al. 2019; Gbiri et al. 2013; Olagbegi et al. 2016; Shah 2014) not reporting the male/female split of their sample) with knee OA were included in this review."
+ },
+ "grupos": [
+  {
+   "nome": "Cadeia cinética fechada (CKC)",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Cadeia cinética aberta (OKC)",
+   "tipo": "exercicio",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Exercícios em cadeia cinética fechada (closed kinetic chain, CKC)",
+   "descricao": "Categoria agrupada: step up/down, variações de agachamento e de avanço, apoio unipodal, leg press, elevação de panturrilha, fortalecimento de quadril e treino de equilíbrio. Dosagem variou entre os estudos e não foi sintetizada.",
+   "grupo": "Cadeia cinética fechada (CKC)",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Common CKC exercises included step up/down, squat variations, lunge variations, single leg stance, leg press, calf raise, hip strengthening exercise, and balance training."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Efeito agrupado de CKC vs OKC significativo mas pequeno (SMD 0,18 para dor e 0,24 para função), abaixo do limiar de SMD 0,5; categoria agrupada, sem dados do braço isolado.",
+    "desfechos_base": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Exercícios em cadeia cinética aberta (open kinetic chain, OKC)",
+   "descricao": "Categoria agrupada: flexão e extensão de joelho, elevação da perna estendida, fortalecimento de adutores e abdutores do quadril. Dosagem variou entre os estudos e não foi sintetizada.",
+   "grupo": "Cadeia cinética aberta (OKC)",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Common OKC exercises include knee extension and flexion, single leg raise, and hip adductor and abductor strengthening."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Comparador (OKC) em meta-análise em que CKC foi superior; sem melhora intragrupo numérica nem efeito agrupado a favor do OKC.",
+    "desfechos_base": []
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Dor (SMD)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "curto prazo (até 13 semanas)",
+   "comparacao": "CKC vs OKC",
+   "resultado": "SMD -0,18 (IC95% -0,37 a <0,00; p = 0,048) a favor de CKC, evidência de baixa certeza; sinal do paper (negativo = menos dor em CKC) invertido na extração para a convenção (positivo = a favor do primeiro grupo); limite superior do IC relatado como '< 0.00', não numérico.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.18,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.048,
+   "p_operador": "=",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "regra provisória do projeto (SMD >= 0,5)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "The results of the meta‐analysis demonstrated low‐certainty evidence of a small effect size that CKC exercise was superior in improving pain compared to OKC exercise in the short‐term (SMD –0.18, 95% CI –0.37 to < 0.00; p = 0.048)"
+  },
+  {
+   "instrumento": "Função autorrelatada (SMD)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "curto prazo (até 13 semanas)",
+   "comparacao": "CKC vs OKC",
+   "resultado": "SMD -0,24 (IC95% -0,44 a -0,03; p = 0,022) a favor de CKC, baixa certeza; sinal invertido na extração (positivo = a favor do primeiro grupo): +0,24, IC +0,03 a +0,44.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.24,
+   "ic95_inferior": 0.03,
+   "ic95_superior": 0.44,
+   "p_valor": 0.022,
+   "p_operador": "=",
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "regra provisória do projeto (SMD >= 0,5)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "The results of the meta‐analysis demonstrated low‐certainty evidence of a small effect size that CKC exercise was superior in improving physical function compared to OKC exercise in the short‐term (SMD –0.24, 95% CI –0.44 to −0.03, p = 0.022)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Autores declaram não haver conflitos de interesse; financiamento não informado.",
+  "trecho": "The authors declare no conflicts of interest."
+ },
+ "observacoes": "Meta-análise de categorias CKC vs OKC; dosagem variou entre estudos e não foi sintetizada (Table 1 traz resumos por estudo, não por exercício). Tamanho de efeito pequeno (abaixo de SMD 0,5). Limite superior do IC de dor relatado como '< 0.00' (não numérico). PEDro dos estudos incluídos de 2 a 8 de 10."
+}

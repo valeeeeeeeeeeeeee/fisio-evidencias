@@ -1,0 +1,27 @@
+{
+  "pmid": "41239361",
+  "doi": "10.1186/s13018-025-06430-7",
+  "quando": "2026-12-09T09:25:03+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Changes in knee outcome measures following later-stage exercise interventions implemented ≤ 12 weeks vs. &gt; 12 weeks after total knee arthroplasty: a systematic review and meta-analysis",
+      "similaridade_titulo": 0.98,
+      "revista": "Journal of Orthopaedic Surgery and Research",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42023438253"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

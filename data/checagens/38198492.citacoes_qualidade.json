@@ -1,0 +1,56 @@
+{
+  "pmid": "38198492",
+  "quando": "2026-12-09T07:14:54+00:00",
+  "total": 9,
+  "exatos": 9,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "We included male and female runners, aged between 18 and 45 years, that presented pain around or behind the patella",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "by means of block randomization (block size of 15) performed with the aid of a sequence of numbers generated on a computer using the website www.randomizer.org",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "The allocation was hidden by means of opaque envelopes, sealed, and numbered consecutively.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "No between-group differences were found across the groups for the general characteristics, pain, knee function, and running biomechanics (all p>0.05)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "The researcher who collected data and performed assessments was blinded to group allocation.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "At T2, one participant from the impact group (follow-up rate = 90%) dropped out due to a traumatic foot fracture non-related to the gait retraining program, and one participant from the cadence group (follow-up rate = 90%) dropped out due to undisclosed reasons.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "An intention-to-treat analysis was performed for all randomized participants. Missing data were replaced using multiple imputations.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "Impact x Control—mean difference (MD) −3.2, 95% CI −5.1 to −1.3, p = 0.001, g = -2.34",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "Mean (SD) and mean difference and 95% CIs for pain and function outcomes (n = 30).",
+      "resultado": "exato"
+    }
+  ]
+}

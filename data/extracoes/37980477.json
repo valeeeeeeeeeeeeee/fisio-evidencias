@@ -1,0 +1,371 @@
+{
+  "pmid": "37980477",
+  "tipo_estudo": "ECR",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "ECR em dor patelofemoral; exercício domiciliar vs só educação em saúde; dor e função como desfechos"
+  },
+  "condicao": "patelofemoral",
+  "populacao": {
+    "descricao": "Adultos de 18-40 anos com dor patelofemoral (dor anterior no joelho há mais de 4 semanas)",
+    "n_total": 38,
+    "idade_media": "31,8 (intervenção) e 32,3 (controle) anos",
+    "trecho": "Finally, 38 male and female patients with PFP were recruited for this study."
+  },
+  "grupos": [
+    {
+      "nome": "Grupo intervenção (exercício domiciliar + educação em saúde)",
+      "tipo": "exercicio",
+      "n": 19
+    },
+    {
+      "nome": "Grupo controle (só educação em saúde)",
+      "tipo": "controle",
+      "n": 19
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Alongamento dos isquiotibiais (hamstrings stretching)",
+      "descricao": "Alongamento de isquiotibiais; execução não descrita.",
+      "grupo": "Grupo intervenção (exercício domiciliar + educação em saúde)",
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": "3 repetições de 30 s",
+      "carga": null,
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "6",
+      "progressao": null,
+      "supervisionado": false,
+      "trechos": [
+        "Hamstrings stretching, 3 repetitions of 30 s",
+        "Participants in the intervention group completed one-on-one sessions with a physiotherapist to learn the technique of each exercise and 18 exercise sessions over 6 weeks, with 3 sessions per week (Table 1)."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Programa vs educação em saúde: dor nas AVDs (VAS) diferença -22,9 mm (IC95% -28,3 a -17,4), maior que o MCID de 20 mm. Efeito atribuído ao programa como um todo, não ao exercício isolado.",
+        "desfechos_base": [
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Ponte com contração isométrica do transverso do abdome (bridge with isometric contraction of the transversus abdominis)",
+      "descricao": "Treino de core: ponte com contração isométrica do transverso do abdome.",
+      "grupo": "Grupo intervenção (exercício domiciliar + educação em saúde)",
+      "fase_reabilitacao": null,
+      "series": "3",
+      "repeticoes": "60 s",
+      "carga": null,
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "6",
+      "progressao": null,
+      "supervisionado": false,
+      "trechos": [
+        "Bridge with isometric contraction of the transversus abdominis-CORE training, 3 sets of 60 s",
+        "Participants in the intervention group completed one-on-one sessions with a physiotherapist to learn the technique of each exercise and 18 exercise sessions over 6 weeks, with 3 sessions per week (Table 1)."
+      ],
+      "especificidade": {
+        "nivel": "especifico",
+        "trecho": "Bridge with isometric contraction of the transversus abdominis-CORE training, 3 sets of 60 s"
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Programa vs educação em saúde: dor nas AVDs (VAS) diferença -22,9 mm (IC95% -28,3 a -17,4), maior que o MCID de 20 mm. Efeito atribuído ao programa como um todo, não ao exercício isolado.",
+        "desfechos_base": [
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Treino sensório-motor em pé sobre almofada (sensori-motor training on cushion)",
+      "descricao": "Treino sensório-motor em pé sobre almofada.",
+      "grupo": "Grupo intervenção (exercício domiciliar + educação em saúde)",
+      "fase_reabilitacao": null,
+      "series": "3",
+      "repeticoes": "30 s",
+      "carga": null,
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "6",
+      "progressao": null,
+      "supervisionado": false,
+      "trechos": [
+        "Sensori-motor training (standing) on cushion, 3 sets of 30 s",
+        "Participants in the intervention group completed one-on-one sessions with a physiotherapist to learn the technique of each exercise and 18 exercise sessions over 6 weeks, with 3 sessions per week (Table 1)."
+      ],
+      "especificidade": {
+        "nivel": "especifico",
+        "trecho": "Sensori-motor training (standing) on cushion, 3 sets of 30 s"
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Programa vs educação em saúde: dor nas AVDs (VAS) diferença -22,9 mm (IC95% -28,3 a -17,4), maior que o MCID de 20 mm. Efeito atribuído ao programa como um todo, não ao exercício isolado.",
+        "desfechos_base": [
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Abdução do quadril com peso em decúbito lateral (hip abduction with weights, side lying)",
+      "descricao": "Abdução de quadril com peso, em decúbito lateral.",
+      "grupo": "Grupo intervenção (exercício domiciliar + educação em saúde)",
+      "fase_reabilitacao": null,
+      "series": "3",
+      "repeticoes": "15",
+      "carga": "esforço percebido 6-7 na escala OMNI",
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "6",
+      "progressao": "Carga ajustada a cada 2 semanas para manter esforço percebido 6-7 na escala OMNI",
+      "supervisionado": false,
+      "trechos": [
+        "Hip abduction with weights (side lying), 3 sets of 15 repetitions+",
+        "Participants in the intervention group completed one-on-one sessions with a physiotherapist to learn the technique of each exercise and 18 exercise sessions over 6 weeks, with 3 sessions per week (Table 1).",
+        "+The load was adjusted every 2 weeks to maintain an effort of perception between 6 and 7 on the OMNI scale"
+      ],
+      "especificidade": {
+        "nivel": "especifico",
+        "trecho": "Hip abduction with weights (side lying), 3 sets of 15 repetitions+"
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Programa vs educação em saúde: dor nas AVDs (VAS) diferença -22,9 mm (IC95% -28,3 a -17,4), maior que o MCID de 20 mm. Efeito atribuído ao programa como um todo, não ao exercício isolado.",
+        "desfechos_base": [
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Exercício 'calm' em decúbito lateral com faixa elástica (calm exercises, side lying, elastic band)",
+      "descricao": "Exercício em decúbito lateral com faixa elástica; o paper não descreve o movimento.",
+      "grupo": "Grupo intervenção (exercício domiciliar + educação em saúde)",
+      "fase_reabilitacao": null,
+      "series": "3",
+      "repeticoes": "15",
+      "carga": "esforço percebido 6-7 na escala OMNI; faixa elástica",
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "6",
+      "progressao": "Carga ajustada a cada 2 semanas para manter esforço percebido 6-7 na escala OMNI",
+      "supervisionado": false,
+      "trechos": [
+        "Calm exercises (side lying) with an elastic band, 3 sets of 15 repetitions+",
+        "Participants in the intervention group completed one-on-one sessions with a physiotherapist to learn the technique of each exercise and 18 exercise sessions over 6 weeks, with 3 sessions per week (Table 1).",
+        "+The load was adjusted every 2 weeks to maintain an effort of perception between 6 and 7 on the OMNI scale"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Programa vs educação em saúde: dor nas AVDs (VAS) diferença -22,9 mm (IC95% -28,3 a -17,4), maior que o MCID de 20 mm. Efeito atribuído ao programa como um todo, não ao exercício isolado.",
+        "desfechos_base": [
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Elevação de panturrilha com peso em pé (calf raises with weights)",
+      "descricao": "Elevação de panturrilha em pé com peso.",
+      "grupo": "Grupo intervenção (exercício domiciliar + educação em saúde)",
+      "fase_reabilitacao": null,
+      "series": "3",
+      "repeticoes": "15",
+      "carga": "esforço percebido 6-7 na escala OMNI",
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "6",
+      "progressao": "Carga ajustada a cada 2 semanas para manter esforço percebido 6-7 na escala OMNI",
+      "supervisionado": false,
+      "trechos": [
+        "Calf raises with weights (standing), 3 sets of 15 repetitions+",
+        "Participants in the intervention group completed one-on-one sessions with a physiotherapist to learn the technique of each exercise and 18 exercise sessions over 6 weeks, with 3 sessions per week (Table 1).",
+        "+The load was adjusted every 2 weeks to maintain an effort of perception between 6 and 7 on the OMNI scale"
+      ],
+      "especificidade": {
+        "nivel": "especifico",
+        "trecho": "Calf raises with weights (standing), 3 sets of 15 repetitions+"
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Programa vs educação em saúde: dor nas AVDs (VAS) diferença -22,9 mm (IC95% -28,3 a -17,4), maior que o MCID de 20 mm. Efeito atribuído ao programa como um todo, não ao exercício isolado.",
+        "desfechos_base": [
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Extensão de joelho com seleção do VMO (VMO selected knee extension)",
+      "descricao": "Extensão de joelho com ênfase no vasto medial oblíquo; execução não descrita.",
+      "grupo": "Grupo intervenção (exercício domiciliar + educação em saúde)",
+      "fase_reabilitacao": null,
+      "series": "3",
+      "repeticoes": "15",
+      "carga": "esforço percebido 6-7 na escala OMNI",
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "6",
+      "progressao": "Carga ajustada a cada 2 semanas para manter esforço percebido 6-7 na escala OMNI",
+      "supervisionado": false,
+      "trechos": [
+        "VMO selected knee extension, 3 sets of 15 repetitions+",
+        "Participants in the intervention group completed one-on-one sessions with a physiotherapist to learn the technique of each exercise and 18 exercise sessions over 6 weeks, with 3 sessions per week (Table 1).",
+        "+The load was adjusted every 2 weeks to maintain an effort of perception between 6 and 7 on the OMNI scale"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Programa vs educação em saúde: dor nas AVDs (VAS) diferença -22,9 mm (IC95% -28,3 a -17,4), maior que o MCID de 20 mm. Efeito atribuído ao programa como um todo, não ao exercício isolado.",
+        "desfechos_base": [
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Extensão de joelho sentado com faixa elástica, 90°-45° (seated knee extension with elastic band)",
+      "descricao": "Extensão de joelho sentado com faixa elástica entre 90° e 45° de flexão.",
+      "grupo": "Grupo intervenção (exercício domiciliar + educação em saúde)",
+      "fase_reabilitacao": null,
+      "series": "3",
+      "repeticoes": "15",
+      "carga": "esforço percebido 6-7 na escala OMNI; faixa elástica",
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "6",
+      "progressao": "Carga ajustada a cada 2 semanas para manter esforço percebido 6-7 na escala OMNI",
+      "supervisionado": false,
+      "trechos": [
+        "Seated knee extension with an elastic band, 90°–45° of knee flexion, 3 sets of 15 repetitions+",
+        "Participants in the intervention group completed one-on-one sessions with a physiotherapist to learn the technique of each exercise and 18 exercise sessions over 6 weeks, with 3 sessions per week (Table 1).",
+        "+The load was adjusted every 2 weeks to maintain an effort of perception between 6 and 7 on the OMNI scale"
+      ],
+      "especificidade": {
+        "nivel": "especifico",
+        "trecho": "Seated knee extension with an elastic band, 90°–45° of knee flexion, 3 sets of 15 repetitions+"
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Programa vs educação em saúde: dor nas AVDs (VAS) diferença -22,9 mm (IC95% -28,3 a -17,4), maior que o MCID de 20 mm. Efeito atribuído ao programa como um todo, não ao exercício isolado.",
+        "desfechos_base": [
+          1
+        ]
+      }
+    },
+    {
+      "nome": "Agachamento unipodal contra a parede, 0°-60° (single leg squat against wall)",
+      "descricao": "Agachamento em uma perna contra a parede entre 0° e 60° de flexão do joelho.",
+      "grupo": "Grupo intervenção (exercício domiciliar + educação em saúde)",
+      "fase_reabilitacao": null,
+      "series": "3",
+      "repeticoes": "60 s",
+      "carga": "esforço percebido 6-7 na escala OMNI",
+      "frequencia_semanal": "3x/semana",
+      "duracao_semanas": "6",
+      "progressao": "Carga ajustada a cada 2 semanas para manter esforço percebido 6-7 na escala OMNI",
+      "supervisionado": false,
+      "trechos": [
+        "Single leg squat against wall, 0°–60°, 3 sets of 60 s+",
+        "Participants in the intervention group completed one-on-one sessions with a physiotherapist to learn the technique of each exercise and 18 exercise sessions over 6 weeks, with 3 sessions per week (Table 1).",
+        "+The load was adjusted every 2 weeks to maintain an effort of perception between 6 and 7 on the OMNI scale"
+      ],
+      "especificidade": {
+        "nivel": "especifico",
+        "trecho": "Single leg squat against wall, 0°–60°, 3 sets of 60 s+"
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Programa vs educação em saúde: dor nas AVDs (VAS) diferença -22,9 mm (IC95% -28,3 a -17,4), maior que o MCID de 20 mm. Efeito atribuído ao programa como um todo, não ao exercício isolado.",
+        "desfechos_base": [
+          1
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "VAS dor pior da semana (0-100 mm)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "6 semanas",
+      "grupo": "Grupo intervenção (exercício domiciliar + educação em saúde)",
+      "comparacao": "exercício domiciliar vs controle",
+      "resultado": "Diferença entre grupos -19,3 mm (IC95% -23,2 a -15,5; P < 0,01). Basal 50,5, final 29,4 no grupo de exercício.",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -19.3,
+      "ic95_inferior": -23.2,
+      "ic95_superior": -15.5,
+      "p_valor": 0.01,
+      "p_operador": "<",
+      "basal_grupo": 50.5,
+      "final_grupo": 29.4,
+      "mcid_chave": "EVA/VAS dor (0-100 mm)",
+      "mcid_referencia": 20,
+      "mcid_fonte": "Valor do config; paper cita 20 mm como diferença acima do MCID",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": true,
+      "trecho": "worst pain reduction (between-group difference, -19.3 [95%CI, -23.2 to -15.5]; P < 0.01) ... VAS worst pain | 50.5(12.0) | 49.6(9.2) | 29.4(12.8) | 47.8(8.8) | -21.1(7.5) * | -1.8(3.2) * | -19.3(-23.2 to -15.5) #"
+    },
+    {
+      "instrumento": "VAS dor nas atividades diárias (0-100 mm)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "6 semanas",
+      "grupo": "Grupo intervenção (exercício domiciliar + educação em saúde)",
+      "comparacao": "exercício domiciliar vs controle",
+      "resultado": "Diferença entre grupos -22,9 mm (IC95% -28,3 a -17,4; P < 0,01); basal 49,0, final 23,7.",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -22.9,
+      "ic95_inferior": -28.3,
+      "ic95_superior": -17.4,
+      "p_valor": 0.01,
+      "p_operador": "<",
+      "basal_grupo": 49.0,
+      "final_grupo": 23.7,
+      "mcid_chave": "EVA/VAS dor (0-100 mm)",
+      "mcid_referencia": 20,
+      "mcid_fonte": "Valor do config; paper cita 20 mm como diferença acima do MCID",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": true,
+      "trecho": "pain with daily activity (between-group difference, -22.9 [95%CI, -28.3 to -17.4]; P < 0.01) ... VAS ADL pain | 49.0(10.0) | 46.0(8.8) | 23.7(8.8) | 43.6(11.0) | -25.3(8.7) * | -2.4(7.8) | -22.9(-28.3 to -17.4) #"
+    },
+    {
+      "instrumento": "AKPS (0-100)",
+      "dominio": "funcao",
+      "primario": false,
+      "momento": "6 semanas",
+      "grupo": "Grupo intervenção (exercício domiciliar + educação em saúde)",
+      "comparacao": "exercício domiciliar vs controle",
+      "resultado": "Diferença entre grupos 9,0 (IC95% 4,1 a 13,9; P < 0,01). Basal 74,2, final 85,1.",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 9.0,
+      "ic95_inferior": 4.1,
+      "ic95_superior": 13.9,
+      "p_valor": 0.01,
+      "p_operador": "<",
+      "basal_grupo": 74.2,
+      "final_grupo": 85.1,
+      "mcid_chave": "Kujala / AKPS (0-100)",
+      "mcid_referencia": 10,
+      "mcid_fonte": "Valor do config",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": true,
+      "trecho": "AKPS (between-group difference, 9.0 [95%CI, 4.1 to 13.9]; P < 0.01) ... AKPS | 74.2(9.8) | 74.2(9.3) | 85.1(4.9) | 76.0(8.2) | 10.8(8.2) * | 1.8(6.7) | 9.0(4.1 to 13.9) #"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Nenhum evento adverso grave no grupo de exercício.",
+    "trecho": "No serious adverse events occurred while performing the intervention group during the trial."
+  },
+  "financiamento_conflitos": {
+    "descricao": "Financiamento de agências de ciência e tecnologia de Sichuan; sem conflito de interesse declarado.",
+    "trecho": "All authors declare that they have no conflict of interest relevant to the content of this study."
+  },
+  "observacoes": "Início dos sintomas: mais de 4 semanas (sem teto), fase não classificada. Seguimento só de 6 semanas. Exercício domiciliar após instrução presencial, com revisão remota."
+}

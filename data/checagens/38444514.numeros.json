@@ -1,0 +1,26 @@
+{
+  "pmid": "38444514",
+  "quando": "2026-12-09T14:24:42+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "older adults with knee OA, the requirements of agility and daily challenges to balance may be less frequent when compared to"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "l function significantly improved for all four groups after eight weeks of intervention, with no group differences, although the ex",
+        "exercise groups improved more between the midpoint and the eight weeks follow-up, the control group did not. A study conducted by",
+        "ic chain exercise (CKCE) in subjects with knee OA. After an eight-week exercise intervention, both the CPFE and CKCE groups demons"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

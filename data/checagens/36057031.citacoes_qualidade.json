@@ -1,0 +1,56 @@
+{
+  "pmid": "36057031",
+  "quando": "2026-12-09T07:08:56+00:00",
+  "total": 9,
+  "exatos": 9,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Comparison of the surgical treatment to conservative care (physical therapy) or placebo;Evaluation of the outcome must include pain and functionality with any validated score.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "To retain a high level of evidence, only SRs were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "final study selection was performed independently by two reviewers (R.M. and P.G.)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two review authors independently extracted the following data for each study",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "A complete list of the papers selected but excluded during full text examination can be found in Table 1.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "authors, year of publication, study type, level of evidence, number of included studies, total number of patients, procedures performed in intervention and in control groups, outcome measures, mean follow-up, and presence of meta-analysis",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The AMSTAR 2 tool [21] was employed to assess the methodological quality of the SRs included in the study.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "These conclusions rely on moderate/low methodological quality evidence",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "Another source of error comes from the great heterogeneity in treatment definition, as highlighted in the results section.",
+      "resultado": "exato"
+    }
+  ]
+}

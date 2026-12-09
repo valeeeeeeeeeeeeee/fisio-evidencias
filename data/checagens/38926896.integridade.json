@@ -1,0 +1,27 @@
+{
+  "pmid": "38926896",
+  "doi": "10.1186/s12891-024-07585-w",
+  "quando": "2026-12-09T09:22:23+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Efficacy of home-based exercise in the treatment of pain and disability at the hip and knee in patients with osteoarthritis: a systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "BMC Musculoskeletal Disorders",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42023443085"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

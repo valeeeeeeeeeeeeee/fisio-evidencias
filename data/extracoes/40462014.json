@@ -1,0 +1,21 @@
+{
+  "pmid": "40462014",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": false,
+    "motivo": "pergunta 3: único desfecho é equilíbrio postural (testes posturográficos/Biodex/KAT, Hedges g), sem dor, função, satisfação ou retorno ao esporte; desfecho biomecânico/neuromuscular"
+  },
+  "condicao": "lca",
+  "populacao": {
+    "descricao": "Atletas com reconstrução do LCA em ECRs e estudos quase-experimentais (9 estudos)",
+    "n_total": null,
+    "trecho": "P: Population: individual with unilateral ACL_R: This includes both male and female individual who have undergone surgery for ACL injuries."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Desfecho da revisão limitado a equilíbrio estático/dinâmico (O: Postural balance); dor/função (VAS, Lysholm, IKDC, LEFS) aparecem só na tabela descritiva dos estudos, sem meta-análise."
+}

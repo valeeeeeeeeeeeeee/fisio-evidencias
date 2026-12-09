@@ -5,6 +5,12 @@
     "doi": "10.1177/0269215520971795",
     "consultado_em": "2026-12-09"
   },
+  "33219115": {
+    "citacoes": 213,
+    "fonte": "OpenAlex",
+    "doi": "10.1136/bjsports-2020-103403",
+    "consultado_em": "2026-12-09"
+  },
   "33666347": {
     "citacoes": 300,
     "fonte": "OpenAlex",
@@ -15,6 +21,12 @@
     "citacoes": 71,
     "fonte": "OpenAlex",
     "doi": "10.1016/j.asjsur.2021.02.007",
+    "consultado_em": "2026-12-09"
+  },
+  "34766600": {
+    "citacoes": 5,
+    "fonte": "OpenAlex",
+    "doi": "10.1097/MD.0000000000027835",
     "consultado_em": "2026-12-09"
   },
   "34932514": {
@@ -41,6 +53,12 @@
     "doi": "10.1123/jsr.2021-0204",
     "consultado_em": "2026-12-09"
   },
+  "35310174": {
+    "citacoes": 14,
+    "fonte": "OpenAlex",
+    "doi": "10.1155/2022/4287555",
+    "consultado_em": "2026-12-09"
+  },
   "35395764": {
     "citacoes": 28,
     "fonte": "OpenAlex",
@@ -54,7 +72,7 @@
     "consultado_em": "2026-12-09"
   },
   "35988215": {
-    "citacoes": 48,
+    "citacoes": 50,
     "fonte": "OpenAlex",
     "doi": "10.3233/BMR-220017",
     "consultado_em": "2026-12-09"
@@ -69,6 +87,12 @@
     "citacoes": 38,
     "fonte": "OpenAlex",
     "doi": "10.2519/jospt.2022.11359",
+    "consultado_em": "2026-12-09"
+  },
+  "36072023": {
+    "citacoes": 26,
+    "fonte": "OpenAlex",
+    "doi": "10.3389/fpsyg.2022.939209",
     "consultado_em": "2026-12-09"
   },
   "36115573": {
@@ -89,10 +113,34 @@
     "doi": "10.1136/bjsports-2022-105553",
     "consultado_em": "2026-12-09"
   },
+  "36262252": {
+    "citacoes": 36,
+    "fonte": "OpenAlex",
+    "doi": "10.3389/fphys.2022.934511",
+    "consultado_em": "2026-12-09"
+  },
   "36504326": {
     "citacoes": 25,
     "fonte": "OpenAlex",
     "doi": "10.1186/s40798-022-00538-4",
+    "consultado_em": "2026-12-09"
+  },
+  "36593092": {
+    "citacoes": 121,
+    "fonte": "OpenAlex",
+    "doi": "10.1136/bjsports-2022-105898",
+    "consultado_em": "2026-12-09"
+  },
+  "37137673": {
+    "citacoes": 47,
+    "fonte": "OpenAlex",
+    "doi": "10.1136/bjsports-2022-106197",
+    "consultado_em": "2026-12-09"
+  },
+  "37361162": {
+    "citacoes": 23,
+    "fonte": "OpenAlex",
+    "doi": "10.3389/fpubh.2023.1168167",
     "consultado_em": "2026-12-09"
   },
   "37553459": {
@@ -107,6 +155,24 @@
     "doi": "10.1177/19417381231208636",
     "consultado_em": "2026-12-09"
   },
+  "37980477": {
+    "citacoes": 28,
+    "fonte": "OpenAlex",
+    "doi": "10.1186/s12891-023-07027-z",
+    "consultado_em": "2026-12-09"
+  },
+  "38003964": {
+    "citacoes": 5,
+    "fonte": "OpenAlex",
+    "doi": "10.3390/medicina59111916",
+    "consultado_em": "2026-12-09"
+  },
+  "38198492": {
+    "citacoes": 35,
+    "fonte": "OpenAlex",
+    "doi": "10.1371/journal.pone.0295645",
+    "consultado_em": "2026-12-09"
+  },
   "38243408": {
     "citacoes": 6,
     "fonte": "OpenAlex",
@@ -119,16 +185,70 @@
     "doi": "10.1056/EVIDoa2100038",
     "consultado_em": "2026-12-09"
   },
+  "38363950": {
+    "citacoes": 19,
+    "fonte": "OpenAlex",
+    "doi": "10.1097/MD.0000000000037102",
+    "consultado_em": "2026-12-09"
+  },
+  "38444514": {
+    "citacoes": 17,
+    "fonte": "OpenAlex",
+    "doi": "10.12688/f1000research.111998.2",
+    "consultado_em": "2026-12-09"
+  },
+  "38515124": {
+    "citacoes": 31,
+    "fonte": "OpenAlex",
+    "doi": "10.1186/s12891-024-07278-4",
+    "consultado_em": "2026-12-09"
+  },
   "38531745": {
     "citacoes": 19,
     "fonte": "OpenAlex",
     "doi": "10.1016/j.asjsur.2024.03.091",
     "consultado_em": "2026-12-09"
   },
+  "38561773": {
+    "citacoes": 37,
+    "fonte": "OpenAlex",
+    "doi": "10.1186/s13018-024-04688-x",
+    "consultado_em": "2026-12-09"
+  },
   "38684137": {
     "citacoes": 8,
     "fonte": "OpenAlex",
     "doi": "10.1097/PHM.0000000000002513",
+    "consultado_em": "2026-12-09"
+  },
+  "38753745": {
+    "citacoes": 31,
+    "fonte": "OpenAlex",
+    "doi": "10.1371/journal.pone.0303641",
+    "consultado_em": "2026-12-09"
+  },
+  "38926896": {
+    "citacoes": 22,
+    "fonte": "OpenAlex",
+    "doi": "10.1186/s12891-024-07585-w",
+    "consultado_em": "2026-12-09"
+  },
+  "38962070": {
+    "citacoes": 39,
+    "fonte": "OpenAlex",
+    "doi": "10.3389/fphys.2024.1424815",
+    "consultado_em": "2026-12-09"
+  },
+  "39032625": {
+    "citacoes": 29,
+    "fonte": "OpenAlex",
+    "doi": "10.1016/j.joca.2024.07.007",
+    "consultado_em": "2026-12-09"
+  },
+  "39094114": {
+    "citacoes": 34,
+    "fonte": "OpenAlex",
+    "doi": "10.2196/54876",
     "consultado_em": "2026-12-09"
   },
   "39326908": {
@@ -155,6 +275,42 @@
     "doi": "10.1111/os.14332",
     "consultado_em": "2026-12-09"
   },
+  "39808622": {
+    "citacoes": 14,
+    "fonte": "OpenAlex",
+    "doi": "10.1371/journal.pone.0316400",
+    "consultado_em": "2026-12-09"
+  },
+  "39825450": {
+    "citacoes": 18,
+    "fonte": "OpenAlex",
+    "doi": "10.1186/s13018-025-05482-z",
+    "consultado_em": "2026-12-09"
+  },
+  "39853665": {
+    "citacoes": 38,
+    "fonte": "OpenAlex",
+    "doi": "10.1002/msc.70054",
+    "consultado_em": "2026-12-09"
+  },
+  "39856723": {
+    "citacoes": 15,
+    "fonte": "OpenAlex",
+    "doi": "10.1186/s13018-025-05495-8",
+    "consultado_em": "2026-12-09"
+  },
+  "39923086": {
+    "citacoes": 8,
+    "fonte": "OpenAlex",
+    "doi": "10.1186/s40001-025-02347-3",
+    "consultado_em": "2026-12-09"
+  },
+  "39927331": {
+    "citacoes": 7,
+    "fonte": "OpenAlex",
+    "doi": "10.3389/fphys.2025.1501458",
+    "consultado_em": "2026-12-09"
+  },
   "39985872": {
     "citacoes": 15,
     "fonte": "OpenAlex",
@@ -173,10 +329,46 @@
     "doi": "10.2519/jospt.2025.13062",
     "consultado_em": "2026-12-09"
   },
+  "40452037": {
+    "citacoes": 20,
+    "fonte": "OpenAlex",
+    "doi": "10.1186/s13018-025-05973-z",
+    "consultado_em": "2026-12-09"
+  },
+  "40462002": {
+    "citacoes": 10,
+    "fonte": "OpenAlex",
+    "doi": "10.1186/s12891-025-08746-1",
+    "consultado_em": "2026-12-09"
+  },
+  "40615833": {
+    "citacoes": 9,
+    "fonte": "OpenAlex",
+    "doi": "10.1186/s12891-025-08876-6",
+    "consultado_em": "2026-12-09"
+  },
   "40666246": {
     "citacoes": 6,
     "fonte": "OpenAlex",
     "doi": "10.3389/fresc.2024.1263295",
+    "consultado_em": "2026-12-09"
+  },
+  "40715528": {
+    "citacoes": 21,
+    "fonte": "OpenAlex",
+    "doi": "10.1038/s41598-025-13568-1",
+    "consultado_em": "2026-12-09"
+  },
+  "40781878": {
+    "citacoes": 8,
+    "fonte": "OpenAlex",
+    "doi": "10.1080/07853890.2025.2540616",
+    "consultado_em": "2026-12-09"
+  },
+  "40890564": {
+    "citacoes": 10,
+    "fonte": "OpenAlex",
+    "doi": "10.1002/pri.70105",
     "consultado_em": "2026-12-09"
   },
   "40961649": {
@@ -185,16 +377,64 @@
     "doi": "10.1016/j.msksp.2025.103392",
     "consultado_em": "2026-12-09"
   },
+  "41064996": {
+    "citacoes": 8,
+    "fonte": "OpenAlex",
+    "doi": "10.1111/1756-185x.70434",
+    "consultado_em": "2026-12-09"
+  },
   "41093618": {
     "citacoes": 90,
     "fonte": "OpenAlex",
     "doi": "10.1136/bmj-2025-085242",
     "consultado_em": "2026-12-09"
   },
+  "41155865": {
+    "citacoes": 10,
+    "fonte": "OpenAlex",
+    "doi": "10.3390/medicina61101879",
+    "consultado_em": "2026-12-09"
+  },
   "41186016": {
     "citacoes": 6,
     "fonte": "OpenAlex",
     "doi": "10.1002/ksa.70170",
+    "consultado_em": "2026-12-09"
+  },
+  "41239361": {
+    "citacoes": 5,
+    "fonte": "OpenAlex",
+    "doi": "10.1186/s13018-025-06430-7",
+    "consultado_em": "2026-12-09"
+  },
+  "41702669": {
+    "citacoes": 11,
+    "fonte": "OpenAlex",
+    "doi": "10.1136/rmdopen-2025-006275",
+    "consultado_em": "2026-12-09"
+  },
+  "41796988": {
+    "citacoes": 4,
+    "fonte": "OpenAlex",
+    "doi": "10.1111/sms.70235",
+    "consultado_em": "2026-12-09"
+  },
+  "41905494": {
+    "citacoes": 6,
+    "fonte": "OpenAlex",
+    "doi": "10.1016/j.jisako.2026.101105",
+    "consultado_em": "2026-12-09"
+  },
+  "42030701": {
+    "citacoes": 1,
+    "fonte": "OpenAlex",
+    "doi": "10.1016/j.rehab.2026.102122",
+    "consultado_em": "2026-12-09"
+  },
+  "42063015": {
+    "citacoes": 1,
+    "fonte": "OpenAlex",
+    "doi": "10.1186/s12891-026-09914-7",
     "consultado_em": "2026-12-09"
   },
   "42192475": {
@@ -207,6 +447,12 @@
     "citacoes": 2,
     "fonte": "OpenAlex",
     "doi": "10.1371/journal.pone.0353107",
+    "consultado_em": "2026-12-09"
+  },
+  "42609295": {
+    "citacoes": 0,
+    "fonte": "OpenAlex",
+    "doi": "10.3389/fphys.2026.1792091",
     "consultado_em": "2026-12-09"
   },
   "42804769": {
@@ -225,6 +471,12 @@
     "citacoes": 0,
     "fonte": "OpenAlex",
     "doi": "10.2340/jrm.v58.46495",
+    "consultado_em": "2026-12-09"
+  },
+  "42958196": {
+    "citacoes": 0,
+    "fonte": "OpenAlex",
+    "doi": "10.1186/s12891-026-10640-3",
     "consultado_em": "2026-12-09"
   },
   "42966901": {

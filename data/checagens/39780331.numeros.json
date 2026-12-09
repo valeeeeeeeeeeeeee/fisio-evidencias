@@ -1,6 +1,6 @@
 {
   "pmid": "39780331",
-  "quando": "2026-12-08T18:16:17+00:00",
+  "quando": "2026-12-09T09:23:46+00:00",
   "aprovado": true,
   "numeros_sem_suporte": [],
   "texto_disponivel": true,
@@ -14,5 +14,6 @@
         "tonen et al. | 2010 | RCT | 26/24 | 66.2/65.7 | 31.5/29.1 | 12 weeks after operation | Hydrotherapy | CPT | — | 3 mouths Liao et"
       ]
     }
-  ]
+  ],
+  "divergencias_p_ic": []
 }

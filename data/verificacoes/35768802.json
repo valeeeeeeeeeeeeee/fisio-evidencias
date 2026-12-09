@@ -1,9 +1,10 @@
 {
   "pmid": "35768802",
+  "versao_regras": 1,
   "veredito": "reprovado",
   "motivos": [
-    "AMSTAR 2 criticamente baixa: falhas críticas nos domínios 4 (busca só em inglês, sem justificativa, sem literatura cinzenta), 7 (sem lista justificada de excluídos), 11 (medida de efeito descrita de forma inconsistente, MD x SMD, e estudos agrupados não identificados) e 15 (viés de publicação não investigado)",
-    "Extração refeita está fiel ao texto: reprovação apenas por qualidade metodológica"
+    "AMSTAR 2 criticamente baixa: falhas críticas nos domínios 4 (busca restrita ao inglês sem justificativa, sem literatura cinzenta nem registros de ensaios), 7 (sem lista justificada de estudos excluídos), 11 (medida de efeito descrita ora como MD ora como SMD, estudos agrupados não identificados, p < 0,0001 de heterogeneidade incoerente com I2 de 9% e 17%), 13 (risco de viés não discutido na interpretação; conclusão fala em 'high-quality evidence') e 15 (viés de publicação não investigado)",
+    "Reprovação só por qualidade metodológica: integridade ok, citações e números conferidos, extração fiel ao texto"
   ],
   "qualidade": {
     "instrumento": "AMSTAR2",
@@ -13,56 +14,56 @@
       {
         "item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO",
         "atende": "sim",
-        "justificativa": "População, intervenção, comparador e desfechos definidos.",
+        "justificativa": "População, intervenção, comparador e desfechos definidos nos critérios de elegibilidade.",
         "trecho": "Randomized control trials (RCT’s) comparing effects of hip abductor strengthening exercises with other exercises of the lower extremity or no treatment on pain, knee joint loading and functional outcomes were included."
       },
       {
         "item": "2. Protocolo registrado antes da revisão (crítico)",
         "atende": "parcial",
-        "justificativa": "Registro PROSPERO em 20/06/2021, mas a busca cobre até dezembro de 2020 e não há relato de desvios do protocolo; não dá para confirmar que o registro antecedeu a condução.",
+        "justificativa": "Registro PROSPERO (CRD42021256251) existe, mas datado de 20/06/2021, depois do fim da busca (dezembro de 2020); sem relato de desvios do protocolo. Pela regra da skill, com PROSPERO o item é sim ou parcial: parcial.",
         "trecho": "This systematic review and meta – analysis was prospectively registered with PROSPERO, on 20/06/2021 bearing the registration id: CRD42021256251."
       },
       {
         "item": "3. Justificativa dos desenhos de estudo incluídos",
         "atende": "nao",
-        "justificativa": "Só ECRs, sem justificativa.",
+        "justificativa": "Inclui só ECRs sem explicar a escolha.",
         "trecho": null
       },
       {
         "item": "4. Busca abrangente (crítico)",
         "atende": "nao",
-        "justificativa": "Cinco bases e estratégia publicada, mas restrição a inglês sem justificativa, sem literatura cinzenta, registros de ensaios ou busca em listas de referências.",
-        "trecho": "The studies included were written in English."
+        "justificativa": "Cinco bases e estratégia publicada, mas restrição ao inglês sem justificativa (requisito do 'sim parcial'), sem literatura cinzenta, registros de ensaios ou listas de referências.",
+        "trecho": null
       },
       {
         "item": "5. Seleção de estudos em duplicata",
         "atende": "sim",
-        "justificativa": "Dois revisores independentes com terceiro para consenso.",
+        "justificativa": "Dois revisores independentes, terceiro para consenso.",
         "trecho": "The titles and abstracts were screened by two independent reviewers (DT, SR) using the online software Rayyan QCRI."
       },
       {
         "item": "6. Extração de dados em duplicata",
-        "atende": "parcial",
-        "justificativa": "Um revisor extraiu e outro conferiu; não foi extração independente em duplicata.",
-        "trecho": "One reviewer (DT) obtained data from the included articles, which was then substantiated by a second reviewer (SR)"
+        "atende": "nao",
+        "justificativa": "Um revisor extraiu e o outro conferiu ('substantiated'); não houve extração independente em duplicata nem concordância em amostra relatada. O item não admite parcial.",
+        "trecho": null
       },
       {
         "item": "7. Lista justificada de estudos excluídos (crítico)",
         "atende": "nao",
-        "justificativa": "Só contagens de excluídos por motivo, sem lista dos estudos.",
-        "trecho": "Out of the 29 full-text articles screened, (n = 11) were not RCT’s and (n = 11) were excluded since the intervention was not hip abductor strengthening and the studies addressed other knee problems."
+        "justificativa": "Só contagens de excluídos por motivo; nenhuma lista dos estudos excluídos.",
+        "trecho": null
       },
       {
         "item": "8. Descrição adequada dos estudos incluídos",
         "atende": "parcial",
-        "justificativa": "Tabelas 3 e 4 descrevem população, intervenção, comparador e desfechos, sem cenário nem momento de seguimento por estudo.",
-        "trecho": null
+        "justificativa": "Tabelas 3 e 4 descrevem população, intervenção, comparador e desfechos; sem cenário de estudo e sem momento de seguimento claro por estudo.",
+        "trecho": "A summary of exercises, intensity and frequency are presented in (Table 3) in detail."
       },
       {
         "item": "9. Avaliação adequada do risco de viés (crítico)",
         "atende": "parcial",
-        "justificativa": "Escala PEDro em duplicata cobre sigilo de alocação e cegamento (sim parcial), sem avaliar relato seletivo.",
-        "trecho": "Quality assessment of the included studies was carried out using the PEDro scale."
+        "justificativa": "Escala PEDro em duplicata cobre sigilo de alocação e cegamento do avaliador (sim parcial); não avalia relato seletivo de desfechos.",
+        "trecho": "The two reviewers (DT, SR) autonomously conducted a procedural quality assessment of the studies based on the PEDro scale."
       },
       {
         "item": "10. Fontes de financiamento dos estudos incluídos",
@@ -73,7 +74,7 @@
       {
         "item": "11. Métodos de meta-análise adequados (crítico)",
         "atende": "nao",
-        "justificativa": "Métodos e Resultados descrevem 'mean difference' e o abstract, SMD; não identifica quais 3 dos 5 estudos com PEDro >= 6 foram agrupados nem por quê; relata p < 0,0001 para heterogeneidade com I2 de 9% e 17% (incoerente); agrupa intervenções diferentes (abdutores isolados, abdutores+adutores, PRE de membro inferior).",
+        "justificativa": "Métodos e Resultados descrevem 'mean difference' e o abstract, SMD; não identifica quais 3 dos 5 estudos com PEDro >= 6 foram agrupados; relata p < 0,0001 para heterogeneidade com I2 de 9% e 17% (incoerente); agrupa intervenções diferentes (abdutores isolados, abdutores + adutores, PRE de membro inferior) e NPRS com VAS.",
         "trecho": "The effectiveness of hip abductor strengthening on pain and functional outcomes was calculated using the mean, standard deviation, and mean difference."
       },
       {
@@ -84,26 +85,26 @@
       },
       {
         "item": "13. Risco de viés considerado na interpretação (crítico)",
-        "atende": "parcial",
-        "justificativa": "Excluiu estudos de baixa qualidade da meta-análise, mas a síntese narrativa usa os estudos PEDro 3 e 5 e a conclusão fala em 'high-quality evidence' sem discutir o risco de viés.",
-        "trecho": "The current study found high-quality evidence to support the use of hip abductor muscle strengthening exercises as a rehabilitative treatment for subjects with knee osteoarthritis."
+        "atende": "nao",
+        "justificativa": "Os estudos agrupados não são de baixo risco de viés (nenhum cegou participantes nem terapeutas) e a discussão não comenta o impacto do risco de viés; a síntese narrativa usa os estudos PEDro 3 e 5 ('All the included studies showed...') e a conclusão fala em 'high-quality evidence'. O item não admite parcial.",
+        "trecho": null
       },
       {
         "item": "14. Heterogeneidade explicada/discutida",
         "atende": "sim",
-        "justificativa": "I2 baixo (9% e 17%), discutido.",
+        "justificativa": "I2 baixo (9% e 17%) e discutido à luz do Cochrane Handbook.",
         "trecho": "In our study the heterogeneity is persistently below 40%, thereby being consistent with our result interpretation."
       },
       {
         "item": "15. Viés de publicação investigado (crítico)",
         "atende": "nao",
-        "justificativa": "Sem funil, teste ou discussão de viés de publicação.",
+        "justificativa": "Houve meta-análise e não há funil, teste nem discussão de viés de publicação (D1).",
         "trecho": null
       },
       {
         "item": "16. Conflitos de interesse da revisão relatados",
-        "atende": "parcial",
-        "justificativa": "Declaração 'Competing interests: Not applicable' e 'Funding: Not applicable', sem afirmar ausência de conflito.",
+        "atende": "nao",
+        "justificativa": "'Competing interests: Not applicable' e 'Funding: Not applicable': não declara ausência de conflito nem fonte de financiamento. O item não admite parcial.",
         "trecho": null
       }
     ]
@@ -119,10 +120,11 @@
     "erros_de_extracao": [],
     "erros_menores": [
       "Exercício 0, carga: a menção a '10RM' (Chaudhary, Tabela 3) não tem trecho correspondente em trechos; o dado está no texto e não muda a linha da planilha.",
-      "Exercício 0, supervisionado=true é simplificação de programa misto (Sled domiciliar sem supervisão; Bennell supervisionado e domiciliar). Os 3 ECRs que parecem compor a meta-análise (Bennell, Jorge, Wang) têm supervisão, e a ressalva está na descrição e em observacoes; não muda o nível nem a dosagem."
+      "Exercício 0, supervisionado=true simplifica um conjunto misto (Sled domiciliar sem supervisão; Bennell supervisionado e domiciliar); a ressalva está na descrição e em observacoes."
     ],
-    "omissoes_revisadas": []
+    "omissoes_revisadas": [],
+    "divergencias_p_ic_revisadas": []
   },
   "concorda_classificacao": true,
-  "observacoes": "Segunda verificação após refação. Dosagem conferida linha a linha contra a Tabela 3: séries 2-4 (Jorge 2; Bennell, Wang, Chaudhary 3; Yuenyongviwat 4), repetições 8-10 com progressão até 20 (Wang, Sled), carga inicial 50% de 1RM (Singh) e 50/70% de 1RM (Jorge), frequência 2x/semana a diária, duração 6-12 semanas, progressão (novo 1RM semanal em Singh; mais resistência ao atingir 20 repetições em Wang e Sled). Financiamento e conflitos agora descritos como 'Not applicable' sem extrapolar; n_total 388 explicado como soma dos 7 ECRs. SMD x MD: recalculado na primeira verificação a partir da Tabela 4 (VAS ≈ -0,6; WOMAC função ≈ -0,75), consistente com SMD; o nível 'recomendado' (efeito agrupado significativo e SMD >= 0,5) se mantém pelo critério do projeto, embora o limite do IC da VAS (-0,33) fique abaixo de 0,5. Especificidade 'generico' correta (categoria agrupada). Certeza GRADE: começa alta e cai por risco de viés (AMSTAR 2 criticamente baixa), imprecisão (IC cruza SMD 0,5; n agrupado ≈231) e evidência indireta (intervenções agrupadas incluem abdutores+adutores e PRE de membro inferior, controles variados): muito baixa. Integridade ok (MEDLINE, DOI confere, sem retratação). Pela regra de gerar_planilha --elegivel, a reprovação é só por qualidade."
+  "observacoes": "Terceira verificação (revalidação pela versão 1 das regras), feita de forma independente a partir do texto. Dosagem conferida contra a Tabela 3: séries 2-4 (Jorge 2; Bennell, Wang, Chaudhary 3; Yuenyongviwat 4), repetições 8-10 com progressão até 20 (Wang, Sled), carga inicial 50% de 1RM (Singh) e 50/70% de 1RM (Jorge), frequência 2x/semana a diária, duração 6-12 semanas, progressão (novo 1RM semanal em Singh; mais resistência ao atingir 20 repetições em Wang e Sled). Desfechos: SMD -0,60 (VAS) e -0,75 (WOMAC função) com IC e p corretos; o sinal negativo é o do paper (redução de VAS/WOMAC = a favor do fortalecimento); extração legada (config/mcid_legado.txt), sem mcid_chave, portanto sem a convenção nova de sinal do SMD. Recalculado a partir da Tabela 4 (Wang, Jorge, Bennell): ordem de grandeza compatível com SMD, não com MD bruta. Nível 'recomendado' mantido pelo critério do projeto (efeito agrupado significativo e |SMD| >= 0,5), embora o limite do IC da VAS (-0,33) fique abaixo de 0,5 e a meta-análise tenha só 3 ECRs. Especificidade 'generico' correta (categoria agrupada de vários protocolos). Mudanças em relação à verificação anterior: itens 6, 13 e 16 do AMSTAR 2 passaram de 'parcial' para 'nao' (esses itens não admitem parcial); a classificação segue criticamente_baixa. Integridade ok (MEDLINE, DOI confere, sem retratação, PROSPERO registrado depois da busca). Pela regra de gerar_planilha --elegivel, a reprovação é só por qualidade."
 }

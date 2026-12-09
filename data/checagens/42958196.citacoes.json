@@ -1,0 +1,46 @@
+{
+  "pmid": "42958196",
+  "quando": "2026-12-09T14:38:46+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Eleven RCTs (N = 1,096: 550 intervention, 546 control) [13, 17, 19, 25–32] were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Such interventions frequently incorporate progressive muscle relaxation, motor imagery, elastic band resistance training, and virtual reality-based relaxation exercises",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "interventions varied in modality, intensity, and frequency without standardized protocols, precluding specific exercise prescriptions",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "exercise-based rehabilitation was associated with improved knee function (SMD = 1.19, 95% CI [0.67, 1.71]; Fig. 4A)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "the pooled analysis suggested a possible reduction in pain favoring the exercise-based rehabilitation group (SMD = − 0.71, 95% CI [− 1.21, − 0.21]; Fig. 5A)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "Significant improvements emerged at 12 weeks (k = 4, n = 483, SMD = 0.55, 95% CI [0.24, 0.86], P = 0.0005, I2 = 64%)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "exercise-based rehabilitation was associated with a reduction in kinesiophobia compared with routine postoperative rehabilitation (SMD = − 1.22, 95% CI [− 1.72, − 0.72]; Fig. 3A)",
+      "resultado": "exato"
+    }
+  ]
+}

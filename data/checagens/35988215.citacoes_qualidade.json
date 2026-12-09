@@ -1,0 +1,31 @@
+{
+  "pmid": "35988215",
+  "quando": "2026-12-09T07:09:47+00:00",
+  "total": 4,
+  "exatos": 4,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "along with PICOS (target population, intervention, comparator, outcomes and study design) were used",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Table 5: Evidence table for controlled clinical trials",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The risk of patient selection bias was examined for the selected",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "Competing interests: The authors have no",
+      "resultado": "exato"
+    }
+  ]
+}

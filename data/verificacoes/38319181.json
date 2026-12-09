@@ -1,27 +1,29 @@
 {
   "pmid": "38319181",
+  "versao_regras": 1,
   "veredito": "aprovado_com_ressalvas",
   "motivos": [
-    "ECR com PEDro 5/10 (regular) avaliado só pelo abstract",
-    "Extração baseada só no abstract: componentes e dosagem do exercício não informados",
-    "Nível promissor apoiado apenas na melhora intragrupo (KOOS4 +16,4 >= MCID 8) sem p intragrupo relatado; análise ITT com 26% do grupo exercício migrando para cirurgia"
+    "ECR com PEDro 6/10 (boa), avaliado no texto completo; integridade ok (registro NCT02995551 enviado em 2016-12-08, antes do início do recrutamento em janeiro de 2017; financiamento público)",
+    "Nível promissor apoiado só na melhora intragrupo (KOOS4 +16,4, IC95% 11,9 a 21,0, >= MCID 10 do paper); sem superioridade sobre a cirurgia e com 26% do grupo exercício migrando para cirurgia na análise ITT",
+    "Dosagem incompleta no paper: séries, repetições, carga e progressão só no apêndice suplementar (não disponível); exercício genérico",
+    "Erro menor: significativo_entre_grupos ficou null, mas o paper relata diferença entre grupos não significativa (IC95% -0,7 a 11,4)"
   ],
   "qualidade": {
     "instrumento": "PEDro",
-    "nota": 5,
-    "classificacao": "regular",
+    "nota": 6,
+    "classificacao": "boa",
     "itens": [
-      {"item": "1. Critérios de elegibilidade", "atende": "sim", "justificativa": "Idade 18-40 anos, lesão meniscal verificada por RM e elegível para cirurgia.", "trecho": "we enrolled young adults (18-40 years of age) with magnetic resonance imaging–verified meniscal tears eligible for surgery from seven Danish hospitals"},
-      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Randomização 1:1 relatada.", "trecho": "Patients were randomly assigned (1:1) to surgery"},
-      {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Abstract não descreve sigilo de alocação.", "trecho": null},
-      {"item": "4. Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Abstract não traz características basais por grupo.", "trecho": null},
-      {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Cirurgia vs exercício: cegamento do participante impossível.", "trecho": null},
-      {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "Cirurgiões e fisioterapeutas não podem ser cegos à intervenção.", "trecho": null},
-      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Desfecho primário autorrelatado (KOOS); abstract não relata cegamento de avaliador.", "trecho": null},
-      {"item": "8. Desfecho medido em > 85% dos alocados", "atende": "sim", "justificativa": "107 de 121 (88%) completaram o seguimento de 12 meses.", "trecho": "In total, 107 participants (88%) completed the 12-month follow-up"},
-      {"item": "9. Análise por intenção de tratar", "atende": "sim", "justificativa": "Análise ITT declarada para o desfecho primário.", "trecho": "Intention-to-treat analysis showed no statistically significant difference"},
-      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "Diferença média ajustada entre grupos no KOOS4.", "trecho": "adjusted mean difference, 5.4 [95% confidence interval, −0.7 to 11.4]"},
-      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Estimativa pontual com IC95%.", "trecho": "adjusted mean difference, 5.4 [95% confidence interval, −0.7 to 11.4]"}
+      {"item": "1. Critérios de elegibilidade", "atende": "sim", "justificativa": "Critérios de inclusão (18-40 anos, lesão meniscal por RM, elegível para cirurgia) e de exclusão especificados.", "trecho": "Exclusion criteria were prior surgery of the affected knee"},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Sequência gerada por computador por estatístico independente, blocos permutados.", "trecho": "Patients were randomly assigned (1:1) to surgery (partial"},
+      {"item": "3. Alocação sigilosa", "atende": "sim", "justificativa": "Envelopes opacos e selados abertos pelo coordenador central após consentimento e avaliação basal.", "trecho": "Allocation numbers were concealed in opaque sealed envelopes by the central study coordinator"},
+      {"item": "4. Grupos semelhantes no início", "atende": "nao", "justificativa": "KOOS4 basal 58,6 vs 53,1, QV 49,6 vs 42,1 e esporte 46,5 vs 38,3; os autores reconhecem desequilíbrio basal em desfechos.", "trecho": "Although it was accounted for in the analysis, there was baseline imbalance in some of the outcomes."},
+      {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Pacientes não cegos (cirurgia vs exercício).", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "Clínicos que aplicaram a intervenção não cegos.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "nao", "justificativa": "Desfecho-chave (KOOS4) autorrelatado por pacientes não cegos; não há cegamento de avaliador relatado para os testes físicos (só o estatístico foi cego).", "trecho": null},
+      {"item": "8. Desfecho medido em > 85% dos alocados", "atende": "sim", "justificativa": "107/121 (88%) com KOOS4 aos 12 meses (82% cirurgia, 95% exercício).", "trecho": "total, 107 participants (88%) completed the 12-month follow-up"},
+      {"item": "9. Análise por intenção de tratar", "atende": "sim", "justificativa": "Análise ITT com crossovers no grupo alocado; só 1 randomizado excluído porque a intervenção não ocorreu (Covid-19).", "trecho": "Primary and secondary outcomes were analyzed according to the intention-to-treat principle"},
+      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "Diferenças entre grupos ajustadas relatadas para o primário e secundários.", "trecho": "between-group difference of 6.0 (0.4 to 11.7)"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Estimativas com IC95% por grupo e entre grupos.", "trecho": "The surgical group improved by 19.2 (95% CI, 14.4 to 24.0), while the exercise group improved by 16.4 (95% CI, 11.9 to 21.0"}
     ]
   },
   "integridade": {
@@ -33,9 +35,14 @@
     "citacoes_aprovadas": true,
     "nao_encontrados": 0,
     "erros_de_extracao": [],
-    "erros_menores": [],
-    "omissoes_revisadas": []
+    "erros_menores": [
+      "desfechos[0].significativo_entre_grupos = null, mas o paper declara que a ITT não mostrou diferença significativa entre grupos no KOOS4 (IC95% -0,7 a 11,4, cirurgia − exercício); deveria ser false. Não muda o nível (promissor)."
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "carga", "conclusao": "nao_e_dosagem", "justificativa": "O trecho apontado é afiliação de autor (Lillebælt Hospital, Kolding); o texto não informa carga, que está só no apêndice suplementar."}
+    ],
+    "divergencias_p_ic_revisadas": []
   },
   "concorda_classificacao": true,
-  "observacoes": "Conferido no texto (só abstract): duração 12 semanas e supervisão corretas, demais campos de dosagem corretamente null (não informados). KOOS4 aos 12 meses: 19,2 (cirurgia) vs 16,4 (exercício), diferença ajustada 5,4 (IC95% -0,7 a 11,4) a favor numérico da cirurgia, não significativa; números, momento e comparação corretos. Promissor mantido: melhora intragrupo 16,4 >= MCID 8 (valor de subescala do KOOS aplicado ao KOOS4 composto) e autores afirmam melhora clinicamente relevante nos dois grupos; porém p intragrupo não relatado no abstract e a análise ITT do braço exercício inclui 16 pacientes (26%) que migraram para cirurgia, então a melhora não é atribuível só ao exercício. Comparador ativo (cirurgia), não controle sem tratamento. Especificidade 'generico' correta (abstract não descreve exercícios). Registro NCT02995551 prospectivo (primeiro envio 2016-12-08, início 2017-01); financiamento público/fundações, sem fabricante; revista no MEDLINE. Certeza: alta → muito_baixa por risco de viés (PEDro 5), imprecisão (IC cruza o MCID) e base só no abstract; também há evidência indireta (crossover para cirurgia)."
+  "observacoes": "Conferido no texto completo: 2x/semana, sessões de 60-90 min, 12 semanas, supervisionado em grupo por fisioterapeutas, educação 30-45 min no total (início e fim); séries, repetições, carga e progressão só no apêndice (página 15), corretamente null. Diferença ajustada 5,4 a favor da cirurgia, registrada com sinal correto (-5,4 como exercício − cirurgia); IC deixado null pela corrupção dos sinais de menos no PDF. Melhora intragrupo 16,4 (IC95% 11,9 a 21,0) aos 12 meses, ITT, acima do MCID de 10 declarado pelo paper. Especificidade 'generico' correta (exercícios não listados no texto). Ressalvas clínicas: 26% do grupo exercício foi operado durante o seguimento e conta na melhora intragrupo; perda diferencial (82% vs 95%); desequilíbrio basal a favor da cirurgia. O ClinicalTrials.gov lista força isométrica aos 3 meses como desfecho primário, aqui relatada como secundária; o paper explica e o KOOS4 é o primário do protocolo publicado, por isso não registrei troca de desfecho."
 }

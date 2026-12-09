@@ -1,0 +1,22 @@
+{
+  "pmid": "40452037",
+  "doi": "10.1186/s13018-025-05973-z",
+  "quando": "2026-12-09T14:24:51+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Efficacy of aerobic exercises for knee osteoarthritis: a network meta analysis of randomized clinical trials",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Orthopaedic Surgery and Research",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

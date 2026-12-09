@@ -1,0 +1,81 @@
+{
+  "pmid": "36593092",
+  "quando": "2026-12-09T07:11:36+00:00",
+  "total": 14,
+  "exatos": 14,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "(2) studies on participants with knee or hip OA; (3) studies comparing exercise therapy with oral NSAIDs and paracetamol, or studies comparing exercise therapy with any common comparator",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "the NMA protocol was registered with PROSPERO",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Systematic literature searches were conducted using PubMed, Embase, Scopus, Cochrane Library and Web of Science up to January 2022 (online supplemental appendix 1). Additionally, the references of relevant reviews and selected articles were examined for potentially relevant trials.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "all titles and abstracts were screened independently for potentially eligible studies by two reviewers (QW and JW)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Baseline characteristics and outcome data were extracted into a standardised form by two independent assessors (QW and JW).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "The characteristics of the included studies are shown in table 1 and online supplemental appendix 7.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The following seven domains were evaluated in each included study: random sequence generation; allocation concealment; blinding of participant and personnel; blinding of outcome assessment; incomplete outcome data; selective reporting and other biases.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "19 (12.5%) trials were commercially funded",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "A random effects model was adopted as the most appropriate and conservative method to account for differences between RCTs.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[11].trecho",
+      "trecho": "Four sensitivity analyses were conducted according to sample size (≥ 30/arm), low risk of allocation concealment, intervention without prescribing paracetamol and studies without outliers",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Furthermore, we included all trials in the main analysis irrespective of their risk of bias.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "First, we were unable to fully explore the reasons for heterogeneity because many covariates for exercise effect in OA are normally not recorded in trials.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "We estimated publication bias by visual assessment of funnel plot asymmetry (online supplemental appendix 3).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "Competing interests: None declared.",
+      "resultado": "exato"
+    }
+  ]
+}

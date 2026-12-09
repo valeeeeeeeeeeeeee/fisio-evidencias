@@ -1,0 +1,202 @@
+{
+ "pmid": "34766600",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Meta-análise em rede de programas de reabilitação com exercício (tradicional, proprioceptivo, neuromuscular) após reconstrução do LCA, com desfecho Lysholm."
+ },
+ "condicao": "lca",
+ "populacao": {
+  "descricao": "Pacientes em reabilitação após reconstrução do LCA, 12 estudos",
+  "n_total": 486,
+  "n_estudos": 12,
+  "idade_media": null,
+  "trecho": "The 12 studies included in this study included a total of 486 patients who received rehabilitation treatment after ACL reconstruction"
+ },
+ "grupos": [
+  {
+   "nome": "Treino proprioceptivo",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Reabilitação tradicional + treino proprioceptivo",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Treino neuromuscular (isolado ou combinado)",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Reabilitação tradicional",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Treino proprioceptivo (proprioceptive training)",
+   "descricao": "Treino proprioceptivo isolado após reconstrução do LCA, agrupado entre estudos; dosagem não informada.",
+   "grupo": "Treino proprioceptivo",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "The curative effect of proprioception training is better than traditional rehabilitation training (the MD value of proprioception training vs traditional rehabilitation training was 11.01, 95% CI: 0.62,21.39)."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Lysholm: MD 11,01 (IC95% 0,62 a 21,39) vs reabilitação tradicional, significativo e >= MCID 10 (IC amplo, poucos estudos).",
+    "desfechos_base": [
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Reabilitação tradicional + treino proprioceptivo (traditional rehabilitation plus proprioception training)",
+   "descricao": "Reabilitação tradicional combinada com treino proprioceptivo; dosagem não informada.",
+   "grupo": "Reabilitação tradicional + treino proprioceptivo",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "The curative effect of traditional rehabilitation training combined with proprioception training is better than that of traditional rehabilitation training (the MD value of traditional rehabilitation training combined with proprioception training vs traditional rehabilitation training was 8.00, 95% CI: 2.61,13.39)."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Lysholm: MD 8,00 (IC95% 2,61 a 13,39) vs reabilitação tradicional, significativo porém < MCID 10.",
+    "desfechos_base": [
+     0
+    ]
+   }
+  },
+  {
+   "nome": "Treino neuromuscular (neuromuscular training)",
+   "descricao": "Treino neuromuscular, isolado ou combinado à reabilitação tradicional; dosagem não informada.",
+   "grupo": "Treino neuromuscular (isolado ou combinado)",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "There was no statistical significance between the other rehabilitation trainings."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem diferença estatisticamente significativa vs reabilitação tradicional e sem estimativa numérica no texto.",
+    "desfechos_base": [
+     2
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Lysholm knee score (LKS)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "seguimento dos estudos (média 6,17 meses)",
+   "comparacao": "reabilitação tradicional + treino proprioceptivo vs reabilitação tradicional",
+   "resultado": "MD 8.00, 95% CI 2.61 a 13.39",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 8.0,
+   "ic95_inferior": 2.61,
+   "ic95_superior": 13.39,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "Lysholm (0-100)",
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "The curative effect of traditional rehabilitation training combined with proprioception training is better than that of traditional rehabilitation training (the MD value of traditional rehabilitation training combined with proprioception training vs traditional rehabilitation training was 8.00, 95% CI: 2.61,13.39)."
+  },
+  {
+   "instrumento": "Lysholm knee score (LKS)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "seguimento dos estudos (média 6,17 meses)",
+   "comparacao": "treino proprioceptivo vs reabilitação tradicional",
+   "resultado": "MD 11.01, 95% CI 0.62 a 21.39",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 11.01,
+   "ic95_inferior": 0.62,
+   "ic95_superior": 21.39,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "Lysholm (0-100)",
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "The curative effect of proprioception training is better than traditional rehabilitation training (the MD value of proprioception training vs traditional rehabilitation training was 11.01, 95% CI: 0.62,21.39)."
+  },
+  {
+   "instrumento": "Lysholm knee score (LKS)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "seguimento dos estudos (média 6,17 meses)",
+   "comparacao": "treino neuromuscular vs reabilitação tradicional",
+   "resultado": "Sem significância estatística; estimativa não informada no texto",
+   "medida": "diferenca",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "Lysholm (0-100)",
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "There was no statistical significance between the other rehabilitation trainings."
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Financiado pelo Capital's Funds for Health Improvement and Research; sem conflitos de interesse.",
+  "trecho": "The authors have no conflicts of interest to disclose."
+ },
+ "observacoes": "Dosagem não informada: o paper agrupa programas entre estudos e não descreve séries, carga ou frequência. Rede com poucos estudos por comparação; IC amplo no proprioceptivo (limite inferior 0,62)."
+}

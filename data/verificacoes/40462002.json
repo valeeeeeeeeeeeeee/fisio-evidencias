@@ -1,0 +1,73 @@
+{
+  "pmid": "40462002",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "Revisão sistemática com AMSTAR 2 criticamente baixa (falhas críticas nos itens 7, 11 e 15; item 4 também não atendido)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Pergunta e critérios de inclusão com componentes PICO", "atende": "sim",
+       "justificativa": "População (OA de joelho), intervenção (exercício aeróbico), comparador (controles) e desfecho (VO2 max) definidos.",
+       "trecho": "Eligible RCTs included those with an aerobic exercise intervention (e.g., aerobic walking, cycling, aquatic aerobics), a primary outcome of maximum oxygen consumption (VO2 max), and participants with knee OA."},
+      {"item": "2. Protocolo registrado antes da revisão", "atende": "parcial",
+       "justificativa": "Registro PROSPERO CRD42022340966 (07/07/2022), mas sem descrição do plano de meta-análise no protocolo nem declaração/justificativa de desvios.",
+       "trecho": "Systematic review registration CRD42022340966, 07/07/2022, PROSPERO."},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "nao",
+       "justificativa": "Inclui só ECRs sem explicar a escolha.", "trecho": null},
+      {"item": "4. Busca abrangente", "atende": "nao",
+       "justificativa": "Quatro bases e estratégia fornecida, mas restrição a inglês/chinês e exclusão de estudos sem texto completo sem justificativa (requisito até do 'sim parcial'); sem registros de ensaios nem literatura cinzenta.",
+       "trecho": null},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "sim",
+       "justificativa": "Dois revisores selecionaram os estudos de forma independente.",
+       "trecho": "two reviewers (SS and ZFM) screened and"},
+      {"item": "6. Extração de dados em duplicata", "atende": "nao_informado",
+       "justificativa": "A seção de extração não diz que foi feita em duplicata/consenso; só a contribuição de autores menciona 'co-worked' na extração, sem independência ou consenso.",
+       "trecho": null},
+      {"item": "7. Lista de estudos excluídos com justificativa", "atende": "nao_informado",
+       "justificativa": "A lista está só no Additional file 2, não aberto (decisão D2). A lista pode estar no suplemento.",
+       "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial",
+       "justificativa": "Tabela 2 descreve população, intervenção (FITT), controle e desfechos; controle de um estudo não descrito e cenário pouco detalhado.",
+       "trecho": "Details of the included studies are"},
+      {"item": "9. Avaliação adequada do risco de viés", "atende": "sim",
+       "justificativa": "RoB 2 aplicado por dois revisores independentes.",
+       "trecho": "The Cochrane Risk of Bias tool 2 (RoB-2) was utilized"},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao",
+       "justificativa": "Não relata o financiamento dos estudos primários.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados", "atende": "nao",
+       "justificativa": "Modelo escolhido só pelo I2 (fixo se < 50%); heterogeneidade substancial na dor (I2 = 69%) sem investigação das causas (sem subgrupo/sensibilidade); escalas de dor/incapacidade diferentes transformadas linearmente e combinadas por MD.",
+       "trecho": null},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao",
+       "justificativa": "Sem análise de sensibilidade excluindo o estudo de alto risco.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação", "atende": "sim",
+       "justificativa": "GRADE rebaixado por risco de viés e limitações discutem a variabilidade do risco de viés.",
+       "trecho": "These methodological limitations introduce uncertainty into the evidence base"},
+      {"item": "14. Explicação e discussão da heterogeneidade", "atende": "sim",
+       "justificativa": "Discute modalidade (com/sem descarga de peso) e variação dos controles como fontes de inconsistência.",
+       "trecho": "may have contributed to inconsistencies in the reported effects of aerobic exercise on outcomes"},
+      {"item": "15. Investigação do viés de publicação", "atende": "nao",
+       "justificativa": "Houve meta-análise e não houve funil nem teste de Egger (5 estudos) — decisão D1.",
+       "trecho": null},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim",
+       "justificativa": "Declara ausência de financiamento e de conflitos.",
+       "trecho": "The authors declare no competing interests."}
+    ]
+  },
+  "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "financiamento_conflitos registrado como 'não informado', mas o paper declara 'The authors received no financial support' e 'The authors declare no competing interests'."
+    ],
+    "omissoes_revisadas": [],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Dosagem (3x/semana, 10 semanas a 18 meses, 25-60 min, intensidade moderada a vigorosa) e os 4 resultados agrupados (VO2 max, 6MWD, dor, incapacidade) conferem com o texto; direção correta (escala 0-100 com 100 = sem dor/incapacidade, MD positiva = a favor do exercício). Nível nao_atende correto: dor MD 5,59 e incapacidade MD 3,03 em 0-100 ficam muito abaixo de qualquer MCID de referência; os próprios autores dizem que os efeitos 'were small and not clinically significant'. Especificidade 'generico' correta (categoria agrupada de modalidades). Reprovação só por qualidade (AMSTAR 2 criticamente baixa)."
+}

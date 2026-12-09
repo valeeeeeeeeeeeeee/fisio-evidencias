@@ -1,0 +1,19 @@
+{
+  "pmid": "39032625",
+  "quando": "2026-12-09T14:22:01+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "d not to include a prescription of physical activity in the 12-week study) Pain overall (VAS) WOMAC disability subscale S Data",
+        "riod categorised as: short-term (S) = nearest time-point to 12 weeks and long-term (L) = nearest time-point to 12 months. Table",
+        "1 year, and ≤2 years vs > 2 years) were found for short- (∼3 months) (Mean Difference (MD) −3.57, 95%CI −6.76 to −0.38 and −4.1"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

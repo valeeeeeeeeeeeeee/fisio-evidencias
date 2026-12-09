@@ -1,0 +1,46 @@
+{
+  "pmid": "39233046",
+  "doi": "10.1016/j.joca.2024.08.012",
+  "quando": "2026-12-09T09:22:46+00:00",
+  "bloqueios": [
+    "PubMed indica ExpressionOfConcernIn: Osteoarthritis Cartilage. 2024 Nov;32(11):1513. doi: 10.1016/j.joca.2024.10.001.",
+    "Crossref: expressão de preocupação (10.1016/j.joca.2024.10.001)"
+  ],
+  "ressalvas": [
+    "Crossref: há correção publicada (10.1016/j.joca.2025.01.003); conferir se afeta os dados"
+  ],
+  "checagens": {
+    "pubmed_alertas": [
+      {
+        "tipo": "ExpressionOfConcernIn",
+        "ref": "Osteoarthritis Cartilage. 2024 Nov;32(11):1513. doi: 10.1016/j.joca.2024.10.001."
+      }
+    ],
+    "crossref": {
+      "existe": true,
+      "titulo": "Comparison of weight loss interventions in overweight and obese adults with knee osteoarthritis: A systematic review and network meta-analysis of randomized trials",
+      "similaridade_titulo": 1.0,
+      "revista": "Osteoarthritis and Cartilage",
+      "editora": "Elsevier BV"
+    },
+    "crossref_atualizacoes": [
+      {
+        "tipo": "erratum",
+        "doi_nota": "10.1016/j.joca.2025.01.003"
+      },
+      {
+        "tipo": "expression_of_concern",
+        "doi_nota": "10.1016/j.joca.2024.10.001"
+      }
+    ],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42023430366"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "bloqueado"
+}

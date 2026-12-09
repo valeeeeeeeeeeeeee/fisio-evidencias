@@ -1,0 +1,61 @@
+{
+  "pmid": "39923086",
+  "quando": "2026-12-09T09:25:24+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The intervention was either hip strengthening training or knee strengthening training. The comparator was the control group, which was either the no-intervention group or the standard care group.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The program of this systematic review has been prospectively registered in the PROSPERO database under registration number CRD42024603239.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two researchers subsequently conducted independent literature screenings on the basis of the preestablished inclusion and exclusion criteria.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two researchers extracted the following data from the eligible literature",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Details on the intervention and control group protocols, outcome measures and follow-up times can be found in Additional file 1.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The risk of bias for each study outcome was evaluated using the Cochrane Risk of Bias Tool, V.2 [18].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Moderate evidence (4 HQ and 4 LQ studies) that both types of strengthening training resulted in a reduction of patellofemoral joint pain",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "A meta-regression analysis was conducted on the studies that included different outcome indicators to identify sources of heterogeneity.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Egger's test (P = 0.008) revealed publication bias in the literature",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

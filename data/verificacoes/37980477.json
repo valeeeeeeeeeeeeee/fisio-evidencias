@@ -1,0 +1,49 @@
+{
+  "pmid": "37980477",
+  "versao_regras": 1,
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "ECR PEDro 8/10 (boa); integridade ok (MEDLINE, DOI confere, ChiCTR2200056224 registrado em 01/02/2022, antes do início do estudo em março de 2022); citações e números conferidos",
+    "Erro menor de extração: a regra de ajuste por dor (reduzir tempo e repetições quando a dor passa de 20 mm) não foi registrada em nenhum exercício"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 8,
+    "classificacao": "boa",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade especificados", "atende": "sim", "justificativa": "Critérios de inclusão e exclusão listados.", "trecho": "The inclusion criteria were as follows [25, 26]: (1) 18–40 years of age"},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Sequência gerada no SAS, razão 1:1.", "trecho": "Participants were randomly allocated to one of the two study groups at a ratio of 1:1."},
+      {"item": "3. Alocação sigilosa", "atende": "sim", "justificativa": "Envelopes opacos, selados e numerados em sequência, abertos por pessoa não envolvida.", "trecho": "placed in a sequentially numbered, sealed, opaque envelope prior to the recruitment of participants"},
+      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Sem diferença basal em idade, sexo, dor e AKPS.", "trecho": "There was no significant difference between the groups at baseline for gender, affected side, stature, body mass, age, worst pain, and AKPS (Table 2)."},
+      {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Participantes não cegados.", "trecho": "the participants and therapists involved in home exercise and health education was not blinded"},
+      {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "Terapeutas não cegados.", "trecho": "the participants and therapists involved in home exercise and health education was not blinded"},
+      {"item": "7. Avaliadores cegos", "atende": "sim", "justificativa": "Avaliações basal e de 6 semanas por fisioterapeuta cego.", "trecho": "Participants presented to the hospital for baseline and six-week assessments conducted by a physiotherapist who was blinded to the treatment allocation."},
+      {"item": "8. Desfecho-chave em mais de 85% dos alocados", "atende": "sim", "justificativa": "Sem perdas; 38/38 avaliados.", "trecho": "No participant was lost during follow-up, and all patients completed follow-up at six weeks."},
+      {"item": "9. Intenção de tratar ou todos receberam o tratamento alocado", "atende": "sim", "justificativa": "Sem desistências; todos analisados no grupo alocado.", "trecho": "The intention-to-treat principle was not adopted because no participants dropped out during the trial."},
+      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "Comparação entre grupos das variações (delta) com teste t.", "trecho": "delta analysis revealed that intervention group had significantly greater increases in worst pain (P < 0.01) and pain with ADL (P < 0.01) when compared with control group"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Médias (DP) e diferença entre grupos com IC95%.", "trecho": "VAS worst pain | 50.5(12.0) | 49.6(9.2) | 29.4(12.8) | 47.8(8.8) | -21.1(7.5) * | -1.8(3.2) * | -19.3(-23.2 to -15.5) #"}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "A regra de ajuste por dor descrita no texto ('When pain exceeds 20 mm on a 100 mm scale, the time and repetitions for each group are reduced until the OMNI scale rating decreases by one point') e o ajuste quinzenal do programa ('the program was adjusted every two weeks through one-to-one guidance by a physiotherapist') não aparecem em `progressao` de nenhum exercício; os exercícios 0-2 ficaram com progressao null. A dosagem principal (séries, repetições, frequência, duração e carga OMNI 6-7 dos exercícios marcados com +) está correta."
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "series", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Os '3 sets' encontrados são de outros exercícios da Tabela 1; o alongamento de isquiotibiais é '3 repetitions of 30 s', registrado em repeticoes."},
+      {"exercicio": 0, "campo": "carga", "conclusao": "nao_e_dosagem", "justificativa": "'60–70% 1RM' está na discussão, sobre a prescrição usual na literatura, não sobre este protocolo."},
+      {"exercicio": 1, "campo": "carga", "conclusao": "nao_e_dosagem", "justificativa": "'60–70% 1RM' está na discussão, sobre a literatura; a ponte não tem marca + de carga OMNI na Tabela 1."},
+      {"exercicio": 2, "campo": "carga", "conclusao": "nao_e_dosagem", "justificativa": "'60–70% 1RM' está na discussão, sobre a literatura; o treino sensório-motor não tem marca + na Tabela 1."}
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Números conferidos na Tabela 3 (6 semanas, delta IG vs CG): VAS pior dor -19,3 (IC -23,2 a -15,5), VAS dor nas AVDs -22,9 (IC -28,3 a -17,4), AKPS 9,0 (IC 4,1 a 13,9); sinais e direção corretos. O nível recomendado de todos os exercícios se apoia só na dor nas AVDs (estimativa pontual -22,9 mm acima do MCID de 20 mm, mas o limite do IC chega a -17,4), e é efeito do programa como um todo, não de cada exercício isolado. Seguimento curto (6 semanas), n = 38. Registro prospectivo (01/02/2022; estudo de março a outubro de 2022). Financiamento público (Sichuan), sem conflito declarado. Especificidade conferida: concordo com os níveis do revisor."
+}

@@ -1,0 +1,24 @@
+{
+  "pmid": "41905494",
+  "doi": "10.1016/j.jisako.2026.101105",
+  "quando": "2026-12-09T09:25:21+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "ECR sem número de registro encontrado no texto disponível"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Progressive tendon-loading eccentric exercise therapy in athletes with patellar tendinopathy improves postural control, quadriceps strength, and pain: A randomized clinical trial",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of ISAKOS",
+      "editora": "Elsevier BV"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ressalvas"
+}

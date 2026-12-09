@@ -1,0 +1,41 @@
+{
+  "pmid": "34766600",
+  "quando": "2026-12-09T07:14:48+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The subjects were patients undergoing rehabilitation treatment after ACL reconstruction; The studies were evaluated by the Lysholm knee score (LKS) in patients.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Search Chinese and English databases such as Wanfang, Weipu, Chinese national knowledge infrastructure, PubMed, Cochrane Library, Embase, etc.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Table 1 Characteristics of the 12 included trials.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The Cochrane bias risk assessment tool was used to evaluate the quality of the included literatures from 7 aspects",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Funnel plot was used to detect the publication bias of the included literatures.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors have no conflicts of interest to disclose.",
+      "resultado": "exato"
+    }
+  ]
+}

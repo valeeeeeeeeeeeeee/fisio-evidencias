@@ -1,0 +1,22 @@
+{
+  "pmid": "37361162",
+  "doi": "10.3389/fpubh.2023.1168167",
+  "quando": "2026-12-09T09:22:30+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Efficacy of traditional Chinese exercise for the treatment of pain and disability on knee osteoarthritis patients: a systematic review and meta-analysis of randomized controlled trials",
+      "similaridade_titulo": 1.0,
+      "revista": "Frontiers in Public Health",
+      "editora": "Frontiers Media SA"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

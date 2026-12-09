@@ -1,0 +1,38 @@
+{
+  "pmid": "38363950",
+  "quando": "2026-12-09T07:15:25+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "exercise was found to have significantly affected the pain, daily functions, and muscle performance of individuals with PFPS."
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "exercise was found to have significantly affected the pain, daily functions, and muscle performance of individuals with PFPS."
+      ]
+    },
+    {
+      "exercicio": 2,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "exercise was found to have significantly affected the pain, daily functions, and muscle performance of individuals with PFPS."
+      ]
+    },
+    {
+      "exercicio": 3,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "exercise was found to have significantly affected the pain, daily functions, and muscle performance of individuals with PFPS."
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

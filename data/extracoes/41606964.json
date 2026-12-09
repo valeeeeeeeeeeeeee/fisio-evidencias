@@ -1,0 +1,8 @@
+{"pmid":"41606964","tipo_estudo":"ECR","fonte_texto":"texto_completo",
+"triagem":{"incluido":false,"motivo":"pergunta 2: BFR é o fator testado; o mesmo programa de exercício multiarticular nos dois braços"},
+"condicao":"patelofemoral",
+"populacao":{"descricao":"41 indivíduos com dor patelofemoral","n_total":41,"trecho":"41 individuals with PFPS were randomly assigned to either the experimental group (EG, n=20) or the control group (CG, n=19)"},
+"grupos":[{"nome":"EG (exercício com BFR)","tipo":"exercicio","n":20},{"nome":"CG (mesmo exercício sem BFR)","tipo":"controle","n":19}],
+"exercicios":[],"desfechos":[],
+"eventos_adversos":{"descricao":"não avaliado","trecho":null},
+"financiamento_conflitos":{"descricao":"não avaliado","trecho":null}}

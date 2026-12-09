@@ -1,0 +1,36 @@
+{
+  "pmid": "39354997",
+  "quando": "2026-12-09T09:24:38+00:00",
+  "total": 5,
+  "exatos": 5,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The inclusion criteria of the study were participation in ultimate frisbee sports for more than 6 months, 18–45 years old",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The randomization process was conducted using a computer-generated sequence to ensure allocation concealment.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Table 1 presents the baseline characteristics demonstrating no significant differences between groups",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "The two samples were compared using an independent samples t test",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "6-month follow-up | 87.789 ± 4.437 | 93.315 ± 1.847 | <0.001",
+      "resultado": "exato"
+    }
+  ]
+}

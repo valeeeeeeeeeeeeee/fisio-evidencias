@@ -1,0 +1,51 @@
+{
+  "pmid": "34766600",
+  "quando": "2026-12-09T07:14:01+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "The 12 studies included in this study included a total of 486 patients who received rehabilitation treatment after ACL reconstruction",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The curative effect of proprioception training is better than traditional rehabilitation training (the MD value of proprioception training vs traditional rehabilitation training was 11.01, 95% CI: 0.62,21.39).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "The curative effect of traditional rehabilitation training combined with proprioception training is better than that of traditional rehabilitation training (the MD value of traditional rehabilitation training combined with proprioception training vs traditional rehabilitation training was 8.00, 95% CI: 2.61,13.39).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "There was no statistical significance between the other rehabilitation trainings.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The curative effect of traditional rehabilitation training combined with proprioception training is better than that of traditional rehabilitation training (the MD value of traditional rehabilitation training combined with proprioception training vs traditional rehabilitation training was 8.00, 95% CI: 2.61,13.39).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "The curative effect of proprioception training is better than traditional rehabilitation training (the MD value of proprioception training vs traditional rehabilitation training was 11.01, 95% CI: 0.62,21.39).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "There was no statistical significance between the other rehabilitation trainings.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors have no conflicts of interest to disclose.",
+      "resultado": "exato"
+    }
+  ]
+}

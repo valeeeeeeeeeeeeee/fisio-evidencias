@@ -1,0 +1,30 @@
+{
+  "pmid": "41796988",
+  "doi": "10.1111/sms.70235",
+  "quando": "2026-12-09T14:32:43+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Extended Restitution Between Sessions Does Not Enhance the Benefits of 12 Weeks Exercise‐Based Treatment for Patellar Tendinopathy: A Randomized Controlled Clinical Trial (The\n                    <scp>TEREX</scp>\n                    Trial)",
+      "similaridade_titulo": 0.89,
+      "revista": "Scandinavian Journal of Medicine &amp; Science in Sports",
+      "editora": "Wiley"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT05731037",
+        "existe": true,
+        "data_inicio": "2023-03-02",
+        "primeiro_envio": "2023-01-27"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

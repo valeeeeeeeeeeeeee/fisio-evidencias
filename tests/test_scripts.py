@@ -353,8 +353,8 @@ def test_gerar_planilha(dados_tmp):
     assert wb.sheetnames == ["Leia-me", "Específicos", "Programas", "Modalidades", "Referências"]
     assert wb["Programas"].max_row == 1 and wb["Modalidades"].max_row == 1
     linha = [c.value for c in wb["Específicos"][2]]
-    assert linha[1] == "recomendado" and linha[7] == "10 por perna" and linha[12] == "não informado"
-    assert linha[5] == "não informado"   # fase da reabilitação
+    assert linha[1] == "recomendado" and linha[8] == "10 por perna" and linha[13] == "não informado"
+    assert linha[6] == "não informado"   # fase da reabilitação
     assert comum.ler_papers()["99999999"]["status"] == "na_planilha"
 
 
@@ -367,6 +367,15 @@ def test_planilha_aplica_correcao_do_verificador(dados_tmp):
     _gravar_ver_planilha(ver)
     linhas_ex, *_ = gerar_planilha.montar_linhas(comum.ler_papers(), {})
     assert [l[1] for l in linhas_ex] == ["nao_atende"]
+    assert linhas_ex[0][2].startswith("Corrigido pelo verificador") and linhas_ex[0][2].endswith("teste")
+
+
+def test_planilha_traz_justificativa_do_nivel(dados_tmp):
+    comum.adicionar_papers([_paper(status="aprovado_humano")])
+    _gravar_extracao(dados_tmp, EXTRACAO)
+    _gravar_ver_planilha(_verificacao())
+    linhas_ex, *_ = gerar_planilha.montar_linhas(comum.ler_papers(), {})
+    assert linhas_ex[0][2] == EXTRACAO["exercicios"][0]["classificacao_satisfacao"]["justificativa"]
 
 
 def test_planilha_ordena_por_nivel(dados_tmp):
@@ -1071,7 +1080,7 @@ def test_planilha_mostra_fase_da_reabilitacao(dados_tmp):
     comum.adicionar_papers([_paper(status="aprovado_humano")])
     _gravar_extracao(dados_tmp, ext)
     _gravar_ver_planilha(_verificacao())
-    assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[0][0][5] == "crônica"
+    assert gerar_planilha.montar_linhas(comum.ler_papers(), {})[0][0][6] == "crônica"
 
 
 # --- texto completo obrigatório (config/criterios.yaml → texto_completo) ---

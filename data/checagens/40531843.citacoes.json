@@ -1,0 +1,16 @@
+{
+  "pmid": "40531843",
+  "quando": "2026-12-09T14:25:32+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 139 RCTs encompassing 9644 KOA patients and involving 12 therapeutic options were included.",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "pmid": "38561773",
+  "doi": "10.1186/s13018-024-04688-x",
+  "quando": "2026-12-09T09:24:05+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effect of adding short foot exercise to hip and knee focused exercises in treatment of patients with patellofemoral pain syndrome: a randomized controlled trial",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Orthopaedic Surgery and Research",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT05383781",
+        "existe": true,
+        "data_inicio": "2022-10",
+        "primeiro_envio": "2022-05-13"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

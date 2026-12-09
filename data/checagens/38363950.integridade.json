@@ -1,0 +1,32 @@
+{
+  "pmid": "38363950",
+  "doi": "10.1097/MD.0000000000037102",
+  "quando": "2026-12-09T07:15:15+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "registro retrospectivo (NCT05698797): primeiro envio 2023-01-16, início do estudo 2021-11-11"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effects of hip abductor with external rotator strengthening versus proprioceptive training on pain and functions in patients with patellofemoral pain syndrome: A randomized controlled trial",
+      "similaridade_titulo": 1.0,
+      "revista": "Medicine",
+      "editora": "Ovid Technologies (Wolters Kluwer Health)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT05698797",
+        "existe": true,
+        "data_inicio": "2021-11-11",
+        "primeiro_envio": "2023-01-16"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ressalvas"
+}

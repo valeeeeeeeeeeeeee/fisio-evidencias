@@ -1,0 +1,54 @@
+{
+  "pmid": "39094114",
+  "versao_regras": 1,
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "AMSTAR 2 baixa: uma falha crítica (item 7, lista de excluídos só no Multimedia Appendix 4, não aberto)",
+    "Item 4 só parcial: restrição a publicações em inglês sem justificativa",
+    "Exercício genérico (categoria 'programas por telessaúde'), sem dosagem no texto; nível nao_atende confirmado (paper conclui que dor e função não atingem o MID)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "baixa",
+    "itens": [
+      {"item": "1. Pergunta e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "Critérios de inclusão pelo PICOS (Textbox 1).", "trecho": "Studies were included within the Participants, Intervention, Comparison, Outcome, and Study Design (PICOS) framework (Textbox 1)."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "parcial", "justificativa": "Protocolo no PROSPERO (CRD42022359658) e lista de modificações no apêndice; data do registro e plano detalhado não estão no texto.", "trecho": "The review protocol was registered with PROSPERO (CRD42022359658)"},
+      {"item": "3. Justificativa da seleção dos desenhos de estudo", "atende": "nao", "justificativa": "Inclui só ECRs sem explicar a escolha.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "Nove bases, literatura cinzenta, listas de referências, estratégia completa no apêndice e bibliotecário; porém restrição ao inglês sem justificativa, o que impede o 'sim'.", "trecho": "For randomized controlled trials (RCTs) published in English-language peer-reviewed journals, the following databases were searched"},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "sim", "justificativa": "Triagem independente por dois autores, terceiro revisor nas divergências.", "trecho": "Titles and abstracts were independently screened by 2 authors (XNX and ZZW) to identify studies for full-text screening."},
+      {"item": "6. Extração de dados em duplicata", "atende": "sim", "justificativa": "Extração por dois autores independentes.", "trecho": "Two independent authors (ZZW and JYZ) extracted data"},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "Lista com motivos só no Multimedia Appendix 4, não disponível no texto obtido (D2).", "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Texto descreve de forma agregada populações, intervenções, tecnologias, controles e desfechos; tabela detalhada só no Multimedia Appendix 5.", "trecho": "A total of 13 (57%) studies provided telehealth-supported exercise programs, 4 (17%) provided physical activity programs, and 6 (26%) provided treatments in combination."},
+      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "RoB 2 com todos os domínios, incluindo aleatorização e seleção do resultado relatado.", "trecho": "We assessed biases in the following domains: randomization process, deviations from intended interventions, missing outcome data, measurement of the outcome, and selection of the reported result"},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relata o financiamento dos ECRs incluídos.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "SMD (Hedges g), efeitos aleatórios, avaliação de heterogeneidade.", "trecho": "The presumed variability across the included studies led to the application of the random-effects model."},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "sim", "justificativa": "Análise de sensibilidade excluindo estudos de alto risco de viés.", "trecho": "even after excluding studies with an overall high risk of bias and the outlier, the effect size for pain relief remained small"},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "GRADE rebaixado por risco de viés; conclusões com certeza baixa.", "trecho": "Downgraded for risk of bias: Participants and personnel were unblended."},
+      {"item": "14. Explicação da heterogeneidade", "atende": "sim", "justificativa": "Meta-regressão, subgrupos e análise de influência para explicar a heterogeneidade.", "trecho": "A meta-regression test and subgroup analysis of the primary outcomes (pain, physical activity, and physical function) were conducted to identify factors contributing to heterogeneity."},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "sim", "justificativa": "Funil, Egger e Begg, com discussão da assimetria.", "trecho": "Egger regression test, Begg rank correlation test, and funnel plot of the primary outcomes were used to assess the potential publication bias"},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Financiamento público declarado, sem papel dos financiadores; sem conflitos.", "trecho": "The funders played no role in the design, conduct, or reporting of this study."}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "desfechos[0] e [1]: SMD gravado com o sinal do paper (g negativo = a favor da telessaúde), não na convenção do projeto (positivo = a favor do 1º grupo); extração legada (config/mcid_legado.txt), e o nível nao_atende não muda.",
+      "desfechos[1]: instrumento omite o Ibadan Knee/Hip Osteoarthritis Outcome Measure entre as medidas de função agrupadas."
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "frequencia_semanal", "conclusao": "nao_e_dosagem", "justificativa": "Os trechos falam de 'daily physical activity' na introdução e de medida de desfecho (tempo diário em MVPA), não de frequência prescrita."},
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "outro_grupo_ou_contexto", "justificativa": "'4 and 96 weeks' é a faixa de duração entre os 23 estudos (e '3 months' vem da introdução); não há duração única da intervenção agrupada."}
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "AMSTAR 2 baixa (falha crítica no item 7 por D2; item 4 parcial pela restrição ao inglês sem justificativa; fraquezas não críticas nos itens 3 e 10). Dosagem, números de dor (g=-0,39; IC95% -0,67 a -0,11) e função (g=-0,51; IC95% -0,98 a -0,05) conferidos no texto (Table 1 e Results). Função: |g|=0,51 passa o corte provisório de SMD 0,5, mas o paper declara MID próprio (efeito em unidades WOMAC 5,3 vs MID 10,1; dor 1,3 vs 2,0) e conclui que não é clinicamente relevante; pela regra 'MCID do paper prevalece', nao_atende está correto. O leave-one-out reduz a função para g=-0,30. Especificidade 'generico' confirmada: só categorias de programa, sem exercícios nem dosagem. Observação: o P<.001 da dor é pouco compatível com o IC relatado (p≈0,006), sem efeito na significância."
+}

@@ -1,0 +1,27 @@
+{
+  "pmid": "41702669",
+  "doi": "10.1136/rmdopen-2025-006275",
+  "quando": "2026-12-09T14:31:41+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effectiveness of exercise therapy for osteoarthritis: an overview of systematic reviews and randomised controlled trials",
+      "similaridade_titulo": 1.0,
+      "revista": "RMD Open",
+      "editora": "BMJ"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42023446888"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

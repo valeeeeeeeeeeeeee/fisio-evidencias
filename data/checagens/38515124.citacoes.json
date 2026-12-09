@@ -1,0 +1,137 @@
+{
+  "pmid": "38515124",
+  "quando": "2026-12-09T14:24:49+00:00",
+  "total": 25,
+  "exatos": 25,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 17 articles (18 studies) were included in this study, including two studies extracted from the paper of Liu et al. [18], with a total sample of 1122 people.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The duration of the mind–body exercises ranged from 8 to 24 weeks, with 2–5 exercise sessions per week.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Lee H J et al., 2009 [27] | Tai Chi | 60 min | 2 | / | / | / | 8 weeks |  | No adverse event",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[2]",
+      "trecho": "Hu X Y et al., 2020 [25] | Tai Chi | 60 min | 3 | Healthy education | / | / | 24 weeks |  | /",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[3]",
+      "trecho": "Tsai P-F et al., 2013 [29] | Tai Chi | 20/40 min | 3 | Healthy education | / | / | 20 weeks |  | No adverse event",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[4]",
+      "trecho": "Liu J et al., 2019A [18] | Tai Chi | 60 min | 5 | Healthy education | 60 min | 1 | 12 weeks |  | No adverse event",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[5]",
+      "trecho": "Jingya L et al., 2019 [28] | Tai Chi | 60 min | 4 | / | / | / | 16 weeks |  | /",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Bennell K L et al., 2022 [21] | Yoga | 30nin | 3 | Healthy education | / | / | 12 weeks |  | No adverse event",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "Cheung C et al., 2014 [23] | Yoga | 30/60 min | 5 | / | / | / | 8 weeks |  | No adverse event",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[2]",
+      "trecho": "Cheung C et al., 2017 [24] | Yoga | 30/45 min | 5 | Healthy education | / | / | 8 weeks |  | No adverse event",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[3]",
+      "trecho": "Kuntz A B et al., 2018 [26] | Yoga | 60 min | 3 | Meditation | 60 min | 3 | 12 weeks |  | No adverse event",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "An B et al., 2008 [19] | Baduanjin | 30 min | 5 | / | / | / | 8 weeks |  | No adverse event",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "Liu J et al., 2019B [18] | Baduanjin | 60 min | 5 | Healthy education | 60 min | 1 | 12 weeks |  | No adverse event",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[2]",
+      "trecho": "Ye J et al., 2019 [32] | Baduanjin | 40 min | 3 | / | / | / | 12 weeks |  | No adverse event",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[3]",
+      "trecho": "Ye J et al., 2020 [33] | Baduanjin | 40 min | 3 | / | / | / | 12 weeks |  | No adverse event",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "mind–body exercise was significantly better than was the control intervention at improving pain (random-effects model, SMD = -0.65; 95% CI = -0.87, -0.42; p < 0.00001)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "mind–body exercise was significantly better than was the control condition at improving physical function (random-effects model, SMD = -0.82; 95% CI: -1.03, -0.62; p < 0.00001)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "Taichi | 10 | 643 | -0.69 [-0.97, -0.41] | 0.005 | 62% | 0.000",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "Taichi | 10 | 643 | -0.82 [-1.16, -0.48] | 0.000 | 73% | 0.000",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "Yoga | 4 | 323 | -0.83 [-1.48, -0.18] | 0.002 | 80% | 0.002",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[5].trecho",
+      "trecho": "Yoga | 4 | 323 | -0.66 [-0.95, -0.37] | 0.29 | 20% | 0.000",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[6].trecho",
+      "trecho": "Baduanjin | 4 | 180 | -0.42 [-0.97, 0.12] | 0.02 | 68% | 0.13",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[7].trecho",
+      "trecho": "Baduanjin | 4 | 180 | -0.97 [-1.28, -0.66] | 0.97 | 0% | 0.000",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "There were almost no reports of adverse events related to mind–body exercises.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Funding\nNot applicable.",
+      "resultado": "exato",
+      "aviso": "trecho curto demais para comprovar o dado; cite a frase inteira"
+    }
+  ]
+}

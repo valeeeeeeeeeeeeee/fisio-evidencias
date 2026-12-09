@@ -1,0 +1,106 @@
+{
+  "pmid": "42030701",
+  "quando": "2026-12-09T14:34:28+00:00",
+  "total": 19,
+  "exatos": 19,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "120 trials (10 253 participants) were included: 88 on early knee osteoarthritis, 13 on preoperative phases,",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Most trials prescribed 3 weekly sessions (67 %, n = 59), typically\nusing 3 sets per exercise.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "The most common repetition range was 8\n−12 per set (53 %, n =4 7 )",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[2]",
+      "trecho": "RT interventions ranged from 3 to 130 weeks (median: 10 weeks).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[3]",
+      "trecho": "Moderate intensity was most\ncommon (49 %, n = 43)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Most studies prescribed 3 weekly sessions with 3 sets per exer-\ncise (69%, n = 9), and 8−12 repetitions per set (77 %, n = 10).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "RT interventions ranged from 4 to 12 weeks (median: 4\nweeks).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[2]",
+      "trecho": "Moderate\nintensity was most common (54 %, n = 7)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "Most studies prescribed 3 weekly sessions with 3 sets per exer-\ncise, commonly using 8 −12 repetitions (42 %, n = 8)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[1]",
+      "trecho": "RT interventions ranged from 1 to 60 weeks (median: 8\nweeks).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[2]",
+      "trecho": "Moderate intensity\nwas most common (32 %, n = 6)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "self-reported knee pain (SMD = −0.63; P < 0.001; moderate GRADE)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "function (SMD = −0.55; P < 0.001; mod-\nerate GRADE)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "(SMD = −0.28; P = 0.310; low GRADE) or quality of life",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "function (SMD = −0.69;\nP = 0.050; low GRADE)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "self-reported knee pain\n(SMD = −0.40; P < 0.001; high GRADE)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[5].trecho",
+      "trecho": "knee function\n(SMD = −0.63; P = 0.030; low GRADE)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "none were serious complications\n(eg, infection or revision surgery).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "This research did not receive any speci ﬁc grant from funding agen-",
+      "resultado": "exato"
+    }
+  ]
+}

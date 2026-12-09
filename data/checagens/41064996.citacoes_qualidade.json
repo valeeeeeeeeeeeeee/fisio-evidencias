@@ -1,0 +1,71 @@
+{
+  "pmid": "41064996",
+  "quando": "2026-12-09T14:31:25+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Randomized controlled trials were included that compared the effects of Pilates exercise with other exercise methods, or no exercise, including conventional treatments for KOA.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "This systematic review was prospectively registered with the international prospective register of systematic reviews (PROSPERO) (Registration number: CRD42024532727, December 2024).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "The inclusion in the study of exclusively randomized clinical trials enhances the quality of evidence and reduces potential biases associated with other study designs, for example, non‐randomized studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "The search was carried out in November 2024 using the following databases: PubMed/MEDLINE, Embase, CINAHL, CENTRAL, Scopus, Web of Science, and SPORTDiscus.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Subsequently, these two authors independently screened the titles and abstracts to assess the potential eligibility of the studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Any discrepancies between reviewers were resolved through consensus or arbitration by a third reviewer (C.M.).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "TABLE 1 Characteristics of the included studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The methodological quality of studies was assessed using the Cochrane Risk of Bias 2 (RoB 2) tool for randomized clinical trials.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "A random‐effects meta‐analysis was performed. Continuous outcomes were presented as standardized mean differences (SMD) with 95% confidence intervals (95% CI).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Most studies exhibited a high risk of bias, leading to a reduction in confidence in the results.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "However, due to the heterogeneity of intervention protocols and variability in outcomes, healthcare professionals are encouraged to customize the prescription of Pilates",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare no conflicts of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

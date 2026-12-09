@@ -1,0 +1,46 @@
+{
+  "pmid": "38753745",
+  "quando": "2026-12-09T09:34:00+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "The study included a total of 8 trials and involved 756 KOA patients.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "There were no restrictions on the type of Yoga.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Hatha Yoga was employed in 4 studies [34, 35, 38, 39], Chair Yoga in 1 study [36]",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The analysis results indicate that Yoga exercise can effectively alleviate pain in patients with KOA compared to the control group (SMD = -0.92;95% CI = -1.64 ~ - 0.20; P = 0.01, I2 = 94%).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "Compared to the control group, yoga effectively improves the physical function of patients with KOA (SMD = -0.53; 95% CI = -0.89 ~ -0.17; P = 0.004; I2 = 59%).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "the Yoga group had no significant improvement in daily activity (SMD = 1.03; 95% CI = -0.01 ~ 2.07; P = 0.05; I2 = 84%)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Fund support:Jiangxi Province 2023 graduate student innovation special fund.",
+      "resultado": "exato"
+    }
+  ]
+}

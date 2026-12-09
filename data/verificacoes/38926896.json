@@ -1,0 +1,52 @@
+{
+  "pmid": "38926896",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: falhas críticas nos itens 4 (busca restrita ao inglês sem justificativa, sem literatura cinzenta/registros), 7 (sem lista de estudos excluídos com justificativa) e 13 (risco de viés não considerado na interpretação)",
+    "Reprovação só por qualidade metodológica: integridade ok, citações 6/6 exatas e sem erro relevante de extração"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "População (KOA/HipOA), intervenção (HBE), comparador (controles sem exercício) e desfechos definidos.", "trecho": "The intervention group received HBE, without restrictions on specific forms of exercise; The control group received blank controls, health education and publicity, and non-steroidal anti-inflammatory drugs, excluding exercise interventions"},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "parcial", "justificativa": "Registro PROSPERO citado, mas o texto não diz que o protocolo precedeu a revisão nem relata desvios.", "trecho": "We’ve registered with PROSPERO, and the number is CRD42023443085."},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "nao", "justificativa": "Inclui só ECR sem explicar a escolha.", "trecho": null},
+      {"item": "4. Busca abrangente na literatura (crítico)", "atende": "nao", "justificativa": "4 bases e referências, mas restrição ao inglês sem justificativa (exigência do 'sim parcial'), sem registros de ensaios nem literatura cinzenta.", "trecho": null},
+      {"item": "5. Seleção dos estudos em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes com terceiro para discordâncias.", "trecho": "The literature was screened by two independent reviewers, who read the title, abstract, and full text, extracted data, and cross-validated the findings."},
+      {"item": "6. Extração de dados em duplicata", "atende": "sim", "justificativa": "Dois avaliadores independentes extraíram os dados.", "trecho": "two evaluators independently extracted related information from the selected studies based on a standardized data extraction table"},
+      {"item": "7. Lista de estudos excluídos com justificativa (crítico)", "atende": "nao", "justificativa": "Só motivos agregados para 82 exclusões, sem lista por estudo; o suplemento descrito traz estratégia de busca e figuras, não lista de excluídos.", "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Tabela 1 com população, intervenção, comparador, desfechos e tempo, mas sem detalhe da dosagem/ambiente das intervenções.", "trecho": "The main extracted information included the first author’s name, publication year, country, sample size, gender, age, intervention measures, treatment period, and outcome measures."},
+      {"item": "9. Avaliação de risco de viés adequada (crítico)", "atende": "sim", "justificativa": "Ferramenta Cochrane com geração da sequência, sigilo da alocação, cegamento, dados incompletos e relato seletivo.", "trecho": "The assessment included random sequence generation, allocation sequence concealment, blinding of participants and personnel, blinding of outcome assessment, incomplete outcome data, selective outcome reporting and other bias."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relatadas.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "SMD quando unidades diferem, modelo de efeitos aleatórios com heterogeneidade alta, subgrupos e sensibilidade.", "trecho": "Continuous variables were represented by mean difference (MD), and if the units were inconsistent, standardized mean difference (SMD) was used."},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao", "justificativa": "Sem análise por risco de viés (sensibilidade foi leave-one-out).", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "nao", "justificativa": "Resultados e discussão não discutem o impacto do risco de viés dos ECR; só menção genérica a 'limitations in the methodology'.", "trecho": null},
+      {"item": "14. Explicação e discussão da heterogeneidade", "atende": "sim", "justificativa": "Subgrupos por articulação para explorar a heterogeneidade, com discussão do resultado.", "trecho": "the type of arthritis in different parts may be the reason for the high heterogeneity in the meta-analysis results of pain, balance ability, and ADL, but it is not the reason for the high heterogeneity in the meta-analysis results of joint stiffness and joint function."},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "sim", "justificativa": "Funil, teste de Egger e trim and fill, discutidos (apesar de erro na frase sobre o limiar de p).", "trecho": "A funnel plot was used to evaluate publication bias for the outcomes. Subsequently, Egger’s test was further used to statistically test the publication bias."},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Financiamento e ausência de conflitos declarados.", "trecho": "The authors declare that they have no competing interests."}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "descricao do exercício cita 'Tai Chi e cinesioterapia' como exemplo, mas esse programa (Zeng 2015) é de OA de quadril; não muda dosagem (toda null) nem nível",
+      "Extração legada sem mcid_chave/medida: SMD registrado com o sinal do paper (negativo = a favor do HBE), oposto à convenção atual do projeto (SMD positivo = a favor do 1º grupo); atinge_mcid declarado está correto em magnitude e direção pelo texto"
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Os trechos são durações de estudos individuais da Tabela 1 (8 semanas a 12 meses, variáveis); a meta-análise não tem dosagem agregada, então null está correto."}
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Números dos 3 desfechos conferem com o texto e a Tabela 2/4 (função KOA SMD -0,91, IC -1,66 a -0,17, p=0,016, I2 92,5%; negativo = a favor do HBE). Nível 'recomendado' segue a regra (agrupado significativo e >= SMD 0,5), mas o desfecho 'função' combina WOMAC função e TCS sem explicitar alinhamento de direção, e a heterogeneidade é muito alta. Especificidade 'generico' correta. Reprovação apenas por qualidade (AMSTAR 2 criticamente baixa)."
+}

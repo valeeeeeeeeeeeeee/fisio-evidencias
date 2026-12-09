@@ -1,0 +1,71 @@
+{
+  "pmid": "42030701",
+  "quando": "2026-12-09T14:35:25+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Studies were included if they met the following criteria",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The review was prospectively registered through PROSPERO",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "through 4 databases from inception until July 10th 2024",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Three researchers (MM-T, UAP, MF-G) independently",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "by 4 independent reviewers (IG-R, AL-R, LS-P, and RCCB)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Appendix C. Characteristics of included studies in early knee",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "mainly unclear allocation concealment, lack",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "ces (RT vs control/usual care) were used to estimate pooled effects.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Although many included trials had substantial risk of bias",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "likely due to variability in study",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "showed publication bias, low robustness in sensitivity analyses",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "This research did not receive any speci",
+      "resultado": "exato"
+    }
+  ]
+}

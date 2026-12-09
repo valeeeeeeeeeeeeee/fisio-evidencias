@@ -1,0 +1,76 @@
+{
+  "pmid": "41093618",
+  "quando": "2026-12-09T09:26:05+00:00",
+  "total": 13,
+  "exatos": 13,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Randomised controlled trials comparing different exercise modalities, including aerobic exercise, flexibility exercise, mind-body exercise, neuromotor exercise, strengthening exercise, mixed exercise, and control group for patients with knee osteoarthritis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "was registered at PROSPERO (CRD42023469762). Changes made to the protocol during the project are presented in appendix 2.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "PubMed, Embase, Cochrane Library, Web of Science, CINAHL, PsycINFO, AMED, PEDro, Scopus, ClinicalTrials.gov, ICTRP, and ClinicalTrialsRegister.eu were searched from database inception to August 2024",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "two investigators (DL and XLi) independently screened the titles and abstracts",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two independent assessors (DL and XLi) extracted baseline characteristics and outcome data into a standardised form.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "These studies, published between 1990 and 2024, are detailed in appendix 10.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "two reviewers (DL and ZF) independently assessed the risk of bias for the pertinent outcomes",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "For all comparison loops, we used node splitting to evaluate the local inconsistency of direct and indirect results.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[11].trecho",
+      "trecho": "we did three sensitivity analyses excluding studies with small sample size (<50 per study), studies with high risk of bias, or studies not reporting standard deviation of the outcome measures.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Certainty was assessed according to the following categories: risk of bias, imprecision, inconsistency, and indirectness.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "To investigate the association between the relevant covariates and each outcome, we conducted a network meta-regression under the assumption of a shared coefficient.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Significant asymmetry was detected only for pain at four weeks (P=0.002) and 12 weeks (P<0.001)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The funders had no role in considering the study design or in the collection, analyses, interpretation of data, writing of the report, or decision to submit the article for publication.",
+      "resultado": "exato"
+    }
+  ]
+}

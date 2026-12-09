@@ -1,0 +1,56 @@
+{
+  "pmid": "41155865",
+  "quando": "2026-12-09T09:26:19+00:00",
+  "total": 9,
+  "exatos": 9,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Eligibility criteria were defined using the PICOS framework [26]. Population (P) included patients who underwent knee arthroplasty (total or partial).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "registration number CRD420250652404, registered on 14 February 2025, prior to database searching and data extraction",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "only RCTs were included to ensure the highest level of evidence",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "titles and abstracts were independently screened by two reviewers against the predefined eligibility criteria",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Data extraction was independently conducted by two reviewers using a standardized, pilot-tested extraction form",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Summary results of all included studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Risk of bias was assessed using the revised Cochrane Risk of Bias tool (RoB 2) for RCTs [28].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Sixth, the overall risk of bias assessment revealed methodological concerns across all studies, including inadequate randomization procedures, lack of blinding, and limited protocol registration.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "This heterogeneity precludes definitive conclusions about optimal implementation parameters and may have contributed to inconsistent results across studies.",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+ "pmid": "39927331",
+ "versao_regras": 1,
+ "veredito": "reprovado",
+ "motivos": [
+  "AMSTAR 2 criticamente baixa (falhas críticas nos itens 4, 7 e 13)",
+  "Revista fora do MEDLINE (ressalva de integridade)"
+ ],
+ "qualidade": {
+  "instrumento": "AMSTAR2",
+  "nota": null,
+  "classificacao": "criticamente_baixa",
+  "itens": [
+   {
+    "item": "1. Componentes PICO na pergunta e nos critérios",
+    "atende": "sim",
+    "justificativa": "Critérios PICOS explícitos (Tabela 1).",
+    "trecho": "The criteria for inclusion were designed following the PICOS principle"
+   },
+   {
+    "item": "2. Protocolo registrado antes da revisão",
+    "atende": "parcial",
+    "justificativa": "PROSPERO CRD42023476653 (23/11/2023); não há como confirmar que o registro antecedeu a revisão nem declaração de desvios do protocolo.",
+    "trecho": "This study protocol was registered in the PROSPERO database (registration no. CRD42023476653; 2023.11.23)"
+   },
+   {
+    "item": "3. Justificativa da escolha dos desenhos de estudo",
+    "atende": "nao",
+    "justificativa": "Restringe a ECRs sem justificar a escolha.",
+    "trecho": null
+   },
+   {
+    "item": "4. Busca abrangente",
+    "atende": "nao",
+    "justificativa": "Quatro bases e estratégia no suplemento, mas restrição a inglês e a artigos revisados por pares sem justificativa (citada só como limitação); sem literatura cinzenta, busca em referências, registros de ensaios ou consulta a especialistas. Não atinge nem o 'sim parcial'.",
+    "trecho": null
+   },
+   {
+    "item": "5. Seleção em duplicata",
+    "atende": "sim",
+    "justificativa": "Dois revisores independentes na busca/seleção, terceiro para divergências.",
+    "trecho": "Two researchers independently searched for potential studies published between 1 January 2000 and 30 August 2024"
+   },
+   {
+    "item": "6. Extração em duplicata",
+    "atende": "sim",
+    "justificativa": "Extração feita por dois revisores de forma independente.",
+    "trecho": "Two reviewers independently undertook data extraction."
+   },
+   {
+    "item": "7. Lista justificada de estudos excluídos",
+    "atende": "nao",
+    "justificativa": "Só contagens de exclusão (e que não fecham: 30 + 21 + 10 = 61 de 100 excluídos); o texto não remete a lista de excluídos ao suplemento.",
+    "trecho": null
+   },
+   {
+    "item": "8. Descrição adequada dos estudos incluídos",
+    "atende": "parcial",
+    "justificativa": "Tabelas 2 e 3 descrevem população, intervenção, desfechos e duração; o comparador (reabilitação convencional) não é detalhado por estudo.",
+    "trecho": "The detailed characteristics are provided in Tables 2, 3."
+   },
+   {
+    "item": "9. Avaliação de risco de viés adequada",
+    "atende": "sim",
+    "justificativa": "RoB 2.0 em duplicata, cobrindo randomização, desvios, dados faltantes, mensuração e seleção do resultado relatado.",
+    "trecho": "Two reviewers, working independently, evaluated the risk of bias (RoB) in the recruited RCTs utilizing the Cochrane Risk-of-Bias Tool (RoB 2.0)"
+   },
+   {
+    "item": "10. Financiamento dos estudos incluídos",
+    "atende": "nao",
+    "justificativa": "Não relata o financiamento dos estudos primários.",
+    "trecho": null
+   },
+   {
+    "item": "11. Métodos de meta-análise adequados",
+    "atende": "sim",
+    "justificativa": "Modelo de efeitos aleatórios com heterogeneidade alta e investigação por subgrupos/sensibilidade (escolha do modelo pelo I2 é discutível).",
+    "trecho": "p < 0.10 or I2 > 50% implied substantial heterogeneity, and then a random-effects model was adopted."
+   },
+   {
+    "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+    "atende": "nao",
+    "justificativa": "Não há análise por risco de viés (ex.: excluindo o estudo de alto risco).",
+    "trecho": null
+   },
+   {
+    "item": "13. Risco de viés considerado na interpretação",
+    "atende": "nao",
+    "justificativa": "Discussão e conclusões não consideram o risco de viés dos estudos primários.",
+    "trecho": null
+   },
+   {
+    "item": "14. Explicação/discussão da heterogeneidade",
+    "atende": "sim",
+    "justificativa": "Heterogeneidade discutida nas limitações, com subgrupos.",
+    "trecho": "Although relevant subgroup analyses were conducted for the results with high heterogeneity, the source of heterogeneity remained unclear."
+   },
+   {
+    "item": "15. Viés de publicação investigado",
+    "atende": "sim",
+    "justificativa": "Testes de Begg e Egger e funil (com poucos estudos por desfecho; função do joelho não testada).",
+    "trecho": "To assess publication bias statistically, Egger’s and Begg’s tests were employed, and funnel plots were used for visual inspection."
+   },
+   {
+    "item": "16. Conflitos de interesse e financiamento da revisão",
+    "atende": "sim",
+    "justificativa": "Declara financiamento (Jiangsu University) e ausência de conflitos.",
+    "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+   }
+  ]
+ },
+ "integridade": {
+  "resultado_script": "ressalvas",
+  "bloqueios": [],
+  "ressalvas": [
+   "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)",
+   "Incoerências numéricas no paper: motivos de exclusão somam 61 de 100 excluídos; Tabela 2 repete em Chen 2023 as idades de Khalil 2023"
+  ]
+ },
+ "fidelidade": {
+  "citacoes_aprovadas": true,
+  "nao_encontrados": 0,
+  "erros_de_extracao": [],
+  "erros_menores": [],
+  "omissoes_revisadas": [
+   {
+    "exercicio": 0,
+    "campo": "series",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Séries de um único ECR (Pistone, WBV); o exercício extraído é a categoria agregada da meta-análise, sem dosagem comum."
+   },
+   {
+    "exercicio": 0,
+    "campo": "repeticoes",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Repetições de ECRs individuais (Shaw, Wang), não da categoria agregada."
+   },
+   {
+    "exercicio": 0,
+    "campo": "frequencia_semanal",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Frequências de ECRs individuais (Costantino, Shaw), não da categoria agregada."
+   },
+   {
+    "exercicio": 0,
+    "campo": "duracao_semanas",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "'1 to 6 months' é a faixa entre estudos, não uma duração do agregado; já citada no trecho; os demais são recomendação de diretriz e momentos de subgrupo."
+   }
+  ],
+  "divergencias_p_ic_revisadas": []
+ },
+ "concorda_classificacao": true,
+ "observacoes": "Dosagem, números (VAS WMD -0,53; função SMD 2,06, IC 0,88 a 3,24, p = 0,001) e direção conferidos no texto; nível 'recomendado' segue as regras (SMD >= 0,5), embora o SMD agregue Lysholm/IKDC com I2 = 91,1% e tipos de exercício muito diferentes. Especificidade 'generico' correta. Reprovação apenas por qualidade (AMSTAR 2 criticamente baixa), não por extração."
+}

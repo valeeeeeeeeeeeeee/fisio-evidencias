@@ -1,0 +1,166 @@
+{
+  "pmid": "38962070",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Meta-análise de ECRs em osteoartrite de joelho (condição ativa); exercício com realidade virtual vs reabilitação convencional (exercício difere entre braços); desfechos de dor e WOMAC."
+  },
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Pacientes com osteoartrite de joelho (KOA) confirmada, 9 ECRs; 229 no grupo de realidade virtual e 227 na reabilitação tradicional",
+    "n_total": 456,
+    "n_estudos": 9,
+    "idade_media": null,
+    "trecho": "This meta-analysis and systematic review included nine studies involving 456 KOA patients."
+  },
+  "grupos": [
+    {
+      "nome": "Exercício com realidade virtual (VR)",
+      "tipo": "exercicio",
+      "n": 229
+    },
+    {
+      "nome": "Reabilitação convencional",
+      "tipo": "controle",
+      "n": 227
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Exercício com realidade virtual (VR-based exercise)",
+      "descricao": "Categoria agrupada de exercício terapêutico mediado por realidade virtual (sistemas imersivos e não imersivos), usado isoladamente ou combinado à reabilitação convencional, comparado à reabilitação convencional. A meta-análise não descreve os exercícios individuais nem uma dosagem única; os estudos variaram em duração, frequência e tempo de sessão.",
+      "grupo": "Exercício com realidade virtual (VR)",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Interventions: VR exercise therapy used or VR exercise therapy combined with conventional rehabilitation"
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Dor (SMD agrupado) a favor de VR vs reabilitação convencional, significativo (IC95% sem o zero) e acima de SMD 0,5 do config. Evidência de certeza moderada, heterogeneidade alta (I2 = 93%); efeito deixa de ser significativo na análise de sensibilidade.",
+        "desfechos_base": [
+          0
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor (SMD)",
+      "dominio": "dor",
+      "primario": true,
+      "momento": "fim do tratamento (3 a 12 semanas, conforme o estudo)",
+      "comparacao": "VR vs reabilitação convencional",
+      "resultado": "SMD -1.53 (IC95% -2.50 a -0.55), p = 0.002, a favor de VR. Sinal do paper: negativo = menos dor com VR; registrado com a convenção do projeto (positivo = a favor de VR).",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 1.53,
+      "ic95_inferior": 0.55,
+      "ic95_superior": 2.5,
+      "p_valor": 0.002,
+      "p_operador": "=",
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_chave": "SMD (meta-analise, sem unidade)",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml (regra provisória SMD >= 0,5); o paper cita MCID de 1,23 (Concoff et al., 2019)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "The results indicated that VR-based exercise therapy significantly improved pain in patients with KOA compared to traditional rehabilitation treatment, and the difference was statistically significant (SMD, −1.53; 95% CI: −2.50 to −0.55, p = 0.002)"
+    },
+    {
+      "instrumento": "WOMAC total",
+      "dominio": "funcao",
+      "primario": true,
+      "momento": "fim do tratamento (3 a 12 semanas, conforme o estudo)",
+      "comparacao": "VR vs reabilitação convencional",
+      "resultado": "MD -14.79 (IC95% -28.26 a -1.33), p = 0.03. Não atingiu o MCID citado pelo paper; instrumento sem chave de MCID no config.",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -14.79,
+      "ic95_inferior": -28.26,
+      "ic95_superior": -1.33,
+      "p_valor": 0.03,
+      "p_operador": "=",
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_chave": null,
+      "mcid_referencia": null,
+      "mcid_fonte": null,
+      "atinge_mcid": null,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "the meta-analysis of WOMAC total scores for 253 KOA patients receiving VR-based exercise therapy demonstrated significant improvement compared to conventional rehabilitation, with statistically significant differences (MD, −14.79; 95% CI: −28.26 to −1.33; p = 0.03)"
+    },
+    {
+      "instrumento": "WOMAC dor (pain)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "fim do tratamento (conforme o estudo)",
+      "comparacao": "VR vs reabilitação convencional",
+      "resultado": "MD -0.93 (IC95% -1.52 a -0.34), p = 0.002. Não atingiu o MCID citado pelo paper.",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": -0.93,
+      "ic95_inferior": -1.52,
+      "ic95_superior": -0.34,
+      "p_valor": 0.002,
+      "p_operador": "=",
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_chave": "WOMAC dor (0-100)",
+      "mcid_referencia": 4.2,
+      "mcid_fonte": "MCID do paper (Kim et al., 2021) para WOMAC dor",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "VR exercise significantly improved the WOMAC pain score (MD, −0.93; 95% CI: −1.52 to −0.34; I2 = 0%; p = 0.002) compared to conventional rehabilitation"
+    },
+    {
+      "instrumento": "WOMAC função (physical function)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "fim do tratamento (conforme o estudo)",
+      "comparacao": "VR vs reabilitação convencional",
+      "resultado": "MD -0.35 (IC95% -0.79 a -0.09), p = 0.12; o paper declara a melhora não significativa. O IC publicado não inclui o zero, divergindo do p e do texto (provável erro de sinal no limite superior); vale o p do paper: não significativo.",
+      "medida": "diferenca",
+      "significativo_entre_grupos": false,
+      "diferenca_entre_grupos": -0.35,
+      "ic95_inferior": -0.79,
+      "ic95_superior": -0.09,
+      "p_valor": 0.12,
+      "p_operador": "=",
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_chave": "WOMAC função (0-100)",
+      "mcid_referencia": 10.1,
+      "mcid_fonte": "MCID do paper (Kim et al., 2021) para WOMAC função",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "the improvements in WOMAC stiffness and physical function scores were not significant (MD, −0.01; 95% CI: −1.21 to 1.19; p = 0.99); (MD, −0.35; 95% CI: −0.79 to −0.09; p = 0.12)"
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "não informado",
+    "trecho": null
+  },
+  "financiamento_conflitos": {
+    "descricao": "Financiamento da Fundação Nacional de Ciências Naturais da China; sem conflitos de interesse declarados.",
+    "trecho": "This study was supported by grants from the National Natural Science Foundation of China (No. 81774435)."
+  },
+  "observacoes": "Meta-análise sem dosagem do exercício por estudo; tempo de sessão, frequência e duração variam entre os 9 ECRs. Dor tem SMD com sinal invertido em relação ao paper para seguir a convenção do projeto. Na análise de sensibilidade o efeito em dor deixa de ser significativo (SMD -0.31; p = 0.11). Material suplementar não disponível."
+}

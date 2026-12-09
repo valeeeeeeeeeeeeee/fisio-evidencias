@@ -1,0 +1,71 @@
+{
+  "pmid": "43129057",
+  "quando": "2026-12-09T09:27:50+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Eligibility was defined in accordance with the Population, Intervention, Comparator, Outcomes, and Study design framework.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The review protocol was developed before the review was undertaken and registered with the International Prospective Register of Systematic Reviews (PROSPERO CRD420251267069).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "PubMed, Embase, the Cochrane Central Register of Controlled Trials, and the Web of Science Core Collection were searched from database inception to 6 August 2026.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two reviewers independently screened titles and abstracts and then assessed potentially eligible reports in full text against the prespecified criteria.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two reviewers independently extracted data by using a standardized form refined through pilot extraction, and all entries were cross-checked.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Table 1 Characteristics of the included trials and cycling interventions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Two reviewers independently assessed each end-of-treatment KOOS result by using the Cochrane Risk of Bias 2 tool, targeting the effect of assignment to intervention (28).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "Between-trial variance was estimated with restricted maximum likelihood. Given the small number of trials, 95% CIs and p values were calculated using the modified Knapp–Hartung (mKH) method.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[11].trecho",
+      "trecho": "The exclusion of Deere et al.'s study was additionally treated as a design sensitivity analysis addressing its deterministic minimization procedure.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "With only six independent trials, of which none were at low overall risk of bias, and low-to-moderate certainty, the findings of this work require confirmation",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "Comparator context, estimated weekly dose, and program duration were examined in post hoc exploratory analyses to describe between-trial heterogeneity and generate hypotheses.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "pmid": "36262252",
+  "versao_regras": 1,
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "AMSTAR 2 baixa (uma falha crítica: item 11, métodos de meta-análise descritos de forma contraditória e subgrupos com composição incoerente)",
+    "Revista fora do MEDLINE (PubMed-not-MEDLINE)",
+    "Composição dos subgrupos de aderência ao ACSM incoerente entre resumo, resultados e Tabela 3: o subgrupo 'uncertain' que sustenta o nível recomendado não tem lista de estudos confiável"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "baixa",
+    "itens": [
+      {
+        "item": "1. Componentes PICO na pergunta e nos critérios de inclusão",
+        "atende": "sim",
+        "justificativa": "Critérios de elegibilidade estruturados por PICOS (população, intervenção, controle, desfecho, desenho).",
+        "trecho": "The PICOS scheme (population, intervention, control, outcome, and research design) was used to establish the study’s eligibility criteria"
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão",
+        "atende": "parcial",
+        "justificativa": "Registro PROSPERO CRD42022311660 citado; o número é de 2022 e a busca terminou em janeiro de 2022, e o texto diz 'Before writing', o que sugere registro durante/depois da condução; sem plano de heterogeneidade nem desvios declarados.",
+        "trecho": "recorded in PROSPERO (ID CRD42022311660)"
+      },
+      {
+        "item": "3. Justificativa da escolha dos desenhos de estudo",
+        "atende": "nao",
+        "justificativa": "Inclui só ECR sem explicar por quê.",
+        "trecho": null
+      },
+      {
+        "item": "4. Busca abrangente na literatura",
+        "atende": "parcial",
+        "justificativa": "Cinco bases, estratégia na Tabela 2 e busca nas listas de referências; sem registros de ensaios, literatura cinzenta ou consulta a especialistas.",
+        "trecho": "We also looked through the reference lists of the retrieved RCTs and earlier systematic reviews."
+      },
+      {
+        "item": "5. Seleção de estudos em duplicata",
+        "atende": "sim",
+        "justificativa": "Dois revisores independentes na triagem e no texto completo.",
+        "trecho": "Two review writers (XG and XZ) independently evaluated titles and abstracts for studies that met the inclusion criteria."
+      },
+      {
+        "item": "6. Extração de dados em duplicata",
+        "atende": "sim",
+        "justificativa": "Dois revisores independentes extraíram os dados.",
+        "trecho": "Two reviewers (XG and RW) independently extracted data from all qualifying trials."
+      },
+      {
+        "item": "7. Lista de estudos excluídos com justificativa",
+        "atende": "sim",
+        "justificativa": "Tabela com os 33 estudos lidos na íntegra e excluídos (48 lidos − 15 incluídos), com motivo.",
+        "trecho": "Table 5 is a list of articles that were not included in the study but were read in complete form, describing the reasons for exclusion."
+      },
+      {
+        "item": "8. Descrição adequada dos estudos incluídos",
+        "atende": "parcial",
+        "justificativa": "Tabela 4 descreve população, intervenção, duração e desfechos, mas o controle é descrito de forma mínima ('vs. control'), sem cenário; a linha de Wortley et al. (2013) repete os dados de McCarthy et al. (2004).",
+        "trecho": "Authors, year of publication, country, number of participants, age, gender, BMI, Kallgren–Lawrence (K–L) score, intervention type, and control intervention were all included in a particular standardized form developed for this review"
+      },
+      {
+        "item": "9. Técnica adequada de avaliação de risco de viés",
+        "atende": "sim",
+        "justificativa": "Ferramenta Cochrane com geração da sequência, sigilo de alocação, cegamento, dados incompletos e relato seletivo.",
+        "trecho": "Random sequence generation (selection bias), allocation concealment (performance bias), blinding of participants and personnel (performance bias), blinding of outcome assessment (detection bias), incomplete outcome data (attrition bias), selective reporting (reporting bias), and other biases were all recommended as domains to consider."
+      },
+      {
+        "item": "10. Fontes de financiamento dos estudos incluídos",
+        "atende": "nao",
+        "justificativa": "Não relata o financiamento dos ECR incluídos.",
+        "trecho": null
+      },
+      {
+        "item": "11. Métodos adequados de meta-análise",
+        "atende": "nao",
+        "justificativa": "Descrição contraditória do modelo (declara efeitos aleatórios, mas usa efeito fixo quando I² < 50%, escolha guiada pelo I²; dor agrupada por efeito fixo), sem justificar a combinação; composição dos subgrupos incoerente (resumo: 5 'high' e 9 'uncertain'; resultados: 'six' com 5 nomes e 'nine' com 10 nomes; Braghin 2018 com 70% na Tabela 3 listado como 'uncertain'). Não dá para confirmar que os subgrupos foram agrupados corretamente.",
+        "trecho": null
+      },
+      {
+        "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+        "atende": "nao",
+        "justificativa": "Sem análise de sensibilidade por risco de viés.",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação",
+        "atende": "sim",
+        "justificativa": "Discute a falta de cegamento e a ausência de ITT como possíveis fontes de inflação do efeito.",
+        "trecho": "In studies of exercise vs. no exercise, there is a risk that the treatment effect sizes may be inflated."
+      },
+      {
+        "item": "14. Explicação da heterogeneidade",
+        "atende": "sim",
+        "justificativa": "Investigou a heterogeneidade em função com análise de sensibilidade.",
+        "trecho": "To investigate sources of heterogeneity, we employ sensitivity analysis."
+      },
+      {
+        "item": "15. Investigação do viés de publicação",
+        "atende": "sim",
+        "justificativa": "Gráfico de funil e teste de Egger para dor, função e rigidez.",
+        "trecho": "Symmetry was visible in the funnel plot (Figure 5), and the Egger test showed p = 0.155, indicating no publication bias."
+      },
+      {
+        "item": "16. Conflitos de interesse e financiamento da revisão",
+        "atende": "sim",
+        "justificativa": "Declara ausência de conflito e informa o financiamento.",
+        "trecho": "The authors declare that the research was conducted without any commercial or financial relationships construed as a potential conflict of interest."
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": [
+      "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)",
+      "Números incoerentes: abstract diz 5 estudos 'high' e 9 'uncertain' (14, não 15); resultados citam 'six' com 5 nomes e 'nine' com 10 nomes; linha de Wortley (2013) na Tabela 4 duplica McCarthy (2004)",
+      "Registro PROSPERO possivelmente feito após o fim da busca (CRD de 2022, busca até jan/2022; 'Before writing'); data não confirmada"
+    ]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {
+        "exercicio": 0,
+        "campo": "series",
+        "conclusao": "nao_e_dosagem",
+        "justificativa": "O '2–4 sets' é a recomendação do ACSM (Tabela 1/linha de referência da Tabela 3), não a dose aplicada; a categoria agrupada não tem número de séries único."
+      },
+      {
+        "exercicio": 0,
+        "campo": "repeticoes",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'8–12 repetitions' vem da recomendação do ACSM e da frase sobre o programa mais usado no conjunto dos 15 estudos, não desta categoria agrupada."
+      },
+      {
+        "exercicio": 0,
+        "campo": "carga",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Os %1RM citados são de estudos individuais (Jan 2008, Braghin 2018) ou da recomendação do ACSM; não há carga do subgrupo agrupado."
+      },
+      {
+        "exercicio": 0,
+        "campo": "frequencia_semanal",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'2–3 days per week' é a recomendação do ACSM (Tabela 1); '3 days a week' descreve o programa mais comum no conjunto dos estudos, não a categoria."
+      },
+      {
+        "exercicio": 0,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'4 weeks to 18 months' é a faixa de todos os estudos incluídos; '8 weeks' é de estudos individuais. Categoria sem duração única."
+      },
+      {
+        "exercicio": 1,
+        "campo": "series",
+        "conclusao": "nao_e_dosagem",
+        "justificativa": "O '2–4 sets' é a recomendação do ACSM (Tabela 1/linha de referência da Tabela 3), não a dose aplicada; a categoria agrupada não tem número de séries único."
+      },
+      {
+        "exercicio": 1,
+        "campo": "repeticoes",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'8–12 repetitions' vem da recomendação do ACSM e da frase sobre o programa mais usado no conjunto dos 15 estudos, não desta categoria agrupada."
+      },
+      {
+        "exercicio": 1,
+        "campo": "carga",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Os %1RM citados são de estudos individuais (Jan 2008, Braghin 2018) ou da recomendação do ACSM; não há carga do subgrupo agrupado."
+      },
+      {
+        "exercicio": 1,
+        "campo": "frequencia_semanal",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'2–3 days per week' é a recomendação do ACSM (Tabela 1); '3 days a week' descreve o programa mais comum no conjunto dos estudos, não a categoria."
+      },
+      {
+        "exercicio": 1,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'4 weeks to 18 months' é a faixa de todos os estudos incluídos; '8 weeks' é de estudos individuais. Categoria sem duração única."
+      }
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "SMDs, IC95% e p dos quatro desfechos conferem com o texto (pós-intervenção imediata, exercício vs controle sem exercício). Sinal invertido de forma consistente para positivo = a favor do exercício (SMD 'melhor: maior'). Níveis corretos pela regra: categoria 'alta aderência' com SMD 0,31/0,21 < 0,5 = não atende; categoria 'aderência incerta' com SMD 0,55/0,61 significativos = recomendado, mas é uma categoria genérica (sobretudo programas de fortalecimento de MMII, dose heterogênea) com composição incerta no próprio paper e IC inferior abaixo de 0,5 (0,41 e 0,40). Especificidade 'generico' correta. Dosagem null correta: os números candidatos são da recomendação do ACSM ou de estudos individuais."
+}

@@ -1,0 +1,190 @@
+{
+  "pmid": "40452037",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa (falhas críticas nos itens 2, 4, 7 e 11)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {
+        "item": "1. Pergunta e critérios de inclusão com componentes PICO",
+        "atende": "sim",
+        "justificativa": "População (OA de joelho), intervenções aeróbicas, comparadores (exercício/placebo) e desfechos (WOMAC, VAS, TUG) definidos.",
+        "trecho": "Interventions included walking, low-impact walking, backward walking, cycling, aquatic exercise, yoga, Tai Chi, Baduanjin, Wuqinxi, and Pilates, with control groups involving exercise training and placebo"
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão",
+        "atende": "nao",
+        "justificativa": "Nenhum registro (PROSPERO ou outro) nem protocolo prévio mencionado no texto; checar_integridade não achou registro.",
+        "trecho": null
+      },
+      {
+        "item": "3. Justificativa da escolha dos desenhos de estudo",
+        "atende": "nao",
+        "justificativa": "Inclui só ECR sem justificar a escolha.",
+        "trecho": null
+      },
+      {
+        "item": "4. Estratégia de busca abrangente",
+        "atende": "nao",
+        "justificativa": "Bases e termos informados, mas restrição ao inglês sem justificativa (exigência do 'sim parcial'); sem registros de ensaios nem literatura cinzenta; o abstract cita 5 bases (com Scopus, até junho/2024) e os métodos 4 bases (até julho/2024), incoerência.",
+        "trecho": null
+      },
+      {
+        "item": "5. Seleção de estudos em duplicata",
+        "atende": "sim",
+        "justificativa": "Dois revisores independentes, com terceiro para desacordos.",
+        "trecho": "Two investigators independently performed study selection using predefined inclusion criteria, with discrepancies resolved through consensus or third-party adjudication."
+      },
+      {
+        "item": "6. Extração de dados em duplicata",
+        "atende": "nao",
+        "justificativa": "'Dois pesquisadores extraíram e juntaram os dados': não descreve extração independente nem consenso.",
+        "trecho": null
+      },
+      {
+        "item": "7. Lista justificada de estudos excluídos",
+        "atende": "nao_informado",
+        "justificativa": "Não há lista de excluídos com motivos no texto; pode estar no fluxograma/material suplementar, não aberto (D2).",
+        "trecho": null
+      },
+      {
+        "item": "8. Descrição adequada dos estudos incluídos",
+        "atende": "parcial",
+        "justificativa": "Table 1 traz país, n, intervenção/comparador, duração, idade e desfechos, sem detalhar o protocolo de exercício (dose) nem o cenário.",
+        "trecho": "Data collection involved two researchers extracting data and then pooling it, including: first author of the study, publication year, country, age of participants, sample size, intervention method, treatment duration, and outcome assessment."
+      },
+      {
+        "item": "9. Avaliação adequada do risco de viés",
+        "atende": "sim",
+        "justificativa": "Ferramenta Cochrane cobrindo geração da sequência, sigilo, cegamento, dados incompletos e relato seletivo.",
+        "trecho": "assessing: sequence generation of randomization, allocation concealment, blinding of researchers and patients, blinding of outcome assessment, incomplete outcome data, selective reporting of results, and other sources of bias"
+      },
+      {
+        "item": "10. Fontes de financiamento dos estudos incluídos",
+        "atende": "nao",
+        "justificativa": "Não relata o financiamento dos ECRs incluídos.",
+        "trecho": null
+      },
+      {
+        "item": "11. Métodos de meta-análise adequados",
+        "atende": "nao",
+        "justificativa": "Rede com efeitos aleatórios, mas a inconsistência é interpretada ao contrário (IF com limite inferior acima de zero tomado como 'boa consistência'), SUCRA interpretado ao contrário (menor valor = melhor), heterogeneidade não quantificada nem investigada, e subgrupos/sensibilidade citados nas limitações não aparecem em métodos nem resultados.",
+        "trecho": null
+      },
+      {
+        "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+        "atende": "nao",
+        "justificativa": "Só uma frase nas limitações cita sensibilidade sem estudos de alto risco; a análise não é descrita nos métodos nem mostrada nos resultados.",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação",
+        "atende": "sim",
+        "justificativa": "As limitações discutem a qualidade variável dos ensaios e a força da evidência (embora a conclusão recomende Pilates e Tai Chi sem ressalva).",
+        "trecho": "Second, the methodological quality of included trials was variable."
+      },
+      {
+        "item": "14. Explicação/discussão da heterogeneidade",
+        "atende": "sim",
+        "justificativa": "Discute heterogeneidade clínica dos protocolos e seu possível efeito nas estimativas.",
+        "trecho": "First, significant clinical heterogeneity was observed across studies, particularly in exercise protocols"
+      },
+      {
+        "item": "15. Investigação do viés de publicação",
+        "atende": "sim",
+        "justificativa": "Funil ajustado por comparação para todos os desfechos, com interpretação.",
+        "trecho": "To assess the potential for publication bias, the comparison-adjusted funnel plot was utilized."
+      },
+      {
+        "item": "16. Conflitos de interesse e financiamento da revisão",
+        "atende": "sim",
+        "justificativa": "Declara ausência de conflitos e de financiamento.",
+        "trecho": "The authors declare no competing interests."
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Desfecho 1 (VAS, Tai Chi vs PB): significativo_entre_grupos = null, mas o texto diz 'TC was significantly more effective than RW, PB' (P < 0.05 pelo contexto); não muda o nível (nao_atende por falta de estimativa).",
+      "observacoes da extração diz que o controle (PB) agrupa placebo e ET; na rede, PB e ET são nós distintos ('exercise therapy and placebo' como 12 intervenções)."
+    ],
+    "omissoes_revisadas": [
+      {
+        "exercicio": 0,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'8 weeks post-treatment' é o momento de avaliação dos desfechos (critério de inclusão), não a duração da intervenção; '12-week Pilates program' é de outro estudo (González et al.) citado na discussão. Os ECRs incluídos têm durações de 8 a 24 semanas (Table 1), sem duração única da modalidade na rede."
+      },
+      {
+        "exercicio": 1,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'8 weeks post-treatment' é o momento de avaliação dos desfechos (critério de inclusão), não a duração da intervenção; '12-week Pilates program' é de outro estudo (González et al.) citado na discussão. Os ECRs incluídos têm durações de 8 a 24 semanas (Table 1), sem duração única da modalidade na rede."
+      },
+      {
+        "exercicio": 2,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'8 weeks post-treatment' é o momento de avaliação dos desfechos (critério de inclusão), não a duração da intervenção; '12-week Pilates program' é de outro estudo (González et al.) citado na discussão. Os ECRs incluídos têm durações de 8 a 24 semanas (Table 1), sem duração única da modalidade na rede."
+      },
+      {
+        "exercicio": 3,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'8 weeks post-treatment' é o momento de avaliação dos desfechos (critério de inclusão), não a duração da intervenção; '12-week Pilates program' é de outro estudo (González et al.) citado na discussão. Os ECRs incluídos têm durações de 8 a 24 semanas (Table 1), sem duração única da modalidade na rede."
+      },
+      {
+        "exercicio": 4,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'8 weeks post-treatment' é o momento de avaliação dos desfechos (critério de inclusão), não a duração da intervenção; '12-week Pilates program' é de outro estudo (González et al.) citado na discussão. Os ECRs incluídos têm durações de 8 a 24 semanas (Table 1), sem duração única da modalidade na rede."
+      },
+      {
+        "exercicio": 5,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'8 weeks post-treatment' é o momento de avaliação dos desfechos (critério de inclusão), não a duração da intervenção; '12-week Pilates program' é de outro estudo (González et al.) citado na discussão. Os ECRs incluídos têm durações de 8 a 24 semanas (Table 1), sem duração única da modalidade na rede."
+      },
+      {
+        "exercicio": 6,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'8 weeks post-treatment' é o momento de avaliação dos desfechos (critério de inclusão), não a duração da intervenção; '12-week Pilates program' é de outro estudo (González et al.) citado na discussão. Os ECRs incluídos têm durações de 8 a 24 semanas (Table 1), sem duração única da modalidade na rede."
+      },
+      {
+        "exercicio": 7,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'8 weeks post-treatment' é o momento de avaliação dos desfechos (critério de inclusão), não a duração da intervenção; '12-week Pilates program' é de outro estudo (González et al.) citado na discussão. Os ECRs incluídos têm durações de 8 a 24 semanas (Table 1), sem duração única da modalidade na rede."
+      },
+      {
+        "exercicio": 8,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'8 weeks post-treatment' é o momento de avaliação dos desfechos (critério de inclusão), não a duração da intervenção; '12-week Pilates program' é de outro estudo (González et al.) citado na discussão. Os ECRs incluídos têm durações de 8 a 24 semanas (Table 1), sem duração única da modalidade na rede."
+      },
+      {
+        "exercicio": 9,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "'8 weeks post-treatment' é o momento de avaliação dos desfechos (critério de inclusão), não a duração da intervenção; '12-week Pilates program' é de outro estudo (González et al.) citado na discussão. Os ECRs incluídos têm durações de 8 a 24 semanas (Table 1), sem duração única da modalidade na rede."
+      }
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Meta-análise em rede sem registro de protocolo, com extração não independente, sem lista de excluídos no texto e com erros de interpretação estatística (SUCRA lido ao contrário: 'PT (0.8%)' apresentado como o melhor; inconsistência com IF acima de zero chamada de 'boa consistência'). Estimativas só em figuras. Todos os 10 exercícios ficam nao_atende e com especificidade genérica, com o que concordo. Reprovação apenas por qualidade (não é erro de extração)."
+}

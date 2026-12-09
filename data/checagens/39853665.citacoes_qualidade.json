@@ -1,0 +1,66 @@
+{
+  "pmid": "39853665",
+  "quando": "2026-12-09T14:29:11+00:00",
+  "total": 11,
+  "exatos": 11,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Using the Population, Intervention, Comparison, Outcomes, and Study design (PICOS) framework",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The protocol was registered in PROSPERO (CRD 42022355574) and published (Karimijashni et al. 2023).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "Randomised controlled trial (RCT) as the highest level of evidence to assess intervention effectiveness.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Medline, Embase, CINAHL, Web of Science, Pedro, and Otseeker databases were searched from inception to December 2023",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Four independent reviewers screened titles, abstracts, and full texts.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Data were extracted by four independent reviewers using a pre‐developed form",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Details of interventions, control groups, timeframes, and assessments are in Table 2",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The methodological quality of the included studies was appraised by two independent reviewers using the Cochrane Risk of Bias (ROB) Tool",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "high or unclear risk of bias in most studies",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "We could not draw conclusions about the efficacy of some rehabilitation interventions due to heterogeneity in intervention type, timing, intensity, duration, and outcome measures",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare no conflicts of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

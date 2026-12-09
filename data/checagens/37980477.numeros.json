@@ -1,0 +1,40 @@
+{
+  "pmid": "37980477",
+  "quando": "2026-12-09T09:22:41+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "series",
+      "trechos_no_texto": [
+        "ric contraction of the transversus abdominis-CORE training, 3 sets of 60 s Sensori-motor training (standing) on cushion, 3 set",
+        "sets of 60 s Sensori-motor training (standing) on cushion, 3 sets of 30 s Hip abduction with weights (side lying), 3 sets of",
+        "on, 3 sets of 30 s Hip abduction with weights (side lying), 3 sets of 15 repetitions+ Calm exercises (side lying) with an elas"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "rengthening exercises for PFP are commonly prescribed at 60–70% 1RM, which is consistent with the ACSM guidelines [47, 48]. In"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "rengthening exercises for PFP are commonly prescribed at 60–70% 1RM, which is consistent with the ACSM guidelines [47, 48]. In"
+      ]
+    },
+    {
+      "exercicio": 2,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "rengthening exercises for PFP are commonly prescribed at 60–70% 1RM, which is consistent with the ACSM guidelines [47, 48]. In"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

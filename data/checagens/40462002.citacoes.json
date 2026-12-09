@@ -1,0 +1,61 @@
+{
+  "pmid": "40462002",
+  "quando": "2026-12-09T14:26:49+00:00",
+  "total": 9,
+  "exatos": 4,
+  "aproximados": 5,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Out of 988 studies, 5 RCTs with 459 people with knee OA were included in the analysis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The aerobic exercise interventions included aerobic walking, cycling, step-aerobic jumping, aquatic aerobics, and combined aerobic exercises (e.g., walking, cycling, aquatic aerobics).",
+      "resultado": "aproximado",
+      "similaridade": 0.997
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "The duration of the interventions across all studies ranged from 10 weeks to 18 months, with a consistent frequency of 3 sessions per week, and session durations of 25 to 60 min.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[2]",
+      "trecho": "One study used vigorous intensity [30], and four moderate to vigorous intensity [28, 29, 31, 32].",
+      "resultado": "aproximado",
+      "similaridade": 0.985
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The pooled effect showed an improvement in VO2 max with a MD of 0.90 (95% CI 0.43 to 1.38).",
+      "resultado": "aproximado",
+      "similaridade": 0.995
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "The pooled effect showed an improvement in cardiopulmonary fitness with a MD of 46.97 (95% CI 33.71 to 60.23).",
+      "resultado": "aproximado",
+      "similaridade": 0.995
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "Pooled results of these five studies demonstrated a statistically significant effect on pain reduction with MD of 5.59 (95% CI 2.93 to 8.25).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "Pooled results in the fixed-effect model of three studies demonstrated significant improvement with a MD of 3.03 (95% CI 1.05 to 5.01).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "Three studies reported adverse events data in the experimental group, including falls, contact injuries with the pedal, and musculoskeletal pain [28–30].",
+      "resultado": "aproximado",
+      "similaridade": 0.997
+    }
+  ]
+}

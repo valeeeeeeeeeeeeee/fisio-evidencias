@@ -1,0 +1,37 @@
+{
+  "pmid": "41702669",
+  "quando": "2026-12-09T14:31:46+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "series",
+      "trechos_no_texto": [
+        "62±10 | 29±4 | NA | KOOS-PKOOS-F | S C: IA PRP injections (2×4 weeks apart) Argut et al94 | Turkey | Knee OA;Clinical and",
+        "4 | II=45%III=56% | NRSWomac-F | S, M C: IA PRP injections (3×1 week apart) Exercise therapy versus corticosteroid injectio",
+        "during activity | S, M, L C: IA hyaluronic acid injection (3×1 week apart) Kawasaki et al98 | Japan | Knee OA;Clinical | I"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "62±10 | 29±4 | NA | KOOS-PKOOS-F | S C: IA PRP injections (2×4 weeks apart) Argut et al94 | Turkey | Knee OA;Clinical and",
+        "4 | II=45%III=56% | NRSWomac-F | S, M C: IA PRP injections (3×1 week apart) Exercise therapy versus corticosteroid injectio",
+        "during activity | S, M, L C: IA hyaluronic acid injection (3×1 week apart) Kawasaki et al98 | Japan | Knee OA;Clinical | I"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "the authors were contacted a minimum of three times over a 4-week period. ### Assessment of methodological quality of include",
+        "(KL≥2) | I: group-based exercise and education (GLA:D) for 8 weeks (2× per week; 1 hour) | 206 | 46 | 69±8 | 27±4 | II=28%III=",
+        "=41% | KOOS-PKOOS-F | S, L C: IA saline injections (4× over 7 weeks) Messier et al81 | USA | Knee OA;X-ray (KL≥2) | I1: high-in"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

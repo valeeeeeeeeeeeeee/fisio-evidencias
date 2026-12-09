@@ -1,0 +1,27 @@
+{
+  "pmid": "37980477",
+  "doi": "10.1186/s12891-023-07027-z",
+  "quando": "2026-12-09T09:22:32+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Home-based exercise program and Health education in patients with patellofemoral pain: a randomized controlled trial",
+      "similaridade_titulo": 1.0,
+      "revista": "BMC Musculoskeletal Disorders",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ChiCTR",
+        "id": "ChiCTR2200056224"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

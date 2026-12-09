@@ -1,0 +1,275 @@
+{
+ "pmid": "38003964",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Tendinopatia patelar; exercício excêntrico em dois ângulos de prancha (difere entre braços); desfechos clínicos; ECR"
+ },
+ "condicao": "tendinopatia_patelar",
+ "populacao": {
+  "descricao": "Pacientes com tendinopatia patelar, maiores de 18 anos, Zagreb, Croácia",
+  "n_total": 70,
+  "idade_media": "25.03 (17°) e 24.11 (25°) anos",
+  "trecho": "Seventy patients diagnosed with patellar tendinopathy were recruited into this study at the Department of Orthopedics, University Hospital “Sveti Duh”, Zagreb, Croatia."
+ },
+ "grupos": [
+  {
+   "nome": "Prancha com declive de 17°",
+   "tipo": "exercicio",
+   "n": 35
+  },
+  {
+   "nome": "Prancha com declive de 25°",
+   "tipo": "exercicio",
+   "n": 35
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Exercício excêntrico de quadríceps (agachamento) na prancha com declive de 17° (eccentric quadriceps exercise on 17° decline board)",
+   "descricao": "Exercícios excêntricos de quadríceps em prancha de declive 17°; séries, repetições e carga não descritas no texto.",
+   "grupo": "Prancha com declive de 17°",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": "6",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "After 6 weeks of exercise, we found a significant improvement in the clinical scores of treated patients, with no significant difference between the patients who performed eccentric quadriceps exercises on the standard 25° decline board and those exercising on the 17° decline board."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Sem diferença entre 17° e 25° (p > 0.05); melhora intragrupo em 12 semanas >= MCID em VISA-P, KOOS, Lysholm e VAS.",
+    "desfechos_base": [
+     0,
+     2,
+     4,
+     6
+    ]
+   }
+  },
+  {
+   "nome": "Exercício excêntrico de quadríceps (agachamento) na prancha com declive de 25° (eccentric quadriceps exercise on 25° decline board)",
+   "descricao": "Exercícios excêntricos de quadríceps em prancha de declive 25°; séries, repetições e carga não descritas no texto.",
+   "grupo": "Prancha com declive de 25°",
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": "6",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "After 6 weeks of exercise, we found a significant improvement in the clinical scores of treated patients, with no significant difference between the patients who performed eccentric quadriceps exercises on the standard 25° decline board and those exercising on the 17° decline board."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Sem diferença entre 17° e 25° (p > 0.05); melhora intragrupo em 12 semanas >= MCID em VISA-P, KOOS, Lysholm e VAS.",
+    "desfechos_base": [
+     1,
+     3,
+     5,
+     7
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VISA-P",
+   "dominio": "funcao",
+   "momento": "12 semanas (melhora total)",
+   "grupo": "Prancha com declive de 17°",
+   "comparacao": "17° vs 25°",
+   "resultado": "Melhora total no grupo: 28.2; sem diferença significativa entre grupos (p > 0.05)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": 28.2,
+   "mcid_chave": "VISA-P (0-100)",
+   "mcid_referencia": 13,
+   "mcid_fonte": "config/criterios.yaml",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "The total improvement in VISA-P score in the 17° group was 28.2 ± 12.3, with no significant difference compared to the 25° group, which experienced an improvement of 25.7 ± 10.4 (p > 0.05)."
+  },
+  {
+   "instrumento": "VISA-P",
+   "dominio": "funcao",
+   "momento": "12 semanas (melhora total)",
+   "grupo": "Prancha com declive de 25°",
+   "comparacao": "25° vs 17°",
+   "resultado": "Melhora total no grupo: 25.7; sem diferença significativa entre grupos (p > 0.05)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": 25.7,
+   "mcid_chave": "VISA-P (0-100)",
+   "mcid_referencia": 13,
+   "mcid_fonte": "config/criterios.yaml",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "The total improvement in VISA-P score in the 17° group was 28.2 ± 12.3, with no significant difference compared to the 25° group, which experienced an improvement of 25.7 ± 10.4 (p > 0.05)."
+  },
+  {
+   "instrumento": "KOOS",
+   "dominio": "funcao",
+   "momento": "12 semanas (melhora total)",
+   "grupo": "Prancha com declive de 17°",
+   "comparacao": "17° vs 25°",
+   "resultado": "Melhora total no grupo: 22.8; sem diferença significativa entre grupos (p > 0.05)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": 22.8,
+   "mcid_chave": "KOOS (cada subescala, 0-100)",
+   "mcid_referencia": 8,
+   "mcid_fonte": "config/criterios.yaml",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05), in the Lysholm/Tegner Activity Scale (20.1 ± 12.5 vs. 22.8 ± 15.0, p > 0.05), and in VAS improvement (63.1 ± 24.0 vs. 55.5 ± 23.8, p > 0.05)"
+  },
+  {
+   "instrumento": "KOOS",
+   "dominio": "funcao",
+   "momento": "12 semanas (melhora total)",
+   "grupo": "Prancha com declive de 25°",
+   "comparacao": "25° vs 17°",
+   "resultado": "Melhora total no grupo: 20.6; sem diferença significativa entre grupos (p > 0.05)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": 20.6,
+   "mcid_chave": "KOOS (cada subescala, 0-100)",
+   "mcid_referencia": 8,
+   "mcid_fonte": "config/criterios.yaml",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05), in the Lysholm/Tegner Activity Scale (20.1 ± 12.5 vs. 22.8 ± 15.0, p > 0.05), and in VAS improvement (63.1 ± 24.0 vs. 55.5 ± 23.8, p > 0.05)"
+  },
+  {
+   "instrumento": "Lysholm/Tegner",
+   "dominio": "funcao",
+   "momento": "12 semanas (melhora total)",
+   "grupo": "Prancha com declive de 17°",
+   "comparacao": "17° vs 25°",
+   "resultado": "Melhora total no grupo: 20.1; sem diferença significativa entre grupos (p > 0.05)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": 20.1,
+   "mcid_chave": "Lysholm (0-100)",
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05), in the Lysholm/Tegner Activity Scale (20.1 ± 12.5 vs. 22.8 ± 15.0, p > 0.05), and in VAS improvement (63.1 ± 24.0 vs. 55.5 ± 23.8, p > 0.05)"
+  },
+  {
+   "instrumento": "Lysholm/Tegner",
+   "dominio": "funcao",
+   "momento": "12 semanas (melhora total)",
+   "grupo": "Prancha com declive de 25°",
+   "comparacao": "25° vs 17°",
+   "resultado": "Melhora total no grupo: 22.8; sem diferença significativa entre grupos (p > 0.05)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": 22.8,
+   "mcid_chave": "Lysholm (0-100)",
+   "mcid_referencia": 10,
+   "mcid_fonte": "config/criterios.yaml",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05), in the Lysholm/Tegner Activity Scale (20.1 ± 12.5 vs. 22.8 ± 15.0, p > 0.05), and in VAS improvement (63.1 ± 24.0 vs. 55.5 ± 23.8, p > 0.05)"
+  },
+  {
+   "instrumento": "VAS dor (0-100)",
+   "dominio": "dor",
+   "momento": "12 semanas (melhora total)",
+   "grupo": "Prancha com declive de 17°",
+   "comparacao": "17° vs 25°",
+   "resultado": "Melhora total no grupo: 63.1; sem diferença significativa entre grupos (p > 0.05)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": -63.1,
+   "mcid_chave": "EVA/VAS dor (0-100 mm)",
+   "mcid_referencia": 20,
+   "mcid_fonte": "config/criterios.yaml",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05), in the Lysholm/Tegner Activity Scale (20.1 ± 12.5 vs. 22.8 ± 15.0, p > 0.05), and in VAS improvement (63.1 ± 24.0 vs. 55.5 ± 23.8, p > 0.05)"
+  },
+  {
+   "instrumento": "VAS dor (0-100)",
+   "dominio": "dor",
+   "momento": "12 semanas (melhora total)",
+   "grupo": "Prancha com declive de 25°",
+   "comparacao": "25° vs 17°",
+   "resultado": "Melhora total no grupo: 55.5; sem diferença significativa entre grupos (p > 0.05)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": -55.5,
+   "mcid_chave": "EVA/VAS dor (0-100 mm)",
+   "mcid_referencia": 20,
+   "mcid_fonte": "config/criterios.yaml",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05), in the Lysholm/Tegner Activity Scale (20.1 ± 12.5 vs. 22.8 ± 15.0, p > 0.05), and in VAS improvement (63.1 ± 24.0 vs. 55.5 ± 23.8, p > 0.05)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "Sem financiamento externo",
+  "trecho": "Funding: This research received no external funding."
+ },
+ "observacoes": "Séries, repetições, carga e frequência não informadas. Resultados por grupo só como melhora total (12 semanas), sem IC nem p exato (p > 0.05); diferença entre grupos não calculada."
+}

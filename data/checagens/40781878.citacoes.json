@@ -1,0 +1,61 @@
+{
+  "pmid": "40781878",
+  "quando": "2026-12-09T14:28:14+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Eight RCTs involving 322 participants were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The intervention duration ranged from 6 to 8 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "Karimi N [42] | Iran | 2021 | NA | 0/30 | 60.0 ± 4.6 | 61.4 ± 4.9 | NA | 10/10 | PE (60 min, 3/w, 8w) | Suspension training",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Two studies compared Pilates with blank control group. The pooled result showed an SMD of −1.70 (95% CI: −3.14 to −0.25; p = 0.02), with substantial heterogeneity (I2 = 68%)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "A descriptive synthesis was conducted, and the reported SMD was −1.42 [95% CI: −2.39 to −0.45], favoring Pilates",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "A descriptive synthesis was conducted, and the reported MD was −1.74 [95% CI: −2.51 to −0.97], favouring Pilates",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "Four studies compared Pilates with other forms of exercise, and the pooled result showed a MD of −0.40 (95% CI: −1.41 to 0.61, p = 0.44)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "Five studies compared Pilates with other forms of exercise. The pooled result showed an SMD of 0.10 (95% CI: −0.52 to 0.71; p = 0.76)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "No adverse events were reported in any of the studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Funding: This research received no external funding.",
+      "resultado": "exato"
+    }
+  ]
+}

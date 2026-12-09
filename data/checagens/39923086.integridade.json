@@ -1,0 +1,27 @@
+{
+  "pmid": "39923086",
+  "doi": "10.1186/s40001-025-02347-3",
+  "quando": "2026-12-09T09:24:08+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effects of lower limb strengthening training on lower limb biomechanical characteristics and knee pain in patients with patellofemoral pain: a systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "European Journal of Medical Research",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42024603239"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

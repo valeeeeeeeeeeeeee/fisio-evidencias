@@ -1,0 +1,56 @@
+{
+  "pmid": "42063015",
+  "quando": "2026-12-09T14:34:58+00:00",
+  "total": 9,
+  "exatos": 9,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Inclusion criteria: (1) retropatellar or peripatellar pain; (2) pain provoked by at least two functional activities",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "All participants were randomly allocated to the experimental group (EG, n = 20) or the control group (CG, n = 20) according to a computer-generated simple random sequence.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "Allocation was concealed using sequentially numbered, opaque, sealed envelopes prepared by an independent researcher.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Baseline demographic and clinical characteristics are shown in Table 1, with no significant differences between groups (all P > 0.05).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "Outcome assessors were blinded to group allocation",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "All participants completed the intervention and post-intervention assessments (0 lost to follow-up).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Outcome data from all participants were included in the analysis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "The primary treatment effect was estimated using analysis of covariance (ANCOVA), with the post-intervention value as the dependent variable, group as the fixed factor, and the corresponding baseline value as a covariate.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "Adjusted between-group mean differences with 95% confidence intervals (CIs) were reported.",
+      "resultado": "exato"
+    }
+  ]
+}

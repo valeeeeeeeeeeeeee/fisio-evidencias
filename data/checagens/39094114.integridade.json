@@ -1,0 +1,27 @@
+{
+  "pmid": "39094114",
+  "doi": "10.2196/54876",
+  "quando": "2026-12-09T09:22:28+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Telehealth-Supported Exercise or Physical Activity Programs for Knee Osteoarthritis: Systematic Review and Meta-Analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Medical Internet Research",
+      "editora": "JMIR Publications Inc."
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42022359658"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

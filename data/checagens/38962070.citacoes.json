@@ -1,0 +1,46 @@
+{
+  "pmid": "38962070",
+  "quando": "2026-12-09T14:24:07+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "This meta-analysis and systematic review included nine studies involving 456 KOA patients.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Interventions: VR exercise therapy used or VR exercise therapy combined with conventional rehabilitation",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The results indicated that VR-based exercise therapy significantly improved pain in patients with KOA compared to traditional rehabilitation treatment, and the difference was statistically significant (SMD, −1.53; 95% CI: −2.50 to −0.55, p = 0.002)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "the meta-analysis of WOMAC total scores for 253 KOA patients receiving VR-based exercise therapy demonstrated significant improvement compared to conventional rehabilitation, with statistically significant differences (MD, −14.79; 95% CI: −28.26 to −1.33; p = 0.03)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "VR exercise significantly improved the WOMAC pain score (MD, −0.93; 95% CI: −1.52 to −0.34; I2 = 0%; p = 0.002) compared to conventional rehabilitation",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "the improvements in WOMAC stiffness and physical function scores were not significant (MD, −0.01; 95% CI: −1.21 to 1.19; p = 0.99); (MD, −0.35; 95% CI: −0.79 to −0.09; p = 0.12)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "This study was supported by grants from the National Natural Science Foundation of China (No. 81774435).",
+      "resultado": "exato"
+    }
+  ]
+}

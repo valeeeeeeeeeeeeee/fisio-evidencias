@@ -1,0 +1,61 @@
+{
+  "pmid": "42192475",
+  "quando": "2026-12-09T09:26:35+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Comparators included other exercise interventions, usual care, or non-exercise control conditions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The review protocol was prospectively registered in PROSPERO (CRD420261296478).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "ClinicalTrials.gov was also searched for ongoing or unpublished trials.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Data extraction was performed independently by two reviewers using a standardized form.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Table 1 Characteristics of included randomized controlled trials in the qualitative synthesis (N = 17)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Risk of bias was assessed for all 17 trials using RoB 2.0 [26].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "A random-effects frequentist network meta-analysis was conducted in R using the netmeta package for the primary connected network [22].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "These findings support cautious interpretation of comparative estimates, particularly where sample sizes were small or intervention adherence may have differed across studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "These differences may influence treatment response through variation in training load, exposure, and functional demands [50, 51].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

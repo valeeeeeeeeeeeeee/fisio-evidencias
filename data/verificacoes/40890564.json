@@ -1,0 +1,187 @@
+{
+ "pmid": "40890564",
+ "versao_regras": 1,
+ "veredito": "reprovado",
+ "motivos": [
+  "AMSTAR 2 criticamente baixa: falhas críticas nos itens 7 (sem lista justificada de excluídos), 11 (métodos/heterogeneidade não informados) e 15 (viés de publicação não investigado para dor nem discutido)"
+ ],
+ "qualidade": {
+  "instrumento": "AMSTAR2",
+  "nota": null,
+  "classificacao": "criticamente_baixa",
+  "itens": [
+   {
+    "item": "1. Componentes PICO na pergunta e nos critérios de inclusão",
+    "atende": "sim",
+    "justificativa": "População (OA de joelho), intervenção (CKC), comparador (OKC) e desfechos (dor, função, QV) definidos.",
+    "trecho": "RCTs had to evaluate the interventions of CKC exercise therapy compared to OKC exercise therapy on patient‐reported outcomes of pain, physical function, or QoL."
+   },
+   {
+    "item": "2. Protocolo registrado antes da revisão",
+    "atende": "parcial",
+    "justificativa": "Registro PROSPERO citado, mas sem data do registro em relação ao início da revisão nem declaração de desvios do protocolo.",
+    "trecho": "was registered with PROSPERO (CRD42023470739)"
+   },
+   {
+    "item": "3. Justificativa da escolha dos desenhos de estudo",
+    "atende": "nao",
+    "justificativa": "Só ECRs incluídos, sem justificativa da restrição.",
+    "trecho": null
+   },
+   {
+    "item": "4. Busca abrangente na literatura",
+    "atende": "parcial",
+    "justificativa": "7 bases, estratégia no suplemento, checagem de referências e justificativa da restrição a inglês; sem registros de ensaios, literatura cinzenta ou consulta a especialistas.",
+    "trecho": "The electronic databases of PubMed, MEDLINE, EMBASE, CINAHL, PEDro, Scopus and Cochrane Library were searched from inception until April 2024."
+   },
+   {
+    "item": "5. Seleção de estudos em duplicata",
+    "atende": "sim",
+    "justificativa": "Dois revisores independentes na triagem e no texto completo.",
+    "trecho": "Full texts of potentially eligible articles were sourced and independently evaluated by two reviewers from the same pool of six."
+   },
+   {
+    "item": "6. Extração de dados em duplicata",
+    "atende": "sim",
+    "justificativa": "Dois revisores independentes.",
+    "trecho": "Data extraction was completed by two independent reviewers"
+   },
+   {
+    "item": "7. Lista justificada de estudos excluídos",
+    "atende": "nao",
+    "justificativa": "Não há lista de excluídos com motivos no texto nem entre os suplementos listados (Figure S1, Table S1, Table S2); 63 textos completos avaliados, 13 incluídos.",
+    "trecho": null
+   },
+   {
+    "item": "8. Descrição adequada dos estudos incluídos",
+    "atende": "parcial",
+    "justificativa": "Tabela 1 descreve população, diagnóstico, recrutamento e intervenções; desfechos e momento de seguimento por estudo não estão detalhados na tabela.",
+    "trecho": "TABLE 1 Overview of included studies."
+   },
+   {
+    "item": "9. Técnica adequada de avaliação do risco de viés",
+    "atende": "parcial",
+    "justificativa": "PEDro cobre alocação aleatória, sigilo e cegamento, mas não a seleção do resultado relatado.",
+    "trecho": "The risk of bias of included RCTs was evaluated using the Physiotherapy Evidence Database (PEDro) (PEDro 1999)."
+   },
+   {
+    "item": "10. Fontes de financiamento dos estudos incluídos",
+    "atende": "nao",
+    "justificativa": "Não relatadas.",
+    "trecho": null
+   },
+   {
+    "item": "11. Métodos adequados de meta-análise",
+    "atende": "nao_informado",
+    "justificativa": "Efeitos aleatórios com SMD e justificativa de homogeneidade clínica, mas os valores de heterogeneidade não são relatados no texto e as causas não foram investigadas (autores dizem que subgrupos não puderam ser analisados).",
+    "trecho": null
+   },
+   {
+    "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+    "atende": "nao",
+    "justificativa": "Sem análise de sensibilidade por risco de viés; só rebaixamento no GRADE.",
+    "trecho": null
+   },
+   {
+    "item": "13. Risco de viés considerado na interpretação",
+    "atende": "sim",
+    "justificativa": "Discussão considera o risco de viés e o GRADE foi rebaixado por PEDro médio < 7.",
+    "trecho": "As a result of this variability, all meta‐analyses conducted were downgraded as the average ROB of the studies within each meta‐analysis was < 7."
+   },
+   {
+    "item": "14. Explicação e discussão da heterogeneidade",
+    "atende": "sim",
+    "justificativa": "Discute heterogeneidade clínica de dosagem e diagnóstico como fonte de indirectness.",
+    "trecho": "This variability contributes to indirectness within our GRADE assessment"
+   },
+   {
+    "item": "15. Investigação do viés de publicação",
+    "atende": "nao",
+    "justificativa": "Funil/Egger só com >= 10 estudos: dor (9 estudos) não foi investigada; para função há só a Figure S1 suplementar, sem resultado nem discussão do impacto no texto (D1).",
+    "trecho": null
+   },
+   {
+    "item": "16. Conflitos de interesse e financiamento da revisão",
+    "atende": "sim",
+    "justificativa": "Autores declaram ausência de conflitos.",
+    "trecho": "The authors declare no conflicts of interest."
+   }
+  ]
+ },
+ "integridade": {
+  "resultado_script": "ok",
+  "bloqueios": [],
+  "ressalvas": []
+ },
+ "fidelidade": {
+  "citacoes_aprovadas": true,
+  "nao_encontrados": 0,
+  "erros_de_extracao": [],
+  "erros_menores": [],
+  "omissoes_revisadas": [
+   {
+    "exercicio": 0,
+    "campo": "series",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Os números vêm da dosagem de um estudo individual na Tabela 1 (ex.: Daşkapan, Moreira, Özüdoğru) ou da janela de seguimento (≤ 13 semanas); a categoria agrupada não tem dosagem sintetizada pelos autores (programas de 4 a 13 semanas, dosagens variadas)."
+   },
+   {
+    "exercicio": 0,
+    "campo": "repeticoes",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Os números vêm da dosagem de um estudo individual na Tabela 1 (ex.: Daşkapan, Moreira, Özüdoğru) ou da janela de seguimento (≤ 13 semanas); a categoria agrupada não tem dosagem sintetizada pelos autores (programas de 4 a 13 semanas, dosagens variadas)."
+   },
+   {
+    "exercicio": 0,
+    "campo": "carga",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Os números vêm da dosagem de um estudo individual na Tabela 1 (ex.: Daşkapan, Moreira, Özüdoğru) ou da janela de seguimento (≤ 13 semanas); a categoria agrupada não tem dosagem sintetizada pelos autores (programas de 4 a 13 semanas, dosagens variadas)."
+   },
+   {
+    "exercicio": 0,
+    "campo": "frequencia_semanal",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Os números vêm da dosagem de um estudo individual na Tabela 1 (ex.: Daşkapan, Moreira, Özüdoğru) ou da janela de seguimento (≤ 13 semanas); a categoria agrupada não tem dosagem sintetizada pelos autores (programas de 4 a 13 semanas, dosagens variadas)."
+   },
+   {
+    "exercicio": 0,
+    "campo": "duracao_semanas",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Os números vêm da dosagem de um estudo individual na Tabela 1 (ex.: Daşkapan, Moreira, Özüdoğru) ou da janela de seguimento (≤ 13 semanas); a categoria agrupada não tem dosagem sintetizada pelos autores (programas de 4 a 13 semanas, dosagens variadas)."
+   },
+   {
+    "exercicio": 1,
+    "campo": "series",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Os números vêm da dosagem de um estudo individual na Tabela 1 (ex.: Daşkapan, Moreira, Özüdoğru) ou da janela de seguimento (≤ 13 semanas); a categoria agrupada não tem dosagem sintetizada pelos autores (programas de 4 a 13 semanas, dosagens variadas)."
+   },
+   {
+    "exercicio": 1,
+    "campo": "repeticoes",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Os números vêm da dosagem de um estudo individual na Tabela 1 (ex.: Daşkapan, Moreira, Özüdoğru) ou da janela de seguimento (≤ 13 semanas); a categoria agrupada não tem dosagem sintetizada pelos autores (programas de 4 a 13 semanas, dosagens variadas)."
+   },
+   {
+    "exercicio": 1,
+    "campo": "carga",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Os números vêm da dosagem de um estudo individual na Tabela 1 (ex.: Daşkapan, Moreira, Özüdoğru) ou da janela de seguimento (≤ 13 semanas); a categoria agrupada não tem dosagem sintetizada pelos autores (programas de 4 a 13 semanas, dosagens variadas)."
+   },
+   {
+    "exercicio": 1,
+    "campo": "frequencia_semanal",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Os números vêm da dosagem de um estudo individual na Tabela 1 (ex.: Daşkapan, Moreira, Özüdoğru) ou da janela de seguimento (≤ 13 semanas); a categoria agrupada não tem dosagem sintetizada pelos autores (programas de 4 a 13 semanas, dosagens variadas)."
+   },
+   {
+    "exercicio": 1,
+    "campo": "duracao_semanas",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Os números vêm da dosagem de um estudo individual na Tabela 1 (ex.: Daşkapan, Moreira, Özüdoğru) ou da janela de seguimento (≤ 13 semanas); a categoria agrupada não tem dosagem sintetizada pelos autores (programas de 4 a 13 semanas, dosagens variadas)."
+   }
+  ],
+  "divergencias_p_ic_revisadas": []
+ },
+ "concorda_classificacao": true,
+ "observacoes": "Extração fiel: SMD de dor (-0,18; p = 0,048) e função (-0,24; IC -0,44 a -0,03; p = 0,022) conferidos no texto, curto prazo, CKC vs OKC; inversão de sinal para a convenção (positivo = a favor do 1º grupo) correta; ambos < 0,5 → nao_atende, concordo. Especificidade 'generico' correta (categorias agrupadas). Integridade ok (MEDLINE, DOI confere, PROSPERO CRD42023470739). Reprovação só por qualidade metodológica (AMSTAR 2), não por extração. Observação: na Tabela 1 do paper, Desai 2022 lista os mesmos exercícios para CKC e OKC (erro do próprio paper)."
+}

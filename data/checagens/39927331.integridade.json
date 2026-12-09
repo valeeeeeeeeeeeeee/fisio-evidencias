@@ -1,0 +1,29 @@
+{
+  "pmid": "39927331",
+  "doi": "10.3389/fphys.2025.1501458",
+  "quando": "2026-12-09T09:24:23+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "How effective is the addition of specific exercise therapy for patients after anterior cruciate ligament surgery? A systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Frontiers in Physiology",
+      "editora": "Frontiers Media SA"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "PubMed-not-MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42023476653"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ressalvas"
+}

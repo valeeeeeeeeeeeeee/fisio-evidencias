@@ -1,0 +1,27 @@
+{
+  "pmid": "41155865",
+  "doi": "10.3390/medicina61101879",
+  "quando": "2026-12-09T09:24:58+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Blood Flow Restriction Training in Knee Arthroplasty: A Systematic Review of Current Evidence on Postoperative Muscle Strength and Function",
+      "similaridade_titulo": 1.0,
+      "revista": "Medicina",
+      "editora": "MDPI AG"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD420250652404"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

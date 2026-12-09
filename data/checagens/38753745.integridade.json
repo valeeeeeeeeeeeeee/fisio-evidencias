@@ -1,0 +1,27 @@
+{
+  "pmid": "38753745",
+  "doi": "10.1371/journal.pone.0303641",
+  "quando": "2026-12-09T09:33:55+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "The impact of Yoga on patients with knee osteoarthritis: A systematic review and meta-analysis of randomized controlled trials",
+      "similaridade_titulo": 1.0,
+      "revista": "PLOS ONE",
+      "editora": "Public Library of Science (PLoS)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42024500240"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

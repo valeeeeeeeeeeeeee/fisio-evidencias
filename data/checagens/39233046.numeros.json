@@ -1,0 +1,60 @@
+{
+  "pmid": "39233046",
+  "quando": "2026-12-09T09:23:05+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "rs, with effect sizes ranging from −11.2 (95% CI, −16.0, −6.5 kg) for the most effective approach (PDE) to −4.7 (95% CI, −6.",
+        "the most effective approach (PDE) to −4.7 (95% CI, −6.7, −2.7 kg) for the least effective approach (DE). In terms of pain (0",
+        "highly significant for weight loss (−11.2, 95%CI: −16.0, −6.5 kg), followed by P (−9.3, 95%CI: −14.2,−4.5 kg), D (−4.9, 95%C"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "eason to implement this non- pharmaceutical intervention in daily clinical practice. RMD Open 2021;7, e001498. A. Shahid et a"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "on was at least 7% or the intensity at least 0.20% within a 35-week duration, as calculated from an efficacy equation (upper pr",
+        "intensity of weight reduction was 0.26% per week, within a 32-week duration, it would predict a significant improvement in phy",
+        "proximately 0.20% weight loss per week (SMC=0.32), within a 35-week duration (Fig. 3A). Our findings fit with a previous meta-"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "rs, with effect sizes ranging from −11.2 (95% CI, −16.0, −6.5 kg) for the most effective approach (PDE) to −4.7 (95% CI, −6.",
+        "the most effective approach (PDE) to −4.7 (95% CI, −6.7, −2.7 kg) for the least effective approach (DE). In terms of pain (0",
+        "highly significant for weight loss (−11.2, 95%CI: −16.0, −6.5 kg), followed by P (−9.3, 95%CI: −14.2,−4.5 kg), D (−4.9, 95%C"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "eason to implement this non- pharmaceutical intervention in daily clinical practice. RMD Open 2021;7, e001498. A. Shahid et a"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "on was at least 7% or the intensity at least 0.20% within a 35-week duration, as calculated from an efficacy equation (upper pr",
+        "intensity of weight reduction was 0.26% per week, within a 32-week duration, it would predict a significant improvement in phy",
+        "proximately 0.20% weight loss per week (SMC=0.32), within a 35-week duration (Fig. 3A). Our findings fit with a previous meta-"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

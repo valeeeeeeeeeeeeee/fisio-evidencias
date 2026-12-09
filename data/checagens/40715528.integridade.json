@@ -1,0 +1,27 @@
+{
+  "pmid": "40715528",
+  "doi": "10.1038/s41598-025-13568-1",
+  "quando": "2026-12-09T09:24:36+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Core exercises for performance, pain, and Lower-limb biomechanics in individuals with ACL-Reconstruction: A systematic review with Meta-analysis of randomized control trials",
+      "similaridade_titulo": 1.0,
+      "revista": "Scientific Reports",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42024608173"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

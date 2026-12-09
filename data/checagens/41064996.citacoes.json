@@ -1,0 +1,51 @@
+{
+  "pmid": "41064996",
+  "quando": "2026-12-09T14:30:19+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "A total of 476 participants were included in the studies, with ages ranging from 43 to 68 years.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The intervention period and frequency were substantially consistent across most studies, ranging from 6 to 10 weeks (short‐term) with sessions conducted 2–3 times per week.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Based on 3 studies [11, 14, 32], Pilates exercises reduced pain compared with no intervention in the short‐term (SMD −1.09; 95% CI −2.04 to −0.14; I 2 = 66%; p = 0.02; 3 studies; n = 66; low‐quality evidence) (Figure 2)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "Based on 5 studies [11, 14, 25, 28, 29], Pilates exercises did not reduce pain compared with conventional exercises in the short‐term (SMD −0.28; 95% CI −1.06 to 0.50; I 2 = 86%; p = 0.49; 5 studies; n = 210; very low‐quality evidence) (Figure 3)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "Based on 4 studies [25, 28, 29, 33], Pilates exercises did not increase knee health assessed with the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) compared with conventional exercises in the short‐term (SMD −0.14; 95% CI −1.12 to 0.85; I 2 = 91%; p = 0.78; 4 studies; n = 202; very low‐quality evidence) (Figure 4)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "Based on 2 studies [25, 33], Pilates exercises increased knee range of motion compared with conventional exercises in the short‐term (SMD 1.07; 95% CI 0.56 to 1.57; I 2 = 0%; p = 0.0001; 2 studies; n = 70; low‐quality evidence) (Supporting Information S3)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "Only two studies provided data on adverse events. Rêgo et al. (2023) stated that no participant experienced adverse effects related to the intervention, such as pain or musculoskeletal discomfort, during the treatment or between sessions [32]. Rabiei et al. (2023) reported no serious adverse events in the pain neuroscience education followed by Pilates exercises group or in the Pilates exercises group [30].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "This work was funded by the Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES) – Finance Code 001.",
+      "resultado": "exato"
+    }
+  ]
+}

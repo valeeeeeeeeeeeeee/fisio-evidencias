@@ -1,0 +1,128 @@
+{
+ "pmid": "42030701",
+ "versao_regras": 1,
+ "veredito": "aprovado_com_ressalvas",
+ "motivos": [
+  "AMSTAR 2 baixa (1 falha crítica: item 7, sem lista justificada de estudos excluídos)"
+ ],
+ "qualidade": {
+  "instrumento": "AMSTAR2",
+  "nota": null,
+  "classificacao": "baixa",
+  "itens": [
+   {
+    "item": "1. Componentes PICO na pergunta e nos critérios de inclusão",
+    "atende": "sim",
+    "justificativa": "Critérios de inclusão listam população, intervenção, comparadores, desfechos e desenho.",
+    "trecho": "Studies were included if they met the following criteria"
+   },
+   {
+    "item": "2. Protocolo registrado antes da revisão",
+    "atende": "parcial",
+    "justificativa": "Registro PROSPERO prospectivo (27/02/2024, busca até 10/07/2024); o texto não declara nem justifica desvios do protocolo.",
+    "trecho": "The review was prospectively registered through PROSPERO"
+   },
+   {
+    "item": "3. Justificativa dos desenhos de estudo incluídos",
+    "atende": "nao",
+    "justificativa": "Inclui ECR e ensaios não randomizados sem justificar a escolha (o abstract fala só em ECR).",
+    "trecho": null
+   },
+   {
+    "item": "4. Busca abrangente",
+    "atende": "parcial",
+    "justificativa": "4 bases, estratégia no Apêndice A, Google Scholar e listas de referências; sem registros de ensaios nem especialistas, literatura cinzenta excluída sem justificativa e busca de jul/2024 com mais de 12 meses até a publicação: sim parcial no limite.",
+    "trecho": "through 4 databases from inception until July 10th 2024"
+   },
+   {
+    "item": "5. Seleção em duplicata",
+    "atende": "sim",
+    "justificativa": "Seleção independente por três revisores.",
+    "trecho": "Three researchers (MM-T, UAP, MF-G) independently"
+   },
+   {
+    "item": "6. Extração em duplicata",
+    "atende": "sim",
+    "justificativa": "Extração por 4 revisores independentes.",
+    "trecho": "by 4 independent reviewers (IG-R, AL-R, LS-P, and RCCB)"
+   },
+   {
+    "item": "7. Lista justificada de estudos excluídos",
+    "atende": "nao",
+    "justificativa": "Não há lista de estudos excluídos com motivos no texto, e a lista completa de apêndices (A a AB) não inclui nenhuma; só o fluxograma.",
+    "trecho": null
+   },
+   {
+    "item": "8. Descrição adequada dos estudos incluídos",
+    "atende": "parcial",
+    "justificativa": "Características dos estudos nos Apêndices C, F e G (não abertos) e resumo de população, intervenção e comparador no texto.",
+    "trecho": "Appendix C. Characteristics of included studies in early knee"
+   },
+   {
+    "item": "9. Avaliação adequada do risco de viés",
+    "atende": "parcial",
+    "justificativa": "Risco de viés avaliado (Apêndice J, ferramenta no Apêndice B não aberto); texto cita sigilo de alocação e cegamento do avaliador; não dá para conferir os demais domínios.",
+    "trecho": "mainly unclear allocation concealment, lack"
+   },
+   {
+    "item": "10. Fontes de financiamento dos estudos incluídos",
+    "atende": "nao",
+    "justificativa": "Não relata o financiamento dos estudos incluídos.",
+    "trecho": null
+   },
+   {
+    "item": "11. Métodos de meta-análise adequados",
+    "atende": "sim",
+    "justificativa": "Modelo de efeitos aleatórios pré-especificado, SMD, I², análises de sensibilidade (pré-pós e ensaio não randomizado).",
+    "trecho": "ces (RT vs control/usual care) were used to estimate pooled effects."
+   },
+   {
+    "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+    "atende": "nao",
+    "justificativa": "Não há análise de sensibilidade por risco de viés nem restrição a estudos de baixo risco.",
+    "trecho": null
+   },
+   {
+    "item": "13. Risco de viés considerado na interpretação",
+    "atende": "sim",
+    "justificativa": "GRADE (inclui risco de viés) em todos os desfechos e discussão do risco de viés dos ensaios.",
+    "trecho": "Although many included trials had substantial risk of bias"
+   },
+   {
+    "item": "14. Explicação da heterogeneidade",
+    "atende": "sim",
+    "justificativa": "Heterogeneidade discutida e investigada por meta-regressão.",
+    "trecho": "likely due to variability in study"
+   },
+   {
+    "item": "15. Viés de publicação investigado",
+    "atende": "sim",
+    "justificativa": "Funil e teste de Egger (Apêndices L, P, T); impacto mencionado nas limitações.",
+    "trecho": "showed publication bias, low robustness in sensitivity analyses"
+   },
+   {
+    "item": "16. Conflitos de interesse e financiamento da revisão",
+    "atende": "sim",
+    "justificativa": "Sem financiamento específico; conflitos: nenhum.",
+    "trecho": "This research did not receive any speci"
+   }
+  ]
+ },
+ "integridade": {
+  "resultado_script": "ok",
+  "bloqueios": [],
+  "ressalvas": []
+ },
+ "fidelidade": {
+  "citacoes_aprovadas": true,
+  "nao_encontrados": 0,
+  "erros_de_extracao": [],
+  "erros_menores": [
+   "Exercício 0: o paper traz duas medianas de duração para a OA pré-cirúrgica ('Median intervention duration was 12 weeks' e 'RT interventions ranged from 3 to 130 weeks (median: 10 weeks)'); a extração usa 10 semanas (frase específica do treinamento resistido, coerente com as outras fases), mas as observações não registram a inconsistência do próprio paper."
+  ],
+  "omissoes_revisadas": [],
+  "divergencias_p_ic_revisadas": []
+ },
+ "concorda_classificacao": true,
+ "observacoes": "Reverificação após refazer a extração: as omissões anteriores (duração mediana e intensidade 'moderate' nos 3 exercícios) foram corrigidas e conferidas no texto, cada uma na seção da fase certa (OA pré-cirúrgica: 3x/sem, 3 séries, 8-12 reps, moderada, mediana 10 sem; pré-operatório: idem, mediana 4 sem; pós-ATJ: idem, 8-12 reps 42%, moderada 32%, mediana 8 sem). Progressão e supervisão null: o texto não dá progressão por fase e a entrega presencial é só a maioria (54-69%), então null é adequado. Desfechos 0-5 conferidos (fase, comparação RT vs controle/cuidado usual, seguimento até 6 meses); inversão de sinal do SMD correta (negativo no paper = a favor de RT, como o próprio texto diz 'favouring RT'). Níveis: ex. 0 recomendado (dor 0,63 e função 0,55, P < 0,001), ex. 1 não atende (dor P = 0,310; função P = 0,050, que os autores chamam de significativa, mas não cumpre p < 0,05: conservador e correto), ex. 2 recomendado (função 0,63, P = 0,030, GRADE baixo): concordo. Especificidade 'generico' correta (categoria agrupada de meta-análise). Integridade ok: PROSPERO registrado em 27/02/2024 antes da busca, MEDLINE, sem financiamento e sem conflitos. AMSTAR 2: item 4 dado como parcial no limite (literatura cinzenta excluída sem justificativa); se fosse 'não', haveria 2 falhas críticas (criticamente baixa)."
+}

@@ -1,0 +1,27 @@
+{
+  "pmid": "42063015",
+  "doi": "10.1186/s12891-026-09914-7",
+  "quando": "2026-12-09T14:33:57+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effects of foot core training combined with hip and knee strengthening on patients with patellofemoral pain: a randomized controlled trial",
+      "similaridade_titulo": 1.0,
+      "revista": "BMC Musculoskeletal Disorders",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ChiCTR",
+        "id": "ChiCTR2400087664"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

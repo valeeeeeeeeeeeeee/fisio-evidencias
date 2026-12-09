@@ -1,0 +1,61 @@
+{
+  "pmid": "40615833",
+  "quando": "2026-12-09T14:31:38+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "this study adhered to the PICOS framework",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "This network meta-analysis (NMA) was prospectively registered with PROSPERO (CRD42024578401)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Due to practical limitations in language proficiency and available resources, the search was restricted to studies published in English and Chinese.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two researchers independently screened and extracted data following a double-blind review process.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two researchers independently screened and extracted data following a double-blind review process.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Data extraction included details such as the first author's name, publication year, sample size, participant age, intervention period, and outcome indicators.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The risk of bias for each sub-dimension was summarized using the Revised Cochrane Risk-of-Bias Tool for Randomized Trials (ROB2)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "due to insufficient clarity regarding randomization, allocation concealment, and blinding methods in the majority of studies, all three outcome measures were initially downgraded",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "the studies included in this review exhibited significant heterogeneity in terms of exercise intensity, intervention duration, and training frequency",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Publication bias for the outcome measures was assessed using a funnel plot.",
+      "resultado": "exato"
+    }
+  ]
+}

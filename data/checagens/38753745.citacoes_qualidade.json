@@ -1,0 +1,56 @@
+{
+  "pmid": "38753745",
+  "quando": "2026-12-09T09:35:10+00:00",
+  "total": 9,
+  "exatos": 9,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "At least one of the following outcome measures was required: pain, stiffness, physical function, activity of daily living (ADL) or QOL.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The complete protocol of this meta-analysis was uploaded and registered on the PROSPERO platform with the registration number: CRD42024500240.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "There has been a persistent lack of systematic reviews and meta-analyses specifically examining randomized controlled trials (RCTs) on the use of yoga for treating patients with KOA.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "All the retrieved records were screened by researchers (Lu and Kang) simultaneously during the same time period.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "This process was independently conducted by researchers (Lu and Kang), who created a table for data extraction.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Table 1 shows the baseline characteristics of patients included in the 8 randomized controlled trials.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The assessment included the following domains: selection bias (random sequence generation, allocation concealment), performance bias (blinding of participants and personnel), detection bias (blinding of outcome assessment), attrition bias (incomplete outcome data), and reporting bias (selective reporting).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "Otherwise, if the Q test results were significant (P<0.05 or I2>50%), a random-effect model would be used in the meta-analysis [31].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "To explore the sources of heterogeneity, we conducted a subgroup analysis based on the duration of pain intervention.",
+      "resultado": "exato"
+    }
+  ]
+}

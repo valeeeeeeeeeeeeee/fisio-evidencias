@@ -1,0 +1,51 @@
+{
+  "pmid": "40452037",
+  "quando": "2026-12-09T14:25:46+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Interventions included walking, low-impact walking, backward walking, cycling, aquatic exercise, yoga, Tai Chi, Baduanjin, Wuqinxi, and Pilates, with control groups involving exercise training and placebo",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two investigators independently performed study selection using predefined inclusion criteria, with discrepancies resolved through consensus or third-party adjudication.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Data collection involved two researchers extracting data and then pooling it, including: first author of the study, publication year, country, age of participants, sample size, intervention method, treatment duration, and outcome assessment.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "assessing: sequence generation of randomization, allocation concealment, blinding of researchers and patients, blinding of outcome assessment, incomplete outcome data, selective reporting of results, and other sources of bias",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Second, the methodological quality of included trials was variable.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "First, significant clinical heterogeneity was observed across studies, particularly in exercise protocols",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "To assess the potential for publication bias, the comparison-adjusted funnel plot was utilized.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

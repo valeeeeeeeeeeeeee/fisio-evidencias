@@ -1,0 +1,27 @@
+{
+  "pmid": "41064996",
+  "doi": "10.1111/1756-185x.70434",
+  "quando": "2026-12-09T14:30:14+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effect of Pilates Exercise on Health‐Related Outcomes in Patients With Knee Osteoarthritis: A Systematic Review and Meta‐Analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "International Journal of Rheumatic Diseases",
+      "editora": "Wiley"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42024532727"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

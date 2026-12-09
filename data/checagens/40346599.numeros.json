@@ -1,0 +1,28 @@
+{
+  "pmid": "40346599",
+  "quando": "2026-12-09T09:24:27+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 3,
+      "campo": "series",
+      "trechos_no_texto": [
+        "ng. The exercise was performed 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between se",
+        "eet. The exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between se",
+        "wn. This exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between ea"
+      ]
+    },
+    {
+      "exercicio": 4,
+      "campo": "series",
+      "trechos_no_texto": [
+        "ng. The exercise was performed 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between se",
+        "eet. The exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between se",
+        "wn. This exercise was repeated 15 times per set, a total of 3 sets were performed, and the patient rested for 1 min between ea"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

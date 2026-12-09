@@ -1,0 +1,57 @@
+{
+  "pmid": "39354997",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "Integridade: números incoerentes que afetam desfechos primários (Tabela 1 com linhas duplicadas: Lysholm basal = altura, peso = IMC; ROM do CON aos 6 meses 125.395 ± 18.554 no abstract/discussão vs 128.290 ± 5.748 nos resultados; TCAI do abstract 3.219/4.574 incompatível com 0.032/0.024 do texto; 'no significant differences ... (all p < 0.05)') e exclusão pós-randomização de 42 de 118 participantes 'to follow the 1:1 matching requirement', sem ITT: reprovação por integridade, que uma nova extração não resolve",
+    "extração com erros: refazer (duração do programa de 6 meses omitida em duracao_semanas)",
+    "PEDro 4/10 (regular) e ECR sem registro identificado"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 4,
+    "classificacao": "regular",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade especificados", "atende": "sim", "justificativa": "Critérios de inclusão e exclusão descritos.", "trecho": "The inclusion criteria of the study were participation in ultimate frisbee sports for more than 6 months, 18–45 years old"},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Sequência gerada por computador, 1:1.", "trecho": "The randomization process was conducted using a computer-generated sequence to ensure allocation concealment."},
+      {"item": "3. Alocação sigilosa", "atende": "nao", "justificativa": "Só afirma que a sequência computadorizada 'garante' o sigilo; nenhum método de ocultação (envelopes, central) descrito. Além disso, o pareamento 1:1 pós-randomização quebra a alocação original.", "trecho": null},
+      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Tabela 1 mostra VAS, IKDC, ROM e TCAI semelhantes (p > 0,2), apesar das linhas duplicadas (Lysholm/altura, peso/IMC) e do texto dizer 'all p < 0.05'.", "trecho": "Table 1 presents the baseline characteristics demonstrating no significant differences between groups"},
+      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Cegamento de participantes não relatado (controle sem exercício).", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Não relatado.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Médicos mediram ROM/TCAI; não há menção a cegamento do avaliador.", "trecho": null},
+      {"item": "8. Desfecho em > 85% dos alocados", "atende": "nao", "justificativa": "118 randomizados, 76 analisados (64%).", "trecho": null},
+      {"item": "9. Intenção de tratar", "atende": "nao", "justificativa": "Desistentes excluídos e participantes descartados para manter pareamento 1:1; análise apenas dos 76 restantes.", "trecho": null},
+      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "Teste t independente entre grupos para todos os desfechos.", "trecho": "The two samples were compared using an independent samples t test"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Médias e DP por grupo para IKDC.", "trecho": "6-month follow-up | 87.789 ± 4.437 | 93.315 ± 1.847 | <0.001"}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": [
+      "ECR sem número de registro encontrado no texto disponível",
+      "Números incoerentes nos desfechos primários: Tabela 1 duplica linhas (Height = Lysholm; Weight = BMI, peso de 21 kg), ROM do CON aos 6 meses difere entre abstract (125.395 ± 18.554) e resultados (128.290 ± 5.748), TCAI do abstract (3.219, 4.574) não bate com o texto (0.032, 0.024) nem por fator de escala, e o texto diz 'no significant differences ... (all p < 0.05)'",
+      "Exclusão pós-randomização: 118 randomizados, 76 analisados após descartar participantes para manter 'the 1:1 matching requirement' e parear por sexo e nível de exercício",
+      "Aprovação ética B-2023-107 com tratamento desde julho de 2022 e consentimento 'by the participants’ legal guardians/next of kin' em adultos de 18-45 anos: inconsistências de relato"
+    ]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [
+      "exercicios[0].duracao_semanas = null, mas o paper informa a duração do programa: 'This program was monitored and adjusted over a six-month period' e 'After 6 months interventions' (campo é texto; cabia '6 meses'). Dosagem omitida muda a linha da planilha."
+    ],
+    "erros_menores": [
+      "eventos_adversos 'Não informado' está correto, mas observacoes não registra a exclusão pós-randomização de 42 participantes nem as incoerências do abstract no TCAI"
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "omissao", "justificativa": "Os trechos de seguimento coincidem com a duração da intervenção: o abstract diz que o programa foi 'monitored and adjusted over a six-month period' e os métodos falam em 'After 6 months interventions'; o revisor anotou 'seis meses' em observacoes mas deixou o campo null."}
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": false,
+  "classificacao_corrigida": [
+    {"exercicio": 0, "nivel": "nao_atende", "motivo": "Critério 'promissor' exige melhora intragrupo SIGNIFICATIVA >= MCID; o paper não testou a mudança intragrupo basal → 6 meses (a própria justificativa admite). Entre grupos, as diferenças são < MCID (VAS 1 mês 0,79 vs 2; Lysholm 1 mês 3,7 vs 10; IKDC 6 meses 5,5 vs 11,5) e os primários de dor/função não diferem aos 6 meses. O controle também melhorou o IKDC em ~16,7 pontos, então a melhora intragrupo não é atribuível ao exercício."}
+  ],
+  "observacoes": "Especificidade 'generico' correta: o paper só lista modalidades (força, aeróbico, flexibilidade, neuromuscular, aquático); a dosagem está em tabelas suplementares não disponíveis. Mesmo com a extração refeita, o estudo deve ficar reprovado por integridade (dados incoerentes nos desfechos primários e quebra da randomização)."
+}

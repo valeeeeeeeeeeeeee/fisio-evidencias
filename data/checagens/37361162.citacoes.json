@@ -1,0 +1,71 @@
+{
+  "pmid": "37361162",
+  "quando": "2026-12-09T09:22:37+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Overall, 1,174 cases in 17 RCTs were included, of which 598 and 576 were in the treatment and control groups, respectively.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Subgroup analysis was performed according to the exercise types of the 17 studies, which were classified into three groups as follows: the Taijiquan group, the Baduanjin group and the other groups.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Subgroup analysis was performed according to the exercise types of the 17 studies, which were classified into three groups as follows: the Taijiquan group, the Baduanjin group and the other groups.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "Subgroup analysis was performed according to the exercise types of the 17 studies, which were classified into three groups as follows: the Taijiquan group, the Baduanjin group and the other groups.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "Subgroup analysis showed a significant improvement in pain scores in the Taijiquan group (SMD = −0.51; 95% CI: −0.89 to 0.13; p = 0.008) compared with the control group.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "Pain scores in the Baduanjin group (SMD = −0.13; 95% CI: −0.39 to 0.13; p = 0.33) and the other groups (SMD = −0.05; 95% CI: −0.30 to 0.20; p = 0.71)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "As shown in Figure 10, the physical function scores in the Taijiquan (SMD = −0.43; 95% CI: −0.79 to 0.07; p = 0.02) and Baduanjin (SMD = −0.52; 95% CI −0.97 to 0.07; p = 0.02) groups were better than that in the control group.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "As shown in Figure 10, the physical function scores in the Taijiquan (SMD = −0.43; 95% CI: −0.79 to 0.07; p = 0.02) and Baduanjin (SMD = −0.52; 95% CI −0.97 to 0.07; p = 0.02) groups were better than that in the control group.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "the physical function in the Yijinjing and Wuqinxi groups (SMD = −0.17; 95% CI: −0.64 to 0.31; p = 0.49) compared with the control group had no significant difference",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[5].trecho",
+      "trecho": "Pain scores in the Baduanjin group (SMD = −0.13; 95% CI: −0.39 to 0.13; p = 0.33) and the other groups (SMD = −0.05; 95% CI: −0.30 to 0.20; p = 0.71)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "eventos_adversos.trecho",
+      "trecho": "Although two Taijiquan groups mentioned symptoms of discomfort in the included articles, one (26) had mild muscle soreness and complaints of foot and knee pain in the first few days, and one (29) complained of pain in the feet and knees.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

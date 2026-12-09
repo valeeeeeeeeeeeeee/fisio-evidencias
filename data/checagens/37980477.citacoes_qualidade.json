@@ -1,0 +1,66 @@
+{
+  "pmid": "37980477",
+  "quando": "2026-12-09T09:23:34+00:00",
+  "total": 11,
+  "exatos": 11,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The inclusion criteria were as follows [25, 26]: (1) 18–40 years of age",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "Participants were randomly allocated to one of the two study groups at a ratio of 1:1.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "placed in a sequentially numbered, sealed, opaque envelope prior to the recruitment of participants",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "There was no significant difference between the groups at baseline for gender, affected side, stature, body mass, age, worst pain, and AKPS (Table 2).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "the participants and therapists involved in home exercise and health education was not blinded",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "the participants and therapists involved in home exercise and health education was not blinded",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "Participants presented to the hospital for baseline and six-week assessments conducted by a physiotherapist who was blinded to the treatment allocation.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "No participant was lost during follow-up, and all patients completed follow-up at six weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The intention-to-treat principle was not adopted because no participants dropped out during the trial.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "delta analysis revealed that intervention group had significantly greater increases in worst pain (P < 0.01) and pain with ADL (P < 0.01) when compared with control group",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "VAS worst pain | 50.5(12.0) | 49.6(9.2) | 29.4(12.8) | 47.8(8.8) | -21.1(7.5) * | -1.8(3.2) * | -19.3(-23.2 to -15.5) #",
+      "resultado": "exato"
+    }
+  ]
+}

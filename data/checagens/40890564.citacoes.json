@@ -1,0 +1,41 @@
+{
+  "pmid": "40890564",
+  "quando": "2026-12-09T14:28:00+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "651 participants (166 men and 341 women from 9 studies (Bennell et al. 2014, 2020; Daşkapan et al. 2013; Desai et al. 2022; Girgin et al. 2020; Jan et al. 2009; Moreira et al. 2021; Özüdoğru and Gelecek 2023; Verma 2012) with 4 studies (Adegoke et al. 2019; Gbiri et al. 2013; Olagbegi et al. 2016; Shah 2014) not reporting the male/female split of their sample) with knee OA were included in this review.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Common CKC exercises included step up/down, squat variations, lunge variations, single leg stance, leg press, calf raise, hip strengthening exercise, and balance training.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "Common OKC exercises include knee extension and flexion, single leg raise, and hip adductor and abductor strengthening.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The results of the meta‐analysis demonstrated low‐certainty evidence of a small effect size that CKC exercise was superior in improving pain compared to OKC exercise in the short‐term (SMD –0.18, 95% CI –0.37 to < 0.00; p = 0.048)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "The results of the meta‐analysis demonstrated low‐certainty evidence of a small effect size that CKC exercise was superior in improving physical function compared to OKC exercise in the short‐term (SMD –0.24, 95% CI –0.44 to −0.03, p = 0.022)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare no conflicts of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

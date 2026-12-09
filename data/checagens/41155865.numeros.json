@@ -1,0 +1,24 @@
+{
+  "pmid": "41155865",
+  "quando": "2026-12-09T09:25:03+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 1,
+      "campo": "series",
+      "trechos_no_texto": [
+        "isometric voluntary contraction. The exercise consisted of three sets of 10 reps, with each rep including 3 s each of eccentric,"
+      ]
+    },
+    {
+      "exercicio": 2,
+      "campo": "series",
+      "trechos_no_texto": [
+        "isometric voluntary contraction. The exercise consisted of three sets of 10 reps, with each rep including 3 s each of eccentric,"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

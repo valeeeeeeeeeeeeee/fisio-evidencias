@@ -1,0 +1,61 @@
+{
+  "pmid": "36262252",
+  "quando": "2026-12-09T09:22:04+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "The fifteen studies included 1,436 participants (704 comparisons and 732 interventions) with KOA. The mean age was 66 years (range 58–73)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "Three components were required for high compliance with ACSM-recommended intervention standards: resistance training, flexibility training, and cardiorespiratory training.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "The most widely used program is a comprehensive lower limb training of 8–12 repetitions per set, 3 days a week, with interventions ranging from 4 weeks to 18 months.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "the uncertain-compliance group included only one or two of the three.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[1]",
+      "trecho": "The most widely used program is a comprehensive lower limb training of 8–12 repetitions per set, 3 days a week, with interventions ranging from 4 weeks to 18 months.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The SMD was −0.31 (95% CI −0.47, −0.14) (p < 0.001) for the subgroup with a high-ACSM compliance ratio.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "The SMD for the subgroup with uncertain ACSM compliance was −0.55 (95% CI −0.69, −0.41) (p < 0.001)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "The pooled SMD for the study interventions with high ACSM compliance was −0.21 (95 % CI −0.38, −0.05) (p = 0.010) in the subgroup analysis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "The SMD was −0.61 (95% CI −0.82, −0.40) (p < 0.001) for study interventions with ambiguous compliance.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare that the research was conducted without any commercial or financial relationships construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

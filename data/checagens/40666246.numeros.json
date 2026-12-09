@@ -1,6 +1,6 @@
 {
   "pmid": "40666246",
-  "quando": "2026-12-08T18:20:30+00:00",
+  "quando": "2026-12-09T09:24:32+00:00",
   "aprovado": true,
   "numeros_sem_suporte": [],
   "texto_disponivel": true,
@@ -14,5 +14,6 @@
         "with 5 sets commonly performed. This protocol is often done daily or several times per week. Isometric exercises may activate"
       ]
     }
-  ]
+  ],
+  "divergencias_p_ic": []
 }

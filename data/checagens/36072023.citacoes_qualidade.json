@@ -1,0 +1,46 @@
+{
+  "pmid": "36072023",
+  "quando": "2026-12-09T07:10:13+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "No restriction on the year of publication or language were used.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Then, all of the data were independently reviewed by the other author (AP).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "The initial literature search along with study identification, screening, quality assessment and data extraction were all completed by one researcher (KD). Then, all of the data were independently reviewed by the other author (AP).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "The extracted data from the studies (Table 1) included: study design, injury, population (including patient age and sex), exercise/psychosocial intervention (including rehabilitation stage and duration) and main findings.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "It is therefore unclear whether the RTS rate was an effect of the intervention per se, or the natural result of time having passed since injury.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "The inconsistencies observed in the RTS rates could be due to various reasons.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

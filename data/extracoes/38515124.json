@@ -1,0 +1,325 @@
+{
+ "pmid": "38515124",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Meta-análise de ECRs de exercício mente-corpo vs controle em OA de joelho, com dor e função."
+ },
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Pacientes com osteoartrite de joelho confirmada, 17 artigos (18 estudos)",
+  "n_total": 1122,
+  "n_estudos": 18,
+  "idade_media": null,
+  "trecho": "A total of 17 articles (18 studies) were included in this study, including two studies extracted from the paper of Liu et al. [18], with a total sample of 1122 people."
+ },
+ "grupos": [
+  {
+   "nome": "Tai chi",
+   "tipo": "exercicio",
+   "n": 643
+  },
+  {
+   "nome": "Ioga",
+   "tipo": "exercicio",
+   "n": 323
+  },
+  {
+   "nome": "Baduanjin",
+   "tipo": "exercicio",
+   "n": 180
+  },
+  {
+   "nome": "Controle",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Tai chi (tai chi)",
+   "descricao": "Tai chi como modalidade; 10 estudos; movimentos não descritos na revisão. Sessões de 20 a 60 min (Tabela 2, por estudo).",
+   "grupo": "Tai chi",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "2-5x/semana (faixa dos estudos de tai chi)",
+   "duracao_semanas": "8 a 24 (faixa dos estudos de tai chi)",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "The duration of the mind–body exercises ranged from 8 to 24 weeks, with 2–5 exercise sessions per week.",
+    "Lee H J et al., 2009 [27] | Tai Chi | 60 min | 2 | / | / | / | 8 weeks |  | No adverse event",
+    "Hu X Y et al., 2020 [25] | Tai Chi | 60 min | 3 | Healthy education | / | / | 24 weeks |  | /",
+    "Tsai P-F et al., 2013 [29] | Tai Chi | 20/40 min | 3 | Healthy education | / | / | 20 weeks |  | No adverse event",
+    "Liu J et al., 2019A [18] | Tai Chi | 60 min | 5 | Healthy education | 60 min | 1 | 12 weeks |  | No adverse event",
+    "Jingya L et al., 2019 [28] | Tai Chi | 60 min | 4 | / | / | / | 16 weeks |  | /"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Dor e função: SMD agrupado do subgrupo a favor do exercício, significativo e >= 0,5 (regra provisória SMD).",
+    "desfechos_base": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "nome": "Ioga (yoga)",
+   "descricao": "Ioga como modalidade; 4 estudos; posturas não descritas na revisão. Sessões de 30 a 60 min (Tabela 2, por estudo).",
+   "grupo": "Ioga",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "3-5x/semana (faixa dos estudos de ioga)",
+   "duracao_semanas": "8 a 12 (faixa dos estudos de ioga)",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Bennell K L et al., 2022 [21] | Yoga | 30nin | 3 | Healthy education | / | / | 12 weeks |  | No adverse event",
+    "Cheung C et al., 2014 [23] | Yoga | 30/60 min | 5 | / | / | / | 8 weeks |  | No adverse event",
+    "Cheung C et al., 2017 [24] | Yoga | 30/45 min | 5 | Healthy education | / | / | 8 weeks |  | No adverse event",
+    "Kuntz A B et al., 2018 [26] | Yoga | 60 min | 3 | Meditation | 60 min | 3 | 12 weeks |  | No adverse event"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Dor e função: SMD agrupado do subgrupo significativo e >= 0,5.",
+    "desfechos_base": [
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "nome": "Baduanjin (baduanjin)",
+   "descricao": "Baduanjin como modalidade; 4 estudos; movimentos não descritos na revisão. Sessões de 30 a 60 min (Tabela 2, por estudo).",
+   "grupo": "Baduanjin",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": "3-5x/semana (faixa dos estudos de baduanjin)",
+   "duracao_semanas": "8 a 12 (faixa dos estudos de baduanjin)",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "An B et al., 2008 [19] | Baduanjin | 30 min | 5 | / | / | / | 8 weeks |  | No adverse event",
+    "Liu J et al., 2019B [18] | Baduanjin | 60 min | 5 | Healthy education | 60 min | 1 | 12 weeks |  | No adverse event",
+    "Ye J et al., 2019 [32] | Baduanjin | 40 min | 3 | / | / | / | 12 weeks |  | No adverse event",
+    "Ye J et al., 2020 [33] | Baduanjin | 40 min | 3 | / | / | / | 12 weeks |  | No adverse event"
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "Função: SMD 0,97 significativo (>= 0,5); na dor o IC inclui o nulo.",
+    "desfechos_base": [
+     7
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Dor (SMD)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "imediatamente após a intervenção (8 a 24 semanas)",
+   "comparacao": "Exercício mente-corpo vs controle",
+   "resultado": "SMD -0,65 (IC95% -0,87 a -0,42), p < 0,00001 (paper; sinal invertido na extração: positivo = a favor do exercício)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.65,
+   "ic95_inferior": 0.42,
+   "ic95_superior": 0.87,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (SMD >= 0,5)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "mind–body exercise was significantly better than was the control intervention at improving pain (random-effects model, SMD = -0.65; 95% CI = -0.87, -0.42; p < 0.00001)"
+  },
+  {
+   "instrumento": "Função física (SMD)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "imediatamente após a intervenção (8 a 24 semanas)",
+   "comparacao": "Exercício mente-corpo vs controle",
+   "resultado": "SMD -0,82 (IC95% -1,03 a -0,62), p < 0,00001 (paper; sinal invertido)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.82,
+   "ic95_inferior": 0.62,
+   "ic95_superior": 1.03,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (SMD >= 0,5)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "mind–body exercise was significantly better than was the control condition at improving physical function (random-effects model, SMD = -0.82; 95% CI: -1.03, -0.62; p < 0.00001)"
+  },
+  {
+   "instrumento": "Dor (SMD)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "imediatamente após a intervenção (8 a 24 semanas)",
+   "comparacao": "Tai chi vs controle",
+   "resultado": "Subgrupo tai chi: SMD -0,69 (IC95% -0,97 a -0,41) (sinal invertido)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.69,
+   "ic95_inferior": 0.41,
+   "ic95_superior": 0.97,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (SMD >= 0,5)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Taichi | 10 | 643 | -0.69 [-0.97, -0.41] | 0.005 | 62% | 0.000"
+  },
+  {
+   "instrumento": "Função física (SMD)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "imediatamente após a intervenção (8 a 24 semanas)",
+   "comparacao": "Tai chi vs controle",
+   "resultado": "Subgrupo tai chi: SMD -0,82 (IC95% -1,16 a -0,48) (sinal invertido)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.82,
+   "ic95_inferior": 0.48,
+   "ic95_superior": 1.16,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (SMD >= 0,5)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Taichi | 10 | 643 | -0.82 [-1.16, -0.48] | 0.000 | 73% | 0.000"
+  },
+  {
+   "instrumento": "Dor (SMD)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "imediatamente após a intervenção (8 a 24 semanas)",
+   "comparacao": "Ioga vs controle",
+   "resultado": "Subgrupo ioga: SMD -0,83 (IC95% -1,48 a -0,18) (sinal invertido)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.83,
+   "ic95_inferior": 0.18,
+   "ic95_superior": 1.48,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (SMD >= 0,5)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Yoga | 4 | 323 | -0.83 [-1.48, -0.18] | 0.002 | 80% | 0.002"
+  },
+  {
+   "instrumento": "Função física (SMD)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "imediatamente após a intervenção (8 a 24 semanas)",
+   "comparacao": "Ioga vs controle",
+   "resultado": "Subgrupo ioga: SMD -0,66 (IC95% -0,95 a -0,37) (sinal invertido)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.66,
+   "ic95_inferior": 0.37,
+   "ic95_superior": 0.95,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (SMD >= 0,5)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Yoga | 4 | 323 | -0.66 [-0.95, -0.37] | 0.29 | 20% | 0.000"
+  },
+  {
+   "instrumento": "Dor (SMD)",
+   "dominio": "dor",
+   "primario": null,
+   "momento": "imediatamente após a intervenção (8 a 24 semanas)",
+   "comparacao": "Baduanjin vs controle",
+   "resultado": "Subgrupo baduanjin: SMD -0,42 (IC95% -0,97 a 0,12), IC inclui o nulo (sinal invertido)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.42,
+   "ic95_inferior": -0.12,
+   "ic95_superior": 0.97,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (SMD >= 0,5)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Baduanjin | 4 | 180 | -0.42 [-0.97, 0.12] | 0.02 | 68% | 0.13"
+  },
+  {
+   "instrumento": "Função física (SMD)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "imediatamente após a intervenção (8 a 24 semanas)",
+   "comparacao": "Baduanjin vs controle",
+   "resultado": "Subgrupo baduanjin: SMD -0,97 (IC95% -1,28 a -0,66) (sinal invertido)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.97,
+   "ic95_inferior": 0.66,
+   "ic95_superior": 1.28,
+   "p_valor": null,
+   "p_operador": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (SMD >= 0,5)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Baduanjin | 4 | 180 | -0.97 [-1.28, -0.66] | 0.97 | 0% | 0.000"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Quase nenhum evento adverso relatado nos estudos incluídos.",
+  "trecho": "There were almost no reports of adverse events related to mind–body exercises."
+ },
+ "financiamento_conflitos": {
+  "descricao": "Financiamento: não se aplica (\"Not applicable\"); sem conflitos de interesse.",
+  "trecho": "Funding\nNot applicable."
+ },
+ "observacoes": "Dosagem como faixa dos estudos de cada modalidade (Tabela 2, por estudo). Grupos n do subgrupo de dor (Tabela 3 participantes); SMD com sinal invertido (paper: negativo = a favor do exercício). Controles: educação em saúde, fisioterapia, controle de atenção ou nada."
+}

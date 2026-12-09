@@ -1,0 +1,462 @@
+{
+ "pmid": "40615833",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "NMA de ensaios de exercício pós-LCA com desfechos de força e função; elegível"
+ },
+ "condicao": "lca",
+ "populacao": {
+  "descricao": "Pacientes após reconstrução do LCA, 38 ECRs",
+  "n_total": 1345,
+  "n_estudos": 38,
+  "idade_media": null,
+  "trecho": "This study included 38 articles that assessed the impact of various exercise therapies on rehabilitation outcomes following ACLR, involving a total of 1,345 patients"
+ },
+ "grupos": [
+  {
+   "nome": "Terapia por exercício (categoria)",
+   "tipo": "exercicio",
+   "n": null
+  },
+  {
+   "nome": "Reabilitação convencional (RR)",
+   "tipo": "controle",
+   "n": null
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Treinamento de vibração de corpo inteiro (Whole-Body Vibration Training, WBVT)",
+   "descricao": "Exercícios em plataforma vibratória (agachamentos, avanços, elevação de panturrilha); categoria agrupada na meta-análise.",
+   "grupo": "Terapia por exercício (categoria)",
+   "series": null,
+   "repeticoes": null,
+   "carga": "intensidade aumentada pela frequência de vibração e carga",
+   "frequencia_semanal": "2–3x/semana, 15–30 min/sessão",
+   "duracao_semanas": "6–12",
+   "progressao": "intensidade aumentada gradualmente (descrição geral)",
+   "supervisionado": null,
+   "trechos": [
+    "The intensity is gradually increased by adjusting the vibration frequency and load, with training performed 2–3 times per week, each session lasting 15–30 min, and the intervention period typically lasts 6–12 weeks."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem desfecho de dor/função/satisfação com efeito agrupado significativo e >= MCID; só força muscular. Força de quadríceps SMD 1,66 (IC 0,44 a 2,87) não conta como desfecho clínico.",
+    "desfechos_base": [
+     0,
+     9
+    ]
+   }
+  },
+  {
+   "nome": "Reabilitação aquática (Water Rehabilitation, WR)",
+   "descricao": "Exercícios na água (caminhar, correr, extensão de joelho); categoria agrupada na meta-análise.",
+   "grupo": "Terapia por exercício (categoria)",
+   "series": null,
+   "repeticoes": null,
+   "carga": "intensidade por profundidade da água e resistência",
+   "frequencia_semanal": "3x/semana, 30–60 min/sessão",
+   "duracao_semanas": "4–12",
+   "progressao": "intensidade aumentada gradualmente (descrição geral)",
+   "supervisionado": null,
+   "trechos": [
+    "The intensity is gradually increased by adjusting the water depth and resistance, with training performed 3 times per week, each session lasting 30–60 min, and the intervention period typically lasts 4–12 weeks."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem desfecho de dor/função/satisfação com efeito agrupado significativo e >= MCID; só força muscular.",
+    "desfechos_base": [
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "nome": "Treinamento com restrição de fluxo sanguíneo (Blood Flow Restriction Training, BFRT)",
+   "descricao": "Leg press e agachamento com restrição de fluxo; categoria agrupada.",
+   "grupo": "Terapia por exercício (categoria)",
+   "series": null,
+   "repeticoes": null,
+   "carga": "30–50% de 1RM",
+   "frequencia_semanal": "2–3x/semana, 20–30 min/sessão",
+   "duracao_semanas": "4–8",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Common exercises include leg presses and squats, with intensity set at 30–50% of 1RM.",
+    "This training is performed 2–3 times per week, with each session lasting 20–30 min, and the intervention period typically lasts 4–8 weeks."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Função do joelho vs controle: SMD 2,00 com IC -0,65 a 4,65 (p e IC discordam; vale o IC, não significativo). Vs PT, SMD 2,83 (IC 0,05 a 5,60) é exercício vs exercício, evidência muito baixa e rótulo ambíguo (força/função): não sustenta recomendado.",
+    "desfechos_base": [
+     6,
+     10
+    ]
+   }
+  },
+  {
+   "nome": "Treinamento multimodal (Multimodal Training, MT)",
+   "descricao": "Combina treino resistido, aeróbico e de core; categoria agrupada.",
+   "grupo": "Terapia por exercício (categoria)",
+   "series": null,
+   "repeticoes": null,
+   "carga": "intensidade ajustada conforme a recuperação",
+   "frequencia_semanal": "3–4x/semana, 30–60 min/sessão",
+   "duracao_semanas": "6–12",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "This training is performed 3–4 times per week, with each session lasting 30–60 min, and the intervention period typically lasts 6–12 weeks, with intensity adjusted according to the recovery progress."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem desfecho de dor/função/satisfação com efeito agrupado significativo e >= MCID; só força muscular. Resultados de função com IC incluindo zero.",
+    "desfechos_base": [
+     4,
+     7
+    ]
+   }
+  },
+  {
+   "nome": "Treinamento progressivo (Progressive Training, PT)",
+   "descricao": "Treino aeróbico e resistido progressivo (agachamento, leg press, levantamento terra); categoria agrupada.",
+   "grupo": "Terapia por exercício (categoria)",
+   "series": null,
+   "repeticoes": null,
+   "carga": "intensidade aumentada gradualmente",
+   "frequencia_semanal": "2–4x/semana, 30–45 min/sessão",
+   "duracao_semanas": "6–12",
+   "progressao": "intensidade aumentada gradualmente (descrição geral)",
+   "supervisionado": null,
+   "trechos": [
+    "It is performed 2–4 times per week, with each session lasting 30–45 min, and the intervention period lasts 6–12 weeks, with intensity gradually increased as recovery progresses."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem desfecho de dor/função/satisfação com efeito agrupado significativo e >= MCID; só força muscular. Efeito não significativo.",
+    "desfechos_base": [
+     2
+    ]
+   }
+  },
+  {
+   "nome": "Treinamento excêntrico (Eccentric Training, ET)",
+   "descricao": "Agachamento, extensão de joelho e levantamento terra com ênfase excêntrica; categoria agrupada.",
+   "grupo": "Terapia por exercício (categoria)",
+   "series": null,
+   "repeticoes": null,
+   "carga": "60–80% de 1RM",
+   "frequencia_semanal": "2–3x/semana, 30–45 min/sessão",
+   "duracao_semanas": "4–12",
+   "progressao": "intensidade aumentada gradualmente (descrição geral)",
+   "supervisionado": null,
+   "trechos": [
+    "The intensity is set at 60–80% of the one-repetition maximum (1RM), and the intervention period generally lasts 4–12 weeks, with the load progressively increased as recovery advances.",
+    "Training is performed 2–3 times per week, with each session lasting 30–45 min."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem desfecho de dor/função/satisfação com efeito agrupado significativo e >= MCID; só força muscular. Efeito não significativo.",
+    "desfechos_base": [
+     5
+    ]
+   }
+  },
+  {
+   "nome": "Treinamento isocinético (Isokinetic Training, IT)",
+   "descricao": "Exercícios em dinamômetro isocinético (extensão de joelho, leg press, ponte); categoria agrupada.",
+   "grupo": "Terapia por exercício (categoria)",
+   "series": null,
+   "repeticoes": null,
+   "carga": "velocidade constante, resistência ajustada pelo aparelho",
+   "frequencia_semanal": "2–3x/semana, 30–40 min/sessão",
+   "duracao_semanas": "6–12",
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "This training is performed 2–3 times per week, each session lasting 30–40 min",
+    "The intensity is automatically adjusted by the device to maintain a constant speed, with the intervention period typically ranging from 6–12 weeks."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem desfecho de dor/função/satisfação com efeito agrupado significativo e >= MCID; só força muscular. Efeito não significativo.",
+    "desfechos_base": [
+     8
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "Força de quadríceps (Quadriceps strength, SMD)",
+   "dominio": "forca",
+   "primario": null,
+   "momento": "não informado (variável entre os estudos)",
+   "comparacao": "WBVT vs reabilitação convencional",
+   "resultado": "SMD 1,66; IC95% 0,44 a 2,87; P < 0,05",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 1.66,
+   "ic95_inferior": 0.44,
+   "ic95_superior": 2.87,
+   "p_valor": 0.05,
+   "p_operador": "<",
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "compared to the control group, WBVT significantly improved quadriceps strength [SMD = 1.66, 95% CI (0.44, 2.87), P < 0.05]"
+  },
+  {
+   "instrumento": "Força de quadríceps (Quadriceps strength, SMD)",
+   "dominio": "forca",
+   "primario": null,
+   "momento": "não informado (variável entre os estudos)",
+   "comparacao": "WR vs reabilitação convencional",
+   "resultado": "SMD 1,66; IC95% 0,44 a 2,87; P < 0.05",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 1.66,
+   "ic95_inferior": 0.44,
+   "ic95_superior": 2.87,
+   "p_valor": 0.05,
+   "p_operador": "<",
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "and WR also showed positive effects [SMD = 1.66, 95% CI (0.44, 2.87), P < 0.05]"
+  },
+  {
+   "instrumento": "Força de quadríceps (Quadriceps strength, SMD)",
+   "dominio": "forca",
+   "primario": null,
+   "momento": "não informado (variável entre os estudos)",
+   "comparacao": "PT vs reabilitação convencional",
+   "resultado": "SMD 0,75; IC95% -0,42 a 1,91; P > 0,05",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.75,
+   "ic95_inferior": -0.42,
+   "ic95_superior": 1.91,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "progressive training (PT) [SMD = 0.75, 95% CI (−0.42, 1.91), P > 0.05] led to some improvement in quadriceps strength"
+  },
+  {
+   "instrumento": "Força de isquiotibiais (Hamstring strength, SMD)",
+   "dominio": "forca",
+   "primario": null,
+   "momento": "não informado (variável entre os estudos)",
+   "comparacao": "WR vs reabilitação convencional",
+   "resultado": "SMD 2,05; IC95% 0,32 a 3,79; P < 0,01",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 2.05,
+   "ic95_inferior": 0.32,
+   "ic95_superior": 3.79,
+   "p_valor": 0.01,
+   "p_operador": "<",
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "WR significantly improved hamstring strength [SMD = 2.05, 95% CI (0.32, 3.79),P < 0.01]"
+  },
+  {
+   "instrumento": "Força de isquiotibiais (Hamstring strength, SMD)",
+   "dominio": "forca",
+   "primario": null,
+   "momento": "não informado (variável entre os estudos)",
+   "comparacao": "MT vs reabilitação convencional",
+   "resultado": "SMD 1,71; IC95% -0,21 a 3,64; P = 0,04 (p e IC discordam; vale o IC, conservador: não significativo)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 1.71,
+   "ic95_inferior": -0.21,
+   "ic95_superior": 3.64,
+   "p_valor": 0.04,
+   "p_operador": "=",
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "while MT also showed positive effects [SMD = 1.71, 95% CI (−0.21, 3.64), P = 0.04]"
+  },
+  {
+   "instrumento": "Força de isquiotibiais (Hamstring strength, SMD)",
+   "dominio": "forca",
+   "primario": null,
+   "momento": "não informado (variável entre os estudos)",
+   "comparacao": "ET vs reabilitação convencional",
+   "resultado": "SMD 1,18; IC95% -0,61 a 2,97; P > 0,05",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 1.18,
+   "ic95_inferior": -0.61,
+   "ic95_superior": 2.97,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "ET [SMD = 1.18, 95% CI (−0.61, 2.97), P > 0.05] resulted in a moderate increase in hamstring strength"
+  },
+  {
+   "instrumento": "Função do joelho (Knee joint function, SMD; rotulado 'knee strength' no texto)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "não informado (variável entre os estudos)",
+   "comparacao": "BFRT vs reabilitação convencional",
+   "resultado": "SMD 2,00; IC95% -0,65 a 4,65; P < 0,05 (p e IC discordam; vale o IC, conservador: não significativo)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 2.0,
+   "ic95_inferior": -0.65,
+   "ic95_superior": 4.65,
+   "p_valor": 0.05,
+   "p_operador": "<",
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "BFRT significantly improved knee strength compared to the control group [SMD = 2.00, 95% CI (−0.65, 4.65), P < 0.05]"
+  },
+  {
+   "instrumento": "Função do joelho (Knee joint function, SMD; rotulado 'knee strength' no texto)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "não informado (variável entre os estudos)",
+   "comparacao": "MT vs reabilitação convencional",
+   "resultado": "SMD 1,52; IC95% -0,50 a 3,54; P > 0,05",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 1.52,
+   "ic95_inferior": -0.5,
+   "ic95_superior": 3.54,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "MT also showed positive effects [SMD = 1.52, 95% CI (−0.50, 3.54), P > 0.05]"
+  },
+  {
+   "instrumento": "Função do joelho (Knee joint function, SMD; rotulado 'knee strength' no texto)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "não informado (variável entre os estudos)",
+   "comparacao": "IT vs reabilitação convencional",
+   "resultado": "SMD 0,47; IC95% -0,85 a 1,78; P > 0,05",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.47,
+   "ic95_inferior": -0.85,
+   "ic95_superior": 1.78,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "IT [SMD = 0.47, 95% CI (−0.85, 1.78), P > 0.05] provided some improvement in knee strength"
+  },
+  {
+   "instrumento": "Função do joelho (Knee joint function, SMD; rotulado 'knee strength' no texto)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "não informado (variável entre os estudos)",
+   "comparacao": "WBVT vs reabilitação convencional",
+   "resultado": "SMD 0,96; IC95% -0,37 a 2,28; P > 0,05",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.96,
+   "ic95_inferior": -0.37,
+   "ic95_superior": 2.28,
+   "p_valor": null,
+   "p_operador": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "WBVT did not have a significant effect on knee joint strength recovery (SMD = 0.96, 95% CI: -0.37, 2.28, P > 0.05)"
+  },
+  {
+   "instrumento": "Função do joelho (Knee joint function, SMD; rotulado 'knee strength' no texto)",
+   "dominio": "funcao",
+   "primario": null,
+   "momento": "não informado (variável entre os estudos)",
+   "comparacao": "BFRT vs treinamento progressivo (PT)",
+   "resultado": "SMD 2,83; IC95% 0,05 a 5,60; P < 0,05; evidência de qualidade muito baixa, exercício vs exercício",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 2.83,
+   "ic95_inferior": 0.05,
+   "ic95_superior": 5.6,
+   "p_valor": 0.05,
+   "p_operador": "<",
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml)",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "When compared to PT, BFRT demonstrated a more significant improvement in knee strength [SMD = 2.83, 95% CI (0.05, 5.60), P < 0.05]"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "financiamento_conflitos": {
+  "descricao": "não informado",
+  "trecho": null
+ },
+ "observacoes": "Meta-análise em rede; dosagens são descrições gerais por modalidade, não protocolos de estudos individuais. Seção 'knee joint strength' tem rótulo ambíguo (Table 4 chama de 'Knee Function'); p e IC discordam em MT (isquiotibiais) e BFRT. Fase pós-operatória variou de 2 semanas a 6 meses: fase_reabilitacao não informada. Nenhum exercício com função/dor/satisfação significativa e >= MCID."
+}

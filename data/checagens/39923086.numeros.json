@@ -1,0 +1,28 @@
+{
+  "pmid": "39923086",
+  "quando": "2026-12-09T09:24:21+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ion period. In these studies, the intervention periods were 3 weeks, 4 weeks, 6 weeks, 8 weeks and 12 weeks. All outcome measur",
+        "d. In these studies, the intervention periods were 3 weeks, 4 weeks, 6 weeks, 8 weeks and 12 weeks. All outcome measure scores",
+        "se studies, the intervention periods were 3 weeks, 4 weeks, 6 weeks, 8 weeks and 12 weeks. All outcome measure scores were conv"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ion period. In these studies, the intervention periods were 3 weeks, 4 weeks, 6 weeks, 8 weeks and 12 weeks. All outcome measur",
+        "d. In these studies, the intervention periods were 3 weeks, 4 weeks, 6 weeks, 8 weeks and 12 weeks. All outcome measure scores",
+        "se studies, the intervention periods were 3 weeks, 4 weeks, 6 weeks, 8 weeks and 12 weeks. All outcome measure scores were conv"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

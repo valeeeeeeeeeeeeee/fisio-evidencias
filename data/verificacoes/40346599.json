@@ -1,0 +1,119 @@
+{
+  "pmid": "40346599",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "integridade dos dados: números do desfecho principal estatisticamente incoerentes (WOMAC 0-240 com DP de 2,1-2,5 em n=133/140, contra DP de 30,70 usado no cálculo amostral; Cohen's d relatado 1,12 quando DM/DP dá ~9,9; VAS d relatado 0,89 quando DM/DP dá ~3,0; WOMAC basal 107,73 ± 5,54 vs 114,86 ± 7,27 com p = 0,41 e t = 0,82, quando o t seria ~9)",
+    "sinais de texto fabricado/parafraseado: frase sem sentido no contexto ('The scourge of plagiarism afflicts countless individuals globally...') na introdução; Lachman citado como teste de lesão meniscal; '100-mm VAS' com escala 0-10",
+    "incoerências internas: Tabela 1 com p < 0,05 em grau Kellgren-Lawrence e sintomas bilaterais, mas o texto afirma 'no significant differences'; texto diz 83 pacientes (80%) e 26 com bom resultado, Tabela 3 diz 83/133 (62%) e 24/133; RR 1,78 (IC95% 0,22-7,11) chamado de benefício; recrutamento de 310 pacientes em um mês (10/06 a 10/07/2021); financiamento de 2024 para ensaio de 2021; 'intention-to-treat' com análise só dos 273 que completaram (287 alocados)"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 6,
+    "classificacao": "boa",
+    "itens": [
+      {
+        "item": "1. Critérios de elegibilidade especificados",
+        "atende": "sim",
+        "justificativa": "Critérios de inclusão e exclusão descritos (não pontua).",
+        "trecho": "The inclusion criteria were as follows: radiographically diagnosed with KOA classified as Kellgren-Lawrence scale grades 1–4"
+      },
+      {
+        "item": "2. Alocação aleatória",
+        "atende": "sim",
+        "justificativa": "Randomização em blocos 1:1 gerada por computador.",
+        "trecho": "We performed block randomization at a 1:1 ratio, and we used a central computer-generated randomization scheme based on an electronic data capture (EDC) system."
+      },
+      {
+        "item": "3. Alocação sigilosa",
+        "atende": "sim",
+        "justificativa": "Envelopes opacos, selados e numerados sequencialmente.",
+        "trecho": "An investigator who was not involved in the randomization procedure prepared all sequentially numbered, opaque, sealed envelopes containing the assigned interventions to ensure that the sequence was concealed."
+      },
+      {
+        "item": "4. Grupos semelhantes no início",
+        "atende": "nao",
+        "justificativa": "Diferenças em prognósticos-chave: WOMAC basal 107,73 (corticoide) vs 114,86 (fisioterapia), grau KL com p 0,01-0,03 na Tabela 1, e os próprios autores admitem artrose mais grave no grupo corticoide.",
+        "trecho": null
+      },
+      {
+        "item": "5. Participantes cegos",
+        "atende": "nao",
+        "justificativa": "Os autores declaram que cegar os participantes foi impossível.",
+        "trecho": null
+      },
+      {
+        "item": "6. Terapeutas cegos",
+        "atende": "nao",
+        "justificativa": "Fisioterapeutas e ortopedistas aplicavam a intervenção sabendo qual era; sem cegamento possível ou relatado.",
+        "trecho": null
+      },
+      {
+        "item": "7. Avaliadores cegos",
+        "atende": "nao",
+        "justificativa": "Desfechos-chave (WOMAC, VAS, SF-36) são autorrelatados por participantes não cegos; o texto não afirma explicitamente avaliador cego.",
+        "trecho": null
+      },
+      {
+        "item": "8. Desfecho-chave em > 85% dos alocados",
+        "atende": "sim",
+        "justificativa": "273 de 287 alocados (95%) com dados em 1 ano.",
+        "trecho": "Therefore, a total of 273 patients completed the study, including 133 individuals in the physical therapy group and 140 in the glucocorticoid injection group"
+      },
+      {
+        "item": "9. Análise por intenção de tratar",
+        "atende": "sim",
+        "justificativa": "Declaram análise por ITT (pontua pela regra do PEDro), embora a Tabela 2 inclua só os 273 que completaram; a incoerência entra nos motivos de integridade.",
+        "trecho": "All analyses were performed with the use of the intention-to-treat approach."
+      },
+      {
+        "item": "10. Comparação estatística entre grupos",
+        "atende": "sim",
+        "justificativa": "Diferença entre grupos com IC95% e p no desfecho primário.",
+        "trecho": "The mean (± SD) total WOMAC score at 1 year was 76.85 ± 2.50 in the physical therapy group and 99.55 ± 2.09 in the glucocorticoid injection group (mean difference = − 22.70; 95% confidence interval [95% CI] − 23.43 to − 21.96; p < 0.001)."
+      },
+      {
+        "item": "11. Medidas de efeito e variabilidade",
+        "atende": "sim",
+        "justificativa": "Médias com DP e IC95% da diferença.",
+        "trecho": "the mean VAS score was 1.44 ± 0.69 in the physical therapy group and 3.66 ± 0.77 in the glucocorticoid injection group (mean difference = − 2.22; 95% CI − 2.44 to − 1.98; p < 0.001)"
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": [
+      "números do desfecho principal incoerentes (DP do WOMAC implausível, Cohen's d incompatível com DM/DP, p basal incompatível com as médias): afeta o desfecho principal, reprova",
+      "frase sem sentido na introdução ('The scourge of plagiarism...'), sugestiva de texto parafraseado/gerado",
+      "dois registros ChiCTR: ChiCTR2000032508 (citado como registro do ensaio, provável 2020, antes do recrutamento de 06/2021) e ChiCTR2400089758 (protocolo, registrado em 2024, depois do ensaio); datas não conferidas no registro",
+      "financiamento datado de 2024 (2024SAT03) para ensaio recrutado em 2021"
+    ]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "populacao.n_total = 273 é o n analisado; foram alocados 287 (14 perdas, 10 na fisioterapia e 4 no corticoide), o que não aparece na extração",
+      "observacoes traduz 'biweekly' como 'quinzenais'; o termo é ambíguo (duas vezes por semana ou a cada duas semanas)"
+    ],
+    "omissoes_revisadas": [
+      {
+        "exercicio": 3,
+        "campo": "series",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Os '3 sets' do texto pertencem ao lunge, à ponte prona, à ponte dupla e ao clam (frase 'This exercise was repeated...' logo após a descrição do clam); a descrição da elevação da perna estendida não traz séries nem repetições. null correto."
+      },
+      {
+        "exercicio": 4,
+        "campo": "series",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Idem: a extensão de joelho sentado é descrita sem séries, repetições nem carga; os '3 sets' são de outros exercícios. null correto."
+      }
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Extração fiel ao texto: dosagens (3x15, 4x/semana, 6 semanas), grupos, números e direção dos desfechos (WOMAC, VAS, SF-36 em 12 meses, fisioterapia - corticoide) conferem; o nível 'recomendado' segue as regras com o número relatado (VAS -2,22, IC sem o nulo, >= MCID 2 na escala 0-10), e o revisor já ressalvou que o efeito é do pacote exercício + kinesiotape. A reprovação é por integridade dos dados do paper, não por erro de extração: os números do desfecho principal são estatisticamente implausíveis (WOMAC com DP ~2 numa escala 0-240; d de Cohen relatado ~9 vezes menor que o calculado; teste basal com t relatado 0,82 para diferença que daria t ~9), há incoerências entre texto e tabelas e uma frase sem sentido típica de texto fabricado/parafraseado. Os dados não são confiáveis para a planilha. PEDro 6/10 (boa) pelos itens, mas a nota não compensa o problema de integridade."
+}

@@ -1,0 +1,135 @@
+{
+  "pmid": "40715528",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: três falhas críticas (item 7, sem lista justificada de estudos excluídos; item 11, MD agrupando escalas de dor diferentes e heterogeneidade não investigada; item 15, viés de publicação não investigado)",
+    "Nenhum efeito combinado (MD, IC95%, p) relatado no texto; dosagem dos exercícios de core não descrita",
+    "RoB 2 global alto nos estudos incluídos segundo os próprios autores"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {
+        "item": "1. Pergunta e critérios no formato PICO",
+        "atende": "sim",
+        "justificativa": "População (pós-LCA), intervenção, comparador e desfechos definidos em PICO.",
+        "trecho": "Studies were included based on the following PICO criteria:"
+      },
+      {
+        "item": "2. Protocolo registrado antes da revisão (crítico)",
+        "atende": "parcial",
+        "justificativa": "Registro PROSPERO prospectivo declarado; plano de meta-análise, investigação de heterogeneidade e desvios do protocolo não relatados no texto.",
+        "trecho": "The review protocol was prospectively registered in the PROSPERO database (CRD42024608173)."
+      },
+      {
+        "item": "3. Justificativa dos desenhos incluídos",
+        "atende": "nao",
+        "justificativa": "Só ECRs, sem justificativa da escolha.",
+        "trecho": null
+      },
+      {
+        "item": "4. Busca abrangente (crítico)",
+        "atende": "parcial",
+        "justificativa": "Quatro bases, termos de busca informados e busca em listas de referências; sem registros de ensaios, literatura cinzenta ou especialistas.",
+        "trecho": "We identified the relevant studies through 4 electronic databases: PubMed, Web of Science, Scopus, and Embase."
+      },
+      {
+        "item": "5. Seleção em duplicata",
+        "atende": "sim",
+        "justificativa": "Triagem independente por dois revisores, terceiro para discordâncias.",
+        "trecho": "Titles and abstracts were independently screened by MJB and FK to select potentially relevant studies."
+      },
+      {
+        "item": "6. Extração em duplicata",
+        "atende": "sim",
+        "justificativa": "Um extraiu e outro conferiu todos os dados.",
+        "trecho": "MJB extracted all data from the included studies, and (SHM) verified all data."
+      },
+      {
+        "item": "7. Lista justificada de estudos excluídos (crítico)",
+        "atende": "nao_informado",
+        "justificativa": "Só o número de excluídos no fluxograma; nenhuma lista com justificativa no texto (o suplemento não foi aberto e é descrito como avaliação da certeza; a lista pode estar nele).",
+        "trecho": null
+      },
+      {
+        "item": "8. Descrição adequada dos estudos incluídos",
+        "atende": "parcial",
+        "justificativa": "Tabela 2 traz população, desenho, comparador, desfechos e duração, mas não descreve os exercícios nem a dosagem.",
+        "trecho": "Table 2 summarizes the characteristics of the included studies."
+      },
+      {
+        "item": "9. Avaliação de risco de viés adequada (crítico)",
+        "atende": "sim",
+        "justificativa": "PEDro e RoB 2 (domínios de aleatorização, desvios, dados faltantes, mensuração e relato seletivo).",
+        "trecho": "The methodological quality of the included studies was evaluated by two assessors (MJB and FK) using the RoB 2 risk of bias"
+      },
+      {
+        "item": "10. Fontes de financiamento dos estudos incluídos",
+        "atende": "sim",
+        "justificativa": "Tabela 2 tem coluna de financiamento e conflito de cada estudo.",
+        "trecho": "Funding and conflict of interest"
+      },
+      {
+        "item": "11. Métodos de meta-análise adequados (crítico)",
+        "atende": "nao",
+        "justificativa": "Modelo de efeitos aleatórios com diferença média, mas a dor foi agrupada de escalas diferentes (VAS, KOOS-pain, HSS) com MD, sem SMD; causas da heterogeneidade não investigadas; nenhum efeito combinado (MD, IC95%) relatado no texto.",
+        "trecho": null
+      },
+      {
+        "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+        "atende": "nao",
+        "justificativa": "Sem análise de sensibilidade por risco de viés.",
+        "trecho": null
+      },
+      {
+        "item": "13. Risco de viés considerado na interpretação (crítico)",
+        "atende": "sim",
+        "justificativa": "Níveis de evidência (Tulder modificado) dependem da qualidade dos estudos.",
+        "trecho": "Results were interpreted based on the levels of evidence established by Tulder et al.21 modified by Mousavi et al.22 (Table 1)."
+      },
+      {
+        "item": "14. Explicação e discussão da heterogeneidade",
+        "atende": "sim",
+        "justificativa": "Limitações discutem variação de protocolos e desenhos.",
+        "trecho": "Additionally, variations in exercise protocols (e.g., intensity, progression, targeted muscles) and study designs (e.g., control groups, outcome measures) hinder the ability to draw definitive conclusions."
+      },
+      {
+        "item": "15. Viés de publicação investigado (crítico)",
+        "atende": "nao",
+        "justificativa": "Houve meta-análise e não houve investigação de viés de publicação (funil, Egger).",
+        "trecho": null
+      },
+      {
+        "item": "16. Conflitos de interesse da revisão",
+        "atende": "sim",
+        "justificativa": "Autores declaram ausência de conflitos e de financiamento.",
+        "trecho": "The authors declare no competing interests."
+      }
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {
+        "exercicio": 0,
+        "campo": "duracao_semanas",
+        "conclusao": "outro_grupo_ou_contexto",
+        "justificativa": "Os trechos são o período pós-operatório de dor (introdução) e a duração de um único estudo incluído (Li 2019, 6 meses); as durações variam de 4 semanas a 6 meses entre estudos, sem duração única da revisão. null com a observação de que varia está correto."
+      }
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Extração fiel: o texto não traz MD, IC95% nem p (só níveis de evidência), então nao_atende e especificidade generico estão corretos. Reprovação apenas por qualidade (AMSTAR 2 criticamente baixa); integridade e citações ok, sem erros de extração."
+}

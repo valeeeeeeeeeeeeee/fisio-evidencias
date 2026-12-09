@@ -1,0 +1,66 @@
+{
+  "pmid": "42497292",
+  "quando": "2026-12-09T09:27:10+00:00",
+  "total": 11,
+  "exatos": 11,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The following inclusion criteria were applied: (1) age between 18 and 30 years",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "using computer-generated block randomization with a fixed block size of four",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "The allocation sequence was concealed using sequentially numbered, opaque, sealed envelopes.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "no statistically significant between-group differences existed at baseline for any clinical or functional outcome measure",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "blinding of participants and treating physiotherapists was not feasible",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "blinding of participants and treating physiotherapists was not feasible",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "outcome assessors who performed all measurements at T0, T1, and T2 were blinded to group allocation",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "All participants completed the 12-week intervention with no dropouts or adverse events recorded.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "All randomized participants received the allocated intervention, completed the study protocol, and were included in the final analysis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "between-group differences favored DPT for pain reduction (MD = 1.01 NPRS points, 95% CI: 0.61–1.41)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "NPRS scores decreased from 5.16 ± 0.65 at baseline to 3.62 ± 0.70 at 6 weeks and 2.18 ± 0.74 at 12 weeks",
+      "resultado": "exato"
+    }
+  ]
+}

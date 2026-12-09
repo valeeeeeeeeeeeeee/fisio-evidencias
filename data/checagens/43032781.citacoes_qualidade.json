@@ -1,0 +1,61 @@
+{
+  "pmid": "43032781",
+  "quando": "2026-12-09T09:27:44+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "participants diagnosed with knee osteoarthritis based on clinical or radiographic criteria; interventions involving exercise-based therapies; comparators including educational interventions, usual observation, or attention control",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The study protocol was prospectively registered in the International Prospective Register of Systematic Reviews (PROSPERO), with the registration number: CRD420251177632.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Kaiyue Diao and Tong Zhang independently performed the literature search, study selection, and data extraction.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Kaiyue Diao and Tong Zhang independently performed the literature search, study selection, and data extraction.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "The extracted data included the first author, year of publication, country, sample size, participant characteristics (such as sex and age), intervention details, and outcome measures.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The methodological quality of the included studies was independently assessed by two reviewers using the Cochrane Risk of Bias tool (Higgins et al., 2011).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "the assessment considered study limitations, indirectness (including considerations of transitivity), inconsistency between direct and indirect evidence, imprecision, publication bias",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "The included interventions varied substantially in exercise intensity, frequency, duration, and program design, which may have introduced clinical heterogeneity.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Publication bias was assessed using funnel plots for each outcome measure.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare there are no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

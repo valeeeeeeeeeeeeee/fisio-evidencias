@@ -1,0 +1,50 @@
+{
+  "pmid": "37361162",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "Revisão sistemática com AMSTAR 2 criticamente baixa (falhas críticas nos itens 7 e 11)",
+    "Inconsistências estatísticas no próprio paper: ICs dos subgrupos cruzam o zero com p < 0,05 (sinal impresso errado) e o abstract dá SMD = 0.74 positivo para dor no Taijiquan; modelo de efeito fixo usado com I2 = 70%"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "PICOS explícito e critérios de população, intervenção, controle e desfecho descritos.", "trecho": "Based on the principle of Population, Intervention, Comparison, Outcomes and Study design, the researchers searched for randomized controlled trials of TCEs in treating KOA."},
+      {"item": "2. Protocolo registrado antes da revisão", "atende": "parcial", "justificativa": "Protocolo registrado no INPLASY (abril de 2022, mesmo mês do fim da busca); não há declaração sobre desvios nem garantia de registro antes do início.", "trecho": "This systematic review protocol has been registered on the International Platform of Registered Systematic Review and Meta-analysis Protocols (INPLASY) (registration number: INPLSY202240154)"},
+      {"item": "3. Justificativa da escolha dos desenhos de estudo", "atende": "nao", "justificativa": "Restringe a ECR sem explicar por quê.", "trecho": null},
+      {"item": "4. Busca abrangente", "atende": "parcial", "justificativa": "4 bases, sem restrição de idioma, estratégia no suplemento; não buscou registros de ensaios, listas de referências nem especialistas de forma descrita.", "trecho": "Databases were comprehensively searched from the inception to April 11, 2022, including three English databases [PubMed, Cochrane Central Register of Controlled Trials (CENTRAL) and EMBASE] and one Chinese database [National Knowledge Infrastructure (CNKI)]."},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "sim", "justificativa": "Dois revisores, discordâncias resolvidas por terceiro.", "trecho": "Any disagreement on the study selection was resolved through discussion with the third researcher."},
+      {"item": "6. Extração de dados em duplicata", "atende": "sim", "justificativa": "Dois pesquisadores extraíram independentemente.", "trecho": "Two researchers (GG and JL) independently separated the result information from each investigation according to a standardized data extraction form (Table 1)."},
+      {"item": "7. Lista justificada de estudos excluídos", "atende": "nao", "justificativa": "Só contagens por motivo no fluxograma; nenhuma lista dos 32 estudos excluídos na leitura completa (os suplementos descritos são PRISMA e estratégia de busca).", "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Tabela 1 descreve população, intervenção, controle e duração, mas sem cenário nem detalhamento de desfechos/tempo de seguimento.", "trecho": "Table 1 Characteristics of the included trials and participants."},
+      {"item": "9. Técnica adequada de avaliação de risco de viés", "atende": "sim", "justificativa": "Ferramenta Cochrane com geração da sequência, sigilo, cegamento e relato seletivo.", "trecho": "Two independent reviewers (RH and QZ) separately assessed the methodological quality using the Cochrane risk of bias tool (35), including the following option: sequence generation; allocation concealment; blinding of participants; blinding of outcome assessment; incomplete outcome data; selective outcome reporting and other issues."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relatadas.", "trecho": null},
+      {"item": "11. Métodos adequados de meta-análise", "atende": "nao", "justificativa": "Métodos contraditórios: 'random fixed-effect model'; função física com I2 = 70% analisada por efeito fixo ('Therefore, these studies used fixed-effects models'), contra o próprio plano; ICs de subgrupo incompatíveis com os p (cruzam zero com p < 0,05) e SMD de sinal trocado no abstract. Não dá para confiar que a síntese foi feita corretamente.", "trecho": null},
+      {"item": "12. Impacto do risco de viés na meta-análise", "atende": "sim", "justificativa": "Análises de sensibilidade excluindo estudos de alto risco/heterogeneidade.", "trecho": "Given the high heterogeneity and risk of bias, sensitivity analyses were performed to determine the stability of the combined results."},
+      {"item": "13. Risco de viés considerado na interpretação", "atende": "sim", "justificativa": "Discussão e conclusão citam falta de sigilo e viés e pedem estudos de maior qualidade.", "trecho": "some lacked allocation concealment and subjective and reporting bias"},
+      {"item": "14. Explicação da heterogeneidade", "atende": "sim", "justificativa": "Heterogeneidade discutida e investigada por subgrupo de tipo de exercício.", "trecho": "A further subgroup analysis showed that it might be the reason for the heterogeneity of the different traditional exercise intervention methods."},
+      {"item": "15. Viés de publicação investigado", "atende": "sim", "justificativa": "Funil avaliado e assimetria relatada como possível viés de relato.", "trecho": "This study's distribution was asymmetric, suggesting a possible associated reporting bias (Figure 7)."},
+      {"item": "16. Conflitos de interesse da revisão", "atende": "sim", "justificativa": "Financiamento público e ausência de conflitos declarados.", "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."}
+    ]
+  },
+  "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "frequencia_semanal", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Frequências da Tabela 1 são de ECRs individuais (2 a 4x/semana); a meta-análise não consolida uma dose do subgrupo Taijiquan."},
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Durações variam entre estudos (8 a 24 semanas); trechos citados são de estudos individuais ou da introdução, não dose agrupada."},
+      {"exercicio": 1, "campo": "frequencia_semanal", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Trechos sinalizados são de Taijiquan/Yijinjing; Baduanjin varia de 3 a 5x/semana entre estudos, sem dose consolidada."},
+      {"exercicio": 1, "campo": "duracao_semanas", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Duração varia entre estudos (8 a 12 semanas); não há dose agrupada."},
+      {"exercicio": 2, "campo": "frequencia_semanal", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Frequência de estudos individuais (2, 3 e 6x/semana); sem dose consolidada do subgrupo."},
+      {"exercicio": 2, "campo": "duracao_semanas", "conclusao": "outro_grupo_ou_contexto", "justificativa": "Durações de estudos individuais e da introdução; sem dose consolidada."}
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Extração fiel ao texto (números dos subgrupos, sinal convertido corretamente para positivo = a favor do exercício, ICs impressos com erro de sinal omitidos de forma declarada). Os níveis 'recomendado' de Taijiquan (dor SMD 0.51) e Baduanjin (função SMD 0.52) seguem a regra, mas estão no limite de 0.5 e dependem de subgrupos com I2 alto e ICs impressos incoerentes. Especificidade 'generico' correta. Reprovação é só por qualidade (AMSTAR 2 criticamente baixa), não por erro de extração."
+}

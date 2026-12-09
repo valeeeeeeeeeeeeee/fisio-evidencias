@@ -1,0 +1,22 @@
+{
+  "pmid": "39032625",
+  "doi": "10.1016/j.joca.2024.07.007",
+  "quando": "2026-12-09T14:21:56+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "People with short symptom duration of knee osteoarthritis benefit more from exercise therapy than people with longer symptom duration: An individual participant data meta-analysis from the OA trial bank",
+      "similaridade_titulo": 1.0,
+      "revista": "Osteoarthritis and Cartilage",
+      "editora": "Elsevier BV"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

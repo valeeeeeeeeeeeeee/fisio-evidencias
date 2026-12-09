@@ -1,0 +1,203 @@
+{
+  "pmid": "36262252",
+  "tipo_estudo": "meta_analise",
+  "fonte_texto": "texto_completo",
+  "triagem": {
+    "incluido": true,
+    "motivo": "Meta-análise de ECRs de exercício terrestre vs controle sem exercício em OA de joelho, com dor/função (WOMAC) e resultados agrupados."
+  },
+  "condicao": "oa_joelho",
+  "populacao": {
+    "descricao": "Adultos com osteoartrite de joelho sintomática, sem cirurgia prévia, em 15 ECRs",
+    "n_total": 1436,
+    "n_estudos": 15,
+    "idade_media": "66 anos (faixa 58–73)",
+    "trecho": "The fifteen studies included 1,436 participants (704 comparisons and 732 interventions) with KOA. The mean age was 66 years (range 58–73)"
+  },
+  "grupos": [
+    {
+      "nome": "Exercício alta aderência ACSM",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Exercício aderência incerta ACSM",
+      "tipo": "exercicio",
+      "n": null
+    },
+    {
+      "nome": "Controle sem exercício",
+      "tipo": "controle",
+      "n": null
+    }
+  ],
+  "exercicios": [
+    {
+      "nome": "Programa multimodal terrestre com alta aderência ao ACSM (land-based exercise, high ACSM compliance)",
+      "descricao": "Categoria agrupada de programas terrestres que combinam fortalecimento, flexibilidade e exercício cardiorrespiratório (compliance >= 60% com o ACSM). Dosagem heterogênea entre estudos; sem protocolo único.",
+      "grupo": "Exercício alta aderência ACSM",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "Three components were required for high compliance with ACSM-recommended intervention standards: resistance training, flexibility training, and cardiorespiratory training.",
+        "The most widely used program is a comprehensive lower limb training of 8–12 repetitions per set, 3 days a week, with interventions ranging from 4 weeks to 18 months."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Dor SMD 0,31 e função SMD 0,21 significativas contra controle sem exercício, mas abaixo do SMD de 0,5 adotado como MCID.",
+        "desfechos_base": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "nome": "Programa terrestre com aderência incerta ao ACSM (land-based exercise, uncertain ACSM compliance)",
+      "descricao": "Categoria agrupada de programas terrestres que incluem só um ou dois dos três componentes (fortalecimento, flexibilidade, cardiorrespiratório) ou sem descrição suficiente da dose (compliance < 60%). Dosagem heterogênea entre estudos.",
+      "grupo": "Exercício aderência incerta ACSM",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": null,
+      "duracao_semanas": null,
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "the uncertain-compliance group included only one or two of the three.",
+        "The most widely used program is a comprehensive lower limb training of 8–12 repetitions per set, 3 days a week, with interventions ranging from 4 weeks to 18 months."
+      ],
+      "especificidade": {
+        "nivel": "generico",
+        "trecho": null
+      },
+      "classificacao_satisfacao": {
+        "nivel": "recomendado",
+        "justificativa": "Dor SMD 0,55 (IC95% 0,41 a 0,69) e função SMD 0,61 (IC95% 0,40 a 0,82), p < 0,001, a favor do exercício e >= 0,5. Categoria genérica, dose não padronizada.",
+        "desfechos_base": [
+          1,
+          3
+        ]
+      }
+    }
+  ],
+  "desfechos": [
+    {
+      "instrumento": "Dor (SMD)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "pós-intervenção imediata (4 semanas a 18 meses)",
+      "comparacao": "Exercício com alta aderência ao ACSM vs controle sem exercício",
+      "resultado": "SMD −0,31 (IC95% −0,47 a −0,14), p < 0,001 a favor do exercício (sinal invertido no registro: positivo = a favor do exercício)",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 0.31,
+      "ic95_inferior": 0.14,
+      "ic95_superior": 0.47,
+      "p_valor": 0.001,
+      "p_operador": "<",
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_chave": "SMD (meta-analise, sem unidade)",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml (regra provisória SMD >= 0,5)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "The SMD was −0.31 (95% CI −0.47, −0.14) (p < 0.001) for the subgroup with a high-ACSM compliance ratio."
+    },
+    {
+      "instrumento": "Dor (SMD)",
+      "dominio": "dor",
+      "primario": null,
+      "momento": "pós-intervenção imediata (4 semanas a 18 meses)",
+      "comparacao": "Exercício com aderência incerta ao ACSM vs controle sem exercício",
+      "resultado": "SMD −0,55 (IC95% −0,69 a −0,41), p < 0,001 a favor do exercício (sinal invertido no registro)",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 0.55,
+      "ic95_inferior": 0.41,
+      "ic95_superior": 0.69,
+      "p_valor": 0.001,
+      "p_operador": "<",
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_chave": "SMD (meta-analise, sem unidade)",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml (regra provisória SMD >= 0,5)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "The SMD for the subgroup with uncertain ACSM compliance was −0.55 (95% CI −0.69, −0.41) (p < 0.001)"
+    },
+    {
+      "instrumento": "Função física (SMD)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "pós-intervenção imediata (4 semanas a 18 meses)",
+      "comparacao": "Exercício com alta aderência ao ACSM vs controle sem exercício",
+      "resultado": "SMD −0,21 (IC95% −0,38 a −0,05), p = 0,010 a favor do exercício (sinal invertido no registro)",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 0.21,
+      "ic95_inferior": 0.05,
+      "ic95_superior": 0.38,
+      "p_valor": 0.01,
+      "p_operador": "=",
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_chave": "SMD (meta-analise, sem unidade)",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml (regra provisória SMD >= 0,5)",
+      "atinge_mcid": false,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "The pooled SMD for the study interventions with high ACSM compliance was −0.21 (95 % CI −0.38, −0.05) (p = 0.010) in the subgroup analysis."
+    },
+    {
+      "instrumento": "Função física (SMD)",
+      "dominio": "funcao",
+      "primario": null,
+      "momento": "pós-intervenção imediata (4 semanas a 18 meses)",
+      "comparacao": "Exercício com aderência incerta ao ACSM vs controle sem exercício",
+      "resultado": "SMD −0,61 (IC95% −0,82 a −0,40), p < 0,001 a favor do exercício (sinal invertido no registro)",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
+      "diferenca_entre_grupos": 0.61,
+      "ic95_inferior": 0.4,
+      "ic95_superior": 0.82,
+      "p_valor": 0.001,
+      "p_operador": "<",
+      "basal_grupo": null,
+      "final_grupo": null,
+      "melhora_intragrupo": null,
+      "mcid_chave": "SMD (meta-analise, sem unidade)",
+      "mcid_referencia": 0.5,
+      "mcid_fonte": "config/criterios.yaml (regra provisória SMD >= 0,5)",
+      "atinge_mcid": true,
+      "melhora_intragrupo_atinge_mcid": null,
+      "trecho": "The SMD was −0.61 (95% CI −0.82, −0.40) (p < 0.001) for study interventions with ambiguous compliance."
+    }
+  ],
+  "eventos_adversos": {
+    "descricao": "Não informado.",
+    "trecho": null
+  },
+  "financiamento_conflitos": {
+    "descricao": "Sem conflito declarado; financiamento por projeto de pesquisa institucional.",
+    "trecho": "The authors declare that the research was conducted without any commercial or financial relationships construed as a potential conflict of interest."
+  },
+  "observacoes": "Meta-análise com categorias agrupadas (genéricas); sem protocolo reproduzível. Comparação de subgrupos alta vs incerta: diferença significativa só em rigidez (WOMAC stiffness, não usada na classificação). SMD registrado com sinal invertido (paper: negativo = a favor do exercício). Resultados WOMAC/NRS misturados."
+}

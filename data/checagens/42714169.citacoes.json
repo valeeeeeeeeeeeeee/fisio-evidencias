@@ -1,0 +1,16 @@
+{
+  "pmid": "42714169",
+  "quando": "2026-12-09T14:36:57+00:00",
+  "total": 1,
+  "exatos": 1,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "We identified 21 studies [28-49] (reported in 22 publications) that evaluated the use of XR interventions for patients with KOA (k=12) or post-TKA (k=9; Figure 2)",
+      "resultado": "exato"
+    }
+  ]
+}

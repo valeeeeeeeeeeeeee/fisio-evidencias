@@ -1,0 +1,21 @@
+{
+  "pmid": "41275226",
+  "quando": "2026-12-09T14:28:22+00:00",
+  "total": 2,
+  "exatos": 2,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Adults (aged over 18-years) waiting for primary knee or hip replacement, or with diagnosed painful knee or hip osteoarthritis",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

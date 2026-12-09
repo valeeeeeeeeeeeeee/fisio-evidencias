@@ -1,0 +1,40 @@
+{
+ "pmid": "36878666",
+ "versao_regras": 1,
+ "veredito": "reprovado",
+ "motivos": [
+  "sem texto completo: fonte_texto = abstract (regra texto_completo); o paper não deveria ter chegado a extraido",
+  "PEDro 4/10 (regular) avaliado só pelo abstract; dosagem do programa de exercício não descrita (só duração de 12 semanas)"
+ ],
+ "qualidade": {
+  "instrumento": "PEDro",
+  "nota": 4,
+  "classificacao": "regular",
+  "itens": [
+   {"item": "1. Critérios de elegibilidade especificados", "atende": "sim", "justificativa": "Idade 18-40 anos e lesão meniscal confirmada por RM, com sintomas mecânicos basais.", "trecho": "121 patients aged 18-40 years with a MRI-verified meniscal tear"},
+   {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Pacientes randomizados para cirurgia ou exercício (análise secundária de subgrupo do ECR DREAM).", "trecho": "were randomised to surgery or 12-week supervised exercise and education"},
+   {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Não relatado no abstract, único texto disponível.", "trecho": null},
+   {"item": "4. Grupos semelhantes no início", "atende": "nao_informado", "justificativa": "Não há dados basais por grupo no abstract; o subgrupo com sintomas mecânicos pode quebrar o equilíbrio da randomização.", "trecho": null},
+   {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Cirurgia vs exercício: cegamento dos participantes impossível.", "trecho": null},
+   {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "Cirurgia vs exercício: cegamento dos terapeutas impossível.", "trecho": null},
+   {"item": "7. Avaliadores cegos", "atende": "nao", "justificativa": "Desfecho autorrelatado (KOOS) por participante não cego; o participante é o avaliador.", "trecho": null},
+   {"item": "8. Desfecho-chave em > 85% dos alocados", "atende": "sim", "justificativa": "55/63 = 87% completaram o seguimento de 12 meses.", "trecho": "In total, 55/63 patients completed the 12-month follow-up."},
+   {"item": "9. Intenção de tratar", "atende": "nao_informado", "justificativa": "Não relatado no abstract.", "trecho": null},
+   {"item": "10. Comparação estatística entre grupos", "atende": "sim", "justificativa": "Diferença de risco e risco relativo entre grupos.", "trecho": "The risk difference and relative risk at any time point was 28.7% (95% CI 8.6% to 48.8%)"},
+   {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Estimativa pontual com IC95%.", "trecho": "28.7% (95% CI 8.6% to 48.8%) and 1.83 (95% CI 0.98 to 2.70)"}
+  ]
+ },
+ "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
+ "fidelidade": {
+  "citacoes_aprovadas": true,
+  "nao_encontrados": 0,
+  "erros_de_extracao": [],
+  "erros_menores": [
+   "Desfecho 0: só a diferença de risco foi registrada como significativa; o RR do mesmo trecho (1.83, IC95% 0.98 a 2.70) cruza 1. A direção (a favor da cirurgia) está certa, mas a significância é menos robusta que o registrado. Não muda o nível (nao_atende)."
+  ],
+  "omissoes_revisadas": [],
+  "divergencias_p_ic_revisadas": []
+ },
+ "concorda_classificacao": true,
+ "observacoes": "Texto-fonte disponível é só o abstract (data/textos/36878666.txt, 1836 bytes); integridade e citações ok. Registro NCT02995551 enviado em 2016-12-08, antes do início (2017-01): prospectivo. Exercício classificado como nao_atende (desfecho primário favorece cirurgia; secundários sem diferença) e especificidade generico: concordo. Reprovado por falta de texto completo, não por erro de extração; se o texto completo for obtido, o paper pode ser reaberto."
+}

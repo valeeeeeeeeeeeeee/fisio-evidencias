@@ -1,0 +1,46 @@
+{
+  "pmid": "38363950",
+  "quando": "2026-12-09T09:21:57+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "To be included in the study, the patient should experience anterior/retro patellar knee pain during activities",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "An independent researcher unaffiliated with the current study randomly assigned the participants to 3 groups",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "AKPS_Pre (points) | 41.67 ± 15.28",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Data from 45 participants was analyzed with 15 participants from each group.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Data from a total of 45 participants were analyzed.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "Significant (P = .002) difference was observed in post-intervention values of AKPS of EG 1 and EG 2 (Table 4).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "EG 1- CG | 44.533 | 4.092 | <.001*",
+      "resultado": "exato"
+    }
+  ]
+}

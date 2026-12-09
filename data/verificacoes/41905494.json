@@ -1,0 +1,50 @@
+{
+  "pmid": "41905494",
+  "versao_regras": 1,
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "Registro retrospectivo: PACTR202304561563965 registrado em 3/3/2023, recrutamento entre outubro de 2021 e janeiro de 2022",
+    "Perda de 25% (30/40 analisados), análise por protocolo, sem intenção de tratar",
+    "Erros menores de extração (n por grupo dito não informado; supervisão parcial registrada como não informada)",
+    "Dor (EVA/VISA-P) é desfecho secundário; o primário é controle postural"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 6,
+    "classificacao": "boa",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade especificados", "atende": "sim", "justificativa": "Critérios de inclusão e exclusão descritos.", "trecho": "Inclusion criteria were as follows: athletes aged of 18 to 35 years"},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Alocação aleatória por pesquisador independente.", "trecho": "After baseline assessment, 40 participants were randomly  allocated to either the eccentric"},
+      {"item": "3. Alocação sigilosa", "atende": "sim", "justificativa": "Envelopes selados, sem marcação, por pesquisador independente; sequência ocultada até a alocação.", "trecho": "The allocation sequence was concealed"},
+      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Características de base semelhantes (Tabela 1) e sem diferença basal em VISA-P (P=0,30) e EVA (P=0,85).", "trecho": "VAS values were not statistically significantly  different (P=0.85) at"},
+      {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Estudo single-blind (avaliador); controle sem intervenção, participantes cientes.", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "Fisioterapeuta que orientou o programa não era cego.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "sim", "justificativa": "Avaliações feitas por examinador cego ao grupo.", "trecho": "All participants underwent two assessment sessions by an examiner blinded to group allocation."},
+      {"item": "8. Desfecho-chave em mais de 85% dos alocados", "atende": "nao", "justificativa": "30 de 40 randomizados analisados (75%).", "trecho": null},
+      {"item": "9. Análise por intenção de tratar", "atende": "nao", "justificativa": "Os 10 desistentes foram excluídos da análise e 5 do EEG interromperam a intervenção.", "trecho": null},
+      {"item": "10. Comparação estatística entre grupos", "atende": "sim", "justificativa": "ANOVA com post-hoc entre grupos para VISA-P e EVA.", "trecho": "statistically significantly higher by 18.50% (mean difference=12.20, g=0.74, P=0.04) in the"},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Médias e DP por grupo e momento (Tabela 4).", "trecho": "VISAP 57.93 (15.41) 78.17 (13.01)a 63.07 (10.98) 65.97 (17.89)b"}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": [
+      "ECR sem número de registro encontrado no texto disponível",
+      "Registro retrospectivo (leitura do texto): PACTR202304561563965 em 3/3/2023, recrutamento de outubro de 2021 a janeiro de 2022; o script não reconhece números PACTR"
+    ]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "observacoes e grupos[].n: o texto informa n por grupo (EEG n=15, CG n=15 analisados; 20 randomizados em cada braço, Tabela 1 e CONSORT), não é 'não informado'",
+      "supervisionado = null vai para a planilha como 'não informado', mas o paper informa supervisão parcial (fisioterapeuta no início e uma vez por semana, sessões diárias); a observação explica, o campo booleano não comporta"
+    ],
+    "omissoes_revisadas": [],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Dosagem conferida no texto: 1x/dia, 3x15, 12 semanas, descida em 3 s até ~70° em prancha de 25°, retorno com a perna não lesionada, 2 min de descanso entre séries, sem carga no início e +5 kg na mochila quando EVA < 4. EVA pós-intervenção EEG 1,40 vs CG 4,33 (diferença -2,93, P<0,01), basal semelhante; diferença das mudanças ainda ~-2,74, acima do MCID 2/10 (equivale a 20/100 mm da chave EVA/VAS). VISA-P entre grupos 12,20 (P=0,04) < MCID 13. Nível recomendado mantido pela EVA. Especificidade 'especifico' correta. Cointervenção: ambos os grupos mantiveram o treino esportivo sem controle de volume. Sugestão: checar_integridade.py não detecta registros PACTR."
+}

@@ -1,0 +1,81 @@
+{
+  "pmid": "39780331",
+  "quando": "2026-12-09T09:24:30+00:00",
+  "total": 14,
+  "exatos": 14,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Population, Interventions, Comparisons, Outcomes, and Study design (PICOS) [17] as a framework to formulate eligibility criteria",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "This study protocol was registered at PROSPERO under the number CRD42024546070.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "To ensure the reliability of the research results, only RCT studies were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Besides, only studies published in the English language were included in this NMA [13].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "the titles and abstracts were reviewed to determine their eligibility with two investigators",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two investigators independently adopted Microsoft Excel (Microsoft, Redmond, WA) to extract data from the included RCTs.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Table 1 shows the characteristics of the included studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The methodological quality of each RCT included in the study was independently assessed by two raters using the Cochrane Collaboration's risk of bias (ROB) tool (version 2.0) [21].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "The Side test of all outcomes showed that there is only inconsistency in the VAS scores, specifically in the comparison between CPT, CPM, and NT, where the inconsistent comparisons reached 47.1% (Appendix S6).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[11].trecho",
+      "trecho": "Sensitivity analyses that excluded studies with a high overall risk of bias, confirmed the robustness of our previous study (Appendix S8).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Sensitivity analyses that excluded studies with a high overall risk of bias, confirmed the robustness of our previous study (Appendix S8).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "There is significant heterogeneity in terms of ROM, VAS, and WOMAC (Table 2).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "The funnel plots show no evidence of asymmetry, and the results of Egger's test showed that no small study effect was found (Figure 6).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare no conflicts of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

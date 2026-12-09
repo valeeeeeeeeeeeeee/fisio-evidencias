@@ -1,0 +1,27 @@
+{
+  "pmid": "38444514",
+  "doi": "10.12688/f1000research.111998.2",
+  "quando": "2026-12-09T14:24:38+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effectiveness of balance training on pain and functional outcomes in knee osteoarthritis: A systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "F1000Research",
+      "editora": "F1000 Research Ltd"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42021276674"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

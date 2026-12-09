@@ -1,0 +1,46 @@
+{
+  "pmid": "40666246",
+  "quando": "2026-12-09T09:25:46+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The eligibility criteria for this systematic review were defined using the PICO (Population, Intervention, Comparison, Outcome) framework (17).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "This study was registered with PROSPERO (number CRD42022360057).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two independent reviewers (D.M. and A.S.) screened the titles and abstracts of identified articles",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two independent reviewers (F.S. and D.M.) extracted relevant data from the included studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Table 1 summarizes the essential characteristics of the nine included clinical trials",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The methodological quality of each included trial was assessed using the Physiotherapy Evidence Database (PEDro) scale",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

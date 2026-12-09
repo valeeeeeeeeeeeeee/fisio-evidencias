@@ -1,0 +1,317 @@
+{
+ "pmid": "41796988",
+ "tipo_estudo": "ECR",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "ECR em tendinopatia patelar crônica; exercício (frequência semanal) difere entre os braços; desfechos VISA-P e NRS"
+ },
+ "condicao": "tendinopatia_patelar",
+ "populacao": {
+  "descricao": "52 participantes com tendinopatia patelar crônica (3-24 meses de sintomas), atletas recreativos de 18-60 anos",
+  "n_total": 52,
+  "n_estudos": null,
+  "idade_media": "30,6 (SR) e 33,2 (ER) anos",
+  "trecho": "Fifty‐two participants with chronic patellar tendinopathy were randomized to a short restitution group (SR, 3 exercise days/week) or an extended restitution group (ER, 1 exercise day/week). ... Thus, 52 participants were randomized into 1 of 2 groups."
+ },
+ "grupos": [
+  {
+   "nome": "Restituição curta (SR)",
+   "tipo": "exercicio",
+   "n": 28
+  },
+  {
+   "nome": "Restituição estendida (ER)",
+   "tipo": "exercicio",
+   "n": 24
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Leg press bilateral, restituição curta (bilateral leg press, SR)",
+   "descricao": "Leg press bilateral de 10° a 90° de flexão do joelho, 6 s por repetição (3 s concêntrica, 3 s excêntrica).",
+   "grupo": "Restituição curta (SR)",
+   "fase": null,
+   "fase_reabilitacao": {
+    "nivel": "cronica",
+    "base": "termo",
+    "trecho": "Fifty‐two participants with chronic patellar tendinopathy were randomized"
+   },
+   "series": "3 (4 após 6 semanas)",
+   "repeticoes": "15, 12 e 10 (15RM a 10RM)",
+   "carga": "~60% a ~75% de 1RM",
+   "frequencia_semanal": "3 sessões/semana",
+   "duracao_semanas": "12",
+   "progressao": "Carga aumentada quando o participante fazia 2 repetições a mais que o previsto, dentro do limite de dor; 15RM (~60% de 1RM) até 10RM (~75% de 1RM) nas 3 primeiras semanas",
+   "supervisionado": null,
+   "trechos": [
+    "Sets and reps | 3 × 15 | 3 × 12 | 3 × 10 | 4 × 10",
+    "The volume started at 3 sets in each exercise, progressing to 4 sets after 6 weeks",
+    "The program was started at a load of 15 repetition maximum [RM] ~60% of 1 RM and progressed to 10 RM (~75% of 1 RM) during the first 3 weeks",
+    "The exercise program lasted for 12 weeks",
+    "short restitution group (SR, 3 exercise days/week)",
+    "An increase in load was recommended when the participant was able to perform 2 repetitions more than the desired number within the limits of pain."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "The leg press was performed from 10° to 90° of knee flexion."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Dor na atividade física (NRS) caiu de 5,7 para 2,6 no grupo SR (melhora >= MCID de 2), sem diferença entre grupos (interação p = 0,85); sem superioridade sobre o grupo ER. VISA-P melhorou menos que o MCID de 13 (55,9 para 68,3).",
+    "desfechos_base": [
+     2
+    ]
+   }
+  },
+  {
+   "nome": "Extensão de joelho unilateral, restituição curta (unilateral knee extension, SR)",
+   "descricao": "Extensão de joelho unilateral de 100° a 30° de flexão, 6 s por repetição (3 s concêntrica, 3 s excêntrica).",
+   "grupo": "Restituição curta (SR)",
+   "fase": null,
+   "fase_reabilitacao": {
+    "nivel": "cronica",
+    "base": "termo",
+    "trecho": "Fifty‐two participants with chronic patellar tendinopathy were randomized"
+   },
+   "series": "3 (4 após 6 semanas)",
+   "repeticoes": "15, 12 e 10 (15RM a 10RM)",
+   "carga": "~60% a ~75% de 1RM",
+   "frequencia_semanal": "3 sessões/semana",
+   "duracao_semanas": "12",
+   "progressao": "Carga aumentada quando o participante fazia 2 repetições a mais que o previsto, dentro do limite de dor; 15RM (~60% de 1RM) até 10RM (~75% de 1RM) nas 3 primeiras semanas",
+   "supervisionado": null,
+   "trechos": [
+    "Sets and reps | 3 × 15 | 3 × 12 | 3 × 10 | 4 × 10",
+    "The volume started at 3 sets in each exercise, progressing to 4 sets after 6 weeks",
+    "The program was started at a load of 15 repetition maximum [RM] ~60% of 1 RM and progressed to 10 RM (~75% of 1 RM) during the first 3 weeks",
+    "The exercise program lasted for 12 weeks",
+    "short restitution group (SR, 3 exercise days/week)",
+    "An increase in load was recommended when the participant was able to perform 2 repetitions more than the desired number within the limits of pain."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "Knee extension was performed from 100° to 30° of knee flexion."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Dor na atividade física (NRS) caiu de 5,7 para 2,6 no grupo SR (melhora >= MCID de 2), sem diferença entre grupos (interação p = 0,85); sem superioridade sobre o grupo ER. VISA-P melhorou menos que o MCID de 13 (55,9 para 68,3).",
+    "desfechos_base": [
+     2
+    ]
+   }
+  },
+  {
+   "nome": "Leg press bilateral, restituição estendida (bilateral leg press, ER)",
+   "descricao": "Leg press bilateral de 10° a 90° de flexão do joelho, 6 s por repetição (3 s concêntrica, 3 s excêntrica).",
+   "grupo": "Restituição estendida (ER)",
+   "fase": null,
+   "fase_reabilitacao": {
+    "nivel": "cronica",
+    "base": "termo",
+    "trecho": "Fifty‐two participants with chronic patellar tendinopathy were randomized"
+   },
+   "series": "3 (4 após 6 semanas)",
+   "repeticoes": "15, 12 e 10 (15RM a 10RM)",
+   "carga": "~60% a ~75% de 1RM",
+   "frequencia_semanal": "1 sessão/semana",
+   "duracao_semanas": "12",
+   "progressao": "Carga aumentada quando o participante fazia 2 repetições a mais que o previsto, dentro do limite de dor; 15RM (~60% de 1RM) até 10RM (~75% de 1RM) nas 3 primeiras semanas",
+   "supervisionado": null,
+   "trechos": [
+    "Sets and reps | 3 × 15 | 3 × 12 | 3 × 10 | 4 × 10",
+    "The volume started at 3 sets in each exercise, progressing to 4 sets after 6 weeks",
+    "The program was started at a load of 15 repetition maximum [RM] ~60% of 1 RM and progressed to 10 RM (~75% of 1 RM) during the first 3 weeks",
+    "The exercise program lasted for 12 weeks",
+    "extended restitution group (ER, 1 exercise day/week)",
+    "An increase in load was recommended when the participant was able to perform 2 repetitions more than the desired number within the limits of pain."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "The leg press was performed from 10° to 90° of knee flexion."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Dor na atividade física (NRS) caiu de 6,3 para 3,3 e VISA-P de 48,8 para 63,9 no grupo ER (>= MCID), sem diferença entre grupos (interação p = 0,85 e 0,54); sem controle sem exercício.",
+    "desfechos_base": [
+     3,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Extensão de joelho unilateral, restituição estendida (unilateral knee extension, ER)",
+   "descricao": "Extensão de joelho unilateral de 100° a 30° de flexão, 6 s por repetição (3 s concêntrica, 3 s excêntrica).",
+   "grupo": "Restituição estendida (ER)",
+   "fase": null,
+   "fase_reabilitacao": {
+    "nivel": "cronica",
+    "base": "termo",
+    "trecho": "Fifty‐two participants with chronic patellar tendinopathy were randomized"
+   },
+   "series": "3 (4 após 6 semanas)",
+   "repeticoes": "15, 12 e 10 (15RM a 10RM)",
+   "carga": "~60% a ~75% de 1RM",
+   "frequencia_semanal": "1 sessão/semana",
+   "duracao_semanas": "12",
+   "progressao": "Carga aumentada quando o participante fazia 2 repetições a mais que o previsto, dentro do limite de dor; 15RM (~60% de 1RM) até 10RM (~75% de 1RM) nas 3 primeiras semanas",
+   "supervisionado": null,
+   "trechos": [
+    "Sets and reps | 3 × 15 | 3 × 12 | 3 × 10 | 4 × 10",
+    "The volume started at 3 sets in each exercise, progressing to 4 sets after 6 weeks",
+    "The program was started at a load of 15 repetition maximum [RM] ~60% of 1 RM and progressed to 10 RM (~75% of 1 RM) during the first 3 weeks",
+    "The exercise program lasted for 12 weeks",
+    "extended restitution group (ER, 1 exercise day/week)",
+    "An increase in load was recommended when the participant was able to perform 2 repetitions more than the desired number within the limits of pain."
+   ],
+   "especificidade": {
+    "nivel": "especifico",
+    "trecho": "Knee extension was performed from 100° to 30° of knee flexion."
+   },
+   "classificacao_satisfacao": {
+    "nivel": "promissor",
+    "justificativa": "Dor na atividade física (NRS) caiu de 6,3 para 3,3 e VISA-P de 48,8 para 63,9 no grupo ER (>= MCID), sem diferença entre grupos (interação p = 0,85 e 0,54); sem controle sem exercício.",
+    "desfechos_base": [
+     3,
+     1
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "VISA-P (0-100)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "12 semanas",
+   "grupo": "Restituição curta (SR)",
+   "comparacao": "SR vs ER",
+   "resultado": "VISA-P SR 55,9 para 68,3; ER 48,8 para 63,9; interação grupo x tempo p = 0,54, sem diferença entre grupos (diferença e IC95% entre grupos não relatados)",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.54,
+   "p_operador": "=",
+   "basal_grupo": 55.9,
+   "final_grupo": 68.3,
+   "melhora_intragrupo": null,
+   "mcid_chave": "VISA-P (0-100)",
+   "mcid_referencia": 13,
+   "mcid_fonte": "MCID de 13 pontos declarado no paper",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": false,
+   "trecho": "0 weeks | 55.9 ± 2.8 (50.1 to 61.7) | 48.8 ± 3.7 (41.1 to 56.6) | 0.16 | < 0.0001 | 0.54 ... 12 weeks | 68.3 ± 3.1 (62.0 to 74.7) | 63.9 ± 3.3 (57.2 to 70.7)"
+  },
+  {
+   "instrumento": "VISA-P (0-100)",
+   "dominio": "funcao",
+   "primario": true,
+   "momento": "12 semanas",
+   "grupo": "Restituição estendida (ER)",
+   "comparacao": "ER vs SR",
+   "resultado": "VISA-P ER 48,8 para 63,9; interação grupo x tempo p = 0,54, sem diferença entre grupos",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.54,
+   "p_operador": "=",
+   "basal_grupo": 48.8,
+   "final_grupo": 63.9,
+   "melhora_intragrupo": null,
+   "mcid_chave": "VISA-P (0-100)",
+   "mcid_referencia": 13,
+   "mcid_fonte": "MCID de 13 pontos declarado no paper",
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "0 weeks | 55.9 ± 2.8 (50.1 to 61.7) | 48.8 ± 3.7 (41.1 to 56.6) | 0.16 | < 0.0001 | 0.54 ... 12 weeks | 68.3 ± 3.1 (62.0 to 74.7) | 63.9 ± 3.3 (57.2 to 70.7)"
+  },
+  {
+   "instrumento": "NRS dor durante atividade física (0-10)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "12 semanas",
+   "grupo": "Restituição curta (SR)",
+   "comparacao": "SR vs ER",
+   "resultado": "Dor na atividade física SR 5,7 para 2,6; ER 6,3 para 3,3; interação p = 0,85, sem diferença entre grupos",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.85,
+   "p_operador": "=",
+   "basal_grupo": 5.7,
+   "final_grupo": 2.6,
+   "melhora_intragrupo": null,
+   "mcid_chave": "NPRS (0-10)",
+   "mcid_referencia": 2,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "0 weeks | 5.7 ± 0.5 (4.7 to 6.6) | 6.3 ± 0.5 (5.3 to 7.3) | 0.24 | < 0.0001 | 0.85 ... 12 weeks | 2.6 ± 0.3 (2.1 to 3.2) | 3.3 ± 0.4 (2.4 to 4.1)"
+  },
+  {
+   "instrumento": "NRS dor durante atividade física (0-10)",
+   "dominio": "dor",
+   "primario": false,
+   "momento": "12 semanas",
+   "grupo": "Restituição estendida (ER)",
+   "comparacao": "ER vs SR",
+   "resultado": "Dor na atividade física ER 6,3 para 3,3; interação p = 0,85, sem diferença entre grupos",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.85,
+   "p_operador": "=",
+   "basal_grupo": 6.3,
+   "final_grupo": 3.3,
+   "melhora_intragrupo": null,
+   "mcid_chave": "NPRS (0-10)",
+   "mcid_referencia": 2,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": true,
+   "trecho": "0 weeks | 5.7 ± 0.5 (4.7 to 6.6) | 6.3 ± 0.5 (5.3 to 7.3) | 0.24 | < 0.0001 | 0.85 ... 12 weeks | 2.6 ± 0.3 (2.1 to 3.2) | 3.3 ± 0.4 (2.4 to 4.1)"
+  },
+  {
+   "instrumento": "Satisfação com o tratamento (Likert 5 pontos, dicotomizada)",
+   "dominio": "satisfacao",
+   "primario": false,
+   "momento": "12 semanas",
+   "grupo": null,
+   "comparacao": "SR vs ER",
+   "resultado": "Satisfeitos: SR 26 (93%), ER 23 (96%); p > 0,9999, sem diferença entre grupos",
+   "medida": "diferenca",
+   "significativo_entre_grupos": null,
+   "diferenca_entre_grupos": null,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": null,
+   "p_operador": null,
+   "basal_grupo": null,
+   "final_grupo": null,
+   "melhora_intragrupo": null,
+   "mcid_chave": null,
+   "mcid_referencia": null,
+   "mcid_fonte": null,
+   "atinge_mcid": null,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "12 weeks | 26 (93) | 23 (96) | > 0.9999"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Um participante do grupo SR foi excluído por sintomas anormais (Doppler significativo e espessamento) em resposta ao treino; sem relato sistemático de eventos adversos.",
+  "trecho": "one participant in the SR group was excluded due to abnormal symptom (significant doppler and thickening throughout the entire length of the tendon) in response to training"
+ },
+ "financiamento_conflitos": {
+  "descricao": "Financiado por Lundbeck Foundation, hospital e sociedades dinamarquesas de fisioterapia; sem conflitos de interesse.",
+  "trecho": "This work was supported by Lundbeck Foundation."
+ },
+ "observacoes": "Os dois braços fazem o mesmo exercício; só a frequência difere (3x vs 1x/semana), sem grupo sem exercício. Diferença e IC95% entre grupos não relatados (só p de interação). Melhora intragrupo calculada de basal e final da Tabela 3 (médias ajustadas); o texto cita 12,0 (SR) e 14,4 (ER) pontos no VISA-P. Dosagem detalhada no material suplementar (TIDieR) não disponível."
+}

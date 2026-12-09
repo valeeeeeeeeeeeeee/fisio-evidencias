@@ -1,0 +1,19 @@
+{
+  "pmid": "39354997",
+  "quando": "2026-12-09T09:23:24+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "study assumed a difference of 10° between the two groups at 1 week, with the EPI group at 125° and the CON group at 115° (31).",
+        "score. Data were collected before the intervention, and at 1 month and 6 months after the intervention. Statistical analysis w",
+        "were collected before the intervention, and at 1 month and 6 months after the intervention. Statistical analysis was conducted"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

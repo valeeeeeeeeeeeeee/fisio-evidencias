@@ -1,0 +1,19 @@
+{
+  "pmid": "40616021",
+  "tipo_estudo": "outro",
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": false, "motivo": "pergunta 4: revisão guarda-chuva (umbrella review) de revisões, síntese narrativa sem resultados numéricos por exercício; reabilitação pré-operatória heterogênea (exercício, educação, eletroterapia) sem protocolo dosável por exercício"},
+  "condicao": "artroplastia",
+  "populacao": {
+    "descricao": "Pacientes submetidos a artroplastia total primária de joelho; 14 revisões sistemáticas/meta-análises incluídas",
+    "n_total": null,
+    "n_estudos": 14,
+    "trecho": "A total of 14 eligible SR and MA were eventually included in the qualitative analyses."
+  },
+  "grupos": [],
+  "exercicios": [],
+  "desfechos": [],
+  "eventos_adversos": {"descricao": "não informado", "trecho": null},
+  "financiamento_conflitos": {"descricao": "não informado", "trecho": null},
+  "observacoes": "Umbrella review com síntese narrativa; Table 1 traz apenas faixas genéricas de frequência/duração (ex.: 3 sessions/week; 3-8 weeks) sem efeitos numéricos nem exercícios específicos; dosagem detalhada em material suplementar, não disponível."
+}

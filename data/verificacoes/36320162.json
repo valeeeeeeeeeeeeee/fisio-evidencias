@@ -3,9 +3,9 @@
  "versao_regras": 1,
  "veredito": "reprovado",
  "motivos": [
-  "Revisão sistemática com AMSTAR 2 criticamente baixa: os 7 domínios críticos (2, 4, 7, 9, 11, 13, 15) não são atendidos ou não são relatados no abstract (critérios: reprovar_se)",
-  "Extração e avaliação baseadas só no abstract (fonte_texto = abstract): ressalva",
-  "IC95% da dor imediata (SMD -0,82 a -0,33) cruza o limiar de 0,5; os próprios autores dizem que os resultados 'do not exclude' o MCID"
+  "sem texto completo: fonte_texto = abstract (data/textos/36320162.txt tem 1,9 kB); config/criterios.yaml → texto_completo.obrigatorio. validar.py extracao recusa a extração (deveria ser excluido_revisao)",
+  "Revisão sistemática com AMSTAR 2 criticamente baixa: os 7 domínios críticos não são relatados no abstract (reprovar_se)",
+  "extração com erros: refazer (secundário): sinal dos SMD fora da convenção atual (positivo = a favor do 1º grupo da comparação); faltam mcid_chave e medida exigidos pelas regras atuais"
  ],
  "qualidade": {
   "instrumento": "AMSTAR2",
@@ -118,13 +118,17 @@
  "fidelidade": {
   "citacoes_aprovadas": true,
   "nao_encontrados": 0,
-  "erros_de_extracao": [],
+  "erros_de_extracao": [
+   "desfechos[0..4]: SMD gravados com o sinal do paper (negativo = menos dor/rigidez, melhor função a favor do aquático), mas com comparacao 'exercício aquático vs ...' a convenção do projeto exige positivo = a favor do 1º grupo. Pela regra atual, -0,58 lê-se como a favor do controle: direção do efeito invertida no dado (o nível 'recomendado' só se mantém com o sinal corrigido para +0,58).",
+   "desfechos: sem mcid_chave nem medida ('diferenca'), exigidos por checar_numeros/validar para derivar atinge_mcid e significância."
+  ],
   "erros_menores": [
    "grupos[1] ('Sem exercício') com n = 746: no abstract, 746 é o total de participantes dos 13 ensaios da comparação aquático vs sem exercício (os dois braços), não o n do grupo controle. Não muda dosagem, resultado nem nível.",
    "desfechos[0] marcado como primario = true: o abstract não define desfecho primário. Não muda o nível (dor é desfecho elegível de qualquer forma)."
   ],
-  "omissoes_revisadas": []
+  "omissoes_revisadas": [],
+  "divergencias_p_ic_revisadas": []
  },
  "concorda_classificacao": true,
- "observacoes": "Texto-fonte é só o abstract (1,9 kB). Dosagem toda null está correta: o abstract não descreve os programas aquáticos. Números dos 5 desfechos conferem com o abstract, no momento e comparação certos; direção correta (SMD negativo = menos dor/rigidez/melhor função a favor do aquático). Nível 'recomendado' segue a regra do projeto (SMD agrupado -0,58, significativo, estimativa pontual >= 0,5), mas o IC cruza 0,5 (imprecisão registrada na certeza). Especificidade 'generico' correta. Integridade ok (MEDLINE, DOI confere, sem retratação). Reprovação só por qualidade (AMSTAR 2 criticamente baixa com abstract), não por integridade, citações ou extração."
+ "observacoes": "Motivo principal: sem texto completo (só abstract). Pela regra texto_completo, este paper deveria ter saído como excluido_revisao; refazer a extração só faz sentido se o texto completo de acesso aberto for obtido. Integridade ok (MEDLINE, DOI confere no Crossref, sem retratação). Citações 8/8 exatas; checar_numeros sem omissões nem divergências p × IC. Dosagem toda null é correta para o abstract. AMSTAR 2 avaliado só com o abstract: todos os itens nao_informado → criticamente_baixa. Nível 'recomendado' do exercício seria coerente com SMD 0,58 (IC sem o nulo, >= 0,5) se o sinal seguisse a convenção; sem correção de nível. Especificidade 'generico' correta."
 }

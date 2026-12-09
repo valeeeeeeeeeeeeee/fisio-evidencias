@@ -1,0 +1,33 @@
+{
+  "pmid": "38962070",
+  "doi": "10.3389/fphys.2024.1424815",
+  "quando": "2026-12-09T14:24:03+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Efficacy of virtual reality exercise in knee osteoarthritis rehabilitation: a systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "Frontiers in Physiology",
+      "editora": "Frontiers Media SA"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "PubMed-not-MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42023471180"
+      },
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42024540061"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ressalvas"
+}

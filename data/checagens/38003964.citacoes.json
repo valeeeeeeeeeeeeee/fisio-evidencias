@@ -1,0 +1,71 @@
+{
+  "pmid": "38003964",
+  "quando": "2026-12-09T09:22:07+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "Seventy patients diagnosed with patellar tendinopathy were recruited into this study at the Department of Orthopedics, University Hospital “Sveti Duh”, Zagreb, Croatia.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "After 6 weeks of exercise, we found a significant improvement in the clinical scores of treated patients, with no significant difference between the patients who performed eccentric quadriceps exercises on the standard 25° decline board and those exercising on the 17° decline board.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "After 6 weeks of exercise, we found a significant improvement in the clinical scores of treated patients, with no significant difference between the patients who performed eccentric quadriceps exercises on the standard 25° decline board and those exercising on the 17° decline board.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "The total improvement in VISA-P score in the 17° group was 28.2 ± 12.3, with no significant difference compared to the 25° group, which experienced an improvement of 25.7 ± 10.4 (p > 0.05).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "The total improvement in VISA-P score in the 17° group was 28.2 ± 12.3, with no significant difference compared to the 25° group, which experienced an improvement of 25.7 ± 10.4 (p > 0.05).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[2].trecho",
+      "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05), in the Lysholm/Tegner Activity Scale (20.1 ± 12.5 vs. 22.8 ± 15.0, p > 0.05), and in VAS improvement (63.1 ± 24.0 vs. 55.5 ± 23.8, p > 0.05)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[3].trecho",
+      "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05), in the Lysholm/Tegner Activity Scale (20.1 ± 12.5 vs. 22.8 ± 15.0, p > 0.05), and in VAS improvement (63.1 ± 24.0 vs. 55.5 ± 23.8, p > 0.05)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[4].trecho",
+      "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05), in the Lysholm/Tegner Activity Scale (20.1 ± 12.5 vs. 22.8 ± 15.0, p > 0.05), and in VAS improvement (63.1 ± 24.0 vs. 55.5 ± 23.8, p > 0.05)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[5].trecho",
+      "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05), in the Lysholm/Tegner Activity Scale (20.1 ± 12.5 vs. 22.8 ± 15.0, p > 0.05), and in VAS improvement (63.1 ± 24.0 vs. 55.5 ± 23.8, p > 0.05)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[6].trecho",
+      "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05), in the Lysholm/Tegner Activity Scale (20.1 ± 12.5 vs. 22.8 ± 15.0, p > 0.05), and in VAS improvement (63.1 ± 24.0 vs. 55.5 ± 23.8, p > 0.05)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[7].trecho",
+      "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05), in the Lysholm/Tegner Activity Scale (20.1 ± 12.5 vs. 22.8 ± 15.0, p > 0.05), and in VAS improvement (63.1 ± 24.0 vs. 55.5 ± 23.8, p > 0.05)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "Funding: This research received no external funding.",
+      "resultado": "exato"
+    }
+  ]
+}

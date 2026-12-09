@@ -1,0 +1,136 @@
+{
+ "pmid": "39856723",
+ "versao_regras": 1,
+ "veredito": "reprovado",
+ "motivos": [
+  "AMSTAR 2 criticamente baixa (falhas críticas nos itens 4, 7 e 11): reprovação só por qualidade",
+  "Extração refeita está correta: MCID do paper (Tabela 3, 0,5*DP do controle: VAS 0,43; LKSS 4,56) aplicado, nível 'recomendado' coerente"
+ ],
+ "qualidade": {
+  "instrumento": "AMSTAR2",
+  "nota": null,
+  "classificacao": "criticamente_baixa",
+  "itens": [
+   {
+    "item": "1. Pergunta e critérios de inclusão com componentes PICO",
+    "atende": "sim",
+    "justificativa": "População (OA de joelho não avançada), intervenção (IMST), comparador (sem tratamento ou outro tratamento) e desfechos definidos.",
+    "trecho": "the control group consisted of either a non-intervention group or another group receiving treatment other than IMST and the experimental group received IMST alone or in addition to the treatment administered to the control group"
+   },
+   {
+    "item": "2. Protocolo registrado antes da revisão",
+    "atende": "parcial",
+    "justificativa": "Registro PROSPERO CRD42024607528 citado; o número sugere registro no fim de 2024, provavelmente depois do fim da busca (set/2024), e não há declaração de desvios do protocolo. Registro existe (não pode ser nao), mas não se confirma prospectivo: parcial.",
+    "trecho": "The study protocol was registered on PROSPERO (CRD42024607528)."
+   },
+   {
+    "item": "3. Justificativa do desenho dos estudos incluídos",
+    "atende": "nao",
+    "justificativa": "Restringe a ECRs sem explicar por quê.",
+    "trecho": null
+   },
+   {
+    "item": "4. Busca abrangente",
+    "atende": "nao",
+    "justificativa": "8 bases e termos informados, mas restrição de idioma (chinês/inglês) sem justificativa, sem busca em referências, registros de ensaios ou literatura cinzenta; data de busca impossível ('September 31, 2024'). Nem o 'sim parcial' é atendido por inteiro (exige restrições de publicação justificadas).",
+    "trecho": null
+   },
+   {
+    "item": "5. Seleção em duplicidade",
+    "atende": "sim",
+    "justificativa": "Dois revisores independentes, terceiro para consenso.",
+    "trecho": "Two reviewers independently searched for and selected relevant articles from eight databases"
+   },
+   {
+    "item": "6. Extração em duplicidade",
+    "atende": "sim",
+    "justificativa": "Extração por dois revisores independentes.",
+    "trecho": "Two reviewers independently reviewed the relevant literature and systematically extracted the following data"
+   },
+   {
+    "item": "7. Lista de excluídos com justificativa",
+    "atende": "nao_informado",
+    "justificativa": "Não há lista de estudos excluídos no texto; o fluxograma só dá números. Pode estar nos arquivos suplementares (Additional file 1/2), não abertos (D2).",
+    "trecho": null
+   },
+   {
+    "item": "8. Descrição adequada dos estudos incluídos",
+    "atende": "parcial",
+    "justificativa": "Tabela 1 traz n, intervenção, comparador, duração/frequência e velocidades, mas não idade, gravidade, cenário nem momento do seguimento.",
+    "trecho": "Table 1 presents the key characteristics of the 33 included studies."
+   },
+   {
+    "item": "9. Avaliação de risco de viés adequada (ECR)",
+    "atende": "sim",
+    "justificativa": "RoB 2, que cobre aleatorização/sigilo, desvios (cegamento) e seleção do resultado relatado.",
+    "trecho": "We utilized the Risk of Bias 2 (RoB 2) tool"
+   },
+   {
+    "item": "10. Fontes de financiamento dos estudos incluídos",
+    "atende": "nao",
+    "justificativa": "Não relata o financiamento dos ECRs incluídos.",
+    "trecho": null
+   },
+   {
+    "item": "11. Métodos de meta-análise adequados",
+    "atende": "nao",
+    "justificativa": "Comparações múltiplas do mesmo estudo com grupo controle compartilhado entram como estudos separados sem ajuste (ex.: Weng 2009a/b 31/33 com o mesmo controle; Yu 2007a/b 15/15; o total de 1431 controles soma controles repetidos): erro de unidade de análise. Modelo fixo/aleatório escolhido pelo I2 e controles muito heterogêneos (sem tratamento, injeção, acupuntura, massagem) agrupados; abstract chama de SMD o que o texto chama de MD.",
+    "trecho": null
+   },
+   {
+    "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+    "atende": "nao",
+    "justificativa": "A análise de sensibilidade exclui estudos um a um, não por risco de viés; não avalia o impacto do RoB.",
+    "trecho": null
+   },
+   {
+    "item": "13. Risco de viés considerado na interpretação",
+    "atende": "sim",
+    "justificativa": "As limitações discutem falta de sigilo de alocação e cegamento e a baixa qualidade da evidência (GRADE), ainda que a discussão seja otimista.",
+    "trecho": "Second, most studies included in this analysis did not employ allocation concealment or double-blind methods, which are critical to reducing bias."
+   },
+   {
+    "item": "14. Heterogeneidade explicada e discutida",
+    "atende": "sim",
+    "justificativa": "Subgrupos por frequência total e modo de contração, sensibilidade e discussão da heterogeneidade clínica.",
+    "trecho": "Additionally, we utilized subgroup and sensitivity analyses to explore clinical and statistical heterogeneity sources."
+   },
+   {
+    "item": "15. Viés de publicação investigado",
+    "atende": "sim",
+    "justificativa": "Funil e Egger em desfechos com >= 10 artigos; viés detectado e discutido.",
+    "trecho": "Outcome indicators with ≥ 10 publications were examined for potential publication bias using a funnel plot and Egger’s test."
+   },
+   {
+    "item": "16. Conflitos de interesse dos autores da revisão",
+    "atende": "nao_informado",
+    "justificativa": "Sem declaração de conflitos nem de financiamento no texto disponível.",
+    "trecho": null
+   }
+  ]
+ },
+ "integridade": {
+  "resultado_script": "ok",
+  "bloqueios": [],
+  "ressalvas": []
+ },
+ "fidelidade": {
+  "citacoes_aprovadas": true,
+  "nao_encontrados": 0,
+  "erros_de_extracao": [],
+  "erros_menores": [
+   "desfechos[0]: mcid_chave 'EVA/VAS dor (0-100 mm)' rotula a escala em mm, mas o desfecho e o MCID do paper (0,43) estão na escala 0-10; o valor usado é o do paper, na mesma unidade da MD, então o nível não muda. A escala '0-10 cm' do instrumento é inferida dos valores da Tabela 3 (médias 2,54/3,25), o paper não a declara."
+  ],
+  "omissoes_revisadas": [
+   {
+    "exercicio": 0,
+    "campo": "duracao_semanas",
+    "conclusao": "outro_grupo_ou_contexto",
+    "justificativa": "Os trechos são de estudos individuais da Tabela 1 (8 semanas, 3x/semana em Huang 2003); a duração varia de 2 a 8 semanas entre os 46 estudos e a meta-análise não agrupa uma dose. null com a nota 'dosagem varia entre os estudos' é correto."
+   }
+  ],
+  "divergencias_p_ic_revisadas": []
+ },
+ "concorda_classificacao": true,
+ "observacoes": "Reverificação após a extração refeita. Números dos 4 desfechos conferidos no texto (Resultados, Tabela 2 e Tabela 3): MD, IC95% e sinal corretos, comparação IMST vs controle; MCID do paper (Tabela 3, MCID = SD*0.5) agora usado em VAS (0,43) e Lysholm (4,56), como manda config/criterios.yaml; ambos atingem o MCID e o nível 'recomendado' está correto pelas regras. Dosagem toda null correta (sem dose agrupada; Tabela 1 só por estudo). Especificidade 'generico' correta. Ressalva clínica: o MCID do paper é distributivo (0,5*DP do controle), bem abaixo de MCID ancorados (config: VAS 20 mm, Lysholm 10); pelos valores do config nenhum dos dois atingiria. WOMAC total (MD -6,05) não atinge nem o MCID do paper (6,35), apesar de a Tabela 3 dizer 'Yes'. n = 2860 provavelmente conta controles compartilhados mais de uma vez. Qualidade reavaliada no texto: AMSTAR 2 criticamente baixa (item 4: restrição de idioma sem justificativa, sem literatura cinzenta/registros; item 7: lista de excluídos não está no texto, possivelmente no suplemento não aberto (D2); item 11: comparações múltiplas com controle compartilhado sem ajuste). Reprovação só por qualidade; integridade e citações ok, sem erro de extração."
+}

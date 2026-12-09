@@ -1,0 +1,81 @@
+{
+  "pmid": "40452037",
+  "quando": "2026-12-09T14:24:55+00:00",
+  "total": 14,
+  "exatos": 14,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "populacao.trecho",
+      "trecho": "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[0]",
+      "trecho": "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[1].trechos[0]",
+      "trecho": "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[2].trechos[0]",
+      "trecho": "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[3].trechos[0]",
+      "trecho": "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[4].trechos[0]",
+      "trecho": "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[5].trechos[0]",
+      "trecho": "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[6].trechos[0]",
+      "trecho": "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[7].trechos[0]",
+      "trecho": "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[8].trechos[0]",
+      "trecho": "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[9].trechos[0]",
+      "trecho": "The network meta-analysis included 67 randomized controlled trials comprising 4,944 patients with knee osteoarthritis (KOA), assessing 10 aerobic exercise interventions: walking (WK), weight-loss walking (LK), retro walking (RW), cycling (CY), aquatic training (AT), yoga (YG), Tai Chi (TC), Baduanjin (BD), Wuqinxi (WQ), and Pilates (PT).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[0].trecho",
+      "trecho": "WOMAC Pain Score: PT was significantly more effective than PB, RW, LK, WQ, CY (P < 0.05).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "desfechos[1].trecho",
+      "trecho": "VAS Score: TC was significantly more effective than RW, PB.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "financiamento_conflitos.trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

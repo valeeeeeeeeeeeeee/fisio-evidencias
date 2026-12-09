@@ -1,8 +1,26 @@
 {
   "pmid": "35988215",
-  "quando": "2026-12-08T13:18:55+00:00",
+  "quando": "2026-12-09T07:08:18+00:00",
   "aprovado": true,
   "numeros_sem_suporte": [],
   "texto_disponivel": true,
-  "possiveis_omissoes": []
+  "possiveis_omissoes": [
+    {
+      "exercicio": 1,
+      "campo": "series",
+      "trechos_no_texto": [
+        "ion against an elastic band while seated and hip extension (3 sets of 10 repetitions). Conversely, quadriceps strengthening in",
+        "ess, squatting and stretching of hamstrings and quadriceps (3 sets of 10 repetitions). The hip protocol generally resulted in"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "t an elastic band while seated and hip extension (3 sets of 10 repetitions). Conversely, quadriceps strengthening in all studies gener",
+        "ting and stretching of hamstrings and quadriceps (3 sets of 10 repetitions). The hip protocol generally resulted in improved pain and"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
 }

@@ -1,9 +1,9 @@
 {
   "pmid": "38319181",
-  "quando": "2026-12-08T18:15:09+00:00",
+  "quando": "2026-12-09T07:08:39+00:00",
   "total": 5,
-  "exatos": 5,
-  "aproximados": 0,
+  "exatos": 4,
+  "aproximados": 1,
   "nao_encontrados": 0,
   "aprovado": true,
   "itens": [
@@ -14,22 +14,23 @@
     },
     {
       "caminho": "exercicios[0].trechos[0]",
-      "trecho": "Patients were randomly assigned (1:1) to surgery (partial meniscectomy or meniscal repair) or 12-week supervised exercise therapy and education with the option of surgery later if needed.",
+      "trecho": "The 12-week program consisted of twice-weekly 60- to 90-minute sessions of supervised, group-based neuromuscular and strengthening exercise therapy and patient education (30 to 45 minutes in total)",
       "resultado": "exato"
     },
     {
       "caminho": "desfechos[0].trecho",
-      "trecho": "Intention-to-treat analysis showed no statistically significant difference in change between groups from baseline to 12 months in KOOS4 scores (19.2 vs. 16.4 in the surgery vs. exercise groups; adjusted mean difference, 5.4 [95% confidence interval, −0.7 to 11.4]).",
-      "resultado": "exato"
+      "trecho": "The mean (95% CI) crude and adjusted differences in change were 2.8 ( 23.7 to 9.3) and 5.4 ( 20.7 to 11.4) points (in favor of the surgical group), respectively. On average, both groups experienced clinically relevant improvements (10 points or more 27). The surgical group improved by 19.2 (95% CI, 14.4 to 24.0), while the exercise group improved by 16.4 (95% CI, 11.9 to 21.0",
+      "resultado": "aproximado",
+      "similaridade": 0.997
     },
     {
       "caminho": "eventos_adversos.trecho",
-      "trecho": "No difference in serious adverse events was observed (four vs. seven in the surgery and exercise groups, respectively; P=0.40).",
+      "trecho": "There were four SAEs in the surgery group compared with seven in the exercise group (P 50.40); all SAEs involved the knee ( Table 3).",
       "resultado": "exato"
     },
     {
       "caminho": "financiamento_conflitos.trecho",
-      "trecho": "Funded by the Danish Council for Independent Research, IMK Almene Fond, Lundbeck Foundation, Spar Nord Foundation, Danish Rheumatism Association",
+      "trecho": "The fun-\nders of the study had no role in study design, data collection, data analysis, data interpretation, or writing of the report.",
       "resultado": "exato"
     }
   ]

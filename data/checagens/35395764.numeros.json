@@ -1,6 +1,6 @@
 {
   "pmid": "35395764",
-  "quando": "2026-12-08T18:12:48+00:00",
+  "quando": "2026-12-09T07:03:44+00:00",
   "aprovado": true,
   "numeros_sem_suporte": [],
   "texto_disponivel": true,
@@ -21,5 +21,6 @@
         "d on the Lachman test, a generalised laxity, and/or a BMI > 30 kg/cm2 were excluded from the studyConducted by physician base"
       ]
     }
-  ]
+  ],
+  "divergencias_p_ic": []
 }

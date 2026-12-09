@@ -1,0 +1,27 @@
+{
+  "pmid": "39094114",
+  "quando": "2026-12-09T09:22:33+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "nd repetitive subset of physical activity [6]. The level of daily physical activity correlates positively with the physical f",
+        "hysical Activity Scale for the Elderly (n=6), time spent in daily moderate to vigorous physical activity (n=2), or the Intern"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "and 2 (9%) in Africa. The study period varied between 4 and 96 weeks, with 7 (30%) trials performing the telehealth-based interv",
+        "ince adherence to home-based exercise decreased by 94.7% at 3 months following discharge [14]. Telehealth is defined as “the del",
+        "performing the telehealth-based intervention for less than 3 months, 6 (26%) for 3 to 6 months, and 10 (39%) for more than 6 mo"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

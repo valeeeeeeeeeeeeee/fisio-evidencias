@@ -1,0 +1,71 @@
+{
+  "pmid": "40781878",
+  "quando": "2026-12-09T14:29:33+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "(1) Participant: Adults aged ≥40 years who met the diagnostic criteria for KOA according to the ACR criteria or the Kellgren-Lawrence grading system",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "this protocol was prospectively registered in the International Prospective Register of Systematic Reviews (PROSPERO) under the registration number CRD42024533708",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "although we included only randomized controlled trials to enhance the reliability of the evidence",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two researchers independently reviewed all titles and abstracts.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Data extraction from the included studies was independently performed by two researchers.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Table 1 summarizes the characteristics of the 8 included RCTs, detailing the first author, geographical location, publication year, participant information, intervention protocols, outcome assessment indicators, and adverse events.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Two researchers independently assessed the risk of bias in the included studies using the Cochrane Risk of Bias Tool (RoB 1.0) for RCTs [30].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "If I2 < 50% and p > 0.01, a fixed-effect model was used to evaluate the summary model of SMD with 95% CI; otherwise, a random-effects model was applied [33].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "The overall effect size is likely influenced by unreliable randomization methods, the inability to blind doctors, participants, or statistical analysts, and other aspects of the study designs.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "To explore potential sources of heterogeneity, we performed subgroup analyses based on control group type (health education, blank control, other exercises), intervention duration, participant age, geographic region and ethnicity, and sample size.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Egger’s test [34] and funnel plots [35] were used to examine potential publication bias in the RCTs included in this meta-analysis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "Funding: This research received no external funding.",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "pmid": "37137673",
+  "quando": "2026-12-09T07:15:20+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Inclusion criteria were a clinical diagnosis of PFP in at least one knee confirmed by an",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "according to a computer-generated list of random numbers, to one of the two groups (QE or HE).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "Individual allocations were concealed in sealed opaque envelopes, stored in a locked cupboard",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Baseline characteristics were similar in the two groups (table",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "were not blinded to treatment allocation.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "The physiotherapists delivering the interventions and participants",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "The investigators and the outcome assessor were blinded",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The primary analysis was performed using the intention-to-treat population; patients were assessed",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "group difference: 0.6 points, 95% CI −2.0 to 3.2; p=0.636 for test of superiority",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "were 7.6 (95%CI 5.8 to 9.5) in the QE group and 7.0 (95%CI 5.2 to 8.9) in the HE group",
+      "resultado": "exato"
+    }
+  ]
+}

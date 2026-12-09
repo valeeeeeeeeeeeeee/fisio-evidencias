@@ -1,0 +1,44 @@
+{
+  "pmid": "41239361",
+  "quando": "2026-12-09T09:25:09+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "tand performance was observed to be enhanced by 2.61 s or 2.7 repetitions; the stair climbing duration decreased by 3.35 s; the knee",
+        "ur studies [43, 47, 48, 52] reported a marked increase of 2.70 repetitions for interventions ≤ 12 weeks (p < 0.01; I2: 0%; Fig. 2B). N"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "ecreased by 3.35 s; the knee flexor strength increased by 3.36 kg-force; and the knee extension angle reduced by 3.96°. For i",
+        "ions > 12 weeks, the knee extensor strength increased by 15.59 kg-force, and the knee flexion angle improved by 14.40°. The c",
+        "] showed a marked increase in the knee flexor strength of 3.36 kg-force (p < 0.01; I2: 91%; Fig. 4A). No marked improvement w"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "tand performance was observed to be enhanced by 2.61 s or 2.7 repetitions; the stair climbing duration decreased by 3.35 s; the knee",
+        "ur studies [43, 47, 48, 52] reported a marked increase of 2.70 repetitions for interventions ≤ 12 weeks (p < 0.01; I2: 0%; Fig. 2B). N"
+      ]
+    },
+    {
+      "exercicio": 1,
+      "campo": "carga",
+      "trechos_no_texto": [
+        "ecreased by 3.35 s; the knee flexor strength increased by 3.36 kg-force; and the knee extension angle reduced by 3.96°. For i",
+        "ions > 12 weeks, the knee extensor strength increased by 15.59 kg-force, and the knee flexion angle improved by 14.40°. The c",
+        "] showed a marked increase in the knee flexor strength of 3.36 kg-force (p < 0.01; I2: 91%; Fig. 4A). No marked improvement w"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

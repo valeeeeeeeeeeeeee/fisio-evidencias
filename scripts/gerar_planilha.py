@@ -44,7 +44,7 @@ ROTULO_FASE = {"aguda": "aguda", "subaguda": "subaguda", "cronica": "crônica"}
 ROTULO_VERIF = {"aprovado": "aprovado", "aprovado_com_ressalvas": "com ressalvas", "reprovado": "reprovado"}
 
 COLUNAS_EX = [
-    ("Condição", 22), ("Nível", 13), ("Exercício", 30), ("Descrição", 45), ("Fase/objetivo", 18),
+    ("Condição", 22), ("Nível", 13), ("Justificativa do nível", 50), ("Exercício", 30), ("Descrição", 45), ("Fase/objetivo", 18),
     ("Fase da reabilitação", 14),
     ("Séries", 10), ("Repetições", 14), ("Carga/intensidade", 22), ("Frequência/semana", 13),
     ("Duração (semanas)", 12), ("Progressão", 35), ("Supervisionado", 12), ("Efeito observado", 50),
@@ -121,6 +121,15 @@ def motivo_exclusao(ver: dict) -> str | None:
     return None
 
 
+def _nivel_e_justificativa(ex: dict, correcao: dict | None) -> tuple[str, str]:
+    """Nível final do exercício e o porquê: o do revisor, ou o do verificador quando ele corrigiu o nível."""
+    cls = ex["classificacao_satisfacao"]
+    if correcao:
+        return correcao["nivel"], (f"Corrigido pelo verificador (revisor: {cls['nivel']}): "
+                                   f"{correcao.get('motivo') or 'motivo não informado'}")
+    return cls["nivel"], cls.get("justificativa") or "não informado"
+
+
 def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[str], list[list], list[str]]:
     """Linhas das abas e, em paralelo a linhas_ex, a especificidade de cada uma (decide a aba; não vira coluna).
 
@@ -146,7 +155,7 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[str]
         if excluir:
             print(f"aviso: {pmid} fora da planilha ({excluir})", file=sys.stderr)
             continue
-        correcoes = {c["exercicio"]: c["nivel"] for c in ver.get("classificacao_corrigida") or []}
+        correcoes = {c["exercicio"]: c for c in ver.get("classificacao_corrigida") or []}
         corr_espec = {c["exercicio"]: c["nivel"] for c in ver.get("especificidade_corrigida") or []}
         q = ver["qualidade"]
         qualidade = qualidade_recalculada(q)
@@ -162,7 +171,7 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[str]
 
         n_ex = 0
         for i, ex in enumerate(ext["exercicios"]):
-            nivel = correcoes.get(i, ex["classificacao_satisfacao"]["nivel"])
+            nivel, justificativa = _nivel_e_justificativa(ex, correcoes.get(i))
             if nivel not in ORDEM_NIVEL:
                 print(f"aviso: {pmid} exercício {i} com nível desconhecido '{nivel}', ignorado", file=sys.stderr)
                 continue
@@ -172,7 +181,7 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[str]
             sup = {True: "sim", False: "não", None: "não informado"}[ex["supervisionado"]]
             espec = corr_espec.get(i, (ex.get("especificidade") or {}).get("nivel"))
             pares.append((ROTULO_ESPEC.get(espec, "não classificado"), [
-                condicao, nivel, ex["nome"], ex["descricao"], _nd(ex.get("fase")),
+                condicao, nivel, justificativa, ex["nome"], ex["descricao"], _nd(ex.get("fase")),
                 ROTULO_FASE.get((ex.get("fase_reabilitacao") or {}).get("nivel"), "não informado"),
                 _nd(ex["series"]), _nd(ex["repeticoes"]), _nd(ex["carga"]), _nd(ex["frequencia_semanal"]),
                 _nd(ex["duracao_semanas"]), _nd(ex["progressao"]), sup, "\n".join(efeitos),
@@ -183,7 +192,7 @@ def montar_linhas(papers: dict, nomes_cond: dict) -> tuple[list[list], list[str]
             incluidos.append(pmid)
             linhas_ref.append([pmid, ref, p["titulo"], ext["tipo_estudo"], qualidade,
                                verif, motivos, doi, *extras])
-    pares.sort(key=lambda p: (ORDEM_NIVEL[p[1][1]], FAIXA_QUALIDADE[faixa_qualidade(p[1][COL_QUAL])][0], p[1][0], p[1][2]))
+    pares.sort(key=lambda p: (ORDEM_NIVEL[p[1][1]], FAIXA_QUALIDADE[faixa_qualidade(p[1][COL_QUAL])][0], p[1][0], p[1][3]))
     return [r for _, r in pares], [a for a, _ in pares], linhas_ref, incluidos
 
 
@@ -237,6 +246,8 @@ def gerar(marcar: bool = False) -> dict:
         "Nível 'recomendado': " + crit["satisfacao"]["recomendado"],
         "Nível 'promissor': " + crit["satisfacao"]["promissor"],
         "Nível 'nao_atende': " + crit["satisfacao"]["nao_atende"],
+        "Justificativa do nível: por que o exercício recebeu o nível (significância e MCID dos desfechos). "
+        "Quando o verificador corrigiu o nível do revisor, a coluna começa com 'Corrigido pelo verificador' e traz o motivo.",
         "Ordem: recomendado → promissor → nao_atende; dentro de cada nível, qualidade (melhor → pior).", "",
         "Abas por especificidade: 'Específicos' = um movimento nomeado com a execução descrita; "
         "'Programas' = conjunto cujos exercícios o paper lista; 'Modalidades' = só modalidade, categoria ou "

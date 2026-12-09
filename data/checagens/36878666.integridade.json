@@ -1,0 +1,30 @@
+{
+  "pmid": "36878666",
+  "doi": "10.1136/bjsports-2022-106207",
+  "quando": "2026-12-09T07:11:53+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effect of exercise therapy versus surgery on mechanical symptoms in young patients with a meniscal tear: a secondary analysis of the DREAM trial",
+      "similaridade_titulo": 1.0,
+      "revista": "British Journal of Sports Medicine",
+      "editora": "BMJ"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ClinicalTrials.gov",
+        "id": "NCT02995551",
+        "existe": true,
+        "data_inicio": "2017-01",
+        "primeiro_envio": "2016-12-08"
+      }
+    ],
+    "texto_usado": "abstract"
+  },
+  "resultado": "ok"
+}
