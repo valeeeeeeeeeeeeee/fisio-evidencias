@@ -1,0 +1,66 @@
+{
+  "pmid": "40715528",
+  "quando": "2026-12-09T09:25:27+00:00",
+  "total": 11,
+  "exatos": 11,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Studies were included based on the following PICO criteria:",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The review protocol was prospectively registered in the PROSPERO database (CRD42024608173).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "We identified the relevant studies through 4 electronic databases: PubMed, Web of Science, Scopus, and Embase.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Titles and abstracts were independently screened by MJB and FK to select potentially relevant studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "MJB extracted all data from the included studies, and (SHM) verified all data.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Table 2 summarizes the characteristics of the included studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The methodological quality of the included studies was evaluated by two assessors (MJB and FK) using the RoB 2 risk of bias",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "Funding and conflict of interest",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Results were interpreted based on the levels of evidence established by Tulder et al.21 modified by Mousavi et al.22 (Table 1).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "Additionally, variations in exercise protocols (e.g., intensity, progression, targeted muscles) and study designs (e.g., control groups, outcome measures) hinder the ability to draw definitive conclusions.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

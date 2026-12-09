@@ -1,0 +1,71 @@
+{
+  "pmid": "43060446",
+  "quando": "2026-12-09T09:27:29+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Eligibility criteria were established according to the PICOS framework.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The review protocol was registered in PROSPERO (registration number: CRD420261480443).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "PubMed, EBSCOhost, the Cochrane Library, Web of Science, and Embase were systematically searched from database inception to June 15, 2026.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two reviewers (PX-D and H-Z) independently conducted the study-selection process.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Using a predesigned standardized form, two reviewers independently extracted the following information",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Intervention duration ranged from 3 to 16 weeks, with two to five sessions per week and 40 to 60 min per session.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Two reviewers independently assessed the risk of bias in the included randomized controlled trials using the Cochrane Risk of Bias 2 tool (RoB 2)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "Given the anticipated clinical heterogeneity in participant characteristics, intervention protocols, and outcome measurement instruments, inverse-variance-weighted random-effects models were specified a priori.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Second, none of the included studies was judged to be at low overall risk of bias",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "The substantial heterogeneity observed for pain, physical function, and walking ability may reflect differences in participant characteristics, intervention protocols, control conditions, and outcome measurements.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Egger’s regression test found no statistically significant evidence of small-study effects for pain (P = 0.151), physical function (P = 0.504), or walking ability (P = 0.618).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The author(s) declared that financial support was not received for this work and/or its publication.",
+      "resultado": "exato"
+    }
+  ]
+}

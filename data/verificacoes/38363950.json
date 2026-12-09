@@ -1,0 +1,48 @@
+{
+  "pmid": "38363950",
+  "versao_regras": 1,
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "Registro retrospectivo (NCT05698797 enviado em 2023-01-16; recrutamento de 06/02/2022 a 06/05/2022)",
+    "PEDro 6/10 (boa): sem sigilo de alocação relatado; desfecho único (AKPS) autorrelatado por participantes não cegos",
+    "Tamanho amostral calculado pela VAS, que não é relatada nos resultados (possível desfecho não relatado); efeito muito grande (Cohen d > 4) em 4 semanas, n=15 por grupo"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 6,
+    "classificacao": "boa",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade", "atende": "sim", "justificativa": "Critérios de inclusão e exclusão descritos.", "trecho": "To be included in the study, the patient should experience anterior/retro patellar knee pain during activities"},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Randomização por pesquisador independente (SPSS e sorteio).", "trecho": "An independent researcher unaffiliated with the current study randomly assigned the participants to 3 groups"},
+      {"item": "3. Alocação sigilosa", "atende": "nao_informado", "justificativa": "Pesquisador independente faz a alocação, mas não há descrição de ocultação (envelopes, central) no momento da inclusão.", "trecho": null},
+      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Tabela 1: idade, IMC e AKPS basal semelhantes entre os 3 grupos.", "trecho": "AKPS_Pre (points) | 41.67 ± 15.28"},
+      {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Intervenções de exercício distintas; sem cegamento relatado.", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "Fisioterapeuta supervisionou todas as sessões; sem cegamento.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "nao", "justificativa": "O paper diz que o avaliador era cego, mas o único desfecho (AKPS) é autoaplicado pelo paciente, que não era cego; pela regra PEDro o avaliador é o participante.", "trecho": null},
+      {"item": "8. Desfecho em >85% dos alocados", "atende": "sim", "justificativa": "45 randomizados, 45 analisados.", "trecho": "Data from 45 participants was analyzed with 15 participants from each group."},
+      {"item": "9. Intenção de tratar", "atende": "sim", "justificativa": "Sem perdas; todos analisados no grupo alocado.", "trecho": "Data from a total of 45 participants were analyzed."},
+      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "ANOVA e Tukey para AKPS pós.", "trecho": "Significant (P = .002) difference was observed in post-intervention values of AKPS of EG 1 and EG 2 (Table 4)."},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Diferenças médias com erro padrão (Tabela 4) e médias ± DP (Tabela 1).", "trecho": "EG 1- CG | 44.533 | 4.092 | <.001*"}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": ["registro retrospectivo (NCT05698797): primeiro envio 2023-01-16, início do estudo 2021-11-11"]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "frequencia_semanal", "conclusao": "nao_e_dosagem", "justificativa": "O trecho apontado é da discussão sobre literatura de fortalecimento de quadríceps; o paper não informa frequência semanal (só 4 semanas e ~20 min por sessão)."},
+      {"exercicio": 1, "campo": "frequencia_semanal", "conclusao": "nao_e_dosagem", "justificativa": "Mesmo trecho da discussão; frequência semanal não informada no texto (talvez no CERT suplementar, não disponível)."},
+      {"exercicio": 2, "campo": "frequencia_semanal", "conclusao": "nao_e_dosagem", "justificativa": "Mesmo trecho da discussão; frequência semanal não informada."},
+      {"exercicio": 3, "campo": "frequencia_semanal", "conclusao": "nao_e_dosagem", "justificativa": "Mesmo trecho da discussão; frequência semanal não informada para o treino proprioceptivo."}
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Dosagem (3x10, 30 s de pausa, 4 semanas, supervisionado, faixa elástica) e números da Tabela 4 (44,533; 14,733; 29,800) e Tabela 2 (51,200; 38,800) conferidos no texto, grupos e direção corretos (AKPS maior = melhor; o paper afirma o contrário na descrição da escala, mas os dados e a conclusão tratam o aumento como melhora). Especificidade conferida: 3 exercícios de quadril específicos, propriocepção como programa. Ressalvas: registro retrospectivo, sem sigilo de alocação, desfecho autorrelatado sem cegamento, tamanho amostral calculado pela VAS que não aparece nos resultados, efeito muito grande para 4 semanas."
+}

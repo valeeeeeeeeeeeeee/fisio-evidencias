@@ -1,0 +1,62 @@
+{
+  "pmid": "39233046",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "Paper com expressão de preocupação (expression of concern) publicada na Osteoarthritis and Cartilage (doi 10.1016/j.joca.2024.10.001): bloqueio de integridade (checar_integridade.py = bloqueado)",
+    "AMSTAR 2 criticamente baixa: falhas críticas nos itens 4 (busca restrita ao inglês sem justificativa), 7 (lista de excluídos não disponível no texto), 11 (estudo quase-experimental combinado na NMA de ECRs e medidas de efeito incoerentes) e 15 (viés de publicação não discutido)"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "Critérios de elegibilidade especificam população (OA de joelho/quadril, IMC >= 25), intervenções de perda de peso, comparadores e desfechos.", "trecho": "Eligibility criteria for studies were: (1) RCTs (minimum 3 months"},
+      {"item": "2. Protocolo registrado antes da revisão", "atende": "parcial", "justificativa": "Protocolo registrado prospectivamente no PROSPERO; desvio declarado (bases reduzidas de 9 para 5); o conteúdo completo do protocolo (plano de meta-análise e heterogeneidade) não pôde ser conferido no texto principal.", "trecho": "registered the protocol with PROSPERO (CRD42023430366)"},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "nao", "justificativa": "Inclui ECRs e estudos observacionais sem explicar a escolha dos desenhos.", "trecho": null},
+      {"item": "4. Estratégia de busca abrangente", "atende": "nao", "justificativa": "Cinco bases e busca manual, estratégia no suplemento, mas restrição a publicações em inglês sem justificativa e sem busca em registros de ensaios ou literatura cinzenta; nem o 'sim parcial' é atendido (exige restrição justificada).", "trecho": null},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes triaram títulos e resumos, com consenso ou terceiro autor.", "trecho": "Two reviewers (AS and AT) independently reviewed the titles and"},
+      {"item": "6. Extração de dados em duplicata", "atende": "nao_informado", "justificativa": "O texto só descreve a triagem em duplicata; não informa se a extração dos dados foi feita por dois revisores.", "trecho": null},
+      {"item": "7. Lista de estudos excluídos com justificativa", "atende": "nao_informado", "justificativa": "Só o número de excluídos (50) no texto; a lista com motivos pode estar no suplemento/fluxograma, não disponível (decisão D2).", "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Tabela I descreve população, intervenção, comparador, desfechos, país e tempo de seguimento, mas sem detalhar dose/protocolo das intervenções.", "trecho": "Characteristics of trials eligible studies for qualitative evidence synthesis."},
+      {"item": "9. Avaliação adequada do risco de viés", "atende": "sim", "justificativa": "RoB 2 da Cochrane, com sequência, sigilo, cegamento, dados incompletos e relato seletivo.", "trecho": "The methodological quality of the included studies was assessed"},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relata o financiamento dos ECRs incluídos.", "trecho": null},
+      {"item": "11. Métodos adequados de meta-análise", "atende": "nao", "justificativa": "Um estudo quase-experimental (Aree-Ue 2017, marcado na Tabela I) entra na NMA 'de ECRs' sem justificativa nem análise separada; os efeitos rotulados como SMD (ex.: -15,8 e -3,2 em função 'convertida para 0-100') são incompatíveis com SMD, sugerindo medida de efeito mal especificada.", "trecho": null},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao", "justificativa": "Análise de sensibilidade só com baixo risco de viés não foi feita (só 1 estudo); impacto do viés não avaliado de outra forma.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação", "atende": "sim", "justificativa": "A discussão qualifica os achados pela certeza CINeMA/GRADE (muito baixa a baixa) dos efeitos.", "trecho": "2.2 units, but the confidence in the evidence was very low."},
+      {"item": "14. Explicação e discussão da heterogeneidade", "atende": "sim", "justificativa": "Avaliaram inconsistência (side-splitting, teste global) e subgrupos, e discutem heterogeneidade.", "trecho": "identify inconsistencies and heterogeneity"},
+      {"item": "15. Investigação do viés de publicação", "atende": "nao", "justificativa": "Funil, Egger e trim-and-fill só em subgrupos; o trim-and-fill indicou viés de publicação (IMC <= 35) e o impacto provável não é discutido.", "trecho": null},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Declara financiamento e conflitos de interesse de cada autor.", "trecho": "Declaration of competing interest"}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "bloqueado",
+    "bloqueios": [
+      "PubMed indica ExpressionOfConcernIn: Osteoarthritis Cartilage. 2024 Nov;32(11):1513. doi: 10.1016/j.joca.2024.10.001.",
+      "Crossref: expressão de preocupação (10.1016/j.joca.2024.10.001)"
+    ],
+    "ressalvas": [
+      "Crossref: há correção publicada (10.1016/j.joca.2025.01.003); conferir se afeta os dados"
+    ]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Desfechos de dor marcados como primario = true, mas o paper define a mudança de peso (kg) como desfecho primário; dor e função são secundários.",
+      "financiamento_conflitos incompleto: cita só a consultoria de MH (Thuasne, Contura) e omite que DJH presta consultoria a Pfizer, Lilly, Novartis e outras, e é coeditor-chefe da revista que publicou o artigo; omite também o apoio da Oak Foundation e do HEC Pakistan."
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 0, "campo": "carga", "conclusao": "nao_e_dosagem", "justificativa": "Os 'kg' encontrados são de perda de peso (efeito), não carga do exercício."},
+      {"exercicio": 0, "campo": "frequencia_semanal", "conclusao": "nao_e_dosagem", "justificativa": "O trecho é de uma referência bibliográfica (RMD Open), não frequência de exercício."},
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "35/32 semanas são durações de perda de peso previstas pela meta-regressão, não duração do programa de exercício."},
+      {"exercicio": 1, "campo": "carga", "conclusao": "nao_e_dosagem", "justificativa": "Os 'kg' encontrados são de perda de peso (efeito), não carga do exercício."},
+      {"exercicio": 1, "campo": "frequencia_semanal", "conclusao": "nao_e_dosagem", "justificativa": "O trecho é de uma referência bibliográfica (RMD Open), não frequência de exercício."},
+      {"exercicio": 1, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "35/32 semanas são durações de perda de peso previstas pela meta-regressão, não duração do programa de dieta+exercício."}
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Reprovado por integridade (expressão de preocupação) e por AMSTAR 2 criticamente baixa; a extração não tem erro relevante. Números de dor e função (DE -2,2 [-4,1; -0,2]; -3,2 [-6,3; -0,2]; E -0,4 [-2,9; 2,1]; 0,18 [-3,5; 3,8]) conferem com o texto, rede vs controle, último seguimento; nos dois desfechos o sinal negativo = melhora (o paper diz que E +0,18 'decreased physical function'). A extração é legada (sem mcid_chave/medida), então o sinal não segue a convenção atual (SMD positivo = a favor do 1º grupo); ao refazer, inverter os sinais. Alerta: os valores chamados de SMD (até -15,8) parecem diferenças médias em escala 0-20/0-100, o que torna duvidosa a regra SMD >= 0,5; e o nível 'recomendado' do nó DE mede o pacote dieta+exercício, não o exercício (o nó E isolado não teve efeito, e DE vs E não foi significativo). Mantive os níveis porque seguem a regra literal."
+}

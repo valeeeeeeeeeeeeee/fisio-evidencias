@@ -1,0 +1,24 @@
+{
+  "pmid": "38003964",
+  "doi": "10.3390/medicina59111916",
+  "quando": "2026-12-09T09:21:57+00:00",
+  "bloqueios": [],
+  "ressalvas": [
+    "ECR sem número de registro encontrado no texto disponível"
+  ],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Eccentric Exercises on the Board with 17-Degree Decline Are Equally Effective as Eccentric Exercises on the Standard 25-Degree Decline Board in the Treatment of Patellar Tendinopathy",
+      "similaridade_titulo": 1.0,
+      "revista": "Medicina",
+      "editora": "MDPI AG"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ressalvas"
+}

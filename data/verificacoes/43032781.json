@@ -1,126 +1,75 @@
 {
   "pmid": "43032781",
+  "versao_regras": 1,
   "veredito": "reprovado",
   "motivos": [
-    "AMSTAR 2 criticamente baixa: duas falhas críticas. Item 4: a busca vai só de janeiro/2000 em diante e exclui teses, anais e resumos, sem justificativa para nenhuma das duas restrições, e não há busca em registros de ensaios nem literatura cinzenta. Item 7: não há lista de estudos excluídos com justificativa",
-    "Fluxo de seleção incoerente: 105 textos completos avaliados, 104 excluídos e 51 incluídos",
-    "Imprecisão: o IC95% da dor cruza o limiar de SMD 0,5 em ST, AE, BFRT (2 ECRs pequenos vs controle) e MEx (1 ECR vs controle)"
+    "AMSTAR 2 criticamente baixa: três falhas críticas (itens 4, 7 e 11)",
+    "Item 4: busca limitada a 2000 em diante e exclusão de teses, anais e resumos sem justificativa; sem registros de ensaios nem literatura cinzenta",
+    "Item 7: sem lista de estudos excluídos com justificativa (104 textos completos excluídos; nenhum apêndice citado traz a lista)",
+    "Item 11: modelo da NMA (efeitos fixos ou aleatórios) não declarado e heterogeneidade estatística não avaliada nem relatada",
+    "Fluxo de seleção incoerente: 105 textos completos avaliados, 104 excluídos e 51 incluídos"
   ],
   "qualidade": {
     "instrumento": "AMSTAR2",
     "nota": null,
     "classificacao": "criticamente_baixa",
     "itens": [
-      {
-        "item": "1. Pergunta e critérios de inclusão com componentes PICO",
-        "atende": "sim",
-        "justificativa": "População, intervenções, comparadores e desfechos definidos nos critérios de elegibilidade.",
-        "trecho": "The search strategies were developed based on the key elements of the PICOS framework"
-      },
-      {
-        "item": "2. Protocolo registrado antes da revisão (crítico)",
-        "atende": "parcial",
-        "justificativa": "O texto declara registro prospectivo no PROSPERO, mas não dá a data de registro nem diz se houve desvios do protocolo. Parcial: não conta como falha crítica.",
-        "trecho": "The study protocol was prospectively registered in the International Prospective Register of Systematic Reviews (PROSPERO), with the registration number: CRD420251177632."
-      },
-      {
-        "item": "3. Justificativa da escolha dos desenhos de estudo",
-        "atende": "nao",
-        "justificativa": "Inclui só ECR e não justifica a escolha.",
-        "trecho": null
-      },
-      {
-        "item": "4. Busca abrangente (crítico)",
-        "atende": "nao",
-        "justificativa": "Pelo AMSTAR 2 (Shea et al., 2017), o 'sim parcial' exige os três requisitos: ao menos 2 bases, palavras-chave ou estratégia de busca, e restrições de publicação justificadas. Os dois primeiros são atendidos: 5 bases e estratégia completa no Appendix S2. O terceiro não é: a busca começa em janeiro de 2000 e os critérios de exclusão removem teses, anais e resumos, sem justificativa em nenhum ponto do texto (Methods, Discussion e Limitations). O que a revisão faz a mais (listas de referências e busca atualizada em 28/03/2026) conta para o 'sim', mas não compensa a falta de um requisito obrigatório do 'sim parcial'. Também não há busca em registros de ensaios, consulta a especialistas nem literatura cinzenta. Resultado: 'nao', falha crítica. A verificação antiga deu 'parcial' sem considerar a exigência de restrições justificadas; mantenho 'nao'.",
-        "trecho": "We systematically searched PubMed, Embase, Cochrane Library, Web of Science, and EBSCO for studies published from January 2000 to 16 August 2025."
-      },
-      {
-        "item": "5. Seleção em duplicata",
-        "atende": "sim",
-        "justificativa": "Dois revisores independentes, com um terceiro para desacordos.",
-        "trecho": "Kaiyue Diao and Tong Zhang independently performed the literature search, study selection, and data extraction."
-      },
-      {
-        "item": "6. Extração em duplicata",
-        "atende": "sim",
-        "justificativa": "Feita pelos mesmos dois revisores independentes.",
-        "trecho": "Kaiyue Diao and Tong Zhang independently performed the literature search, study selection, and data extraction."
-      },
-      {
-        "item": "7. Lista de estudos excluídos com justificativa (crítico)",
-        "atende": "nao_informado",
-        "justificativa": "Os 104 textos completos excluídos não aparecem em lista nominal no texto, e nenhum dos apêndices citados (S2 a S11) traz essa lista. Os números do fluxo também não fecham (105 − 104 ≠ 51). Falha crítica.",
-        "trecho": "The full texts of 105 articles were then assessed for eligibility, and 104 were excluded."
-      },
-      {
-        "item": "8. Descrição adequada dos estudos incluídos",
-        "atende": "parcial",
-        "justificativa": "A Tabela 1 traz n, idade, categoria, frequência, duração e desfechos. Faltam intensidade, descrição do comparador e cenário.",
-        "trecho": null
-      },
-      {
-        "item": "9. Avaliação de risco de viés adequada (crítico)",
-        "atende": "sim",
-        "justificativa": "Cochrane RoB aplicado por dois revisores, com regra explícita para a classificação global.",
-        "trecho": "The methodological quality of the included studies was independently assessed by two reviewers using the Cochrane Risk of Bias tool (Higgins et al., 2011)."
-      },
-      {
-        "item": "10. Fontes de financiamento dos estudos incluídos",
-        "atende": "nao",
-        "justificativa": "Não relatadas.",
-        "trecho": null
-      },
-      {
-        "item": "11. Métodos de meta-análise adequados (crítico)",
-        "atende": "parcial",
-        "justificativa": "NMA com SMD de escores de mudança e testes de inconsistência local e global. Não declara o modelo (efeitos aleatórios ou fixos), não relata a heterogeneidade (tau²) e não descreve como obteve o DP da mudança. Parcial: não conta como falha crítica.",
-        "trecho": "Inconsistency within each closed loop of evidence was assessed using loop inconsistency tests, while global inconsistency was evaluated using the design-by-treatment interaction model."
-      },
-      {
-        "item": "12. Impacto do risco de viés nos resultados",
-        "atende": "nao",
-        "justificativa": "Não há análise de sensibilidade por risco de viés; as análises restritas foram só por idade e por duração.",
-        "trecho": null
-      },
-      {
-        "item": "13. Risco de viés considerado na interpretação (crítico)",
-        "atende": "sim",
-        "justificativa": "41 dos 51 estudos com baixo risco de viés, e as limitações dos estudos entram no GRADE de cada comparação (Appendix S11).",
-        "trecho": "Overall, 41 studies were assessed as having low risk of bias, eight as moderate risk, and two as high risk."
-      },
-      {
-        "item": "14. Explicação/discussão da heterogeneidade",
-        "atende": "sim",
-        "justificativa": "Discute a heterogeneidade clínica (duração, categoria mista) e faz análise restrita por duração.",
-        "trecho": "The included interventions varied substantially in exercise intensity, frequency, duration, and program design, which may have introduced clinical heterogeneity."
-      },
-      {
-        "item": "15. Viés de publicação investigado (crítico)",
-        "atende": "sim",
-        "justificativa": "Funnel plot para cada desfecho, com o resultado discutido (só inspeção visual).",
-        "trecho": "Publication bias was assessed using funnel plots for each outcome measure."
-      },
-      {
-        "item": "16. Conflitos de interesse e financiamento da revisão",
-        "atende": "sim",
-        "justificativa": "Declarados: sem financiamento e sem conflitos.",
-        "trecho": "Funding: The authors received no funding for this work."
-      }
+      {"item": "1. Pergunta e critérios de inclusão com componentes PICO", "atende": "sim",
+       "justificativa": "População, intervenção, comparador e desfechos definidos nos critérios de inclusão.",
+       "trecho": "participants diagnosed with knee osteoarthritis based on clinical or radiographic criteria; interventions involving exercise-based therapies; comparators including educational interventions, usual observation, or attention control"},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "parcial",
+       "justificativa": "Registro prospectivo declarado no PROSPERO (CRD420251177632); o texto não discute desvios do protocolo nem traz plano de investigação da heterogeneidade. Sim parcial.",
+       "trecho": "The study protocol was prospectively registered in the International Prospective Register of Systematic Reviews (PROSPERO), with the registration number: CRD420251177632."},
+      {"item": "3. Justificativa da escolha dos desenhos de estudo", "atende": "nao",
+       "justificativa": "Inclui só ECR sem justificar a escolha.", "trecho": null},
+      {"item": "4. Busca abrangente (crítico)", "atende": "nao",
+       "justificativa": "5 bases e estratégia no Appendix S2, mas o sim parcial exige restrições de publicação justificadas: a busca começa em janeiro de 2000 e teses, anais e resumos são excluídos sem justificativa. Sem busca em registros de ensaios ou literatura cinzenta. Falha crítica.",
+       "trecho": null},
+      {"item": "5. Seleção em duplicata", "atende": "sim",
+       "justificativa": "Dois revisores independentes, terceiro para desacordos.",
+       "trecho": "Kaiyue Diao and Tong Zhang independently performed the literature search, study selection, and data extraction."},
+      {"item": "6. Extração em duplicata", "atende": "sim",
+       "justificativa": "Mesmos dois revisores independentes.",
+       "trecho": "Kaiyue Diao and Tong Zhang independently performed the literature search, study selection, and data extraction."},
+      {"item": "7. Lista de estudos excluídos com justificativa (crítico)", "atende": "nao_informado",
+       "justificativa": "Os 104 textos completos excluídos não são listados no texto e nenhum apêndice citado (S2 a S11) é descrito como lista de excluídos; pode estar em suplemento não aberto (D2). Falha crítica.",
+       "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial",
+       "justificativa": "Tabela 1 com país, n, idade, categoria, frequência, duração e desfechos; faltam intensidade, detalhes do comparador e cenário.",
+       "trecho": "The extracted data included the first author, year of publication, country, sample size, participant characteristics (such as sex and age), intervention details, and outcome measures."},
+      {"item": "9. Avaliação de risco de viés adequada (crítico)", "atende": "sim",
+       "justificativa": "Cochrane RoB por dois revisores, com regra explícita de classificação global.",
+       "trecho": "The methodological quality of the included studies was independently assessed by two reviewers using the Cochrane Risk of Bias tool (Higgins et al., 2011)."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao",
+       "justificativa": "Extraíram conflitos de interesse, mas não relatam o financiamento dos estudos incluídos.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "nao",
+       "justificativa": "Usa SMD de escores de mudança e testa inconsistência, mas não declara o modelo (efeitos fixos ou aleatórios), não avalia nem relata heterogeneidade estatística (tau2/I2) e não explica como obteve o DP da mudança. O item 11 não admite parcial: falha crítica.",
+       "trecho": null},
+      {"item": "12. Impacto do risco de viés nos resultados", "atende": "nao",
+       "justificativa": "Sem análise de sensibilidade por risco de viés; as análises restritas foram só por idade e duração.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim",
+       "justificativa": "Maioria dos estudos com baixo risco e limitações dos estudos incorporadas ao GRADE de cada comparação.",
+       "trecho": "the assessment considered study limitations, indirectness (including considerations of transitivity), inconsistency between direct and indirect evidence, imprecision, publication bias"},
+      {"item": "14. Explicação/discussão da heterogeneidade", "atende": "sim",
+       "justificativa": "Discute heterogeneidade clínica (duração, intensidade, categoria mista) e faz análise restrita por duração.",
+       "trecho": "The included interventions varied substantially in exercise intensity, frequency, duration, and program design, which may have introduced clinical heterogeneity."},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "sim",
+       "justificativa": "Funnel plots para cada desfecho, com resultado discutido.",
+       "trecho": "Publication bias was assessed using funnel plots for each outcome measure."},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim",
+       "justificativa": "Sem financiamento e sem conflitos declarados.",
+       "trecho": "The authors declare there are no competing interests."}
     ]
   },
-  "integridade": {
-    "resultado_script": "ok",
-    "bloqueios": [],
-    "ressalvas": []
-  },
+  "integridade": {"resultado_script": "ok", "bloqueios": [], "ressalvas": []},
   "fidelidade": {
     "citacoes_aprovadas": true,
     "nao_encontrados": 0,
     "erros_de_extracao": [],
     "erros_menores": [],
-    "omissoes_revisadas": []
+    "omissoes_revisadas": [],
+    "divergencias_p_ic_revisadas": []
   },
   "concorda_classificacao": true,
-  "observacoes": "Reverificação depois da correção dos exercícios 0 (mente-corpo) e 2 (aeróbico). Scripts rodados de novo: integridade ok; citações 37/37 exatas; checar_numeros aprovado, sem números sem suporte e sem possíveis omissões (por isso omissoes_revisadas está vazio). Correções conferidas contra a Tabela 1 inteira (não só as linhas citadas): (1) MB, 21 braços: frequência 2-4x/semana (2t/w a 4t/w, Ni et al. 2010 com 2-4t/w) e duração 4-36 semanas (Bokaeian et al. 2021: 4w; Kang et al. 2022: 36w); valores e linhas citadas corretos. (2) AE, 14 braços: frequência 2-3x/semana em 12, com Hiyama et al. (2012) '-' e Wallis et al. (2017) '_' sem informação, como registrado; duração 4-48 (Hiyama, Chen 2021b e Bokaeian com 4w; Brosseau 2012 com 48w). O texto do erro menor anterior ('faixa entre os estudos incluídos') foi trocado por 'faixa dos estudos da categoria', com as linhas da Tabela 1 citadas. Somas de n por categoria na Tabela 1 batem com os grupos (MB 550, ST 752, AE 379, BFRT 95, MEx 104, CON 1165; total 3.045). Nota: em estudos de 3 braços a Tabela 1 traz uma única frequência por estudo, atribuída a todos os braços; é leitura do próprio paper, não dedução. Sem erros de extração restantes. Mantido da verificação anterior: ST, BFRT e MEx corretos; desfechos (SMD, IC95%, p) de dor e função vs CON corretos, sinal negativo favorece o exercício; classificação 'recomendado' nas 5 categorias (BFRT só por dor). AMSTAR 2 com duas falhas críticas (item 4: restrição por data a partir de 2000 e exclusão de teses, anais e resumos sem justificativa, sem registros de ensaios nem literatura cinzenta; item 7: sem lista de excluídos com justificativa): criticamente baixa, o que reprova pela regra de config/criterios.yaml. A reprovação agora é só por qualidade. Certeza: alta → moderada (risco de viés, AMSTAR 2 criticamente baixa) → baixa (imprecisão: IC cruzando SMD 0,5 em ST, AE, BFRT e MEx; BFRT e MEx com poucos ECRs diretos)."
+  "observacoes": "Verificação independente (reverificação pela versão 1 das regras). Scripts: integridade ok (MEDLINE, DOI confere, PROSPERO CRD420251177632); citações 37/37 exatas; checar_numeros aprovado, sem possíveis omissões e sem divergências p x IC. Dosagem conferida contra a Tabela 1 inteira: MB 2-4x/sem e 4-36 sem; ST 2-3x/sem e 4-24 sem; AE 2-3x/sem (Hiyama e Wallis sem informação) e 4-48 sem; BFRT 2-3x/sem e 4-12 sem; MEx 2-4x/sem e 8-24 sem. n por categoria bate com o texto (MB 550, ST 752, AE 379, BFRT 95, MEx 104, CON 1165). Desfechos de dor e função vs CON (SMD, IC95%, p) conferem com o texto e a Tabela 2; SMD negativo favorece o exercício (nota da Tabela 2); BFRT em função não significativo (IC até 0,04) e corretamente fora da base. Classificação 'recomendado' nas 5 categorias correta pela regra provisória de SMD >= 0,5; especificidade 'generico' correta (categorias, sem execução descrita). Observação: a extração é legada (config/mcid_legado.txt, sem mcid_chave/medida) e guarda o SMD com o sinal do paper (negativo = a favor do exercício), oposto à convenção nova (positivo = a favor do 1º grupo); como a lista legada isenta e a planilha não usa o sinal, não conta como erro, mas ao refazer a extração o sinal precisa ser invertido. AMSTAR 2: três falhas críticas (4, 7, 11). A verificação anterior marcou o item 11 como 'parcial', valor que o instrumento não admite nesse item; atendimento incompleto do 11 é 'nao'. Reprovação só por qualidade."
 }

@@ -1,0 +1,27 @@
+{
+  "pmid": "39808622",
+  "doi": "10.1371/journal.pone.0316400",
+  "quando": "2026-12-09T09:29:20+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Efficacy of virtual reality balance training on rehabilitation outcomes following anterior cruciate ligament reconstruction: A systematic review and meta-analysis",
+      "similaridade_titulo": 1.0,
+      "revista": "PLOS ONE",
+      "editora": "Public Library of Science (PLoS)"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "PROSPERO",
+        "id": "CRD42024520383"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

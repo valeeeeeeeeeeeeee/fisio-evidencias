@@ -1,8 +1,8 @@
 {
   "pmid": "39808622",
-  "quando": "2026-12-08T23:46:56+00:00",
-  "total": 5,
-  "exatos": 5,
+  "quando": "2026-12-09T09:29:24+00:00",
+  "total": 10,
+  "exatos": 10,
   "aproximados": 0,
   "nao_encontrados": 0,
   "aprovado": true,
@@ -15,6 +15,31 @@
     {
       "caminho": "exercicios[0].trechos[0]",
       "trecho": "The minimum intervention duration was 8 weeks and the maximum was 12 weeks.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[1]",
+      "trecho": "15 min/once, 2 times/d, 5 d/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[2]",
+      "trecho": "15–20 min/once, 5 times/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[3]",
+      "trecho": "15min/once, 2times/d, 6 d/week",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[4]",
+      "trecho": "10 min/once, 2 times/d, 5 d/week (Dynstable)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "exercicios[0].trechos[5]",
+      "trecho": "30 min/once, 1 time/2 weeks",
       "resultado": "exato"
     },
     {

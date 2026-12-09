@@ -1,0 +1,76 @@
+{
+  "pmid": "39094114",
+  "quando": "2026-12-09T09:23:52+00:00",
+  "total": 13,
+  "exatos": 13,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Studies were included within the Participants, Intervention, Comparison, Outcome, and Study Design (PICOS) framework (Textbox 1).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The review protocol was registered with PROSPERO (CRD42022359658)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "For randomized controlled trials (RCTs) published in English-language peer-reviewed journals, the following databases were searched",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Titles and abstracts were independently screened by 2 authors (XNX and ZZW) to identify studies for full-text screening.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two independent authors (ZZW and JYZ) extracted data",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "A total of 13 (57%) studies provided telehealth-supported exercise programs, 4 (17%) provided physical activity programs, and 6 (26%) provided treatments in combination.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "We assessed biases in the following domains: randomization process, deviations from intended interventions, missing outcome data, measurement of the outcome, and selection of the reported result",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "The presumed variability across the included studies led to the application of the random-effects model.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[11].trecho",
+      "trecho": "even after excluding studies with an overall high risk of bias and the outlier, the effect size for pain relief remained small",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Downgraded for risk of bias: Participants and personnel were unblended.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "A meta-regression test and subgroup analysis of the primary outcomes (pain, physical activity, and physical function) were conducted to identify factors contributing to heterogeneity.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Egger regression test, Begg rank correlation test, and funnel plot of the primary outcomes were used to assess the potential publication bias",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The funders played no role in the design, conduct, or reporting of this study.",
+      "resultado": "exato"
+    }
+  ]
+}

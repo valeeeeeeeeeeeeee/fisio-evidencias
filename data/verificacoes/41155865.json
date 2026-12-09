@@ -1,0 +1,58 @@
+{
+  "pmid": "41155865",
+  "versao_regras": 1,
+  "veredito": "reprovado",
+  "motivos": [
+    "AMSTAR 2 criticamente baixa: duas falhas críticas (item 4, busca restrita ao inglês sem justificativa e sem registros de ensaios; item 7, lista de excluídos só no Supplementary Table S1, não aberto: D2)",
+    "Revisão sem meta-análise, com texto narrativo contraditório com a própria Tabela 2 sobre qual ECR teve os resultados de função (30 STS, 6 MWT) e de 1RM leg press"
+  ],
+  "qualidade": {
+    "instrumento": "AMSTAR2",
+    "nota": null,
+    "classificacao": "criticamente_baixa",
+    "itens": [
+      {"item": "1. Questão de pesquisa e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "PICOS explícito (população, intervenção, comparador, desfechos, desenho).", "trecho": "Eligibility criteria were defined using the PICOS framework [26]. Population (P) included patients who underwent knee arthroplasty (total or partial)."},
+      {"item": "2. Protocolo registrado antes da revisão (crítico)", "atende": "parcial", "justificativa": "PROSPERO registrado antes da busca; o protocolo não foi conferido quanto a plano de análise de heterogeneidade e os desvios (uso adicional do PEDro, síntese narrativa) não são justificados como desvios.", "trecho": "registration number CRD420250652404, registered on 14 February 2025, prior to database searching and data extraction"},
+      {"item": "3. Justificativa dos desenhos de estudo incluídos", "atende": "sim", "justificativa": "Justifica a inclusão só de ECRs.", "trecho": "only RCTs were included to ensure the highest level of evidence"},
+      {"item": "4. Busca abrangente (crítico)", "atende": "nao", "justificativa": "Três bases, estratégia descrita e listas de referências, mas excluiu publicações não inglesas sem justificar a restrição (requisito do 'sim parcial') e não buscou registros de ensaios nem literatura cinzenta.", "trecho": null},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes, kappa relatado.", "trecho": "titles and abstracts were independently screened by two reviewers against the predefined eligibility criteria"},
+      {"item": "6. Extração de dados em duplicata", "atende": "sim", "justificativa": "Dois revisores independentes.", "trecho": "Data extraction was independently conducted by two reviewers using a standardized, pilot-tested extraction form"},
+      {"item": "7. Lista justificada de estudos excluídos (crítico)", "atende": "nao_informado", "justificativa": "A lista com motivos está só no Supplementary Table S1, não disponível no texto-fonte (decisão D2); pode estar no suplemento.", "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "sim", "justificativa": "Tabela 2 descreve população, intervenção, comparador, desfechos, desenho e local de cada ECR.", "trecho": "Summary results of all included studies."},
+      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "RoB 2, que cobre randomização e seleção do resultado relatado.", "trecho": "Risk of bias was assessed using the revised Cochrane Risk of Bias tool (RoB 2) for RCTs [28]."},
+      {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao", "justificativa": "Não relata o financiamento dos ECRs incluídos.", "trecho": null},
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "nao_aplicavel", "justificativa": "Sem meta-análise (síntese narrativa).", "trecho": null},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao_aplicavel", "justificativa": "Sem meta-análise.", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "Discute as limitações de risco de viés dos ECRs e pede ECRs de alta qualidade, embora a conclusão seja otimista.", "trecho": "Sixth, the overall risk of bias assessment revealed methodological concerns across all studies, including inadequate randomization procedures, lack of blinding, and limited protocol registration."},
+      {"item": "14. Explicação e discussão da heterogeneidade", "atende": "sim", "justificativa": "Discute a heterogeneidade de protocolos e comparadores.", "trecho": "This heterogeneity precludes definitive conclusions about optimal implementation parameters and may have contributed to inconsistent results across studies."},
+      {"item": "15. Investigação do viés de publicação (crítico)", "atende": "nao_aplicavel", "justificativa": "Sem meta-análise.", "trecho": null},
+      {"item": "16. Conflitos de interesse da revisão relatados", "atende": "nao_informado", "justificativa": "Há declaração de financiamento, mas não de conflitos de interesse no texto-fonte.", "trecho": null}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ok",
+    "bloqueios": [],
+    "ressalvas": []
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Exercício 1 (ciclismo com BFR, Franz et al.): a progressão do tempo de oclusão (1 min na 1ª semana a 6 min na 6ª) foi posta em 'repeticoes' e 'progressao' ficou null; 'repeticoes' não traz repetições de exercício. O dado aparece na linha, mas no campo errado.",
+      "Desfechos 0, 1 e 2 seguem fielmente o texto narrativo (seção 3.4.1), mas a Tabela 2 do próprio review contradiz: Jørgensen [31] não mediu 6 MWT e não teve diferença de função entre grupos; Franz [30] mediu 6RM de extensão/flexão, não 1RM leg press. A atribuição dos números a cada ECR é incerta; não muda o nível (todos nao_atende)."
+    ],
+    "omissoes_revisadas": [
+      {"exercicio": 1, "campo": "series", "conclusao": "outro_grupo_ou_contexto", "justificativa": "O trecho 'three sets of 10 reps' é do protocolo de Kubo et al. [33] (exercício 3), não do ciclismo de Franz et al."},
+      {"exercicio": 2, "campo": "series", "conclusao": "outro_grupo_ou_contexto", "justificativa": "O trecho é de Kubo et al. [33]; Przkora et al. [32] fez os exercícios até a fadiga volitiva sem número de séries informado."}
+    ],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "especificidade_corrigida": [
+    {"exercicio": 0, "nivel": "programa", "motivo": "Dois exercícios listados pelo nome (leg press e cadeira extensora) com dosagem, sem descrição da execução de um movimento único."},
+    {"exercicio": 1, "nivel": "especifico", "motivo": "Um único movimento nomeado (cicloergômetro) com a execução do BFR descrita (manguito na coxa, alternando as pernas); não é lista de exercícios."},
+    {"exercicio": 3, "nivel": "programa", "motivo": "Três exercícios listados (agachamento, avanço, extensão de joelho sentada); é conjunto, não um movimento único."}
+  ],
+  "observacoes": "Todos os quatro exercícios ficam nao_atende: concordo. O review afirma que 30 STS e 6 MWT 'excederam o MCID' sem dar valor, e a Tabela 2 diz que Jørgensen não teve diferença de função entre grupos em nenhum momento e que o controle foi superior aos 12 meses; nenhum desfecho de dor/função tem MCID utilizável. Dosagens conferidas com a Tabela 2 (frequência, carga, pressão, duração) estão corretas e no grupo certo; em Kubo o controle (LST, manguito a 20 mmHg) fez os mesmos exercícios. Reprovação apenas por qualidade (AMSTAR 2 criticamente baixa), não por erro de extração."
+}

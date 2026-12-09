@@ -1,0 +1,46 @@
+{
+  "pmid": "39636953",
+  "quando": "2026-12-09T09:24:57+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The treatment groups included patients groups that received IMMS, IKMS and ITMS. The control group (CG) received standard KOA treatments other than RTs, such as physical therapy, rehabilitation or pharmacotherapy.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "PROSPERO registration number: CRD42023448579",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Independent literature search was independently conducted by YJ and JW. They adhered strictly to predefined inclusion and exclusion criteria for initial and secondary screening of the literature.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Data extraction was also independently performed by YJ and JW",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Table 1 presents the basic characteristics of the studies.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The tool covers seven domains of assessment: random sequence generation, allocation concealment, blinding of participants and personnel, blinding of outcome assessment, incomplete outcome data, selective reporting and other biases.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

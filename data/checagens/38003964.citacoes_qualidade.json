@@ -1,0 +1,46 @@
+{
+  "pmid": "38003964",
+  "quando": "2026-12-09T09:22:57+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Patients younger than 18 years, patients with history of previous injury or treatment (ligament, meniscus, fracture, etc.), and patients who declined to sign informed consent were excluded from this study.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "Each group consisted of 35 patients who were randomly allocated to the groups via the sealed envelope system [22].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "After patients consented to participate in this study, one of the envelopes was selected and opened to allocate the patients into the 17° or 25° treatment group.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "The initial VAS score, VISAP-1 score, Lysholm/Tegner, and KOOS score indicated that a similar degree of pain and dysfunctionality of the knee was present in both groups of patients (no significant difference, p > 0.05).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "The analysis of all 70 participants as a single group during the investigated three time points",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "The total improvement in VISA-P score in the 17° group was 28.2 ± 12.3, with no significant difference compared to the 25° group, which experienced an improvement of 25.7 ± 10.4 (p > 0.05).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05)",
+      "resultado": "exato"
+    }
+  ]
+}

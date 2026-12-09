@@ -1,6 +1,6 @@
 {
   "pmid": "42192475",
-  "quando": "2026-12-08T18:17:48+00:00",
+  "quando": "2026-12-09T09:25:39+00:00",
   "aprovado": true,
   "numeros_sem_suporte": [],
   "texto_disponivel": true,
@@ -50,5 +50,6 @@
         "n analysis was based on the follow-up time point closest to 12 weeks after intervention initiation. This time point was selected"
       ]
     }
-  ]
+  ],
+  "divergencias_p_ic": []
 }

@@ -1,0 +1,86 @@
+{
+  "pmid": "43105214",
+  "quando": "2026-12-09T09:27:17+00:00",
+  "total": 15,
+  "exatos": 15,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Eligibility criteria were defined according to the PICOS framework.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The protocol was registered in PROSPERO (CRD420261373541).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "randomized controlled trials were eligible, including parallel-group trials and usable pre-crossover data from randomized crossover trials.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Supplementary searches included reference lists, gray-literature sources, trial registries, and PROSPERO.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two reviewers independently screened records, assessed full texts, and extracted data",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two reviewers independently screened records, assessed full texts, and extracted data",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "four were excluded because of ineligible study design (n = 2) or intervention/comparator (n = 2).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Study-level characteristics used to support NKT/KT classification are detailed in Supplementary Table S2.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Two reviewers independently assessed risk of bias using RoB 2",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "Random-effects models used restricted maximum likelihood estimation with Hartung–Knapp inference.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[11].trecho",
+      "trecho": "All 11 trials contributing to quantitative synthesis were rated as having some concerns; none was at high risk overall.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Pain was downgraded one level for risk of bias and two levels for inconsistency",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "pain effects showed substantial between-study heterogeneity, which was not fully explained by sensitivity or exploratory subgroup analyses.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Egger's regression showed no evidence of funnel-plot asymmetry for overall pain",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "This research was supported by the Peking University Third Hospital Fund for Interdisciplinary Research (No. BYSYJC2026009).",
+      "resultado": "exato"
+    }
+  ]
+}

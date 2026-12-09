@@ -1,36 +1,36 @@
 {
   "pmid": "42895359",
+  "versao_regras": 1,
   "veredito": "aprovado_com_ressalvas",
   "motivos": [
-    "Registro retrospectivo: NCT07679464 com primeiro envio em 2026-06-25 (dado do script), mas o estudo ocorreu de junho/2023 a maio/2024.",
-    "Alocação descrita como alternância dentro de estratos: randomização duvidosa e sigilo de alocação não garantido (PEDro 6/10, itens 2 e 3 sem ponto); participantes não cegos com dor autorrelatada.",
-    "Nível promissor do Aquatic-Plyo sustentado por diferença de medianas do NPRS (6 para 4 = 2 pontos, exatamente o MCID 2), sem teste intragrupo do NPRS relatado; a significância vem da interação grupo x tempo a favor do exercício (p = 0,004). Diferença entre grupos em pontos não relatada (pelas medianas, cerca de 1 ponto, < MCID).",
-    "Séries e repetições dos 10 exercícios aquáticos só na Tabela SI (material suplementar indisponível): dosagem incompleta por limitação do paper, não da extração.",
-    "Erro menor: descrição do Aquatic-Plyo não declara a duração total da sessão (45 min)."
+    "Registro retrospectivo (dado do script): NCT07679464 com primeiro envio em 2026-06-25, estudo iniciado em 2023-06-04, apesar de o texto chamá-lo de 'prospective randomized controlled trial'.",
+    "Alocação por alternância dentro de estratos ('alternating between the control and Aquatic-Plyo groups'): pela regra fixa do PEDro, itens 2 e 3 = não. PEDro 6/10 (boa); participantes não cegos com dor autorrelatada.",
+    "Nível promissor do Aquatic-Plyo no limite: melhora do NPRS de 2 pontos (= MCID 2) é diferença de medianas (6 para 4), sem teste intragrupo do NPRS relatado; a significância vem da interação grupo x tempo (p = 0,004) a favor do exercício. Diferença entre grupos em pontos não relatada.",
+    "Séries e repetições dos 10 exercícios aquáticos só na Tabela SI (material suplementar indisponível): dosagem incompleta por limitação do paper."
   ],
   "qualidade": {
     "instrumento": "PEDro",
     "nota": 6,
     "classificacao": "boa",
     "itens": [
-      {"item": "1. Critérios de elegibilidade", "atende": "sim", "justificativa": "Critérios de inclusão e exclusão detalhados.", "trecho": "Eligible participants were aged 10 to 18 and reported anterior, peri- or retropatellar pain exceeding 3 on the visual analogue scale for a duration of over 3 months."},
-      {"item": "2. Alocação aleatória", "atende": "parcial", "justificativa": "Sequência gerada no GraphPad por pesquisador independente, mas a atribuição é descrita como alternância entre os grupos; alternância é quase-aleatória pelo critério PEDro. Sem ponto.", "trecho": "beginning with the first participant and alternating between the control and Aquatic-Plyo groups until all participants were assigned"},
-      {"item": "3. Alocação sigilosa", "atende": "nao", "justificativa": "Com alternância a próxima alocação é previsível; não há envelopes opacos nem alocação central, apesar da afirmação de sequência oculta.", "trecho": "with the sequence kept hidden from investigators to ensure blinding"},
-      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Tabela I sem diferença em idade, sexo, antropometria, duração da dor, ângulo Q e inclinação patelar; NPRS basal 7 vs 6 (medianas) e PFDI próximos.", "trecho": "There was no significant difference in age, sex distribution, or anthropometric factors such as weight, height, and body mass index between the groups."},
-      {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Os autores declaram que não foi possível cegar os participantes.", "trecho": "it was not feasible to blind participants"},
-      {"item": "6. Terapeutas cegos", "atende": "nao", "justificativa": "Não relatado e inviável: cada braço supervisionado pelo seu fisioterapeuta.", "trecho": null},
-      {"item": "7. Avaliadores cegos", "atende": "sim", "justificativa": "Avaliador único, cego à alocação e fora do tratamento.", "trecho": "The assessments were performed by the same evaluator, who was blind to the group assignments and not involved in administering the treatment or analysing data."},
-      {"item": "8. Desfecho em > 85% dos alocados", "atende": "sim", "justificativa": "53 de 56 com seguimento (94,6%).", "trecho": "Of these, 3 participants – 2 from the control group and 1 from the Aquatic-Plyo group – could not complete the assigned intervention or were lost during the follow-up"},
+      {"item": "1. Critérios de elegibilidade", "atende": "sim", "justificativa": "Critérios de inclusão e exclusão especificados.", "trecho": "Eligible participants were aged 10 to 18 and reported anterior, peri- or retropatellar pain exceeding 3 on the visual analogue scale for a duration of over 3 months."},
+      {"item": "2. Alocação aleatória", "atende": "nao", "justificativa": "Sequência gerada no GraphPad, mas a atribuição foi por alternância entre grupos; alocação quase-aleatória pela regra fixa do PEDro.", "trecho": null},
+      {"item": "3. Alocação sigilosa", "atende": "nao", "justificativa": "Com alternância a próxima alocação é previsível; regra fixa: alternância = item 3 não, mesmo com a afirmação de sequência oculta.", "trecho": null},
+      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Tabela I sem diferença em idade, sexo, antropometria, duração da dor e achados clínicos; NPRS basal 7 vs 6 (medianas), PFDI 24,89 vs 23,82.", "trecho": "There was no significant difference in age, sex distribution, or anthropometric factors such as weight, height, and body mass index between the groups."},
+      {"item": "5. Participantes cegos", "atende": "nao", "justificativa": "Os autores declaram que não foi possível cegar os participantes.", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Cegamento dos terapeutas não relatado (cada braço supervisionado pelo seu fisioterapeuta).", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "sim", "justificativa": "Avaliador único, cego à alocação.", "trecho": "The assessments were performed by the same evaluator, who was blind to the group assignments and not involved in administering the treatment or analysing data."},
+      {"item": "8. Desfecho em > 85% dos alocados", "atende": "sim", "justificativa": "3 perdas em 56 (53/56 = 94,6%).", "trecho": "Of these, 3 participants – 2 from the control group and 1 from the Aquatic-Plyo group – could not complete the assigned intervention or were lost during the follow-up"},
       {"item": "9. Intenção de tratar", "atende": "sim", "justificativa": "Todos os randomizados analisados, com imputação múltipla.", "trecho": "To adhere to the intention-to-treat principle, all randomized participants were included in the final analysis."},
       {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "Interação grupo x tempo para dor (ART-ANOVA) e demais desfechos.", "trecho": "A significant large group-by-time interaction effect on pain (F1,54 = 9.08 ; p = 0.004; η2p = 0.14) was identified"},
-      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Dor em mediana (IQR); PFDI, SF-36 e torque em média (DP) com Hedges g e IC95%.", "trecho": "The median (IQR) NPRS scores for the control and Aquatic-Plyo group pre-intervention were 7 (6–9) and 6 (6–8), respectively."}
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Dor em mediana (IQR); torque, PFDI e SF-36 em média (DP) com Hedges g e IC95%.", "trecho": "The median (IQR) NPRS scores for the control and Aquatic-Plyo group pre-intervention were 7 (6–9) and 6 (6–8), respectively."}
     ]
   },
   "integridade": {
-    "resultado_script": "ok",
+    "resultado_script": "ressalvas",
     "bloqueios": [],
     "ressalvas": [
-      "Registro retrospectivo: NCT07679464 com primeiro envio em 2026-06-25 (dado do script), mas o texto diz que o estudo ocorreu de junho/2023 a maio/2024."
+      "registro retrospectivo (NCT07679464): primeiro envio 2026-06-25, início do estudo 2023-06-04"
     ]
   },
   "fidelidade": {
@@ -38,15 +38,16 @@
     "nao_encontrados": 0,
     "erros_de_extracao": [],
     "erros_menores": [
-      "exercicios[0].descricao: não declara a duração total da sessão do Aquatic-Plyo (45 min, 'It was lower-body-focused, 45 min long'); só os blocos 10 + 25-30 + 5 min. O dado está no trecho citado e a frequência/duração em semanas estão certas; não muda nível nem os campos de dosagem."
+      "exercicios[0].descricao: não declara a duração total da sessão do Aquatic-Plyo (45 min); só os blocos 10 + 25-30 + 5 min. Frequência, semanas e progressão estão certas; não muda a planilha."
     ],
     "omissoes_revisadas": [
-      {"exercicio": 0, "campo": "series", "conclusao": "nao_e_dosagem", "justificativa": "'3x4' é a dimensão da piscina ('a 3x4 water pool'), não séries x repetições. As séries reais estão só na Tabela SI, indisponível."},
-      {"exercicio": 0, "campo": "repeticoes", "conclusao": "nao_e_dosagem", "justificativa": "Mesmo trecho: '3x4 water pool' é o tamanho da piscina. Repetições não informadas no corpo do texto (Tabela SI)."},
-      {"exercicio": 1, "campo": "series", "conclusao": "nao_e_dosagem", "justificativa": "O trecho é a dimensão da piscina do braço Aquatic-Plyo; o programa convencional não tem séries informadas."},
-      {"exercicio": 1, "campo": "repeticoes", "conclusao": "nao_e_dosagem", "justificativa": "Mesmo trecho da piscina; o programa convencional não tem repetições informadas."}
-    ]
+      {"exercicio": 0, "campo": "series", "conclusao": "nao_e_dosagem", "justificativa": "'3x4' é a dimensão da piscina ('a 3x4 water pool'), não séries x repetições. Séries só na Tabela SI, indisponível."},
+      {"exercicio": 0, "campo": "repeticoes", "conclusao": "nao_e_dosagem", "justificativa": "Mesmo trecho da dimensão da piscina; repetições não informadas no corpo do texto."},
+      {"exercicio": 1, "campo": "series", "conclusao": "nao_e_dosagem", "justificativa": "Dimensão da piscina do braço Aquatic-Plyo; o programa convencional não tem séries informadas."},
+      {"exercicio": 1, "campo": "repeticoes", "conclusao": "nao_e_dosagem", "justificativa": "Dimensão da piscina; o programa convencional não tem repetições informadas."}
+    ],
+    "divergencias_p_ic_revisadas": []
   },
   "concorda_classificacao": true,
-  "observacoes": "Conferido no texto: NPRS (primário) medianas (IQR) Aquatic-Plyo 6 (6–8) para 4 (3–5) e controle 7 (6–9) para 6 (6–7), interação F1,54 = 9,08, p = 0,004, a favor do Aquatic-Plyo; grupo, basal_grupo e final_grupo dos desfechos 0 e 3 corretos e no braço certo; script calcula 2 (= MCID) e 1 (< MCID). PFDI p = 0,03 e SF-36 p = 0,023, ambos a favor do Aquatic-Plyo. Dosagem conferida: Aquatic-Plyo 45 min, 2x/semana com 48 h de intervalo, 12 semanas, imersão na cintura, água 30-31 C, aquecimento 10 min, 10 exercícios por 25-30 min, volta à calma 5 min, progressão em 3 blocos de 4 semanas; controle 45 min com bloco central de 35 min (fortalecimento 15, flexibilidade 10, propriocepção 10), 2x/semana, 12 semanas; n 28/28. Nível do exercício 0 (promissor): concordo. O critério pede melhora intragrupo 'significativa e >= MCID'; o paper não mostra p intragrupo do NPRS (os t pareados foram previstos só após interação significativa, que ocorreu, mas o valor não aparece e o NPRS não é normal), porém a interação significativa a favor do exercício, a melhora de 2 pontos nas medianas e os IQR sem sobreposição (6–8 vs 3–5) tornam a melhora intragrupo real; a skill classificar-satisfacao (passo 4) manda usar basal/final quando só eles são relatados. Recomendado é impossível (diferença entre grupos em pontos não relatada; pelas medianas cerca de 1 ponto < MCID). Ressalva: 2 pontos é diferença de medianas, não mediana da mudança, e está exatamente no limite do MCID; deve aparecer no resumo. Exercício 1 (controle): nao_atende correto (NPRS 1 ponto < MCID; PFDI melhorou 24,89 para 20,11, p < 0,001, mas sem MCID no config nem no paper). Correções desde a verificação anterior: registro não é mais chamado de prospectivo (observacoes só cita NCT e período; corrigido); eventos adversos restritos ao Aquatic-Plyo e controle 'não descrito' (corrigido); descrição do controle com a divisão 15/10/10 min (corrigido); 'Arábia Saudita' removido da população (corrigido). Certeza: começa alta; -1 risco de viés (alocação por alternância sem sigilo, participantes não cegos com desfecho autorrelatado, registro retrospectivo, apesar de PEDro 6); -1 imprecisão (n = 56, sem IC da diferença de dor; cálculo amostral previa diferença de 2,9 pontos, bem acima da observada) = baixa. Financiamento universitário (PSAU, projeto numerado 2026 para estudo de 2023-2024, apenas curioso), sem conflito com fabricante. Revista no MEDLINE, DOI confere."
+  "observacoes": "Conferido no texto-fonte: NPRS (primário) medianas (IQR) Aquatic-Plyo 6 (6–8) para 4 (3–5), controle 7 (6–9) para 6 (6–7); interação F1,54 = 9,08, p = 0,004, a favor do Aquatic-Plyo; basal/final dos desfechos 0 e 3 no braço certo (script: -2 = MCID; -1 < MCID). PFDI p = 0,03 e SF-36 p = 0,023, a favor do Aquatic-Plyo, sem MCID no config. Dosagem: Aquatic-Plyo 45 min, 2x/semana com 48 h de intervalo, 12 semanas, imersão na cintura, água 30-31 °C, 10 exercícios por 25-30 min, progressão em blocos de 4 semanas, supervisionado; controle ~45 min, bloco central 35 min (15/10/10), 2x/semana, 12 semanas, supervisionado; n 28/28. Especificidade: ex. 0 'generico' correto (exercícios só na Tabela SI); ex. 1 'programa' correto. Fase crônica (> 3 meses) correta. Nível: ex. 0 promissor aceito (interação significativa a favor, melhora de 2 pontos nas medianas, IQR sem sobreposição), mas no limite e sem p intragrupo do NPRS; recomendado impossível (diferença entre grupos em pontos não relatada, ~1 ponto pelas medianas). Ex. 1 nao_atende correto. Inconsistências do paper (não da extração): quadríceps 180°/s p = 0,008 no abstract vs 0,009 nos resultados; projeto de financiamento numerado 2026 para estudo de 2023-2024. Sem conflito com fabricante; revista no MEDLINE; DOI confere."
 }

@@ -1,0 +1,61 @@
+{
+  "pmid": "41239361",
+  "quando": "2026-12-09T09:26:42+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Studies were briefly selected based on the following PICO criteria",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The protocol for this systematic review and meta-analysis was prospectively registered with PROSPERO (CRD42023438253).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "PK and KS independently evaluated randomized controlled trials for eligibility",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two independent reviewers (PK and KS) extracted and summarized the following information from each study",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "sample size, age, and surgical details; description and dosage of the exercise interventions; and outcomes relevant to the knee outcome measures",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The risk of bias was evaluated using the Physiotherapy Evidence Database (PEDro) scale",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[11].trecho",
+      "trecho": "only studies with a PEDro score ≥ 4 were included in the meta-analysis",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "The evidence ranged from low to moderate risk of bias and very low to moderate certainty",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "The high heterogeneity of this outcome should be noted because it may have influenced the findings.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "revealed a substantial publication bias (p = 0.04)",
+      "resultado": "exato"
+    }
+  ]
+}

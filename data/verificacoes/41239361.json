@@ -1,0 +1,167 @@
+{
+ "pmid": "41239361",
+ "versao_regras": 1,
+ "veredito": "reprovado",
+ "motivos": [
+  "Revisão sistemática com AMSTAR 2 criticamente baixa (falhas críticas nos itens 4, 7 e 11)",
+  "Níveis de satisfação corrigidos para nao_atende: o 'promissor' se apoiava no MDC citado pela revisão como se fosse MCID, em instrumentos (TUG, sentar-levantar 5x, escada) sem MCID em config/criterios.yaml"
+ ],
+ "qualidade": {
+  "instrumento": "AMSTAR2",
+  "nota": null,
+  "classificacao": "criticamente_baixa",
+  "itens": [
+   {
+    "item": "1. Componentes PICO na pergunta e nos critérios",
+    "atende": "sim",
+    "justificativa": "Tabela 1 traz P, I, C e O.",
+    "trecho": "Studies were briefly selected based on the following PICO criteria"
+   },
+   {
+    "item": "2. Protocolo registrado antes da revisão",
+    "atende": "parcial",
+    "justificativa": "Registro PROSPERO prospectivo, mas o título registrado (efeito do exercício tardio em ECRs) difere da pergunta publicada (≤ 12 vs > 12 semanas, mudança pré-pós) e não há declaração de desvios do protocolo.",
+    "trecho": "The protocol for this systematic review and meta-analysis was prospectively registered with PROSPERO (CRD42023438253)."
+   },
+   {
+    "item": "3. Justificativa dos desenhos de estudo incluídos",
+    "atende": "nao",
+    "justificativa": "Restringe a ECRs sem explicar a escolha (e depois usa só os braços de exercício, sem o controle).",
+    "trecho": null
+   },
+   {
+    "item": "4. Busca abrangente na literatura",
+    "atende": "nao",
+    "justificativa": "Três bases e estratégia no suplemento, mas restrição ao inglês sem justificativa (citada só como limitação), sem busca em registros de ensaios, listas de referências, literatura cinzenta ou especialistas; não atende nem o 'sim parcial'.",
+    "trecho": null
+   },
+   {
+    "item": "5. Seleção em duplicata",
+    "atende": "sim",
+    "justificativa": "Dois revisores independentes na elegibilidade.",
+    "trecho": "PK and KS independently evaluated randomized controlled trials for eligibility"
+   },
+   {
+    "item": "6. Extração em duplicata",
+    "atende": "sim",
+    "justificativa": "Dois revisores independentes extraíram os dados.",
+    "trecho": "Two independent reviewers (PK and KS) extracted and summarized the following information from each study"
+   },
+   {
+    "item": "7. Lista justificada de estudos excluídos",
+    "atende": "nao_informado",
+    "justificativa": "110 estudos excluídos na leitura do texto completo sem lista com motivos no texto; só o fluxograma PRISMA. O texto não indica que a lista esteja no suplemento (não aberto).",
+    "trecho": null
+   },
+   {
+    "item": "8. Descrição adequada dos estudos incluídos",
+    "atende": "parcial",
+    "justificativa": "Tabela 2 descreve população, intervenção com dosagem e desfechos; comparadores e cenário/seguimento não descritos.",
+    "trecho": "sample size, age, and surgical details; description and dosage of the exercise interventions; and outcomes relevant to the knee outcome measures"
+   },
+   {
+    "item": "9. Técnica adequada de avaliação do risco de viés",
+    "atende": "parcial",
+    "justificativa": "Escala PEDro (cobre aleatorização, sigilo e cegamento), mas não avalia relato seletivo de desfechos; notas tiradas da base PEDro.",
+    "trecho": "The risk of bias was evaluated using the Physiotherapy Evidence Database (PEDro) scale"
+   },
+   {
+    "item": "10. Fontes de financiamento dos estudos incluídos",
+    "atende": "nao_informado",
+    "justificativa": "Não relata o financiamento dos estudos primários.",
+    "trecho": null
+   },
+   {
+    "item": "11. Métodos de meta-análise adequados",
+    "atende": "nao",
+    "justificativa": "Agrupa mudanças pré-pós de braços isolados de ECRs (descarta o grupo controle e a aleatorização), sem descrever como obteve o DP da mudança, e combina questionários diferentes (WOMAC/OKS/HSS) em %. Os próprios autores reconhecem a ausência de comparador. Não é método adequado para combinar ECRs.",
+    "trecho": null
+   },
+   {
+    "item": "12. Impacto do risco de viés nos resultados da meta-análise",
+    "atende": "sim",
+    "justificativa": "Excluiu da meta-análise estudos com PEDro < 4 (análise de sensibilidade).",
+    "trecho": "only studies with a PEDro score ≥ 4 were included in the meta-analysis"
+   },
+   {
+    "item": "13. Risco de viés considerado na interpretação",
+    "atende": "sim",
+    "justificativa": "Discute risco de viés e certeza (GRADE) ao interpretar.",
+    "trecho": "The evidence ranged from low to moderate risk of bias and very low to moderate certainty"
+   },
+   {
+    "item": "14. Explicação e discussão da heterogeneidade",
+    "atende": "sim",
+    "justificativa": "Discute a heterogeneidade de cada desfecho.",
+    "trecho": "The high heterogeneity of this outcome should be noted because it may have influenced the findings."
+   },
+   {
+    "item": "15. Viés de publicação investigado",
+    "atende": "sim",
+    "justificativa": "Teste de Egger por desfecho e discussão do viés no TUG.",
+    "trecho": "revealed a substantial publication bias (p = 0.04)"
+   },
+   {
+    "item": "16. Conflitos de interesse e financiamento da revisão",
+    "atende": "nao_informado",
+    "justificativa": "O texto-fonte não traz declaração de financiamento nem de conflitos de interesse.",
+    "trecho": null
+   }
+  ]
+ },
+ "integridade": {
+  "resultado_script": "ok",
+  "bloqueios": [],
+  "ressalvas": []
+ },
+ "fidelidade": {
+  "citacoes_aprovadas": true,
+  "nao_encontrados": 0,
+  "erros_de_extracao": [],
+  "erros_menores": [
+   "IC95% agrupados de cada subgrupo estão na Tabela 3 (ex.: TUG ≤ 12 sem −2.78 [−3.27 a −2.30]) e ficaram null na extração; não muda o nível.",
+   "Extração no formato legado sem mcid_chave: mcid_referencia preenchido com o MDC da revisão e melhora_intragrupo_atinge_mcid = true em instrumentos sem chave de MCID no config; corrigido via classificacao_corrigida."
+  ],
+  "omissoes_revisadas": [
+   {
+    "exercicio": 0,
+    "campo": "repeticoes",
+    "conclusao": "nao_e_dosagem",
+    "justificativa": "2.7/2.70 repetitions é resultado do chair stand test, não dosagem."
+   },
+   {
+    "exercicio": 0,
+    "campo": "carga",
+    "conclusao": "nao_e_dosagem",
+    "justificativa": "kg-force é ganho de força (desfecho), não carga de treino."
+   },
+   {
+    "exercicio": 1,
+    "campo": "repeticoes",
+    "conclusao": "nao_e_dosagem",
+    "justificativa": "2.7/2.70 repetitions é resultado do chair stand test, não dosagem."
+   },
+   {
+    "exercicio": 1,
+    "campo": "carga",
+    "conclusao": "nao_e_dosagem",
+    "justificativa": "kg-force é ganho de força (desfecho), não carga de treino."
+   }
+  ],
+  "divergencias_p_ic_revisadas": []
+ },
+ "concorda_classificacao": false,
+ "classificacao_corrigida": [
+  {
+   "exercicio": 0,
+   "nivel": "nao_atende",
+   "motivo": "TUG, sentar-levantar 5x e escada não têm MCID em config/criterios.yaml; a revisão só cita MDC (erro de medida), que não é MCID. Dor (VAS 0-10, MCID 2) caiu 1.18 e incapacidade 17.18% (sem chave de MCID): nenhum desfecho sustenta promissor. Além disso são mudanças pré-pós sem controle."
+  },
+  {
+   "exercicio": 1,
+   "nivel": "nao_atende",
+   "motivo": "TUG (1 estudo, −1.58 s) só supera o MDC, não um MCID do config; dor −0.72 < MCID 2; incapacidade sem chave de MCID."
+  }
+ ],
+ "observacoes": "Meta-análise de mudanças pré-pós de braços de exercício de ECRs após ATJ (≤ 12 vs > 12 semanas), sem comparador. Números da extração conferem com o texto e a Tabela 3; dosagem não agrupada (null correto, especificidade genérico correta). Registro PROSPERO prospectivo. AMSTAR 2: falhas críticas em 4 (só inglês sem justificativa, busca limitada), 7 (sem lista de excluídos) e 11 (pooling de braços isolados) → criticamente baixa."
+}

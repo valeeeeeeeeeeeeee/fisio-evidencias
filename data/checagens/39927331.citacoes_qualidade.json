@@ -1,0 +1,61 @@
+{
+  "pmid": "39927331",
+  "quando": "2026-12-09T09:25:32+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The criteria for inclusion were designed following the PICOS principle",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "This study protocol was registered in the PROSPERO database (registration no. CRD42023476653; 2023.11.23)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two researchers independently searched for potential studies published between 1 January 2000 and 30 August 2024",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two reviewers independently undertook data extraction.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "The detailed characteristics are provided in Tables 2, 3.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Two reviewers, working independently, evaluated the risk of bias (RoB) in the recruited RCTs utilizing the Cochrane Risk-of-Bias Tool (RoB 2.0)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "p < 0.10 or I2 > 50% implied substantial heterogeneity, and then a random-effects model was adopted.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "Although relevant subgroup analyses were conducted for the results with high heterogeneity, the source of heterogeneity remained unclear.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "To assess publication bias statistically, Egger’s and Begg’s tests were employed, and funnel plots were used for visual inspection.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

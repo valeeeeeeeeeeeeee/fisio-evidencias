@@ -1,0 +1,46 @@
+{
+  "pmid": "42895359",
+  "quando": "2026-12-09T09:27:10+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Eligible participants were aged 10 to 18 and reported anterior, peri- or retropatellar pain exceeding 3 on the visual analogue scale for a duration of over 3 months.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "There was no significant difference in age, sex distribution, or anthropometric factors such as weight, height, and body mass index between the groups.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "The assessments were performed by the same evaluator, who was blind to the group assignments and not involved in administering the treatment or analysing data.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Of these, 3 participants – 2 from the control group and 1 from the Aquatic-Plyo group – could not complete the assigned intervention or were lost during the follow-up",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "To adhere to the intention-to-treat principle, all randomized participants were included in the final analysis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "A significant large group-by-time interaction effect on pain (F1,54 = 9.08 ; p = 0.004; η2p = 0.14) was identified",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "The median (IQR) NPRS scores for the control and Aquatic-Plyo group pre-intervention were 7 (6–9) and 6 (6–8), respectively.",
+      "resultado": "exato"
+    }
+  ]
+}

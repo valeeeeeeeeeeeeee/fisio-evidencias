@@ -1,0 +1,267 @@
+{
+ "pmid": "37361162",
+ "tipo_estudo": "meta_analise",
+ "fonte_texto": "texto_completo",
+ "triagem": {
+  "incluido": true,
+  "motivo": "Meta-análise de ECRs de exercícios tradicionais chineses em OA de joelho, desfecho WOMAC."
+ },
+ "condicao": "oa_joelho",
+ "populacao": {
+  "descricao": "Adultos com osteoartrite de joelho; 17 ECRs",
+  "n_total": 1174,
+  "n_estudos": 17,
+  "idade_media": null,
+  "trecho": "Overall, 1,174 cases in 17 RCTs were included, of which 598 and 576 were in the treatment and control groups, respectively."
+ },
+ "grupos": [
+  {
+   "nome": "Exercícios tradicionais chineses (TCE)",
+   "tipo": "exercicio",
+   "n": 598
+  },
+  {
+   "nome": "Controle",
+   "tipo": "controle",
+   "n": 576
+  }
+ ],
+ "exercicios": [
+  {
+   "nome": "Tai Chi (Taijiquan)",
+   "descricao": "Categoria agrupada em meta-análise; dosagem varia entre os estudos e não é consolidada.",
+   "grupo": "Exercícios tradicionais chineses (TCE)",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Subgroup analysis was performed according to the exercise types of the 17 studies, which were classified into three groups as follows: the Taijiquan group, the Baduanjin group and the other groups."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "WOMAC dor (desfecho primário): SMD 0.51 a favor do Taijiquan, p = 0.008, >= 0.5. Função (SMD 0.43) abaixo do limiar. Heterogeneidade alta (I2 = 73%) e IC impresso com erro de sinal.",
+    "desfechos_base": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "nome": "Baduanjin",
+   "descricao": "Categoria agrupada em meta-análise; dosagem varia entre os estudos e não é consolidada.",
+   "grupo": "Exercícios tradicionais chineses (TCE)",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Subgroup analysis was performed according to the exercise types of the 17 studies, which were classified into three groups as follows: the Taijiquan group, the Baduanjin group and the other groups."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "recomendado",
+    "justificativa": "WOMAC função: SMD 0.52 a favor do Baduanjin, p = 0.02, >= 0.5. Dor sem diferença (SMD 0.13, p = 0.33).",
+    "desfechos_base": [
+     3,
+     1
+    ]
+   }
+  },
+  {
+   "nome": "Yijinjing e Wuqinxi",
+   "descricao": "Duas modalidades agrupadas ('other groups') em meta-análise; dosagem não consolidada.",
+   "grupo": "Exercícios tradicionais chineses (TCE)",
+   "fase": null,
+   "fase_reabilitacao": null,
+   "series": null,
+   "repeticoes": null,
+   "carga": null,
+   "frequencia_semanal": null,
+   "duracao_semanas": null,
+   "progressao": null,
+   "supervisionado": null,
+   "trechos": [
+    "Subgroup analysis was performed according to the exercise types of the 17 studies, which were classified into three groups as follows: the Taijiquan group, the Baduanjin group and the other groups."
+   ],
+   "especificidade": {
+    "nivel": "generico",
+    "trecho": null
+   },
+   "classificacao_satisfacao": {
+    "nivel": "nao_atende",
+    "justificativa": "Sem diferença significativa vs controle em dor (p = 0.71) nem função (p = 0.49).",
+    "desfechos_base": [
+     4,
+     5
+    ]
+   }
+  }
+ ],
+ "desfechos": [
+  {
+   "instrumento": "WOMAC dor (SMD)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "pós-intervenção (8-24 semanas, estudos agrupados)",
+   "grupo": null,
+   "comparacao": "Taijiquan vs controle",
+   "resultado": "SMD −0.51 (negativo = a favor do Taijiquan; convertido para +0.51); p = 0.008. IC do paper impresso com erro de sinal (−0.89 to 0.13), não registrado.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.51,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.008,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml): SMD >= 0.5",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Subgroup analysis showed a significant improvement in pain scores in the Taijiquan group (SMD = −0.51; 95% CI: −0.89 to 0.13; p = 0.008) compared with the control group."
+  },
+  {
+   "instrumento": "WOMAC dor (SMD)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "pós-intervenção (8-24 semanas, estudos agrupados)",
+   "grupo": null,
+   "comparacao": "Baduanjin vs controle",
+   "resultado": "SMD −0.13 (IC95% −0.39 a 0.13); p = 0.33; sem diferença.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.13,
+   "ic95_inferior": -0.13,
+   "ic95_superior": 0.39,
+   "p_valor": 0.33,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml): SMD >= 0.5",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Pain scores in the Baduanjin group (SMD = −0.13; 95% CI: −0.39 to 0.13; p = 0.33) and the other groups (SMD = −0.05; 95% CI: −0.30 to 0.20; p = 0.71)"
+  },
+  {
+   "instrumento": "WOMAC função (SMD)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "pós-intervenção (8-24 semanas, estudos agrupados)",
+   "grupo": null,
+   "comparacao": "Taijiquan vs controle",
+   "resultado": "SMD −0.43; p = 0.02 (IC do paper com erro de sinal, não registrado).",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.43,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.02,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml): SMD >= 0.5",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "As shown in Figure 10, the physical function scores in the Taijiquan (SMD = −0.43; 95% CI: −0.79 to 0.07; p = 0.02) and Baduanjin (SMD = −0.52; 95% CI −0.97 to 0.07; p = 0.02) groups were better than that in the control group."
+  },
+  {
+   "instrumento": "WOMAC função (SMD)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "pós-intervenção (8-24 semanas, estudos agrupados)",
+   "grupo": null,
+   "comparacao": "Baduanjin vs controle",
+   "resultado": "SMD −0.52; p = 0.02 (IC do paper com erro de sinal, não registrado).",
+   "medida": "diferenca",
+   "significativo_entre_grupos": true,
+   "diferenca_entre_grupos": 0.52,
+   "ic95_inferior": null,
+   "ic95_superior": null,
+   "p_valor": 0.02,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml): SMD >= 0.5",
+   "atinge_mcid": true,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "As shown in Figure 10, the physical function scores in the Taijiquan (SMD = −0.43; 95% CI: −0.79 to 0.07; p = 0.02) and Baduanjin (SMD = −0.52; 95% CI −0.97 to 0.07; p = 0.02) groups were better than that in the control group."
+  },
+  {
+   "instrumento": "WOMAC função (SMD)",
+   "dominio": "funcao",
+   "primario": false,
+   "momento": "pós-intervenção (8-24 semanas, estudos agrupados)",
+   "grupo": null,
+   "comparacao": "Yijinjing e Wuqinxi vs controle",
+   "resultado": "SMD −0.17 (IC95% −0.64 a 0.31); p = 0.49; sem diferença.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.17,
+   "ic95_inferior": -0.31,
+   "ic95_superior": 0.64,
+   "p_valor": 0.49,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml): SMD >= 0.5",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "the physical function in the Yijinjing and Wuqinxi groups (SMD = −0.17; 95% CI: −0.64 to 0.31; p = 0.49) compared with the control group had no significant difference"
+  },
+  {
+   "instrumento": "WOMAC dor (SMD)",
+   "dominio": "dor",
+   "primario": true,
+   "momento": "pós-intervenção (8-24 semanas, estudos agrupados)",
+   "grupo": null,
+   "comparacao": "Yijinjing e Wuqinxi (grupo 'other') vs controle",
+   "resultado": "SMD −0.05 (IC95% −0.30 a 0.20); p = 0.71; sem diferença.",
+   "medida": "diferenca",
+   "significativo_entre_grupos": false,
+   "diferenca_entre_grupos": 0.05,
+   "ic95_inferior": -0.2,
+   "ic95_superior": 0.3,
+   "p_valor": 0.71,
+   "p_operador": "=",
+   "melhora_intragrupo": null,
+   "mcid_chave": "SMD (meta-analise, sem unidade)",
+   "mcid_referencia": 0.5,
+   "mcid_fonte": "Regra provisória do projeto (config/criterios.yaml): SMD >= 0.5",
+   "atinge_mcid": false,
+   "melhora_intragrupo_atinge_mcid": null,
+   "trecho": "Pain scores in the Baduanjin group (SMD = −0.13; 95% CI: −0.39 to 0.13; p = 0.33) and the other groups (SMD = −0.05; 95% CI: −0.30 to 0.20; p = 0.71)"
+  }
+ ],
+ "eventos_adversos": {
+  "descricao": "Dois estudos de Tai Chi relataram desconforto leve (dor muscular, dor no pé e joelho); 3 casos desqualificados por piora de sintomas no estudo de Yijinjing.",
+  "trecho": "Although two Taijiquan groups mentioned symptoms of discomfort in the included articles, one (26) had mild muscle soreness and complaints of foot and knee pain in the first few days, and one (29) complained of pain in the feet and knees."
+ },
+ "financiamento_conflitos": {
+  "descricao": "Financiamento público chinês; sem conflito declarado.",
+  "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+ },
+ "observacoes": "Meta-análise com modalidades agrupadas: dosagem não consolidada (null). Sinais do SMD invertidos para a convenção do projeto (positivo = a favor do exercício). ICs com sinal impresso incorretamente no paper (Taijiquan dor; função Taijiquan e Baduanjin) não foram registrados. Heterogeneidade alta."
+}

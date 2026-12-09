@@ -1,0 +1,71 @@
+{
+  "pmid": "37361162",
+  "quando": "2026-12-09T09:23:41+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Based on the principle of Population, Intervention, Comparison, Outcomes and Study design, the researchers searched for randomized controlled trials of TCEs in treating KOA.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "This systematic review protocol has been registered on the International Platform of Registered Systematic Review and Meta-analysis Protocols (INPLASY) (registration number: INPLSY202240154)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Databases were comprehensively searched from the inception to April 11, 2022, including three English databases [PubMed, Cochrane Central Register of Controlled Trials (CENTRAL) and EMBASE] and one Chinese database [National Knowledge Infrastructure (CNKI)].",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Any disagreement on the study selection was resolved through discussion with the third researcher.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two researchers (GG and JL) independently separated the result information from each investigation according to a standardized data extraction form (Table 1).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Table 1 Characteristics of the included trials and participants.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Two independent reviewers (RH and QZ) separately assessed the methodological quality using the Cochrane risk of bias tool (35), including the following option: sequence generation; allocation concealment; blinding of participants; blinding of outcome assessment; incomplete outcome data; selective outcome reporting and other issues.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[11].trecho",
+      "trecho": "Given the high heterogeneity and risk of bias, sensitivity analyses were performed to determine the stability of the combined results.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "some lacked allocation concealment and subjective and reporting bias",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "A further subgroup analysis showed that it might be the reason for the heterogeneity of the different traditional exercise intervention methods.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "This study's distribution was asymmetric, suggesting a possible associated reporting bias (Figure 7).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

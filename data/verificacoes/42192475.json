@@ -1,32 +1,33 @@
 {
   "pmid": "42192475",
+  "versao_regras": 1,
   "veredito": "reprovado",
   "motivos": [
-    "AMSTAR 2 criticamente baixa: duas falhas críticas (item 7, lista justificada de estudos excluídos não relatada no texto; item 15, viés de publicação não investigado nem discutido)",
+    "AMSTAR 2 criticamente baixa: duas falhas críticas (item 7, lista justificada de estudos excluídos não relatada no texto; item 15, houve meta-análise em rede e o viés de publicação não foi investigado)",
     "Reprovação só por qualidade metodológica: integridade sem bloqueio, citações 11/11 exatas e nenhum erro de extração relevante",
-    "Ressalva de integridade: revista fora do MEDLINE (PubMed-not-MEDLINE)"
+    "Ressalvas de integridade: revista fora do MEDLINE (PubMed-not-MEDLINE); registro PROSPERO com número de 2026 para busca até dezembro de 2025"
   ],
   "qualidade": {
     "instrumento": "AMSTAR2",
     "nota": null,
     "classificacao": "criticamente_baixa",
     "itens": [
-      {"item": "1. Pergunta e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "População, intervenções, comparadores e desfecho (VISA-P) definidos.", "trecho": "Comparators included other exercise interventions, usual care, or non-exercise control conditions."},
-      {"item": "2. Protocolo registrado antes da revisão e desvios justificados (crítico)", "atende": "parcial", "justificativa": "Registro no PROSPERO declarado como prospectivo, mas o número (CRD42026...) indica registro em 2026, com busca até dezembro de 2025; a rede primária foi reconstruída após a revisão por pares (K=14 virou análise de sensibilidade) sem justificar o desvio frente ao protocolo.", "trecho": "The review protocol was prospectively registered in PROSPERO (CRD420261296478)."},
-      {"item": "3. Justificativa da seleção dos desenhos de estudo", "atende": "nao", "justificativa": "Restringe a ECR sem justificar.", "trecho": "Only randomized controlled trials were included."},
+      {"item": "1. Pergunta e critérios de inclusão com componentes PICO", "atende": "sim", "justificativa": "População, intervenções, comparadores e desfecho primário (VISA-P) definidos.", "trecho": "Comparators included other exercise interventions, usual care, or non-exercise control conditions."},
+      {"item": "2. Protocolo registrado antes da revisão e desvios justificados (crítico)", "atende": "parcial", "justificativa": "Registro PROSPERO declarado prospectivo, mas o número CRD42026... indica registro em 2026, depois da busca (até dezembro de 2025); a rede primária foi reconstruída na revisão por pares sem justificar o desvio frente ao protocolo.", "trecho": "The review protocol was prospectively registered in PROSPERO (CRD420261296478)."},
+      {"item": "3. Justificativa da seleção dos desenhos de estudo", "atende": "nao", "justificativa": "Restringe a ECR sem justificar a escolha.", "trecho": null},
       {"item": "4. Busca abrangente (crítico)", "atende": "parcial", "justificativa": "11 bases e ClinicalTrials.gov, estratégias no suplementar; não relata busca em listas de referências nem contato com especialistas.", "trecho": "ClinicalTrials.gov was also searched for ongoing or unpublished trials."},
-      {"item": "5. Seleção de estudos em duplicata", "atende": "nao_informado", "justificativa": "Não relata seleção independente por dois revisores.", "trecho": null},
+      {"item": "5. Seleção de estudos em duplicata", "atende": "nao_informado", "justificativa": "Só a extração é descrita como independente por dois revisores; a seleção não.", "trecho": null},
       {"item": "6. Extração de dados em duplicata", "atende": "sim", "justificativa": "Extração independente por dois revisores.", "trecho": "Data extraction was performed independently by two reviewers using a standardized form."},
-      {"item": "7. Lista de estudos excluídos com justificativa (crítico)", "atende": "nao_informado", "justificativa": "O texto não traz nem menciona lista de estudos excluídos na triagem de texto completo com motivos; só o fluxograma (Fig. 4).", "trecho": null},
-      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Tabela 1 descreve população, n, idade, duração dos sintomas e seguimento, mas não a dosagem das intervenções.", "trecho": null},
-      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "RoB 2.0 em todos os 17 ECRs.", "trecho": "Risk of bias was assessed using the Cochrane Risk of Bias 2.0 tool [26]."},
+      {"item": "7. Lista de estudos excluídos com justificativa (crítico)", "atende": "nao_informado", "justificativa": "O texto não traz nem menciona lista de estudos excluídos no texto completo com motivos (só fluxograma, Fig. 4); a lista pode estar no material suplementar, não aberto (D2).", "trecho": null},
+      {"item": "8. Descrição adequada dos estudos incluídos", "atende": "parcial", "justificativa": "Tabela 1 descreve população, n, idade, duração dos sintomas, intervenção, comparador e seguimento, mas não a dosagem das intervenções.", "trecho": "Table 1 Characteristics of included randomized controlled trials in the qualitative synthesis (N = 17)"},
+      {"item": "9. Avaliação adequada do risco de viés (crítico)", "atende": "sim", "justificativa": "RoB 2.0 aplicado aos 17 ECRs, por domínio.", "trecho": "Risk of bias was assessed for all 17 trials using RoB 2.0 [26]."},
       {"item": "10. Fontes de financiamento dos estudos incluídos", "atende": "nao_informado", "justificativa": "Não relatadas.", "trecho": null},
-      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "Meta-análise em rede frequentista de efeitos aleatórios (netmeta), SMD, avaliação de inconsistência e transitividade.", "trecho": "A random-effects frequentist network meta-analysis was conducted in R using the netmeta package for the primary connected network [22]."},
-      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao", "justificativa": "Nenhuma análise do impacto do RoB (sensibilidade por risco de viés não realizada).", "trecho": "Because no included study met the RoB 2.0 threshold for overall high risk, a sensitivity analysis excluding high-risk studies was not performed."},
-      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "Discute 'some concerns' e pede interpretação cautelosa.", "trecho": "These findings support cautious interpretation of comparative estimates, particularly where sample sizes were small or intervention adherence may have differed across studies."},
-      {"item": "14. Heterogeneidade explicada e discutida", "atende": "sim", "justificativa": "Discute heterogeneidade clínica, transitividade e limitação das estatísticas na rede esparsa.", "trecho": null},
-      {"item": "15. Viés de publicação investigado (crítico)", "atende": "nao", "justificativa": "Nenhuma avaliação de viés de publicação ou de pequenos estudos (funil ajustado por comparação) nem discussão do tema.", "trecho": null},
-      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Sem financiamento específico e sem conflitos.", "trecho": "The authors declare no competing interests."}
+      {"item": "11. Métodos de meta-análise adequados (crítico)", "atende": "sim", "justificativa": "NMA frequentista de efeitos aleatórios (netmeta), SMD justificado, nós harmonizados com critério, transitividade e inconsistência exploradas.", "trecho": "A random-effects frequentist network meta-analysis was conducted in R using the netmeta package for the primary connected network [22]."},
+      {"item": "12. Impacto do risco de viés nos resultados da meta-análise", "atende": "nao", "justificativa": "Nenhuma análise do impacto do RoB nas estimativas (sensibilidade por risco de viés não feita, embora os estudos tenham RoB variável: low/some concerns).", "trecho": null},
+      {"item": "13. Risco de viés considerado na interpretação (crítico)", "atende": "sim", "justificativa": "Discute 'some concerns' e pede interpretação cautelosa das estimativas.", "trecho": "These findings support cautious interpretation of comparative estimates, particularly where sample sizes were small or intervention adherence may have differed across studies."},
+      {"item": "14. Heterogeneidade explicada e discutida", "atende": "sim", "justificativa": "Discute heterogeneidade clínica (populações, seguimento), transitividade e limitação das estatísticas na rede esparsa, com análises de sensibilidade.", "trecho": "These differences may influence treatment response through variation in training load, exposure, and functional demands [50, 51]."},
+      {"item": "15. Viés de publicação investigado (crítico)", "atende": "nao", "justificativa": "Houve meta-análise e não há funil ajustado por comparação, teste de pequenos estudos nem discussão do viés de publicação.", "trecho": null},
+      {"item": "16. Conflitos de interesse e financiamento da revisão", "atende": "sim", "justificativa": "Sem financiamento específico e sem conflitos declarados.", "trecho": "The authors declare no competing interests."}
     ]
   },
   "integridade": {
@@ -34,7 +35,7 @@
     "bloqueios": [],
     "ressalvas": [
       "Revista/registro fora do MEDLINE (status: PubMed-not-MEDLINE)",
-      "Registro PROSPERO com número de 2026 para busca até dezembro de 2025: caráter prospectivo não confirmável; rede primária reconstruída após revisão por pares"
+      "Registro PROSPERO com número de 2026 (CRD420261296478) para busca até dezembro de 2025: caráter prospectivo não confirmável; rede primária reconstruída após revisão por pares"
     ]
   },
   "fidelidade": {
@@ -42,17 +43,19 @@
     "nao_encontrados": 0,
     "erros_de_extracao": [],
     "erros_menores": [
-      "Justificativa do HSR diz que não há comparação do HSR contra controle sem exercício; a rede traz o nó Control vs HSR (SMD 0.09, 95% CI −0.98 to 1.17, NS). O nível nao_atende não muda (HSR não superou o controle).",
-      "Nós eccentric exercise (decline board), PTLE, MSR, WBV e eccentric step training não foram extraídos; todos têm estimativa vs HSR não significativa ou desfavorável, portanto seriam nao_atende e não alteram nenhum nível."
+      "Justificativa do HSR diz que não há comparação do HSR contra controle sem exercício; a rede traz o nó Control vs HSR (SMD 0.09, 95% CI −0.98 to 1.17, NS). O nível nao_atende não muda.",
+      "Nós eccentric exercise (decline board), PTLE, MSR, WBV, controle e eccentric step training não foram extraídos; todos têm estimativa vs HSR não significativa ou desfavorável (eccentric step −1.30), portanto seriam nao_atende e nenhum nível muda.",
+      "atinge_mcid = true em flywheel (SMD −1.00) e concêntrico (SMD −2.59), diferenças a favor do HSR, não do exercício; não altera o nível (nao_atende), mas o campo pode ser lido como benefício."
     ],
     "omissoes_revisadas": [
-      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "12 semanas é o momento de seguimento escolhido para a análise; 4 semanas é o seguimento da comparação isolada de van Ark (isométrico vs isotônico), excluída da rede. Nenhum é duração do programa de HSR."},
-      {"exercicio": 1, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Idem: seguimento (12 semanas) e comparação isolada de 4 semanas de outro estudo; o texto não informa a duração do programa de sobrecarga excêntrica."},
-      {"exercicio": 2, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Idem: momentos de seguimento, não duração do programa de BFR."},
-      {"exercicio": 3, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Idem: momentos de seguimento, não duração do programa de flywheel."},
-      {"exercicio": 4, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Idem: momentos de seguimento, não duração do programa concêntrico."}
-    ]
+      {"exercicio": 0, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "12 semanas é o momento de seguimento escolhido para a análise; 4 semanas é o seguimento da comparação isolada de van Ark, excluída da rede. Nenhum é duração do programa de HSR."},
+      {"exercicio": 1, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Momentos de seguimento (12 e 4 semanas), não duração do programa de sobrecarga excêntrica, que o texto não informa."},
+      {"exercicio": 2, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Momentos de seguimento, não duração do programa de BFR."},
+      {"exercicio": 3, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Momentos de seguimento, não duração do programa de flywheel."},
+      {"exercicio": 4, "campo": "duracao_semanas", "conclusao": "nao_e_dosagem", "justificativa": "Momentos de seguimento, não duração do programa concêntrico."}
+    ],
+    "divergencias_p_ic_revisadas": []
   },
   "concorda_classificacao": true,
-  "observacoes": "Conferidos no texto todos os números e a direção: SMD positivo favorece a intervenção vs HSR (0.33 e 0.26 NS; flywheel −1.00 e concêntrico −2.59 favorecem o HSR). Dosagem null em todos os nós está correta: o texto não descreve protocolos. Especificidade 'generico' correta para todos. Ponto do revisor (excêntrico vs controle): o exercício 1 é o nó 'eccentric overload' (Frohm 2007), que não tem comparação direta com controle; a comparação com controle é do nó 'eccentric exercise' (decline board, Visnes 2005), que não foi extraído. O paper não reporta a estimativa eccentric vs control; pelos dados mostrados, ela favoreceria o controle (Visnes: VISA-P 70.2 ± 15.4 excêntrico vs 75.4 ± 16.7 controle; rede: excêntrico −0.23 e controle +0.09 vs HSR), logo não há omissão relevante e nenhum nível mudaria. Observação clínica para o usuário: nesta rede, nenhum exercício, nem o HSR, superou o controle sem exercício adicional. Certeza muito baixa: rebaixada por limitações metodológicas (AMSTAR 2 criticamente baixa), imprecisão (313 participantes, ICs largos, nós de um só estudo pequeno) e evidência indireta/transitividade incerta (populações heterogêneas, inconsistência não avaliável). Reprovação só por qualidade: pela regra de gerar_planilha --elegivel, o paper pode seguir como verificado_*; como todos os exercícios são nao_atende, o efeito prático é nulo."
+  "observacoes": "Conferidos no texto todos os números e a direção: SMD positivo favorece a intervenção vs HSR ('most favorable point estimate' 0.33 e 0.26, NS; flywheel −1.00 e concêntrico −2.59 'less favorable than HSR'). Seguimento de 12 semanas correto (Tabela 2). Dosagem null em todos os nós está correta: o texto não descreve protocolos (só no suplementar). Especificidade 'generico' correta para todos. Nenhum exercício superou o HSR nem o controle; todos nao_atende. Reprovação só por qualidade (AMSTAR 2 criticamente baixa, itens 7 e 15); não é erro de extração."
 }

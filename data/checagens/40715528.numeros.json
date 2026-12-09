@@ -1,0 +1,19 @@
+{
+  "pmid": "40715528",
+  "quando": "2026-12-09T09:24:45+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ly in the early postoperative period, ranged from 8 days to 10 weeks, while that of the delayed postoperative period, which rang",
+        "that of the delayed postoperative period, which ranged from 4 weeks to greater than 3 months, is often associated with inflamma",
+        "CG: traditional exercisse | Function, ROM, Kinetic, gait | 1 Week | None | CG: 24.18 ± 2.37, EG: 24.87 ± 2.43 | CG: 37 males,"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

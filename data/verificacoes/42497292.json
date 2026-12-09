@@ -1,13 +1,14 @@
 {
   "pmid": "42497292",
+  "versao_regras": 1,
   "veredito": "aprovado_com_ressalvas",
   "motivos": [
-    "Correção conferida: os exercícios 9 e 10 (SP, semanas 7-8 e 9-10) agora têm series '3' e repeticoes '10-15', com o trecho dos métodos do SP 'Participants performed 3 sets of 10–15 repetitions for each exercise' (parágrafo 'Strengthening phase', que descreve só o SP) e nota em observacoes de que a Tabela 1 não detalha essas fases. Não há erro de extração pendente.",
-    "Integridade ok pelo script: DOI e título conferem (similaridade 1,0), PLOS One no MEDLINE, sem retratação nem atualização no Crossref, registro CTRI/2025/07/090253.",
-    "Citações: 35/35 trechos exatos; checar_numeros sem número sem suporte. As 6 possíveis omissões restantes (carga do DPT) são da coluna do SP na Tabela 1.",
-    "PEDro 8/10 (boa): só faltou cegar participantes e terapeutas.",
-    "Ressalvas de integridade mantidas: datas incoerentes (recrutamento de 30/07/2025 a 07/02/2026, mas o estudo diz ter sido conduzido entre agosto e dezembro de 2025) e dados muito limpos (zero perdas e zero eventos adversos, F de tempo de cerca de 1.750 a 1.965).",
-    "Classificação: concordo com promissor nos 12 exercícios. A diferença entre grupos na NPRS (1,01; IC95% 0,61-1,41, a favor do DPT) é significativa, mas fica abaixo do MCID de 2. A melhora intragrupo é >= MCID nos dois braços (DPT 2,98; SP 2,09, no limite)."
+    "Integridade ok pelo script (DOI e título conferem, MEDLINE, sem retratação; registro CTRI/2025/07/090253 declarado prospectivo, compatível com recrutamento a partir de 30/07/2025).",
+    "Ressalvas de integridade lidas no texto: datas incoerentes (recrutamento de 30/07/2025 a 07/02/2026, mas estudo 'conduzido entre agosto e dezembro de 2025', o que não comporta 12 semanas de intervenção) e dados implausivelmente limpos (zero perdas e zero eventos adversos, F de tempo de 1.754 a 1.965, LSI final de 113,7% no DPT).",
+    "PEDro 8/10 (boa): faltam só cegamento de participantes e terapeutas.",
+    "Citações 44/44 exatas; checar_numeros sem número sem suporte; as 6 possíveis omissões (carga do DPT) são da coluna do SP.",
+    "Dosagem dos 12 itens e números dos desfechos 3 e 4 conferidos no texto. Concordo com promissor em todos: DM entre grupos na NPRS 1,01 (IC95% 0,61-1,41) a favor do DPT, significativa mas < MCID 2; melhora intragrupo >= MCID nos dois braços (DPT 2,98; SP 2,09, no limite).",
+    "Erro menor: sinal de diferenca_entre_grupos segue o paper (SP − DPT), não a convenção 1º − 2º; extração legado, direção explícita no resultado, não muda a planilha."
   ],
   "qualidade": {
     "instrumento": "PEDro",
@@ -29,49 +30,49 @@
       {
         "item": "3. Alocação sigilosa",
         "atende": "sim",
-        "justificativa": "Envelopes opacos, selados e numerados em sequência, abertos após a avaliação basal.",
+        "justificativa": "Envelopes opacos, selados e numerados, abertos após a avaliação basal.",
         "trecho": "The allocation sequence was concealed using sequentially numbered, opaque, sealed envelopes."
       },
       {
         "item": "4. Grupos semelhantes no início",
         "atende": "sim",
-        "justificativa": "Sem diferença basal em idade, NPRS, YBT, salto e LSI (Tabela 2); sexo e lado idênticos.",
+        "justificativa": "Sem diferença basal em idade, NPRS, YBT, salto e LSI (Tabela 2); sexo e lado idênticos por estratificação.",
         "trecho": "no statistically significant between-group differences existed at baseline for any clinical or functional outcome measure"
       },
       {
         "item": "5. Participantes cegos",
         "atende": "nao",
-        "justificativa": "Não foi viável cegar.",
+        "justificativa": "Cegamento de participantes declarado inviável.",
         "trecho": "blinding of participants and treating physiotherapists was not feasible"
       },
       {
         "item": "6. Terapeutas cegos",
         "atende": "nao",
-        "justificativa": "Não foi viável cegar.",
+        "justificativa": "Cegamento de terapeutas declarado inviável.",
         "trecho": "blinding of participants and treating physiotherapists was not feasible"
       },
       {
         "item": "7. Avaliadores cegos",
         "atende": "sim",
-        "justificativa": "Avaliadores cegos em T0, T1 e T2 para os desfechos medidos (YBT, salto). A NPRS é autorrelatada por participante não cego.",
+        "justificativa": "Avaliadores cegos em T0, T1 e T2 (YBT e salto); a NPRS é autorrelatada por participante não cego.",
         "trecho": "outcome assessors who performed all measurements at T0, T1, and T2 were blinded to group allocation"
       },
       {
-        "item": "8. Seguimento > 85%",
+        "item": "8. Desfecho-chave em > 85% dos alocados",
         "atende": "sim",
-        "justificativa": "100% concluíram e foram analisados.",
+        "justificativa": "Sem perdas: 60/60 analisados.",
         "trecho": "All participants completed the 12-week intervention with no dropouts or adverse events recorded."
       },
       {
         "item": "9. Intenção de tratar",
         "atende": "sim",
-        "justificativa": "ITT pré-definida; todos receberam o tratamento alocado.",
+        "justificativa": "Todos receberam o tratamento alocado e foram analisados; ITT pré-definida.",
         "trecho": "All randomized participants received the allocated intervention, completed the study protocol, and were included in the final analysis."
       },
       {
         "item": "10. Comparação entre grupos",
         "atende": "sim",
-        "justificativa": "ANOVA de medidas repetidas (interação grupo x tempo) e DM entre grupos com IC95% aos 12 semanas.",
+        "justificativa": "ANOVA de medidas repetidas (grupo x tempo) e DM entre grupos com IC95% aos 12 semanas.",
         "trecho": "between-group differences favored DPT for pain reduction (MD = 1.01 NPRS points, 95% CI: 0.61–1.41)"
       },
       {
@@ -86,54 +87,57 @@
     "resultado_script": "ok",
     "bloqueios": [],
     "ressalvas": [
-      "Datas incoerentes no texto: o recrutamento vai de 30/07/2025 a 07/02/2026, mas o estudo diz ter sido conduzido entre agosto e dezembro de 2025, o que não comporta 12 semanas de intervenção para os 60 participantes.",
-      "Sinais de dados implausivelmente limpos: zero perdas e zero eventos adversos, F de tempo de cerca de 1.750 a 1.965, LSI final de 113,7% no DPT. Há também pequenas discrepâncias entre texto e tabela (DM da taxa de dor de 0,08 no texto e 0,07 na Tabela 5)."
+      "Datas incoerentes no texto: recrutamento de 30/07/2025 a 07/02/2026, mas o estudo diz ter sido conduzido entre agosto e dezembro de 2025, o que não comporta 12 semanas de intervenção para os 60 participantes.",
+      "Sinais de dados implausivelmente limpos: zero perdas e zero eventos adversos, F de tempo de 1.754 a 1.965, LSI final de 113,7% no DPT; pequenas discrepâncias entre texto e tabela (DM da taxa de dor 0,08 no texto e 0,07 na Tabela 5; IC do salto mais estreito que o recalculado pelas DP)."
     ]
   },
   "fidelidade": {
     "citacoes_aprovadas": true,
     "nao_encontrados": 0,
     "erros_de_extracao": [],
-    "erros_menores": [],
+    "erros_menores": [
+      "Desfechos 0-2: diferenca_entre_grupos positiva (1,01; 5,73; 35,84) com comparacao 'DPT vs fortalecimento'. Pela convenção de sinal (1º − 2º) a NPRS seria −1,01 (DPT 2,18 − SP 3,19). A extração é legado (config/mcid_legado.txt, sem mcid_chave), o resultado diz explicitamente 'a favor do DPT' e atinge_mcid = false não muda; corrigir o sinal e preencher mcid_chave/medida quando a extração for refeita."
+    ],
     "omissoes_revisadas": [
       {
         "exercicio": 0,
         "campo": "carga",
         "conclusao": "outro_grupo_ou_contexto",
-        "justificativa": "Os %1-RM da Tabela 1 estão na coluna do SP. A coluna do DPT (semanas 1-2) não informa carga, então null está certo."
+        "justificativa": "Os %1-RM da Tabela 1 estão na coluna do SP; a coluna do DPT não informa carga e o texto só diz que volume e intensidade eram ajustados pela dor (< 3/10). null correto."
       },
       {
         "exercicio": 1,
         "campo": "carga",
         "conclusao": "outro_grupo_ou_contexto",
-        "justificativa": "Os %1-RM da Tabela 1 estão na coluna do SP. A coluna do DPT (semanas 3-4) não informa carga."
+        "justificativa": "Os %1-RM da Tabela 1 estão na coluna do SP; a coluna do DPT não informa carga e o texto só diz que volume e intensidade eram ajustados pela dor (< 3/10). null correto."
       },
       {
         "exercicio": 2,
         "campo": "carga",
         "conclusao": "outro_grupo_ou_contexto",
-        "justificativa": "Os %1-RM da Tabela 1 estão na coluna do SP. A coluna do DPT (semanas 5-6) não informa carga."
+        "justificativa": "Os %1-RM da Tabela 1 estão na coluna do SP; a coluna do DPT não informa carga e o texto só diz que volume e intensidade eram ajustados pela dor (< 3/10). null correto."
       },
       {
         "exercicio": 3,
         "campo": "carga",
         "conclusao": "outro_grupo_ou_contexto",
-        "justificativa": "Os %1-RM da Tabela 1 estão na coluna do SP. A coluna do DPT (semanas 7-8) não informa carga."
+        "justificativa": "Os %1-RM da Tabela 1 estão na coluna do SP; a coluna do DPT não informa carga e o texto só diz que volume e intensidade eram ajustados pela dor (< 3/10). null correto."
       },
       {
         "exercicio": 4,
         "campo": "carga",
         "conclusao": "outro_grupo_ou_contexto",
-        "justificativa": "Os %1-RM da Tabela 1 estão na coluna do SP. A coluna do DPT (semanas 9-10) não informa carga."
+        "justificativa": "Os %1-RM da Tabela 1 estão na coluna do SP; a coluna do DPT não informa carga e o texto só diz que volume e intensidade eram ajustados pela dor (< 3/10). null correto."
       },
       {
         "exercicio": 5,
         "campo": "carga",
         "conclusao": "outro_grupo_ou_contexto",
-        "justificativa": "Os %1-RM da Tabela 1 estão na coluna do SP. A coluna do DPT (semanas 11-12) não informa carga; o texto só diz que volume e intensidade eram ajustados pela dor (< 3/10)."
+        "justificativa": "Os %1-RM da Tabela 1 estão na coluna do SP; a coluna do DPT não informa carga e o texto só diz que volume e intensidade eram ajustados pela dor (< 3/10). null correto."
       }
-    ]
+    ],
+    "divergencias_p_ic_revisadas": []
   },
   "concorda_classificacao": true,
-  "observacoes": "Reverificação após a correção da omissão. Exercícios 9 e 10 conferidos no texto: a frase 'Participants performed 3 sets of 10–15 repetitions for each exercise with 60–90 seconds of rest between sets.' fica no parágrafo '(2) Strengthening phase', que descreve o SP, e a Tabela 1 não traz séries nem repetições nas semanas 7-8 e 9-10 do SP. series '3' e repeticoes '10-15' estão certos, e a nota em observacoes explica a origem. O resto da extração não mudou e continua conferido: DPT (Tabela 1) 2-3x10 ou 30 s; 3x12; 3x12-15; 3-4x15; 4x15; 4x15-20; sem carga; SP 60% 3x10; 65-70% 3x12; 70% 3x12; 75% e 75-80% com 3x10-15 dos métodos; 80% 3-4x15 (a tabela, nessa fase, difere dos 3 sets dos métodos; seguir a tabela está certo). 3x/semana por 12 semanas, supervisionado. checar_numeros agora só aponta a carga dos exercícios 0-5 (DPT), que é da coluna do SP: null correto. Desfechos: NPRS do DPT 5,16 para 2,18 e do SP 5,28 para 3,19 aos 12 semanas, reduções de dor; DM entre grupos 1,01 (IC95% 0,61-1,41) a favor do DPT, < MCID de 2. Promissor nos 12; no SP a melhora média de 2,09 passa do MCID por pouco, e o resumo deve dizer 'promissor no limite' para o SP. Certeza baixa: começa alta e cai dois níveis (imprecisão com n = 60; risco de viés e coerência do relato: datas incompatíveis, dados implausivelmente limpos, NPRS autorrelatada por participantes não cegos). Evidência indireta (só velocistas recreacionais de 18 a 30 anos). Financiamento institucional (Princess Nourah bint Abdulrahman University), sem fabricante. Veredito com ressalvas pelas duas ressalvas de integridade."
+  "observacoes": "Verificação independente com as regras da versão 1. Dosagem conferida na Tabela 1 e nos métodos: DPT 2-3x10 ou 30 s; 3x12; 3x12-15; 3-4x15; 4x15; 4x15-20, sem carga (intensidade titulada pela dor); SP 60% 1-RM 3x10; 65-70% 3x12; 70% 3x12; 75% e 75-80% com 3x10-15 do parágrafo 'Strengthening phase' (só SP); 80% 3-4x15. 3x/semana por 12 semanas, supervisionado, sessões individuais. Desfechos aos 12 semanas, momento e grupos certos: NPRS DPT 5,16→2,18, SP 5,28→3,19; DM 1,01 (IC95% 0,61-1,41), 5,73 cm (4,31-7,15) e 35,84 mm (16,84-54,85), todas a favor do DPT e coerentes com as médias da Tabela 3. Especificidade conferida (programa nas fases com exercícios listados; genérico nas fases 11-12 do DPT e 5-6 e 11-12 do SP). Financiamento institucional (Princess Nourah bint Abdulrahman University), sem fabricante. O SP é promissor no limite (2,09 vs MCID 2), e o resumo deve dizer isso."
 }

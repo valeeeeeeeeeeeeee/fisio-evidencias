@@ -1,0 +1,81 @@
+{
+  "pmid": "38684137",
+  "quando": "2026-12-09T09:23:18+00:00",
+  "total": 14,
+  "exatos": 14,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The treatment protocol for the control group had to focus on the knee muscles",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "was registered with PROSPERO CRD42023450453",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "The search was performed using PubMed, Web of Science, Cochrane, CINAHL Complete, Embase, and the Physiotherapy Evidence Database (PEDro) as of August 11, 2023.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "two authors independently read the full text and performed a second screening",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two authors extracted the authors, time of publication, sample size",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "after initial screening, 42 studies met the inclusion and exclusion criteria. After reading the full text, 19 studies4,5,20–36 were included (Fig. 1).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Intervention durations ranged from 4 to 12 wks, and the exercise protocols were reported in detail by all but two studies",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The revised Cochrane Risk of Bias (RoB 2.0)15 was used to assess the risk of bias.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "Seventeen studies4,5,20–23,25,26,28–36 reported VAS and NPRS scores, which were standardized and analyzed using random-effects models.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[11].trecho",
+      "trecho": "We found a significant increase in the efficacy of core training for pain as the PEDro scores increased (P < 0.05, Table 3).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Very low-grade evidence supports the short-term pain-relieving effect of core training",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "Sensitivity, meta-regression, and subgroup analyses were performed to investigate the sources of heterogeneity.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Publication bias was evaluated using funnel plots and Egger’s tests.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "Funding: This work was supported by the Sichuan Provincial Administration of Traditional Chinese Medicine (grant numbers 2022CP0992).",
+      "resultado": "exato"
+    }
+  ]
+}

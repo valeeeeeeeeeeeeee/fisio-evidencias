@@ -1,0 +1,31 @@
+{
+  "pmid": "40346599",
+  "doi": "10.1186/s12916-025-04113-y",
+  "quando": "2026-12-09T09:24:22+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Physical therapy vs. glucocorticoid injection in patients with meniscal tears and knee osteoarthritis: a multi-center, randomized, controlled trial",
+      "similaridade_titulo": 1.0,
+      "revista": "BMC Medicine",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ChiCTR",
+        "id": "ChiCTR2000032508"
+      },
+      {
+        "registro": "ChiCTR",
+        "id": "ChiCTR2400089758"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

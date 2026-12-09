@@ -1,0 +1,50 @@
+{
+  "pmid": "38003964",
+  "versao_regras": 1,
+  "veredito": "aprovado_com_ressalvas",
+  "motivos": [
+    "ECR sem registro de ensaio identificado no texto (ressalva de integridade do script)",
+    "Dosagem quase toda não informada pelo paper (séries, repetições, carga, frequência, progressão): só o ângulo da prancha e 6 semanas",
+    "Sem cegamento relatado de participantes, terapeutas ou avaliadores; desfechos autorrelatados",
+    "Comparação entre dois braços ativos sem IC nem p exato: equivalência não demonstrada formalmente, só ausência de diferença"
+  ],
+  "qualidade": {
+    "instrumento": "PEDro",
+    "nota": 6,
+    "classificacao": "boa",
+    "itens": [
+      {"item": "1. Critérios de elegibilidade especificados", "atende": "sim", "justificativa": "Fonte dos participantes e critérios de exclusão descritos (critério diagnóstico de inclusão não detalhado).", "trecho": "Patients younger than 18 years, patients with history of previous injury or treatment (ligament, meniscus, fracture, etc.), and patients who declined to sign informed consent were excluded from this study."},
+      {"item": "2. Alocação aleatória", "atende": "sim", "justificativa": "Alocação aleatória por envelopes selados embaralhados.", "trecho": "Each group consisted of 35 patients who were randomly allocated to the groups via the sealed envelope system [22]."},
+      {"item": "3. Alocação sigilosa", "atende": "sim", "justificativa": "Envelopes selados abertos só depois do consentimento do paciente (opacidade não declarada; aceito como sigilo).", "trecho": "After patients consented to participate in this study, one of the envelopes was selected and opened to allocate the patients into the 17° or 25° treatment group."},
+      {"item": "4. Grupos semelhantes no início", "atende": "sim", "justificativa": "Tabela 1: idade, sexo, IMC, VAS, VISA-P, Lysholm e KOOS semelhantes.", "trecho": "The initial VAS score, VISAP-1 score, Lysholm/Tegner, and KOOS score indicated that a similar degree of pain and dysfunctionality of the knee was present in both groups of patients (no significant difference, p > 0.05)."},
+      {"item": "5. Participantes cegos", "atende": "nao_informado", "justificativa": "Cegamento dos participantes não relatado.", "trecho": null},
+      {"item": "6. Terapeutas cegos", "atende": "nao_informado", "justificativa": "Cegamento dos terapeutas não relatado.", "trecho": null},
+      {"item": "7. Avaliadores cegos", "atende": "nao_informado", "justificativa": "Desfechos autorrelatados por participantes não cegos; nenhum cegamento de avaliador relatado.", "trecho": null},
+      {"item": "8. Desfecho-chave em > 85% dos alocados", "atende": "sim", "justificativa": "Os 70 alocados foram analisados nos três momentos.", "trecho": "The analysis of all 70 participants as a single group during the investigated three time points"},
+      {"item": "9. Intenção de tratar", "atende": "nao_informado", "justificativa": "Não declara ITT nem que todos receberam o tratamento alocado; a adesão relatada refere-se só a evitar treino adicional.", "trecho": null},
+      {"item": "10. Comparação entre grupos", "atende": "sim", "justificativa": "Teste t entre grupos na melhora dos escores.", "trecho": "The total improvement in VISA-P score in the 17° group was 28.2 ± 12.3, with no significant difference compared to the 25° group, which experienced an improvement of 25.7 ± 10.4 (p > 0.05)."},
+      {"item": "11. Medidas de efeito e variabilidade", "atende": "sim", "justificativa": "Média ± DP da melhora em cada grupo.", "trecho": "Similar results were found in KOOS (22.8 ± 12.5 vs. 20.6 ± 12.6, p > 0.05)"}
+    ]
+  },
+  "integridade": {
+    "resultado_script": "ressalvas",
+    "bloqueios": [],
+    "ressalvas": [
+      "ECR sem número de registro encontrado no texto disponível",
+      "Declaração de conflito de interesses ausente no texto disponível; sem financiamento externo (exercício puro, sem fabricante envolvido)"
+    ]
+  },
+  "fidelidade": {
+    "citacoes_aprovadas": true,
+    "nao_encontrados": 0,
+    "erros_de_extracao": [],
+    "erros_menores": [
+      "Nome dos exercícios acrescenta '(agachamento)': a seção de métodos só fala em 'eccentric quadriceps exercises' na prancha declinada; o termo squat aparece apenas na introdução/discussão ao citar outros estudos. Não muda dosagem nem nível.",
+      "KOOS extraído como escore único ('KOOS score'), mas o MCID usado é o de subescala; a melhora (22.8 e 20.6) supera folgadamente o limiar, nível inalterado."
+    ],
+    "omissoes_revisadas": [],
+    "divergencias_p_ic_revisadas": []
+  },
+  "concorda_classificacao": true,
+  "observacoes": "Conferido no texto: duração de 6 semanas de terapia ('6-week therapy period'), seguimento total de 12 semanas; séries, repetições, carga, frequência, progressão e supervisão não informados (null correto). Melhoras totais por grupo (VISA-P 28.2/25.7; KOOS 22.8/20.6; Lysholm/Tegner 20.1/22.8; VAS 63.1/55.5) batem com o texto e são coerentes com a variação do grupo total até 12 semanas; sinal negativo da VAS correto (menor = melhor). Texto afirma melhora intragrupo significativa nos dois grupos em 6 e 12 semanas, todas acima do MCID, sem diferença entre grupos: nível 'promissor' correto para os dois exercícios. Especificidade 'generico' aceita: o paper não descreve a execução (perna única/bilateral, amplitude, carga), só o ângulo da prancha."
+}

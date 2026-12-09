@@ -1,0 +1,46 @@
+{
+  "pmid": "39927331",
+  "quando": "2026-12-09T09:24:28+00:00",
+  "aprovado": true,
+  "numeros_sem_suporte": [],
+  "texto_disponivel": true,
+  "possiveis_omissoes": [
+    {
+      "exercicio": 0,
+      "campo": "series",
+      "trechos_no_texto": [
+        "s follows:1. At week 4, the participants started undergoing three series of 1-min WBV bouts at the optimal vibration frequency (OVF)",
+        "y (OVF), with 1-min resting between the series2. At week 5, five series of 1-min WBV bouts at the OVF, with 1-min resting between t",
+        "the OVF, with 1-min resting between the series4. At week 7, 10 series of 1-min WBV bouts at the OVF, with 1-min resting between t"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "repeticoes",
+      "trechos_no_texto": [
+        "knee extension with weight8. Static quadriceps contraction (10 repetitions, three times daily)9. Straight leg raises (10 repetitions,",
+        "(10 repetitions, three times daily)9. Straight leg raises (10 repetitions, three times daily) | 1. Range of motion tests, active and",
+        "of flexion and extension at 60°/s and 240°/s (five sets of 12 repetitions/set with 1 min rest between sets and 5 min between angles)"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "frequencia_semanal",
+      "trechos_no_texto": [
+        "squatting on one leg (operated limb)(Eight weeks duration, three sessions per week, support on one foot and two feet, one set of six repetitio",
+        "Static quadriceps contraction (10 repetitions, three times daily)9. Straight leg raises (10 repetitions, three times daily)",
+        "s daily)9. Straight leg raises (10 repetitions, three times daily) | 1. Range of motion tests, active and passive2. For pain,"
+      ]
+    },
+    {
+      "exercicio": 0,
+      "campo": "duracao_semanas",
+      "trechos_no_texto": [
+        "ended to conduct an early joint range of motion association 1 week after surgery to prevent the occurrence of soft tissue dise",
+        "icipants were male. The treatment duration varied from 1 to 6 months. WBVT was used in four studies, core-stability training in",
+        "ET and conventional rehabilitation for both the short-term (1 month) and long-term (3 months) results, while the medium-term (1"
+      ]
+    }
+  ],
+  "divergencias_p_ic": []
+}

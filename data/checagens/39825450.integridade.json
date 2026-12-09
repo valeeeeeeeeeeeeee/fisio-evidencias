@@ -1,0 +1,27 @@
+{
+  "pmid": "39825450",
+  "doi": "10.1186/s13018-025-05482-z",
+  "quando": "2026-12-09T09:24:07+00:00",
+  "bloqueios": [],
+  "ressalvas": [],
+  "checagens": {
+    "pubmed_alertas": [],
+    "crossref": {
+      "existe": true,
+      "titulo": "Effects of functional strength training on pain, function, and lower extremity biomechanics in patients with patellofemoral pain syndrome: a randomized clinical trial",
+      "similaridade_titulo": 1.0,
+      "revista": "Journal of Orthopaedic Surgery and Research",
+      "editora": "Springer Science and Business Media LLC"
+    },
+    "crossref_atualizacoes": [],
+    "status_medline": "MEDLINE",
+    "registros": [
+      {
+        "registro": "ChiCTR",
+        "id": "ChiCTR2400087664"
+      }
+    ],
+    "texto_usado": "texto_completo"
+  },
+  "resultado": "ok"
+}

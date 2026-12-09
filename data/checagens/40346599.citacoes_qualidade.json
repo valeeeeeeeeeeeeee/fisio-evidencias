@@ -1,0 +1,46 @@
+{
+  "pmid": "40346599",
+  "quando": "2026-12-09T09:25:52+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The inclusion criteria were as follows: radiographically diagnosed with KOA classified as Kellgren-Lawrence scale grades 1–4",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "We performed block randomization at a 1:1 ratio, and we used a central computer-generated randomization scheme based on an electronic data capture (EDC) system.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "An investigator who was not involved in the randomization procedure prepared all sequentially numbered, opaque, sealed envelopes containing the assigned interventions to ensure that the sequence was concealed.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Therefore, a total of 273 patients completed the study, including 133 individuals in the physical therapy group and 140 in the glucocorticoid injection group",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "All analyses were performed with the use of the intention-to-treat approach.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "The mean (± SD) total WOMAC score at 1 year was 76.85 ± 2.50 in the physical therapy group and 99.55 ± 2.09 in the glucocorticoid injection group (mean difference = − 22.70; 95% confidence interval [95% CI] − 23.43 to − 21.96; p < 0.001).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "the mean VAS score was 1.44 ± 0.69 in the physical therapy group and 3.66 ± 0.77 in the glucocorticoid injection group (mean difference = − 2.22; 95% CI − 2.44 to − 1.98; p < 0.001)",
+      "resultado": "exato"
+    }
+  ]
+}

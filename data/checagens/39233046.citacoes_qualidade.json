@@ -1,0 +1,51 @@
+{
+  "pmid": "39233046",
+  "quando": "2026-12-09T09:24:38+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Eligibility criteria for studies were: (1) RCTs (minimum 3 months",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "registered the protocol with PROSPERO (CRD42023430366)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two reviewers (AS and AT) independently reviewed the titles and",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Characteristics of trials eligible studies for qualitative evidence synthesis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The methodological quality of the included studies was assessed",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "2.2 units, but the confidence in the evidence was very low.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "identify inconsistencies and heterogeneity",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "Declaration of competing interest",
+      "resultado": "exato"
+    }
+  ]
+}

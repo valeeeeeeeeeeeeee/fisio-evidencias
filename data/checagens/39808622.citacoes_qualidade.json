@@ -1,0 +1,66 @@
+{
+  "pmid": "39808622",
+  "quando": "2026-12-09T09:30:00+00:00",
+  "total": 11,
+  "exatos": 11,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The intervention for patients in the control group was conventional rehabilitation, such as active or passive activities, standing training, plyometric training, and balance training.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "This study was registered with PROSPERO (registration number: CRD42024520383).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "To improve the level of evidence, only the articles were included Randomized control trials (RCTs) of VR balance training for rehabilitation after ACLR.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "The search time ranged from the inception of each database until 1 January 2024, with no language restriction.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two researchers (C.-D. and N.-M.G.) independently conducted the literature screening",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Data extraction was performed by two authors (C.-D. and N.-M.G.).",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Characteristics of included studies are listed in Table 1.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The Cochrane Risk of Bias tool was applied for randomized trials.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "Since many of the included results are based on low—or very—low—quality evidence, although the results show a certain trend, the conclusion has great uncertainty.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "We further explored the IKDC result heterogeneity through subgroup analysis based on country, training frequency, and whether 3D was used in the intervention.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "There is no significant publication bias, but considering the small number of included literatures, this result is not highly credible.",
+      "resultado": "exato"
+    }
+  ]
+}

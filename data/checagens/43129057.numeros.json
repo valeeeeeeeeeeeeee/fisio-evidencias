@@ -1,6 +1,6 @@
 {
   "pmid": "43129057",
-  "quando": "2026-12-08T05:59:31+00:00",
+  "quando": "2026-12-09T09:26:59+00:00",
   "aprovado": true,
   "numeros_sem_suporte": [],
   "texto_disponivel": true,
@@ -12,5 +12,6 @@
         "taff and professional instructors | Basic health education, 1 × 60-min session/week for 12 weeks; habitual physical activity m"
       ]
     }
-  ]
+  ],
+  "divergencias_p_ic": []
 }

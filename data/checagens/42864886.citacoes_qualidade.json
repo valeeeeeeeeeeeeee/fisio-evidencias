@@ -1,0 +1,41 @@
+{
+  "pmid": "42864886",
+  "quando": "2026-12-09T09:26:38+00:00",
+  "total": 6,
+  "exatos": 6,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "38 met the specific inclusion criteria: age 20 to 45 years, symptoms for at least 3 months, and a pain level of 30 mm or greater on a 100-mm VAS",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "generated the random allocation sequence using a computer-based random number generator",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "The group assignments were placed inside sequentially numbered opaque sealed envelopes (containers) that were opened consecutively by the treating physical therapist only after a participant met all inclusion criteria and completed baseline testing.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "However, there were no differences in clinical outcomes (VAS, PSS, and patellar tilt) between the 2 PFPS groups at baseline.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "the ANCOVA results demonstrated that the SQU-HA group showed significantly greater improvements in VAS scores (F(1,27) = 9.488, P = 0.005, η2 = 0.260)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "VAS (mm) | 54.3 ± 11.0 | 24.3 ± 7.7 | < 0.001* | 53.2 ± 14.1 | 34.9 ± 14.2 | < 0.001* | 9.488 | 0.005* | 0.260",
+      "resultado": "exato"
+    }
+  ]
+}

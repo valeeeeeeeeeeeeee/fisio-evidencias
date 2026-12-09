@@ -1,0 +1,46 @@
+{
+  "pmid": "41905494",
+  "quando": "2026-12-09T09:26:29+00:00",
+  "total": 7,
+  "exatos": 7,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Inclusion criteria were as follows: athletes aged of 18 to 35 years",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "After baseline assessment, 40 participants were randomly  allocated to either the eccentric",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "The allocation sequence was concealed",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "VAS values were not statistically significantly  different (P=0.85) at",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "All participants underwent two assessment sessions by an examiner blinded to group allocation.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[9].trecho",
+      "trecho": "statistically significantly higher by 18.50% (mean difference=12.20, g=0.74, P=0.04) in the",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "VISAP 57.93 (15.41) 78.17 (13.01)a 63.07 (10.98) 65.97 (17.89)b",
+      "resultado": "exato"
+    }
+  ]
+}

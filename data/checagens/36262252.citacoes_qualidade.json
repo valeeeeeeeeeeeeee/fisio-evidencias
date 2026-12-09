@@ -1,0 +1,71 @@
+{
+  "pmid": "36262252",
+  "quando": "2026-12-09T09:23:38+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The PICOS scheme (population, intervention, control, outcome, and research design) was used to establish the study’s eligibility criteria",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "recorded in PROSPERO (ID CRD42022311660)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "We also looked through the reference lists of the retrieved RCTs and earlier systematic reviews.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "Two review writers (XG and XZ) independently evaluated titles and abstracts for studies that met the inclusion criteria.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "Two reviewers (XG and RW) independently extracted data from all qualifying trials.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "Table 5 is a list of articles that were not included in the study but were read in complete form, describing the reasons for exclusion.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "Authors, year of publication, country, number of participants, age, gender, BMI, Kallgren–Lawrence (K–L) score, intervention type, and control intervention were all included in a particular standardized form developed for this review",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "Random sequence generation (selection bias), allocation concealment (performance bias), blinding of participants and personnel (performance bias), blinding of outcome assessment (detection bias), incomplete outcome data (attrition bias), selective reporting (reporting bias), and other biases were all recommended as domains to consider.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "In studies of exercise vs. no exercise, there is a risk that the treatment effect sizes may be inflated.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "To investigate sources of heterogeneity, we employ sensitivity analysis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "Symmetry was visible in the funnel plot (Figure 5), and the Egger test showed p = 0.155, indicating no publication bias.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare that the research was conducted without any commercial or financial relationships construed as a potential conflict of interest.",
+      "resultado": "exato"
+    }
+  ]
+}

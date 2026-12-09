@@ -1,0 +1,61 @@
+{
+  "pmid": "38926896",
+  "quando": "2026-12-09T09:23:45+00:00",
+  "total": 10,
+  "exatos": 10,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "The intervention group received HBE, without restrictions on specific forms of exercise; The control group received blank controls, health education and publicity, and non-steroidal anti-inflammatory drugs, excluding exercise interventions",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "We’ve registered with PROSPERO, and the number is CRD42023443085.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "The literature was screened by two independent reviewers, who read the title, abstract, and full text, extracted data, and cross-validated the findings.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "two evaluators independently extracted related information from the selected studies based on a standardized data extraction table",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "The main extracted information included the first author’s name, publication year, country, sample size, gender, age, intervention measures, treatment period, and outcome measures.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The assessment included random sequence generation, allocation sequence concealment, blinding of participants and personnel, blinding of outcome assessment, incomplete outcome data, selective outcome reporting and other bias.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "Continuous variables were represented by mean difference (MD), and if the units were inconsistent, standardized mean difference (SMD) was used.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "the type of arthritis in different parts may be the reason for the high heterogeneity in the meta-analysis results of pain, balance ability, and ADL, but it is not the reason for the high heterogeneity in the meta-analysis results of joint stiffness and joint function.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[14].trecho",
+      "trecho": "A funnel plot was used to evaluate publication bias for the outcomes. Subsequently, Egger’s test was further used to statistically test the publication bias.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[15].trecho",
+      "trecho": "The authors declare that they have no competing interests.",
+      "resultado": "exato"
+    }
+  ]
+}

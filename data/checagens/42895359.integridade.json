@@ -1,9 +1,11 @@
 {
   "pmid": "42895359",
   "doi": "10.2340/jrm.v58.46495",
-  "quando": "2026-12-08T05:58:29+00:00",
+  "quando": "2026-12-09T09:26:01+00:00",
   "bloqueios": [],
-  "ressalvas": [],
+  "ressalvas": [
+    "registro retrospectivo (NCT07679464): primeiro envio 2026-06-25, início do estudo 2023-06-04"
+  ],
   "checagens": {
     "pubmed_alertas": [],
     "crossref": {
@@ -26,5 +28,5 @@
     ],
     "texto_usado": "texto_completo"
   },
-  "resultado": "ok"
+  "resultado": "ressalvas"
 }
