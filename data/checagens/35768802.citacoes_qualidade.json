@@ -1,0 +1,51 @@
+{
+  "pmid": "35768802",
+  "quando": "2026-12-09T07:04:49+00:00",
+  "total": 8,
+  "exatos": 8,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "Randomized control trials (RCT’s) comparing effects of hip abductor strengthening exercises with other exercises of the lower extremity or no treatment on pain, knee joint loading and functional outcomes were included.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "This systematic review and meta – analysis was prospectively registered with PROSPERO, on 20/06/2021 bearing the registration id: CRD42021256251.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "The titles and abstracts were screened by two independent reviewers (DT, SR) using the online software Rayyan QCRI.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "A summary of exercises, intensity and frequency are presented in (Table 3) in detail.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "The two reviewers (DT, SR) autonomously conducted a procedural quality assessment of the studies based on the PEDro scale.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "The effectiveness of hip abductor strengthening on pain and functional outcomes was calculated using the mean, standard deviation, and mean difference.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[11].trecho",
+      "trecho": "Studies that scored less than 6 on the PEDro scale were not included for meta-analysis.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "In our study the heterogeneity is persistently below 40%, thereby being consistent with our result interpretation.",
+      "resultado": "exato"
+    }
+  ]
+}

@@ -1,108 +1,122 @@
 {
   "pmid": "35988215",
   "tipo_estudo": "meta_analise",
-  "fonte_texto": "abstract",
-  "triagem": {
-    "incluido": true,
-    "motivo": "Revisão sistemática com meta-análise de fortalecimento de abdutores/rotadores laterais do quadril vs quadríceps na dor patelofemoral; dor e função."
-  },
+  "fonte_texto": "texto_completo",
+  "triagem": {"incluido": true, "motivo": "Revisão sistemática com meta-análise de fortalecimento de quadril vs quadríceps em dor patelofemoral; desfechos de dor e função."},
   "condicao": "patelofemoral",
   "populacao": {
-    "descricao": "Adultos com dor patelofemoral (14 estudos incluídos; n não informado no abstract)",
-    "n_total": null,
+    "descricao": "Adolescentes e adultos com dor patelofemoral (14 estudos: 10 ensaios controlados, 3 coortes, 1 série de casos)",
+    "n_total": 383,
     "n_estudos": 14,
     "idade_media": null,
-    "trecho": "All fourteen studies demonstrated that hip muscle strengthening improved pain and knee function."
+    "trecho": "A total of 383 participants from the 10 CCTs received either hip-strengthening exercises (N=74) or quadriceps strengthening exercises (N=157) or hip/quadriceps strengthening exercises (N=108) or no exercise (N=44) (Table 2). ... The complete process yielded 14 studies."
   },
   "grupos": [
-    {
-      "nome": "Fortalecimento de quadril",
-      "tipo": "exercicio",
-      "n": null
-    },
-    {
-      "nome": "Fortalecimento de quadríceps",
-      "tipo": "exercicio",
-      "n": null
-    }
+    {"nome": "Fortalecimento de quadril", "tipo": "exercicio", "n": 74},
+    {"nome": "Fortalecimento de quadril + quadríceps", "tipo": "exercicio", "n": 108},
+    {"nome": "Fortalecimento de quadríceps", "tipo": "controle", "n": 157},
+    {"nome": "Sem exercício", "tipo": "controle", "n": 44}
   ],
   "exercicios": [
     {
-      "nome": "Fortalecimento de abdutores e rotadores laterais do quadril (hip abductors and lateral rotators strengthening)",
-      "descricao": "Programa de fortalecimento dos abdutores e rotadores laterais do quadril, isolado ou combinado ao quadríceps (hip-quad). Exercícios específicos e dosagem não descritos no abstract.",
+      "nome": "Fortalecimento isolado de abdutores e rotadores laterais do quadril (hip abductor and lateral rotator strengthening)",
+      "descricao": "Protocolo comum descrito pela revisão: abdução do quadril contra faixa elástica em pé ou com pesos em decúbito lateral, rotação lateral do quadril contra faixa elástica sentado e extensão do quadril. Categoria agrupada de vários estudos.",
       "grupo": "Fortalecimento de quadril",
       "fase": null,
-      "series": null,
-      "repeticoes": null,
+      "fase_reabilitacao": null,
+      "series": "3",
+      "repeticoes": "10",
       "carga": null,
-      "frequencia_semanal": null,
-      "duracao_semanas": null,
+      "frequencia_semanal": "2-4 por semana",
+      "duracao_semanas": "3-8",
       "progressao": null,
       "supervisionado": null,
       "trechos": [
-        "strengthening hip abductors and lateral rotators' have beneficial therapeutic effects than the conventional quadriceps exercises in improving knee pain and function both in the short- and long term"
+        "The common hip exercise protocol included hip abduction against an elastic band while standing, and with weights in a side-lying position coupled with hip lateral rotation against an elastic band while seated and hip extension (3 sets of 10 repetitions).",
+        "The duration of intervention ranged from 3- 8 weeks, while the frequency of therapy sessions ranged from 2-4 per week (Table 3)."
       ],
-      "especificidade": {
-        "nivel": "generico",
-        "trecho": null
-      },
+      "especificidade": {"nivel": "generico", "trecho": null},
       "classificacao_satisfacao": {
         "nivel": "nao_atende",
-        "justificativa": "O abstract só relata superioridade de forma qualitativa; não há tamanho de efeito agrupado, IC95%, p nem comparação com MCID/SMD.",
-        "desfechos_base": [
-          0,
-          1
-        ]
+        "justificativa": "Meta-análise com SMD agrupado significativo (p<0,001) a favor do quadril vs quadríceps, mas sem SMD nem IC95% no texto (só nas figuras): magnitude vs MCID não verificável.",
+        "desfechos_base": [0]
+      }
+    },
+    {
+      "nome": "Fortalecimento combinado de quadril e quadríceps (hip-quadriceps strengthening)",
+      "descricao": "Combinação do protocolo de quadril com o de quadríceps (cadeia cinética fechada, extensão de joelho sentado, leg press, agachamento, alongamento de isquiotibiais e quadríceps). Categoria agrupada de vários estudos.",
+      "grupo": "Fortalecimento de quadril + quadríceps",
+      "fase": null,
+      "fase_reabilitacao": null,
+      "series": null,
+      "repeticoes": null,
+      "carga": null,
+      "frequencia_semanal": "2-4 por semana",
+      "duracao_semanas": "3-8",
+      "progressao": null,
+      "supervisionado": null,
+      "trechos": [
+        "hip-quadriceps strengthening involved combination of the hip-quadriceps protocol.",
+        "The duration of intervention ranged from 3- 8 weeks, while the frequency of therapy sessions ranged from 2-4 per week (Table 3)."
+      ],
+      "especificidade": {"nivel": "generico", "trecho": null},
+      "classificacao_satisfacao": {
+        "nivel": "nao_atende",
+        "justificativa": "Meta-análise com efeito agrupado significativo (p<0,001) vs quadríceps isolado, mas sem SMD nem IC95% no texto: magnitude vs MCID não verificável.",
+        "desfechos_base": [1]
       }
     }
   ],
   "desfechos": [
     {
-      "instrumento": "Dor (instrumento não especificado)",
+      "instrumento": "Dor e função combinadas (SMD)",
       "dominio": "dor",
       "primario": null,
-      "momento": "curto e longo prazo",
-      "comparacao": "fortalecimento de quadril vs fortalecimento de quadríceps",
-      "resultado": "Superioridade relatada qualitativamente; sem valores numéricos no abstract.",
-      "significativo_entre_grupos": null,
+      "momento": "após a intervenção",
+      "comparacao": "Fortalecimento de quadril vs fortalecimento de quadríceps",
+      "resultado": "SMD agrupado (modelos fixo e aleatório) a favor do fortalecimento de quadril, p<0,001; valor do SMD e IC95% só nas figuras, não no texto.",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
       "diferenca_entre_grupos": null,
       "ic95_inferior": null,
       "ic95_superior": null,
-      "p_valor": null,
-      "p_operador": null,
+      "p_valor": 0.001,
+      "p_operador": "<",
       "melhora_intragrupo": null,
+      "mcid_chave": "SMD (meta-analise, sem unidade)",
       "mcid_referencia": null,
+      "mcid_fonte": null,
       "atinge_mcid": null,
       "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "All RCTs, except one, demonstrated that hip muscle strengthening is superior to quadriceps strengthening."
+      "trecho": "The standardised mean difference (SMD) of PFP and functional outcomes after intervention with 95% CI under both ... and random effects models favoured hip muscles strengthening over quadriceps strengthening (p<0.001)"
     },
     {
-      "instrumento": "Função do joelho (instrumento não especificado)",
-      "dominio": "funcao",
+      "instrumento": "Dor e função combinadas (SMD)",
+      "dominio": "dor",
       "primario": null,
-      "momento": "curto e longo prazo",
-      "comparacao": "fortalecimento de quadril vs fortalecimento de quadríceps",
-      "resultado": "Melhora de função relatada qualitativamente; sem valores numéricos no abstract.",
-      "significativo_entre_grupos": null,
+      "momento": "após a intervenção",
+      "comparacao": "Fortalecimento de quadril + quadríceps vs fortalecimento de quadríceps",
+      "resultado": "SMD agrupado a favor de quadril + quadríceps, p<0,001; valor do SMD e IC95% só nas figuras, não no texto.",
+      "medida": "diferenca",
+      "significativo_entre_grupos": true,
       "diferenca_entre_grupos": null,
       "ic95_inferior": null,
       "ic95_superior": null,
-      "p_valor": null,
-      "p_operador": null,
+      "p_valor": 0.001,
+      "p_operador": "<",
       "melhora_intragrupo": null,
+      "mcid_chave": "SMD (meta-analise, sem unidade)",
       "mcid_referencia": null,
+      "mcid_fonte": null,
       "atinge_mcid": null,
       "melhora_intragrupo_atinge_mcid": null,
-      "trecho": "All fourteen studies demonstrated that hip muscle strengthening improved pain and knee function."
+      "trecho": "meta-analysed data of these ... strongly indicated that quadriceps coupled with hip muscles strengthening has ... conventional quadriceps or the hip exercises in the treatment of PFP (p<0.001)"
     }
   ],
-  "eventos_adversos": {
-    "descricao": "Não informado",
-    "trecho": null
-  },
+  "eventos_adversos": {"descricao": "Não informado", "trecho": null},
   "financiamento_conflitos": {
-    "descricao": "Não informado",
-    "trecho": null
+    "descricao": "Sem financiamento; sem conflitos de interesse.",
+    "trecho": "Funding: No funds, grants, or other support was received for conducting this study"
   },
-  "observacoes": "Apenas abstract disponível (texto completo não obtido). Dosagem, instrumentos e dados numéricos da meta-análise não informados no abstract."
+  "observacoes": "Preprint (Research Square). SMD e IC95% dos agrupamentos só nas figuras 2-5, ausentes do texto; por isso nao_atende. Duração média dos sintomas (17-21 meses) não serve para fase."
 }

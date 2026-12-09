@@ -1,0 +1,71 @@
+{
+  "pmid": "35395764",
+  "quando": "2026-12-09T07:05:06+00:00",
+  "total": 12,
+  "exatos": 12,
+  "aproximados": 0,
+  "nao_encontrados": 0,
+  "aprovado": true,
+  "itens": [
+    {
+      "caminho": "qualidade.itens[0].trecho",
+      "trecho": "compared them to an independent control group. Controls were deemed individuals who did not have rehabilitation or surgery and/or a wait and see group.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[1].trecho",
+      "trecho": "The protocol for this systematic review was registered on the PROSPERO register",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[2].trecho",
+      "trecho": "Eligible studies included randomised trials involving humans of any age with a partial ACL tear",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[3].trecho",
+      "trecho": "Reviews, case studies, conference abstracts and protocol papers, as well as non-English language publications, were excluded.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[4].trecho",
+      "trecho": "independently screened by two reviewers (MVG and MGK), with disagreements resolved by consensus, or a third reviewer (LV) independently reviewing the paper",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[5].trecho",
+      "trecho": "by one reviewer (MVG) with a random selection of 50% of the extracted data checked by another reviewer (MGK)",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[6].trecho",
+      "trecho": "The remaining 46 full-text articles were assessed for eligibility with two studies meeting the inclusion/exclusion criteria.",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[7].trecho",
+      "trecho": "characteristics of the included studies presented in Table 1",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[8].trecho",
+      "trecho": "An independent assessment of RoB was not performed by the reviewers as all articles included in this review contained PEDro scores",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[10].trecho",
+      "trecho": "studies were not pooled in a meta-analysis",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[12].trecho",
+      "trecho": "RoB was moderate in both studies suggesting that the study designs could have been improved",
+      "resultado": "exato"
+    },
+    {
+      "caminho": "qualidade.itens[13].trecho",
+      "trecho": "have some heterogeneity in their exercise and rehabilitation protocols",
+      "resultado": "exato"
+    }
+  ]
+}
